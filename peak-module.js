@@ -166,7 +166,7 @@
     return 'I could not match a three-word quote from the call. Compare your wording with the transcript and identify the phrase that limits the commitment.';
   }
 
-  function Exercise({lesson,index,exercise,pressure,rate,focusId}) {
+  function Exercise({lesson,index,exercise,pressure,rate,focusId,completed}) {
     const scope = 'staystoic_peak_draft_'+lesson.day+'_'+index;
     const [answer,setAnswer] = useState(()=>read(scope,''));
     const [extra,setExtra] = useState(()=>read(scope+'_extended',''));
@@ -337,7 +337,10 @@
       open && exercise.extraLabel && field(exercise.extraLabel,extra,value=>change(setExtra,'_extended',value),exercise.extraMax,exercise.extraMin),
       followUp && ready && field('A colleague favors the other plan. What would have to be true for you to reconsider?',follow,
         value=>change(setFollow,'_follow',value)),
-      ready && open && h('div',{style:row},button(checked?'Hide feedback':'Check and compare',()=>setChecked(!checked),{disabled:!canCompare})),
+      ready && open && h('div',{style:row},button(checked?'Hide feedback':'Check and compare',()=>{
+        if(!checked && canCompare && !completed) w.StoicGrades.record('peak',lesson.day,index,exercise.dictation?termMatch:options.length?choice===correct:undefined);
+        setChecked(!checked);
+      },{disabled:!canCompare})),
       ready && options.length>0 && !canCompare && h('small',{style:{display:'block',color:C.dim,marginTop:8}},
         !selected?'Choose an option and give your reasoning.':!written && !spoken?'Add your own response before comparing.':
         followUp && !follow.trim()?'Respond to the follow-up as well.':'Review the word limit above.'),
@@ -388,6 +391,7 @@
       h('h1',{style:{fontFamily:serif,fontWeight:400,lineHeight:1.12,marginTop:0}},lesson.title),
       h('section',{style:card},h('strong',null,'Your role'),
         paragraph('You are the shift lead. Work through one case, from the first radio request to the final handoff. '+lesson.goal),
+        paragraph('Pass mark: 65%. Use Check and compare in all nine exercises. Your first checked decisions count.'+(lesson.day%7===0?' Weekly exam today.':'')),
         h('label',null,h('input',{type:'checkbox',checked:pressure,onChange:e=>{
           w.StoicAudio?.stop();setPressure(e.target.checked);
         }}),' Pressure mode'),
@@ -403,8 +407,8 @@
           document.getElementById('peak-exercise-'+index)?.scrollIntoView({block:'start'});
         }},(index+1)+'. '+title))),
       exercises.map((exercise,index)=>h(Exercise,{key:index+':'+pressure,
-        focusId:'peak-exercise-'+index,lesson,index,exercise,pressure,rate})),
-      button(completed?'Day completed':'Complete day',complete,{disabled:completed,main:true})
+        focusId:'peak-exercise-'+index,lesson,index,exercise,pressure,rate,completed})),
+      h(w.StoicGrades.Gate,{key:lesson.day,course:'peak',day:lesson.day,done:completed,complete})
     );
   }
 
@@ -425,7 +429,7 @@
       setDay(next);update({...meta,day:next});setScreen('lesson');
     }
     function complete() {
-      if(meta.completedDays.includes(selected.day)) return;
+      if(meta.completedDays.includes(selected.day)||!w.StoicGrades.passed('peak',selected.day)) return;
       const completedDays=[...meta.completedDays,selected.day].sort((a,b)=>a-b);
       const next = lessons.find(l=>l.day>selected.day && !completedDays.includes(l.day)) ||
         lessons.find(l=>!completedDays.includes(l.day)) || selected;
@@ -446,6 +450,7 @@
           h('section',{style:card},h('strong',{style:{color:C.bronzeLight}},'TODAY’S LESSON'),
             h('h2',{style:{fontFamily:serif,fontWeight:400,margin:'6px 0'}},current.title),
             paragraph(current.goal)),
+          h(w.StoicGrades.Status,{course:'peak',day:meta.day,completed:meta.completedDays}),
           button((meta.completedDays.includes(current.day)?'Review day ':'Continue to day ')+current.day,
             ()=>openDay(current.day),{main:true}),
           h('div',{style:row},button('Calendar',()=>setScreen('calendar')))),
@@ -457,6 +462,7 @@
       )
     );
   }
+  w.StoicPeakExercises = buildExercises;
   w.StayStoicPeakApp = PeakApp;
 })(window);
 

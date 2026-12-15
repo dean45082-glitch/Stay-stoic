@@ -8,7 +8,13 @@
  const site='https://stay-stoic-marco.light-gull-1332.chatgpt.site';
  const native=w.location.protocol==='file:';
  const errors={
-   signin:'Sign in to the private Stay Stoic+ portal, then try again.',
+   signin:'Sign in to the private Stay Stoic+ portal with the same ChatGPT account, then try again.',
+   bridge:'Android could not open the correction service. Try checking in your browser below.',
+   network:'Could not reach the correction service. Check your connection and try again.',
+   timeout:'The review took too long. Try again later.',
+   region:'Gemini is unavailable in this location.',
+   redirect:'Sign in to the portal, then try again.',
+   server:'The correction service is temporarily unavailable.',
    offline:'You are offline. Keep your draft and try again when connected.',
    setup:'Connect a free Gemini project once to enable feedback.',
    access:'Google could not authorize the project. Check Gemini settings.',
@@ -87,6 +93,11 @@
      tooLong && h('small',{style:note},'Use up to 1,800 characters.'),
      !empty && !report && h('small',{style:note},
        'Sends this draft and exercise context to Gemini. Use fictional details only. Google may review free-tier content. ',settings),
+     native && !inactive && !report && w.StoicCoachNative?.copyAndOpen &&
+       h('details',{open:error && ['bridge','signin','network','cancelled','unavailable'].includes(error)?true:undefined,style:note},
+         h('summary',{style:{cursor:'pointer',color:gold}},'Trouble signing in? Check in your browser'),
+         h('p',null,'Copies this draft and exercise to your clipboard. Paste it on the Stay Stoic+ page, then tap Check with AI. Return here to continue your lesson.'),
+         h('button',{type:'button',style:buttonStyle,onClick:()=>w.StoicCoachNative.copyAndOpen(payload)},'Copy exercise & open browser')),
      h('div',{'aria-live':'polite'},
        error && h('p',{style:note},errors[error]||(error==='busy'?'Finish your current check first.':errors.unavailable)),
        report && !visible.hidden && h('div',{style:box},

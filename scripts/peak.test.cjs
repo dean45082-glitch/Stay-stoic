@@ -2,7 +2,7 @@ const test=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
-const files=['amazon-module.js','peak-data.js','stoic-moments.js','peak-module.js'];
+const files=['amazon-module.js','peak-data.js','stoic-moments.js','peak-module.js','assessment.js','grade-panel.js'];
 function setup() {
   const storage=new Map();
   const entries=new Map();
@@ -140,7 +140,18 @@ test('Peak progress and English reflection use the existing storage namespace an
   assert.equal(nodes(face()).find(n=>n.type==='blockquote').props.lang,'en');
   action(home(),'Continue to day 1').props.onClick();
   const lesson=nodes(home()).find(n=>n.type?.name==='Lesson');
-  action(render(lesson.type,lesson.props),'Complete day').props.onClick();
+  const G=w.StoicGrades;
+  const gate=nodes(render(lesson.type,lesson.props)).find(n=>n.type===G.Gate);
+  assert.ok(gate);
+  gate.props.complete();
+  assert.ok(!JSON.parse(storage.get('staystoic_peak_meta_v1')||'{}').completedDays?.length);
+  for(let i=0;i<9;i++)G.record('peak',1,i,true);
+  const b=G.read('peak');
+  assert.ok(G.begin('peak',1,b,'day'));
+  const t=b.days[1].day;
+  for(const id of t.ids.filter(k=>!(k in t.answers)))G.respond('peak',1,b,'day',id,G.question('peak',id).answer);
+  G.save('peak',b);
+  gate.props.complete();
   assert.deepEqual(JSON.parse(storage.get('staystoic_peak_meta_v1')),{day:2,completedDays:[1]});
 });
 

@@ -531,6 +531,7 @@
           }, (i + 1) + '. ' + x)
         )
       ),
+      h(w.StoicGrades.Status,{course:'c1',day:meta.day,completed:meta.completedDays}),
       h('button', { onClick: onOpenDay, style: primary(COLORS.bronze) }, meta.completedDays?.includes(meta.day) ? 'Repasar día ' + meta.day : 'Continuar'),
       h('button', {
         onClick: onCalendar,
@@ -729,6 +730,7 @@
         }
       }, lesson.focus),
       h(C1Moment, { day: lesson.day }),
+      h('p',{style:{color:COLORS.bronzeLight,fontSize:14}},'Evaluación · 85% para aprobar'+(lesson.day%7===0?' · Examen semanal':'')),
       h(WorkingCard, { lesson }),
 
       h('div', { style: card },
@@ -959,16 +961,7 @@
         }, status)
       ),
 
-      h('button', {
-        onClick: onComplete,
-        disabled: done,
-        style: {
-          ...primary(done ? COLORS.verdigris : COLORS.bronze),
-          opacity: done ? .8 : 1,
-          cursor: done ? 'default' : 'pointer',
-          marginBottom: 30
-        }
-      }, done ? '✓ Día completado' : '✓ Guardar día ' + lesson.day + ' como hecho')
+      h(w.StoicGrades.Gate,{key:lesson.day,course:'c1',day:lesson.day,lesson,done,complete:onComplete})
     );
   }
 
@@ -1020,10 +1013,10 @@
     };
     const complete = () => {
       const already = meta.completedDays?.includes(activeDay);
-      if (already) return;
+      if (already || !w.StoicGrades.passed('c1',activeDay)) return;
       const completedDays = [...(meta.completedDays || []), activeDay].sort((a,b)=>a-b);
       const isSequential = activeDay === meta.day;
-      const nextDay = isSequential ? Math.min(total, activeDay + 1) : meta.day;
+      const nextDay = isSequential || completedDays.includes(meta.day) ? w.StoicGrades.courseNext(activeDay,total,completedDays) : meta.day;
       const streak = isSequential
         ? (meta.lastCompletedDay === activeDay - 1 || activeDay === 1 ? (meta.streak || 0) + 1 : 1)
         : meta.streak || 0;
