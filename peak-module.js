@@ -8,8 +8,8 @@
   const lessons = w.PEAK_LESSONS;
   const titles = ['Radio Challenge', 'Quick Response', 'Operational Vocabulary', 'Say It Differently',
     'Troubleshooting', 'Bridge the Miss', 'Slack Simulator', 'Leadership Challenge', 'Peak Simulation'];
-  const checklist = ['I preserved the key facts.', 'I answered the actual request.',
-    'I separated confirmed facts from open issues.', 'I gave a clear next step.'];
+  const checklist = ['I explained which assumption changed.', 'I justified a revised priority against the competing plan.',
+    'I separated confirmed facts from open risks.', 'I named an owner, a checkpoint and an escalation condition.'];
   const row = {display:'flex', flexWrap:'wrap', alignItems:'center', gap:8, marginTop:8};
   const note = {lineHeight:1.55, margin:'8px 0', color:C.dim};
   const feedbackBox = {borderLeft:'2px solid '+C.bronze, padding:'1px 0 1px 12px', marginTop:12};
@@ -47,119 +47,160 @@
   function transcript(label,text) {
     return h('div',{style:feedbackBox},h('strong',null,label),paragraph(text));
   }
-  const lower = sentence=>sentence[0].toLowerCase()+sentence.slice(1);
+  // Each new task draws on a different decision in the same shift.
   function buildExercises(lesson) {
-    const clip = n=>lesson.clips[n].text;
+    const c = lesson.challenge;
+    const clip = id=>lesson.clips[id].text;
     const term = clip('09');
-    const wrongPlan = 'I’ll ' + lower(lesson.misread);
-    const distractors = lesson.vocabOptions || [term,
-      lessons[(lesson.day+4)%lessons.length].clips['09'].text,
-      lessons[(lesson.day+11)%lessons.length].clips['09'].text];
-    const guidedVocab = lesson.vocabMode==='select';
+    const call = clip('01')+' '+c.aside;
+    const completed = c.cloze.replace('___',term);
+    const dictation = lesson.vocabMode==='dictation';
+    const register = [
+      'Make a firm commitment on one point and reserve judgment on a second.',
+      'Qualify the first impression with a time limit or change in scope.',
+      'Separate what you observed from what someone else reported.',
+      'Use neutral language that leaves room for a different account.',
+      'State the comparison precisely and qualify any inference you draw.',
+      'Name a contingency and the event that would make you change course.'
+    ][Math.floor((lesson.day-1)/10)];
     return [
       {
-        instructions:'Listen to the radio call. Choose the interpretation that preserves the caller’s request and its conditions. Then say a short readback in your own words.',
-        source:[['Play radio call',clip('01')]], blind:true,
-        choices:[lesson.intent,lesson.misread], correct:lesson.intent,
-        answerLabel:'Optional readback', model:clip('02'),
-        explanation:'A good readback acknowledges the request and makes clear what you can actually confirm.'
+        instructions:'Listen for a concession, hesitation or correction. Pick the interpretation that fits the whole call. Quote at least three consecutive words and explain why the closest alternative goes too far.',
+        source:[['Play radio call',call]], blind:true,
+        choices:[c.reading,c.alternative,c.other], question:'What is the caller implying?',
+        answerLabel:'Which words changed your interpretation?', model:c.cue, modelLabel:'How to read the subtext',
+        explanation:'Try the call again with the qualifying phrase removed. What would you now feel entitled to promise?'
       },
       {
-        instructions:'Use the same radio call. Give a one- or two-sentence reply as the shift lead. '+lesson.quickPrompt+' Choose a reply to check your judgment, or draft your own.',
-        source:[['Play the call for context',clip('01')]],
-        choices:[clip('02'),wrongPlan], correct:clip('02'), model:clip('02'),
-        explanation:'Compare the commitment in each reply with the original request. Name any timing, condition, or verification that changes what you can promise.'
+        instructions:'You have the floor. Acknowledge the concern, state your limit and offer one next step in a single radio turn. '+register,
+        facts:c.brief, factsLabel:'Your shift notes', source:[['Play the call for context',call]],
+        answerLabel:'Your reply in up to 32 words', maxWords:32, oral:true,
+        model:clip('02'), modelLabel:'A concise opening',
+        secondModel:lesson.report, secondLabel:'A more formal version',
+        explanation:'Repeat your reply without reading. Keep the action clear even if the caller interrupts you before you can explain the reason.'
       },
       {
-        instructions:guidedVocab?'Choose the term that matches the definition. Listen to the choices and use the term in a shift update.':
-          lesson.vocabMode==='dictation'?'Play the vocabulary clip. Type the term you hear and write a sentence that puts it to work in this case.':
-            'Recall the term from the definition and use it in a shift update. You can listen to the pronunciation after your attempt.',
-        facts:lesson.vocabMode==='dictation'?'':lesson.definition+'.',
-        choices:guidedVocab?distractors:undefined, correct:guidedVocab?term:undefined,
-        source:lesson.vocabMode==='dictation'?[['Play vocabulary for dictation',term]]:
-          [['Play the definition',lesson.definition+'.']],
-        blind:lesson.vocabMode==='dictation', model:term, secondModel:lesson.definition+'.',
-        explanation:'Check whether your example uses the term to describe a real action, condition, or change in the case.',
-        answerLabel:guidedVocab?'Optional example sentence':'Term and example sentence'
+        instructions:dictation?'Take down the term you hear. Complete the sentence and then use the same term in a different sentence that changes the outcome.':
+          'Complete the sentence in the intended sense. Use the expression in a new shift update, then explain how the closest alternative would change the meaning.',
+        facts:c.cloze, factsLabel:'Complete the sentence',
+        source:dictation?[['Play vocabulary for dictation',term]]:[['Play the sentence with a gap',c.cloze.replace('___','blank')]],
+        blind:dictation, dictation,
+        choices:dictation?undefined:[term,c.near,c.far], question:'Which expression fits here?',
+        answerLabel:'Use it in a different situation', model:completed, modelLabel:'In context',
+        secondModel:term, secondLabel:'Target expression',
+        explanation:'Meaning in this case: '+lesson.definition+'. How would “'+c.near+'” change the situation?'
       },
       {
-        instructions:'Rewrite the same update twice. For radio, lead with the action and keep the call short. For a written report, name the affected area and state the timing or condition explicitly.',
-        source:[['Play the original reply',clip('02')]], facts:clip('02'),
-        example:'Radio: “Line three clear. Sending relief now.” Report: “Relief is moving to line three after clearance was confirmed.”',
-        answerLabel:'Your radio version and written report', model:lesson.radio, modelLabel:'Radio version',
-        secondModel:lesson.report, secondLabel:'Written report',
-        explanation:'Check that both versions keep the same facts and that the report does not imply more certainty than the radio call.'
+        instructions:'Give the same decision to two audiences. Compress it into a radio call of at most 12 words. Then write a 25–55 word log entry that restores the reason, condition and next check. Preserve the speaker’s degree of certainty.',
+        source:[['Play the original reply',clip('02')]], facts:clip('02'),factsLabel:'Original reply',
+        example:'Radio: “Hold dispatch until Receiving confirms the count.” Log: “Dispatch remains on hold because the preliminary count differs from the manifest. I have asked Receiving to verify the total before the next scheduled departure.”',
+        answerLabel:'Radio version',maxWords:12, extraLabel:'Written record', extraMin:25, extraMax:55,
+        model:lesson.radio,modelLabel:'Radio version',secondModel:c.log,secondLabel:'Written record',
+        explanation:'Check the verbs in both versions. Which one commits you to action, and which one makes the action conditional?'
       },
       {
-        instructions:'Listen to the new incident. Write a support message with the observed problem, its location or scope, and one concrete verification request. Choose the stronger reporting approach and explain what you would check.',
-        source:[['Play the incident',clip('03')]], facts:clip('03'),
-        choices:['Report the observed symptom and ask for a specific check.',
-          'Treat the first report as a confirmed diagnosis and request closure.'],
-        correct:'Report the observed symptom and ask for a specific check.',
-        model:lesson.supportModel,
-        explanation:'Use a location, a time, or a record when you have one. A symptom or a ticket update alone may leave the diagnosis open.'
+        instructions:'Listen to the incident and identify the uncertainty it creates. Choose the question that would resolve it most directly. Write a neutral escalation explaining how the answer would affect your decision.',
+        source:[['Play the incident',clip('03')]], blind:true,
+        choices:[c.probe,c.detour],question:'Which check would change your decision?',
+        answerLabel:'Observed issue, competing explanation and decisive check',
+        model:clip('03')+' '+c.probe,modelLabel:'Escalation opening',
+        explanation:'The competing question, “'+c.detour+'”, leaves the central issue open. Explain what you would do if the strongest explanation turned out to be wrong.'
       },
       {
-        instructions:'Write an operational bridge in two sentences. First give the result and its comparison, including units. Then explain the shortfall or constraint and identify the next check. If there is no calculation, state the difference in status or scope.',
-        facts:lesson.bridge, source:[['Play the briefing figures',lesson.bridge]],
-        answerLabel:'Your two-sentence bridge', model:clip('04'), secondModel:lesson.bridgeNote,
-        explanation:'Check your figures, units and comparison period. Keep explanations or forecasts conditional when the evidence is incomplete.'
+        instructions:'Brief the incoming lead. Quantify the gap or explain the discrepancy, identify one assumption that could distort the result and give the next check. Keep observations and projections distinct.',
+        facts:lesson.bridge, factsLabel:'Shift figures', source:[['Play the briefing figures',lesson.bridge]],
+        answerLabel:'Your evidence-based update',model:lesson.bridgeNote||clip('04'),modelLabel:'Core finding',
+        secondModel:c.probe, secondLabel:'A check worth making',
+        explanation:'Compare the period, unit and population in your update with the brief. What could a reader wrongly infer from the number alone?'
       },
       {
-        instructions:'Listen to the incoming message, then draft a reply in 20 words or fewer. Answer the request first. If a required fact is missing, ask one targeted question before you commit.',
-        source:[['Play incoming Slack message',clip('05')]], facts:clip('05'), maxWords:20,
-        choices:[clip('06'),'I’ll mark this complete now and fill in the missing details later.'],
-        correct:clip('06'), model:clip('06'), secondModel:lesson.clarification, secondLabel:'Clarification if you need more information',
-        explanation:'A useful Slack reply is short enough to scan and tells the reader what happens next without implying unverified closure.'
+        instructions:'Read the incoming request. Choose the reply you could defend if it were forwarded without context. Write a different reply in 20 words or fewer, preserving the condition that matters most.',
+        source:[['Play incoming Slack message',clip('05')]],facts:clip('05'),factsLabel:'Incoming message', maxWords:20,
+        choices:[clip('06'),c.reply], question:'Which draft is safer to forward?',
+        answerLabel:'Your own Slack reply',model:clip('06'),modelLabel:'Concise reply',
+        secondModel:c.probe,secondLabel:'If the recipient challenges your evidence',
+        explanation:'Compare the commitment in “'+c.reply+'” with the facts on file. Identify the assumption you removed in your rewrite.'
       },
       {
-        instructions:'Give a three-sentence recommendation to a shift leader. State your decision, justify it with one fact from the case, and name what would make you change course.',
-        facts:lesson.bridge, source:[['Play the leadership question',clip('05')]],
-        choices:[clip('02'),'Make a decision from the current headline figure and leave the limiting condition out of the update.'],
-        correct:clip('02'), model:lesson.leadership, secondModel:clip('04'), secondLabel:'Evidence to cite',
-        explanation:'Make your recommendation proportionate to the evidence. Tell the leader what to verify, who should do it, and when you would reassess.'
+        instructions:'Make a recommendation to the duty manager. Cite two details from different parts of the case and concede a reasonable objection. Submit your opening before you hear the manager’s challenge.',
+        facts:lesson.bridge, factsLabel:'Evidence on file', source:[['Play the evidence',lesson.bridge]],
+        answerLabel:'Your recommendation', extraLabel:'Respond to the manager without repeating your opening',
+        objection:c.objection, model:c.defense,modelLabel:'One way to defend the decision',
+        explanation:'Check whether you addressed the manager’s strongest point. Name the evidence that would make you withdraw or qualify your recommendation.'
       },
       {
-        instructions:'Work through three updates in order. After the change, give a handoff in English. State the new priority, what remains open, and who owns the next check.',
-        choices:[clip('08'),wrongPlan,'Keep the original plan and send the update after the shift.'],
-        correct:clip('08'), model:clip('08'),
-        explanation:'A strong handoff incorporates the latest change and preserves unresolved risks. Use the comparison and self-check to find any missing owner or due time.'
+        instructions:'Give a provisional decision after the incident report. When the final update lands, choose a course of action and deliver a revised handoff. Explain which assumption changed and who owns the next check.',
+        choices:[clip('08'),c.plan], question:'Which action fits the latest evidence?',
+        answerLabel:'Your revised handoff',oral:true,
+        model:clip('08'),modelLabel:'Decision after the change',
+        secondModel:clip('07'),secondLabel:'Decisive update',
+        explanation:'Test the competing plan against the change. Tell the next lead exactly when to escalate if the remaining assumption fails.'
       }
     ];
+  }
+
+  function orderedOptions(exercise,day,index) {
+    const options = [...(exercise.choices||[])];
+    let seed = (day*101+index*23+3571)>>>0;
+    for(let i=options.length-1;i>0;i--){
+      seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+      const j=Math.floor(seed/4294967296*(i+1));
+      [options[i],options[j]]=[options[j],options[i]];
+    }
+    return options;
+  }
+  function wordCount(value) {
+    return value.trim() ? value.trim().split(/\s+/).length : 0;
+  }
+
+  function evidenceFeedback(answer,source) {
+    const words = value=>value.toLowerCase().replace(/’/g,"'").match(/[a-z0-9']+/g) || [];
+    const utterance = ' '+words(source).join(' ')+' ';
+    const response = words(answer);
+    for(let length=Math.min(response.length,8);length>=3;length--){
+      for(let i=0;i+length<=response.length;i++){
+        const phrase=response.slice(i,i+length).join(' ');
+        if(utterance.includes(' '+phrase+' ')) return 'Your draft echoes “'+phrase+'”. Explain what changes if those words are omitted.';
+      }
+    }
+    return 'I could not match a three-word quote from the call. Compare your wording with the transcript and identify the phrase that limits the commitment.';
   }
 
   function Exercise({lesson,index,exercise,pressure,rate,focusId}) {
     const scope = 'staystoic_peak_draft_'+lesson.day+'_'+index;
     const [answer,setAnswer] = useState(()=>read(scope,''));
-    const [choice,setChoice] = useState(()=>read(scope+'_choice',''));
+    const [extra,setExtra] = useState(()=>read(scope+'_extended',''));
+    const [choice,setChoice] = useState(()=>{
+      const previous=read(scope+'_choice','');
+      return exercise.choices?.includes(previous)?previous:'';
+    });
     const [checked,setChecked] = useState(false);
     const [listens,setListens] = useState({});
     const [status,setStatus] = useState('');
     const [example,setExample] = useState(false);
-    const [revealAudioText,setRevealAudioText] = useState(false);
+    const [support,showSupport] = useState(false);
     const [start,setStart] = useState(null);
     const [now,setNow] = useState(0);
     const [responded,setResponded] = useState(null);
     const [phase,setPhase] = useState(0);
+    const [provisional,setProvisional] = useState(()=>read(scope+'_initial',''));
+    const [spoken,setSpoken] = useState(false);
+    const [challenged,setChallenged] = useState(false);
     const [scores,setScores] = useState(()=>read(scope+'_score',[]));
     const [follow,setFollow] = useState(()=>read(scope+'_follow',''));
     const isPeak = index===8;
     const isQuick = index===1;
-    const isRadio = index===0;
     const timeLimit = isPeak?30+lesson.pressureSeconds:lesson.quickSeconds;
     const elapsed = start===null?0:Math.floor((now-start)/1000);
     const timedPhase = start===null?0:Math.min(3,1+Math.floor(elapsed/15));
     const shownPhase = pressure?timedPhase:phase;
-    const timedRemaining = Math.max(0,timeLimit-elapsed);
-    const quickRemaining = Math.max(0,timeLimit-(responded===null?elapsed:Math.floor((responded-start)/1000)));
-    const timing = pressure && start!==null && timedRemaining>0 && (isPeak || responded===null);
-
+    const remaining = Math.max(0,timeLimit-elapsed);
+    const timing = pressure && start!==null && remaining>0 && (isPeak || responded===null);
     useEffect(()=>{
       if(!timing) return;
       const timer=setInterval(()=>setNow(Date.now()),200);
       return ()=>clearInterval(timer);
     },[timing]);
-
     function startClock() {
       const stamp=Date.now();
       setNow(stamp);setStart(stamp);
@@ -167,93 +208,136 @@
     function recordStart() {
       if(pressure && isQuick && start!==null && responded===null) setResponded(Date.now());
     }
-    function setDraft(value) {
-      recordStart();
-      setAnswer(value);write(scope,value);setChecked(false);
+    function change(setter,suffix,value) {
+      setter(value);
+      write(scope+suffix,value);
+      setChecked(false);
     }
-    function choose(value) {
-      recordStart();
-      setChoice(value);write(scope+'_choice',value);setChecked(false);
+    const statusHandler = speechStatus(setStatus);
+    function play(text,label) {
+      return say(text,label,rate,statusHandler,()=>setStatus('Playing audio.'));
     }
     function playSource(label,text) {
       const count=listens[label]||0;
       const max=pressure?1:2;
+      const limit=exercise.blind || pressure || isPeak;
+      function handleStatus(message){
+        statusHandler(message);
+        if(/no (se pudo|disponible)|no está disponible/i.test(message)){
+          setListens(prev=>({...prev,[label]:Math.max(0,(prev[label]||0)-1)}));
+          showSupport(true);
+        }
+      }
       return h('div',{key:label,style:row},
-        say(text,label,rate,speechStatus(setStatus),()=>{
+        say(text,label,rate,handleStatus,()=>{
           setStatus('Playing audio.');
-          setListens(previous=>({...previous,[label]:(previous[label]||0)+1}));
-        },(exercise.blind || pressure || isPeak) && count>=max && !checked),
-        (exercise.blind || pressure || isPeak) && !checked && h('small',{style:{color:C.dim}},count+' / '+max+' plays'));
+          setListens(prev=>({...prev,[label]:(prev[label]||0)+1}));
+        },limit && count>=max && !checked),
+        limit && !checked && h('small',{style:{color:C.dim}},Math.min(count,max)+' / '+max+' plays'));
     }
     const sourceRows = isPeak?[
       ['Play the initial call',lesson.clips['01'].text],
       ['Play the incident update',lesson.clips['03'].text],
       ['Play the change in priorities',lesson.clips['07'].text]
     ]:exercise.source;
-    const wordCount = answer.trim()?answer.trim().split(/\s+/).length:0;
-    const tooLong = exercise.maxWords && wordCount>exercise.maxWords;
-    const attempted = Boolean(choice || answer.trim());
-    const canCompare = attempted && !tooLong && (!isPeak || shownPhase===3);
-    const canAttempt = !isPeak || shownPhase===3;
-    const displayedOptions = exercise.choices?.map((_,i,all)=>all[(i+(lesson.day+index)%all.length)%all.length]);
-    const trimTerm = value=>value.toLowerCase().trim().replace(/[.!?]+$/,'');
-    const vocabMatch = index===2 && answer.trim() && !choice &&
-      trimTerm(answer).split(/\n/)[0]===trimTerm(exercise.model);
-    const hasPlaybackFailure = status.startsWith('Audio is unavailable');
-    const canReadPrompt = !checked && (hasPlaybackFailure || revealAudioText) && exercise.blind;
+    const options = orderedOptions(exercise,lesson.day,index);
+    const selected = Boolean(choice) || !options.length;
+    const written = answer.trim().length>0;
+    const count = wordCount(answer);
+    const extraCount = wordCount(extra);
+    const followUp = isPeak && lesson.day>=51;
+    const ready = !isPeak || shownPhase===3;
+    const open = !exercise.objection || challenged;
+    const overLimit = exercise.maxWords && count>exercise.maxWords;
+    const extraRequired = exercise.extraLabel || exercise.dictation;
+    const extraReady = !extraRequired || (extraCount >= (exercise.extraMin||1) && (!exercise.extraMax||extraCount<=exercise.extraMax));
+    const canCompare = ready && open && selected && (written || spoken) && !overLimit && extraReady &&
+      (!followUp || Boolean(follow.trim())) && (!isQuick || !pressure || start!==null);
+    const term = lesson.clips['09'].text;
+    const termMatch = extra.trim().toLowerCase().replace(/[.!?]+$/,'')===term.toLowerCase();
+    const exactCopy = options.some(option=>option.toLowerCase()===answer.trim().toLowerCase());
+    const correct = exercise.choices?.[0];
+
+    function field(label,value,onChange,max,min) {
+      const words=wordCount(value);
+      const outside=(max && words>max) || (min && words<min);
+      return h('label',{style:{display:'block',marginTop:12,lineHeight:1.5}},
+        label,h('textarea',{style:input,value,disabled:isQuick && pressure && start===null,onChange:e=>onChange(e.target.value)}),
+        max && h('small',{style:{color:outside?'#ffb49b':C.dim}},
+          words+' words · '+(min?min+'–'+max+' required':max+' maximum')));
+    }
 
     return h('section',{id:focusId,style:{...card,scrollMarginTop:12},'aria-label':titles[index]},
       h(Title,{n:String(index+1),title:titles[index]}),
       paragraph(exercise.instructions),
-      exercise.facts && transcript(index===5?'Shift figures':'Case details',exercise.facts),
+      exercise.facts && transcript(exercise.factsLabel,exercise.facts),
       exercise.example && !pressure && h('div',null,
         button(example?'Hide example':'See a worked example',()=>setExample(!example)),
         example && transcript('Register example',exercise.example)),
       !isPeak && sourceRows.map(([label,text])=>playSource(label,text)),
-      exercise.blind && !checked && (!pressure || hasPlaybackFailure) && h('div',{style:row},
-        button(revealAudioText?'Hide reading support':'Read the prompt if you cannot use audio',()=>setRevealAudioText(!revealAudioText)),
-        canReadPrompt && paragraph(sourceRows[0][1])),
+      exercise.blind && !checked && !pressure && h('div',{style:row},
+        button(support?'Hide transcript':'Use reading support',()=>showSupport(!support))),
+      exercise.blind && !checked && support && paragraph(sourceRows[0][1]),
       isQuick && pressure && h('div',{style:row},
-        start===null?button('Start response timer',startClock):
+        start===null?button('Start '+timeLimit+'-second response timer',startClock):
           h(w.React.Fragment,null,h('span',{role:'status'},responded!==null?
-            (quickRemaining>0?'Response started before the deadline.':'Response started after the deadline.'):
-            (quickRemaining?quickRemaining+' seconds to start speaking.':'Time is up. Give your reply and compare it.')),
-            responded===null && button('I started speaking',recordStart, {disabled:quickRemaining===0}))),
+            (responded-start<timeLimit*1000?'Response started on time.':'Response started after the deadline.'):
+            (remaining?remaining+' seconds to start speaking.':'Time is up. Give your reply and compare it.')),
+            responded===null && button('I started speaking',recordStart))),
       isPeak && h('div',null,
+        pressure && shownPhase===0 && paragraph('Press play for each update as it appears. The next two arrive at 15 and 30 seconds. Then you have '+lesson.pressureSeconds+' seconds to speak.'),
         shownPhase===0 && button('Start the simulation',pressure?startClock:()=>setPhase(1)),
         sourceRows.slice(0,shownPhase).map(([label,text],i)=>h('div',{key:label,style:feedbackBox},
           h('strong',null,['Initial call','Incident update','New development'][i]),playSource(label,text),
-          paragraph(text))),
-        shownPhase>0 && shownPhase<3 && !pressure && button(shownPhase===1?'Open the incident update':'Reveal the change',()=>setPhase(phase+1)),
+          (!pressure || checked || support) && paragraph(text))),
+        shownPhase===1 && !pressure && button('Open the incident update',()=>setPhase(2)),
+        shownPhase===2 && !pressure && h(w.React.Fragment,null,
+          field('Your provisional decision and its most fragile assumption',provisional,value=>change(setProvisional,'_initial',value)),
+          button('Reveal the change',()=>setPhase(3),{disabled:!provisional.trim()})),
+        shownPhase===2 && pressure && paragraph('State your provisional decision aloud before the next update.'),
+        shownPhase===3 && !pressure && transcript('Your first decision',provisional),
         pressure && shownPhase>0 && h('p',{role:'status',style:note},
           shownPhase<3?'Next update in '+(15*shownPhase-elapsed)+' seconds.':
-          timedRemaining?timedRemaining+' seconds to deliver your handoff.':'Time is up. Finish the handoff and compare it.')),
-      canAttempt && displayedOptions && h('fieldset',{style:{border:'1px solid '+C.line,borderRadius:12,margin:'12px 0',padding:10}},
-        h('legend',null,isRadio?'What did the caller ask for?':'Choose the strongest answer'),
-        displayedOptions.map((option,i)=>h('div',{key:option,style:{display:'flex',alignItems:'flex-start',gap:8,
-          padding:'10px 0',borderBottom:i<displayedOptions.length-1?'1px solid '+C.line:undefined}},
-          h('label',{style:{display:'flex',gap:8,flex:1,lineHeight:1.45}},
-            h('input',{type:'radio',name:scope,checked:choice===option,onChange:()=>choose(option)}),option),
-          say(option,'Play option '+(i+1),rate,speechStatus(setStatus),()=>setStatus('Playing audio.'))))),
-      canAttempt && h('label',{style:{display:'block',marginTop:10}},
-        exercise.answerLabel || 'Your response',
-        h('textarea',{style:input,value:answer,onChange:e=>setDraft(e.target.value)})),
-      exercise.maxWords && h('p',{style:{...note,color:tooLong?'#ffb49b':C.dim}},
-        wordCount+' / '+exercise.maxWords+' words'+(tooLong?' · Shorten your reply before checking it.':'')),
-      isPeak && shownPhase===3 && lesson.day>=51 && h('label',{style:{display:'block',marginTop:10}},
-        'Follow-up: What should the next shift lead verify first, and what would change the priority?',
-        h('textarea',{style:input,value:follow,onChange:e=>{setFollow(e.target.value);write(scope+'_follow',e.target.value);}})),
-      canAttempt && h('div',{style:row},button(checked?'Hide feedback':'Check and compare',()=>setChecked(!checked),{disabled:!canCompare})),
+          remaining?remaining+' seconds to deliver your handoff.':'Time is up. Finish the handoff and compare it.')),
+      ready && options.length>0 && h('fieldset',{style:{minWidth:0,border:'1px solid '+C.line,borderRadius:12,margin:'12px 0',padding:10}},
+        h('legend',null,exercise.question),
+        options.map((option,i)=>h('div',{key:option,style:{padding:'10px 0',borderBottom:i<options.length-1?'1px solid '+C.line:undefined}},
+          h('label',{style:{display:'flex',alignItems:'baseline',gap:8,lineHeight:1.5}},
+            h('input',{type:'radio',name:scope,checked:choice===option,onChange:()=>change(setChoice,'_choice',option)}),option),
+          h('div',{style:{margin:'6px 0 0 24px'}},play(option,'Play option '+(i+1)))))),
+      exercise.dictation && field('Term from the recording',extra,value=>change(setExtra,'_extended',value)),
+      ready && field(exercise.answerLabel,answer,value=>{
+        recordStart();
+        change(setAnswer,'',value);
+      },exercise.maxWords),
+      ready && exercise.oral && h('label',{style:{display:'block',marginTop:8}},
+        h('input',{type:'checkbox',checked:spoken,disabled:isQuick && pressure && start===null,onChange:e=>{
+          recordStart();setSpoken(e.target.checked);setChecked(false);
+        }}),' I delivered my answer aloud'),
+      exercise.objection && !challenged && button('Get the manager’s challenge',()=>setChallenged(true),{disabled:!written}),
+      exercise.objection && challenged && h('div',{style:feedbackBox},
+        h('strong',null,'The manager pushes back'),playSource('Play the challenge',exercise.objection),
+        (!pressure || support || checked) && paragraph(exercise.objection)),
+      open && exercise.extraLabel && field(exercise.extraLabel,extra,value=>change(setExtra,'_extended',value),exercise.extraMax,exercise.extraMin),
+      followUp && ready && field('A colleague favors the other plan. What would have to be true for you to reconsider?',follow,
+        value=>change(setFollow,'_follow',value)),
+      ready && open && h('div',{style:row},button(checked?'Hide feedback':'Check and compare',()=>setChecked(!checked),{disabled:!canCompare})),
+      ready && options.length>0 && !canCompare && h('small',{style:{display:'block',color:C.dim,marginTop:8}},
+        !selected?'Choose an option and give your reasoning.':!written && !spoken?'Add your own response before comparing.':
+        followUp && !follow.trim()?'Respond to the follow-up as well.':'Review the word limit above.'),
       checked && h('div',{style:feedbackBox,'aria-live':'polite'},
-        choice && h('p',null,h('strong',null,choice===exercise.correct?'Correct.':'Review this choice.'),
-          ' Best option: '+exercise.correct),
-        vocabMatch && h('p',null,'You identified the target term.'),
-        isRadio && transcript('Radio transcript',lesson.clips['01'].text),
-        h('strong',null,exercise.modelLabel||'Model response'),paragraph(exercise.model),
-        say(exercise.model,index===2?'Play the term':'Play the model response',rate,speechStatus(setStatus),()=>setStatus('Playing audio.')),
+        choice && h('p',null,h('strong',null,choice===correct?'Correct selection.':'Reconsider your selection.'),' Best option: '+correct),
+        exercise.dictation && paragraph(termMatch?'The term matches the recording.':'Compare your spelling with “'+term+'”.'),
+        exactCopy && paragraph('Your draft repeats an option verbatim. Try a new formulation and explain what you chose to leave out.'),
+        exercise.blind && !exercise.dictation && transcript('Transcript',sourceRows[0][1]),
+        index===0 && paragraph(evidenceFeedback(answer,sourceRows[0][1])),
+        written && h('div',{style:row},play(answer,'Hear your draft'),
+          extra && !exercise.dictation && play(extra,'Hear your second response')),
+        h('p',null,h('strong',null,exercise.modelLabel)),paragraph(exercise.model),
+        play(exercise.model,'Play the model response'),
         exercise.secondModel && h('div',{style:{marginTop:10}},
-          h('strong',null,exercise.secondLabel||(index===2?'Meaning':'Additional check')),paragraph(exercise.secondModel),
-          say(exercise.secondModel,'Play '+(exercise.secondLabel||'the explanation').toLowerCase(),rate,speechStatus(setStatus),()=>setStatus('Playing audio.'))),
+          h('strong',null,exercise.secondLabel),paragraph(exercise.secondModel),
+          play(exercise.secondModel,index===2?'Play the term':'Play the second example')),
         paragraph(exercise.explanation),
         isPeak && h('fieldset',{style:{border:'1px solid '+C.line,borderRadius:8}},
           h('legend',null,'Self-check'),
@@ -262,10 +346,11 @@
               const next=scores.includes(i)?scores.filter(s=>s!==i):[...scores,i];
               setScores(next);write(scope+'_score',next);
             }}),' '+criterion)),
-          paragraph(scores.length+' / 4. '+(scores.length>=3?'Try the handoff in a different register.':'Repeat the fragment where you lost a point.')))),
+          paragraph(scores.length+' / 4. '+(scores.length>=3?'Give a 15-second version for a director.':'Repeat the part where you lost a point.')))),
       status && h('div',{role:'status',style:note},status)
     );
   }
+
 
   function Calendar({meta,onPick}) {
     return h('div',null,

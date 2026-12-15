@@ -61,26 +61,71 @@ test('radio plays the hidden call and checks the selected answer with an audible
   const view=()=>render(exercise.type,exercise.props);
   const call=()=>nodes(view()).find(n=>n.props.label==='🔊 Play radio call');
   assert.ok(call());
-  assert.equal(call().props.text,w.PEAK_LESSONS[0].clips['01'].text);
+  const first=w.PEAK_LESSONS[0];
+  const fullCall=first.clips['01'].text+' '+first.challenge.aside;
+  assert.equal(call().props.text,fullCall);
   assert.equal(text(view(),/Can you spare seven/),false);
   const play=render(call().type,call().props);
   play.props.onClick();
-  assert.equal(spoken[0][0],w.PEAK_LESSONS[0].clips['01'].text);
+  assert.equal(spoken[0][0],fullCall);
   assert.ok(action(view(),'Check and compare').props.disabled);
-  const right=nodes(view()).find(n=>n.type==='label'&&n.children.includes(w.PEAK_LESSONS[0].intent));
+  const right=nodes(view()).find(n=>n.type==='label'&&n.children.includes(first.challenge.reading));
   nodes(right).find(n=>n.type==='input').props.onChange();
+  assert.ok(action(view(),'Check and compare').props.disabled);
+  nodes(view()).find(n=>n.type==='textarea').props.onChange({target:{value:'“For the first pull” limits the agreement to one batch.'}});
   action(view(),'Check and compare').props.onClick();
-  assert.ok(text(view(),/Correct\./));
+  assert.ok(text(view(),/Correct selection/));
+  assert.ok(text(view(),/Your draft echoes/));
   assert.ok(text(view(),/Can you spare seven/));
   assert.ok(nodes(view()).some(n=>n.props.label==='🔊 Play the model response'));
-  assert.equal(JSON.parse(storage.get('staystoic_peak_draft_1_0_choice')),w.PEAK_LESSONS[0].intent);
+  assert.equal(JSON.parse(storage.get('staystoic_peak_draft_1_0_choice')),first.challenge.reading);
   const simulation=exercises[8];
   const sim=()=>render(simulation.type,simulation.props);
   action(sim(),'Start the simulation').props.onClick();
   assert.ok(!text(sim(),/One is already downstairs/));
   action(sim(),'Open the incident update').props.onClick();
+  assert.ok(action(sim(),'Reveal the change').props.disabled);
+  nodes(sim()).find(n=>n.type==='textarea').props.onChange({target:{value:'Verify the roster before dispatch.'}});
   action(sim(),'Reveal the change').props.onClick();
   assert.ok(text(sim(),/One is already downstairs/));
+  assert.ok(text(sim(),/Verify the roster/));
+});
+
+test('each case has a distinct challenge, feasible limits and delayed leadership feedback',()=>{
+  const {w,render}=setup();
+  const home=()=>render(w.StayStoicPeakApp);
+  action(home(),'Continue to day 1').props.onClick();
+  const lesson=nodes(home()).find(n=>n.type?.name==='Lesson');
+  const cases=w.PEAK_LESSONS.map(l=>l.challenge);
+  for(const field of ['aside','objection','defense','cloze','detour','reply','plan','log']){
+    assert.equal(new Set(cases.map(c=>c[field])).size,60,field);
+  }
+  for(const day of w.PEAK_LESSONS){
+    const props={...lesson.props,lesson:day};
+    const parts=nodes(render(lesson.type,props)).filter(n=>n.type?.name==='Exercise');
+    assert.equal(parts.length,9);
+    const logWords=day.challenge.log.split(/\s+/).length;
+    assert.ok(logWords>=25 && logWords<=55);
+    assert.ok(day.radio.split(/\s+/).length<=12);
+    assert.ok(day.clips['06'].text.split(/\s+/).length<=20);
+    assert.equal(parts[0].props.exercise.choices.length,3);
+    for (const {props:{exercise:e}} of parts) {
+      assert.ok(e.instructions && e.model && e.explanation);
+      if(e.choices)assert.equal(new Set(e.choices).size,e.choices.length);
+    }
+    const lead=parts[7];
+    const view=()=>render(lead.type,{...lead.props,key:'lead'+day.day});
+    assert.ok(action(view(),'Get the manager’s challenge').props.disabled);
+    assert.ok(!text(view(),/The manager pushes back/));
+    nodes(view()).find(n=>n.type==='textarea').props.onChange({target:{value:'I need a separate check first.'}});
+    action(view(),'Get the manager’s challenge').props.onClick();
+    assert.ok(text(view(),/The manager pushes back/));
+    assert.ok(action(view(),'Check and compare').props.disabled);
+    nodes(view()).filter(n=>n.type==='textarea')[1].props.onChange({target:{value:'I see your point. Here is what I would verify.'}});
+    assert.equal(action(view(),'Check and compare').props.disabled,false);
+    action(view(),'Check and compare').props.onClick();
+    assert.ok(nodes(view()).some(n=>n.children.includes(day.challenge.defense)));
+  }
 });
 
 test('Peak progress and English reflection use the existing storage namespace and separate quote behavior',()=>{
