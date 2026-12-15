@@ -468,6 +468,7 @@
   const modules = {
     english: { author:'marcus', portrait:'marcus-aurelius.webp', start:0 },
     c1: { author:'epictetus', portrait:'epictetus.webp', start:29 },
+    peak: {author:'caesar', portrait:'julius-caesar.webp', get start(){ return queue.findIndex(item=>item.author==='caesar'); }},
     amazon: { author:'seneca', portrait:'seneca.webp', start:58 }
   };
   const stoics = ['marcus', 'epictetus', 'seneca'];
@@ -525,6 +526,6 @@
   w.StayStoicMoment = function StayStoicMoment({day,moduleId}) {
     const defaultPortrait = modules[moduleId];
     const index = ((Math.max(1,Number(day)||1)-1)+defaultPortrait.start)%queue.length;
-    return w.React.createElement(QuoteFace,{key:moduleId+':'+day,item:queue[index],defaultPortrait});
+    return w.React.createElement(QuoteFace,{key:moduleId+':'+day,item:queue[index],defaultPortrait:moduleId==='peak' ? {author:queue[index].author,portrait:({marcus:"marcus-aurelius.webp",seneca:"seneca.webp",epictetus:"epictetus.webp"})[queue[index].author] || defaultPortrait.portrait} : defaultPortrait});
   };
 })(window);

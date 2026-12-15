@@ -312,7 +312,7 @@
               fontSize: 13,
               lineHeight: 1.55
             }
-          }, 'Tres caminos independientes. Tu progreso se conserva por separado en cada módulo.')
+          }, 'Cuatro caminos independientes. Tu progreso se conserva por separado en cada módulo.')
         ),
         h(ModuleCard, {
           title: 'English My Way',
@@ -340,6 +340,8 @@
           done: amazonDone,
           total: w.AMAZON_COURSE?.lessons?.length ?? 0,
           onClick: () => onSelect('amazon')
+        }),
+        h(ModuleCard, {title:'My Way Up at Amazon — Peak Season', subtitle:'60 días de práctica de radio, operaciones y liderazgo bajo presión.', author:'JULIO CÉSAR', image:'julius-caesar.webp', done:readJSON('staystoic_peak_meta_v1', {})?.completedDays?.length || 0, total:w.PEAK_LESSONS.length, onClick:()=>onSelect('peak')
         })
       )
     );
@@ -1075,9 +1077,9 @@
     const titles = {
       english: 'English My Way',
       c1: 'My Way to C1',
-      amazon: 'My Way Up at Amazon'
+      amazon: 'My Way Up at Amazon', peak:'My Way Up at Amazon — Peak Season'
     };
-    const apps = { english: w.StayStoicApp, c1: C1App, amazon: w.StayStoicAmazonApp };
+    const apps = { english: w.StayStoicApp, c1: C1App, amazon: w.StayStoicAmazonApp, peak:w.StayStoicPeakApp };
     const Module = apps[moduleId];
     return h('div', { className:'app-frame' },
       h('div', { className:'system-status-area', 'aria-hidden':true }),
