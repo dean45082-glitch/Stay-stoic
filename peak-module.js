@@ -261,10 +261,26 @@
     function field(label,value,onChange,max,min) {
       const words=wordCount(value);
       const outside=(max && words>max) || (min && words<min);
-      return h('label',{style:{display:'block',marginTop:12,lineHeight:1.5}},
+
+      const initial=isPeak && shownPhase===2;
+      const secondary=label===exercise.extraLabel || label.startsWith('A colleague');
+      const context=[exercise.facts,
+        ...sourceRows.slice(0,initial?2:sourceRows.length).map(([name,line])=>name+' — '+line),
+        !initial && choice && 'Selected option — '+choice,
+        exercise.dictation && extra && 'Dictated term — '+extra,
+        isPeak && !initial && !pressure && provisional && 'First decision — '+provisional.slice(0,1000),
+        secondary && 'Earlier reply — '+answer.slice(0,1400),
+        secondary && challenged && exercise.objection
+      ].filter(Boolean).join('\n');
+      const task=initial?'State a provisional decision and identify its most fragile assumption using only the two updates available.':
+        titles[index]+'. '+exercise.instructions+(max?' This field requires '+(min?min+' to '+max:'at most '+max)+' words.':'');
+      const locked=isQuick && pressure && start===null;
+      return h('div',null,h('label',{style:{display:'block',marginTop:12,lineHeight:1.5}},
         label,h('textarea',{style:input,value,disabled:isQuick && pressure && start===null,onChange:e=>onChange(e.target.value)}),
         max && h('small',{style:{color:outside?'#ffb49b':C.dim}},
-          words+' words · '+(min?min+'–'+max+' required':max+' maximum')));
+          words+' words · '+(min?min+'–'+max+' required':max+' maximum'))),
+        label!=='Term from the recording' && w.StoicWritingCoach && h(w.StoicWritingCoach,{
+          module:4,answer:value,field:label,task,context,rate,disabled:locked}));
     }
 
     return h('section',{id:focusId,style:{...card,scrollMarginTop:12},'aria-label':titles[index]},

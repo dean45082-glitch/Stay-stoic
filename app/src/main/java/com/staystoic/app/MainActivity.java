@@ -14,6 +14,7 @@ import android.speech.tts.Voice;
 
 public class MainActivity extends Activity {
     private WebView webView;
+    private WritingCoach coach;
     private TextToSpeech tts;
     private float speechRate = 0.90f;
 
@@ -35,10 +36,17 @@ public class MainActivity extends Activity {
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setAllowFileAccess(true);
         s.setAllowContentAccess(true);
-        s.setAllowUniversalAccessFromFileURLs(true);
+        s.setAllowUniversalAccessFromFileURLs(false);
+        s.setAllowFileAccessFromFileURLs(true);
 
         webView.addJavascriptInterface(new TtsBridge(), "AndroidTTS");
-        webView.setWebViewClient(new WebViewClient());
+        coach = new WritingCoach(this, webView);
+        webView.addJavascriptInterface(coach, "StoicCoachNative");
+        webView.setWebViewClient(new WebViewClient() {
+            @Override public boolean shouldOverrideUrlLoading(WebView view, android.webkit.WebResourceRequest request) {
+                return !request.getUrl().toString().startsWith("file:///android_asset/www/");
+            }
+        });
 
         webView.setOnApplyWindowInsetsListener((v, insets) -> {
             v.setPadding(0, insets.getSystemWindowInsetTop(), 0, insets.getSystemWindowInsetBottom());
@@ -107,6 +115,7 @@ public class MainActivity extends Activity {
             tts.stop();
             tts.shutdown();
         }
+        if (coach != null) coach.close();
         if (webView != null) webView.destroy();
         super.onDestroy();
     }

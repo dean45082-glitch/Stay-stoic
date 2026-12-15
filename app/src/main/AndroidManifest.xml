@@ -6,7 +6,7 @@
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
     </queries>
-    <application android:theme="@style/AppTheme" android:label="Stay Stoic+" android:usesCleartextTraffic="false" android:icon="@drawable/stoic_icon">
+    <application android:theme="@style/AppTheme" android:label="Stay Stoic+ · AI" android:usesCleartextTraffic="false" android:icon="@drawable/stoic_icon">
         <activity android:name=".MainActivity" android:screenOrientation="portrait" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

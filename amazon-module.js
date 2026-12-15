@@ -303,6 +303,8 @@ function Lesson({lesson,meta,record,onPatch,onComplete,reference}){
       placeholder:'Write your brief operational update here…',
       style:{width:'100%',minHeight:105,resize:'vertical',background:C.bg,color:C.marble,border:'1px solid '+C.line,borderRadius:10,padding:11,fontSize:12.5,lineHeight:1.5,outline:'none'}
     }),
+    w.StoicWritingCoach && h(w.StoicWritingCoach,{module:3,field:'Brief application',answer:application,
+      task:lesson.short_application?.prompt,context:lesson.scenario,rate:r}),
     h('div',{style:{marginTop:8}},readText(application,'Escuchar mi respuesta',true)),
     h('details',{style:{marginTop:10}},
       h('summary',{style:{color:C.bronzeLight,cursor:'pointer',fontSize:11.5}},'Ver model response'),

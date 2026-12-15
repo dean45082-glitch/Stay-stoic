@@ -678,6 +678,18 @@
     );
   }
 
+  function ReadingDraft({lesson,q,i,rate}) {
+    const storageKey = 'staystoic_c1_reading_draft_'+lesson.day+'_'+i;
+    const [value,setValue]=useState(()=>readJSON(storageKey,''));
+    return h('div',null,
+      h('textarea',{value,lang:'en',rows:2,'aria-label':q,placeholder:'Write your answer in English…',
+        style:{display:'block',width:'100%',boxSizing:'border-box',marginTop:8,background:COLORS.bg,
+          color:COLORS.marble,border:'1px solid '+COLORS.line,padding:10,borderRadius:10,fontSize:16,lineHeight:1.45},
+        onChange:e=>{setValue(e.target.value);writeJSON(storageKey,e.target.value);}}),
+      w.StoicWritingCoach && h(w.StoicWritingCoach,{module:2,field:'Reading response '+(i+1),
+        answer:value,task:q,context:lesson.reading,rate}));
+  }
+
   function C1Lesson({ lesson, meta, progress, onSaveDraft, onComplete }) {
     const [rate, setLocalRate] = useState(currentRate());
     const [status, setStatus] = useState('');
@@ -855,6 +867,7 @@
           }
         },
           h('div', null, (i + 1) + '. ' + q),
+          h(ReadingDraft,{key:lesson.day+'_'+i,lesson,q,i,rate}),
           lesson.readingAnswers?.[i] && h('details', { style: { marginTop: 7 } },
             h('summary', { style: { cursor: 'pointer', color: COLORS.bronzeLight } }, 'Ver ejemplo de respuesta'),
             h('p', { lang: 'en', style: { color: COLORS.marble, margin: '8px 0 4px' } }, lesson.readingAnswers[i].answer),
@@ -890,7 +903,9 @@
             lineHeight: 1.5,
             outline: 'none'
           }
-        })
+        }),
+        w.StoicWritingCoach && h(w.StoicWritingCoach,{module:2,field:'Spoken response draft',answer:draft,
+          task:lesson.oralChallenge,context:lesson.reading,rate})
       ),
 
       h('div', { style: card },

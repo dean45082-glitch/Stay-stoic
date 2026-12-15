@@ -2456,8 +2456,7 @@ function FreeStage({
       fontSize: 12,
       margin: "16px 0 8px"
     }
-  }, "Escribe 2 frases propias, inspiradas en la de arriba:"), [0, 1].map(i => /*#__PURE__*/React.createElement("textarea", {
-    key: i,
+  }, "Escribe 2 frases propias, inspiradas en la de arriba:"), [0, 1].map(i => React.createElement(React.Fragment, {key:i}, React.createElement("textarea", {
     value: freeInputs[i],
     onChange: e => {
       const arr = [...freeInputs];
@@ -2478,7 +2477,10 @@ function FreeStage({
       marginBottom: 10,
       resize: "vertical"
     }
-  })), /*#__PURE__*/React.createElement("button", {
+  }), window.StoicWritingCoach && React.createElement(window.StoicWritingCoach, {
+    module:1, task:"Write an original sentence inspired by this seed.", context:seed,
+    field:"Original sentence "+(i+1), answer:freeInputs[i]
+  }))), /*#__PURE__*/React.createElement("button", {
     onClick: onDone,
     disabled: !freeInputs[0].trim() || !freeInputs[1].trim(),
     style: {
