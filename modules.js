@@ -160,11 +160,12 @@
     }));
   }
 
-  function ModuleCard({ title, subtitle, author, image, done, total, onClick, preparing }) {
+  function ModuleCard({ title, subtitle, author, image, done, total, onClick, preparing, english=false }) {
     const started = done > 0;
     const value = total ? pct(done, total) : 0;
     return h('div', {
       onClick: preparing ? undefined : onClick,
+      lang: english ? "en" : undefined,
       style: {
         ...card,
         position: 'relative',
@@ -226,8 +227,8 @@
                   fontSize: 11
                 }
               },
-                h('span', { style: { color: COLORS.marbleDim } }, done + ' de ' + total + ' días'),
-                h('span', { style: { color: COLORS.bronzeLight, fontWeight: 800 } }, started ? 'Continuar ›' : 'Empezar ›')
+                h('span', { style: { color: COLORS.marbleDim } }, english ? done + ' of ' + total + ' days' : done + ' de ' + total + ' días'),
+                h('span', { style: { color: COLORS.bronzeLight, fontWeight: 800 } }, english ? (started ? 'Continue ›' : 'Start ›') : (started ? 'Continuar ›' : 'Empezar ›'))
               )
             )
       ),
@@ -341,15 +342,16 @@
           total: w.AMAZON_COURSE?.lessons?.length ?? 0,
           onClick: () => onSelect('amazon')
         }),
-        h(ModuleCard, {title:'My Way Up at Amazon — Peak Season', subtitle:'60 días de práctica de radio, operaciones y liderazgo bajo presión.', author:'JULIO CÉSAR', image:'julius-caesar.webp', done:readJSON('staystoic_peak_meta_v1', {})?.completedDays?.length || 0, total:w.PEAK_LESSONS.length, onClick:()=>onSelect('peak')
+        h(ModuleCard, {title:'My Way Up at Amazon: Peak Season', subtitle:'Advanced radio, operations and leadership practice across 60 days.', english:true, author:'JULIUS CAESAR', image:'julius-caesar.webp', done:readJSON('staystoic_peak_meta_v1', {})?.completedDays?.length || 0, total:w.PEAK_LESSONS.length, onClick:()=>onSelect('peak')
         })
       )
     );
   }
 
-  function ModuleTopBar({ title, onModules }) {
+  function ModuleTopBar({ title, onModules, english=false }) {
     return h('nav', {
-      'aria-label': 'Navegación de módulos',
+      'aria-label': english ? 'Module navigation' : 'Navegación de módulos',
+      lang: english ? 'en' : undefined,
       className: 'module-banner'
     },
       h('div', {
@@ -368,8 +370,8 @@
           type: 'button',
           onClick: onModules,
           className: 'module-return',
-          'aria-label': 'Volver a módulos'
-        }, h('span', { className: 'module-return-chevron', 'aria-hidden': true }), 'Módulos'),
+          'aria-label': english ? 'Back to modules' : 'Volver a módulos'
+        }, h('span', { className: 'module-return-chevron', 'aria-hidden': true }), english ? 'Modules' : 'Módulos'),
         h('div', {
           style: {
             color: COLORS.bronzeLight,
@@ -1077,7 +1079,7 @@
     const titles = {
       english: 'English My Way',
       c1: 'My Way to C1',
-      amazon: 'My Way Up at Amazon', peak:'My Way Up at Amazon — Peak Season'
+      amazon: 'My Way Up at Amazon', peak:'My Way Up at Amazon: Peak Season'
     };
     const apps = { english: w.StayStoicApp, c1: C1App, amazon: w.StayStoicAmazonApp, peak:w.StayStoicPeakApp };
     const Module = apps[moduleId];
@@ -1085,6 +1087,7 @@
       h('div', { className:'system-status-area', 'aria-hidden':true }),
       moduleId && h(ModuleTopBar, {
         title: titles[moduleId],
+        english: moduleId==='peak',
         onModules: () => {
           try { w.StoicAudio?.stop?.(); } catch {}
           setModuleId(null);

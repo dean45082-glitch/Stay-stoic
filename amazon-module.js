@@ -141,12 +141,13 @@ function Title({n,title,sub}){return h('div',{style:{display:'flex',alignItems:'
 function Moment({day}) {
   return h(w.StayStoicMoment, { day, moduleId:'amazon' });
 }
-function AudioButton({text,r,status,label='🔊',accessibleLabel,lookup}){
+function AudioButton({text,r,status,label='🔊',accessibleLabel,lookup,onPlay,disabled}){
   if(!text?.trim())return null;
   return h('button',{
     type:'button',
     'aria-label':accessibleLabel||label,
-    onClick:()=>w.StoicAudio?.speak(text,r,status,lookup),
+    disabled,
+    onClick:()=>{onPlay?.();w.StoicAudio?.speak(text,r,status,lookup);},
     style:{...ghost,minHeight:34,padding:'6px 9px',color:C.bronzeLight}
   },label);
 }
@@ -357,5 +358,6 @@ function Lesson({lesson,meta,record,onPatch,onComplete,reference}){
   return h('div',null,...pieces);
 }
 function AmazonApp(){const course=w.AMAZON_COURSE,[meta,setMeta]=useState(loadAmazonMeta),[progress,setProgress]=useState(()=>read(PROGRESS,{})),[view,setView]=useState('home'),[activeDay,setActiveDay]=useState(meta.day||1),[reference,setReference]=useState(null);useEffect(()=>{try{w.StoicAudio?.stop?.()}catch{}w.resetStayStoicScroll?.()},[view,activeDay]);if(!course?.lessons?.length)return h('div',{style:{minHeight:'100vh',background:C.bg,color:C.marble,padding:24,fontFamily:sans}},'No se pudo cargar My Way Up at Amazon.');const total=course.lessons.length,lesson=course.lessons[Math.max(0,Math.min(total-1,activeDay-1))],record=progress[lesson?.id]||{};const saveMeta=n=>{setMeta(n);write(META,n)},saveProgress=n=>{setProgress(n);write(PROGRESS,n)},open=(d,source=null)=>{setReference(source);setActiveDay(Math.max(1,Math.min(total,d)));setView('day')},openId=(id,source)=>{const l=course.lessons.find(x=>x.id===id);if(l)open(l.day,source)},patch=p=>{const n={...progress,[lesson.id]:{...(progress[lesson.id]||{}),...p,lessonId:lesson.id,updatedAt:Date.now()}};saveProgress(n)},complete=()=>{if(meta.completedDays?.includes(activeDay))return;const completedDays=[...(meta.completedDays||[]),activeDay].sort((a,b)=>a-b),seq=activeDay===meta.day,nextDay=seq?(course.lessons.find(l=>l.day>activeDay&&!completedDays.includes(l.day))?.day||course.lessons.find(l=>!completedDays.includes(l.day))?.day||total):meta.day,streak=seq?(meta.lastCompletedDay===activeDay-1||activeDay===1?(meta.streak||0)+1:1):meta.streak||0;saveMeta({...meta,day:nextDay,lastMarkedDay:activeDay,lastCompletedDay:Math.max(meta.lastCompletedDay||0,activeDay),streak,completedDays});setView('home')};return h('div',{style:{minHeight:'100vh',background:C.bg,color:C.marble,fontFamily:sans}},h('div',{style:{maxWidth:520,margin:'0 auto',padding:'22px 18px 42px'}},view==='home'&&h(Home,{meta,onDay:()=>open(meta.day||1),onCalendar:()=>setView('calendar'),onVocab:()=>setView('vocabulary'),onSituations:()=>setView('situations')}),view==='calendar'&&h(React.Fragment,null,h('button',{onClick:()=>setView('home'),style:{...ghost,marginBottom:16}},'‹ Inicio Amazon'),h(Calendar,{meta,onPick:open})),view==='vocabulary'&&h(React.Fragment,null,h('button',{onClick:()=>setView('home'),style:{...ghost,marginBottom:16}},'‹ Inicio Amazon'),h(Vocabulary)),view==='situations'&&h(React.Fragment,null,h('button',{onClick:()=>setView('home'),style:{...ghost,marginBottom:16}},'‹ Inicio Amazon'),h(Situations,{onOpenLesson:openId})),view==='day'&&h(React.Fragment,null,h('button',{onClick:()=>setView('home'),style:{...ghost,marginBottom:16}},'‹ Inicio Amazon'),h(Lesson,{key:lesson.id,lesson,meta,record,onPatch:patch,onComplete:complete,reference}))))}
+w.StayStoicAmazonUI={colors:C,serif,sans,card,ghost,primary,Progress,Title,AudioButton};
 w.StayStoicAmazonApp=AmazonApp;
 })(window);

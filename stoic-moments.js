@@ -468,7 +468,7 @@
   const modules = {
     english: { author:'marcus', portrait:'marcus-aurelius.webp', start:0 },
     c1: { author:'epictetus', portrait:'epictetus.webp', start:29 },
-    peak: {author:'caesar', portrait:'julius-caesar.webp', get start(){ return queue.findIndex(item=>item.author==='caesar'); }},
+    peak: {author:'caesar', portrait:'julius-caesar.webp'}, 
     amazon: { author:'seneca', portrait:'seneca.webp', start:58 }
   };
   const stoics = ['marcus', 'epictetus', 'seneca'];
@@ -490,42 +490,57 @@
 
   const classicalPortraits = {caesar:'julius-caesar.webp',machiavelli:'machiavelli.webp'};
 
-  function QuoteFace({item,defaultPortrait}) {
+  const caesarSources = ['The Gallic War, III.18.6','The Gallic War, VI.30.2','The Civil War, I.72.2',
+  'Caesar to Oppius and Balbus, preserved in Letters to Atticus, IX.7C.1','The Civil War, I.85'];
+const reflections = [
+  'What evidence would make you reconsider the explanation you want to believe?',
+  'Which part of your plan depends on conditions you cannot control?',
+  'What would you risk by pushing for a better number when the shift is already stable?',
+  'How could you address a mistake privately and still make the next action clear?',
+  'When would leaving room for a later decision be better than forcing a decision now?'
+];
+function QuoteFace({item,defaultPortrait,peakIndex}) {
     const h = w.React.createElement;
-    const [language,setLanguage] = w.React.useState('es');
+    const peak=Number.isInteger(peakIndex);
+    const [language,setLanguage] = w.React.useState(peak?'en':'es');
     const [flipped,setFlipped] = w.React.useState(false);
     const portrait = classicalPortraits[item.author] || defaultPortrait.portrait;
     const face = classicalPortraits[item.author] ? item.author : defaultPortrait.author;
-    const reference = item.source ?
+    const reference = peak ? caesarSources[peakIndex] + (item.adaptation ? ' · Adapted passage' : ' · Translation') : item.source ?
       item.source + (item.adaptation ? ' · Pasaje adaptado' : ' · Traducción') :
       'Adaptación inspirada en su pensamiento';
 
     return h('article',{
       className:'stoic-moment',
+      lang:peak?'en':undefined,
       'data-quote-author':item.author,
       'data-portrait-author':face
     },
       h('div',{className:'stoic-moment-copy'},
-        h('div',{className:'stoic-moment-heading'},stoics.includes(item.author)?'Momento estoico':'Lectura clásica'),
+        h('div',{className:'stoic-moment-heading'},peak?'Classical Reading':stoics.includes(item.author)?'Momento estoico':'Lectura clásica'),
         h('div',{'aria-live':'polite','aria-atomic':true},
-          h('blockquote',{key:language,lang:language,className:flipped?'stoic-flip-face':undefined},
-            '“'+item[language]+'”')
+          h('blockquote',{key:language,lang:peak?'en':language,className:flipped?'stoic-flip-face':undefined},
+            peak && language==='reflection' ? reflections[peakIndex] : '“'+item[language]+'”')
         ),
-        h('div',{className:'stoic-moment-author'},authors[item.author]),
+        h('div',{className:'stoic-moment-author'},peak?'Julius Caesar':authors[item.author]),
         h('div',{className:'stoic-moment-reference'},reference),
         h('button',{
           type:'button',
           className:'stoic-flip-button',
-          onClick:()=>{setFlipped(true);setLanguage(previous=>previous==='es'?'en':'es')}
-        },language==='es'?'↻ Ver en inglés':'↻ Ver en español')
+          onClick:()=>{setFlipped(true);setLanguage(previous=>peak?(previous==='en'?'reflection':'en'):(previous==='es'?'en':'es'))}
+        },peak?(language==='en'?'↻ Reflect':'↻ Read passage'):(language==='es'?'↻ Ver en inglés':'↻ Ver en español'))
       ),
-      h('img',{src:portrait,alt:'Busto de '+authors[face],className:'stoic-moment-bust'})
+      h('img',{src:portrait,alt:peak?'Bust of Julius Caesar':'Busto de '+authors[face],className:'stoic-moment-bust'})
     );
   }
 
   w.StayStoicMoment = function StayStoicMoment({day,moduleId}) {
     const defaultPortrait = modules[moduleId];
+    if(moduleId==='peak'){
+      const peakIndex=(Math.max(1,Number(day)||1)-1)%bank.caesar.length;
+      return w.React.createElement(QuoteFace,{key:'peak:'+day,item:asEntry('caesar',bank.caesar[peakIndex]),defaultPortrait,peakIndex});
+    }
     const index = ((Math.max(1,Number(day)||1)-1)+defaultPortrait.start)%queue.length;
-    return w.React.createElement(QuoteFace,{key:moduleId+':'+day,item:queue[index],defaultPortrait:moduleId==='peak' ? {author:queue[index].author,portrait:({marcus:"marcus-aurelius.webp",seneca:"seneca.webp",epictetus:"epictetus.webp"})[queue[index].author] || defaultPortrait.portrait} : defaultPortrait});
+    return w.React.createElement(QuoteFace,{key:moduleId+':'+day,item:queue[index],defaultPortrait});
   };
 })(window);
