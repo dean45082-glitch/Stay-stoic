@@ -17203,6 +17203,202 @@
       "sha256": "38edefe9ef7d99cf4046dbdb153966dedc97ae7cd7b9b2cad0c698232bcf6374",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "Use the handheld immediately because it is already at induct.": {
+      "file": "audio/19e2c81f1c6305a70943d13fbc6655ada1f9120b49395597e8e940b2a16b68d2.mp3",
+      "bytes": 51452,
+      "sha256": "b7f057c97f01876168f6db1b6be45756e13548cb312e2cc76388bce03f0d6056",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The supported update is: The handheld is available, but we have not verified it. The other station has completed a test scan.": {
+      "file": "audio/440a08839b87f4671657a8d9f69d429eb06749c9df91d9033d9b00468647b820.mp3",
+      "bytes": 101189,
+      "sha256": "40160230a0fbd85458638938ecf3370b085e10175055c50e39c57df8e6db1b24",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Go down": {
+      "file": "audio/5baa607f5ccc8535544c688074c4e1b96c6becd779a1c065656062d20f3b44a4.mp3",
+      "bytes": 11327,
+      "sha256": "4f18290a61fa90a6d037cbccee1a8eed8e776486409137edd75e4ef32ea02045",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A button on the rebin wall was not working. Maintenance case — Rebin 10 — button illumination The rebin buttons were failing to light up. The work order was completed. The available closing codes refer to missing hardware or components. The exact part and repair are unspecified. Practice response I'd check whether the loss of illumination affects one button or a whole section, report the scope to RME and manage tray flow if it prevents rebinning.": {
+      "file": "audio/46e1c3c17b7114b58e42aa64ea99fe2abbc0d1e937b6bf318c903ed3c4fb4494.mp3",
+      "bytes": 403791,
+      "sha256": "e8d281b66ed922f816aadaff84d5639eb3460a9b7fb7a9cdbdb56551df4cdf3a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Report button functionality and distinguish checks from restoration.": {
+      "file": "audio/1cdf23ef617fa9b4f4ae9a501018f9af4410658fa583707d8d14ede4312dd85d.mp3",
+      "bytes": 61065,
+      "sha256": "e525b05623c9cc48c4820c19f59bb13671ac78d0e7363faaa66a3a5090542662",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "A button on the rebin wall was not working. The recovered account describes connection and maintenance-function checks and escalation to RME. A successful connection check alone would not establish that the button had resumed its function.": {
+      "file": "audio/eabdba822f422e16edf54926a60ebba85b8a653cd94ebdf0c99785d26d4f56c0.mp3",
+      "bytes": 206932,
+      "sha256": "2a0b2070cf20e51ff71ad48f786dcea64f7beecef1b6720a29735fd81d5af29a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The button fault proves that the entire wall wiring must be replaced.": {
+      "file": "audio/255c18ac705efc04b92c4922c87091650a2300be37ff6f3c9bf2a527e0802c61.mp3",
+      "bytes": 61065,
+      "sha256": "8b101a39606f426f892337970532b8303083834abf6c041ddb2e214c57b5cb39",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "What does this original message communicate? “good to hold”": {
+      "file": "audio/d01bc91e547b6802def63211cbf60bd18ab6ae3a30bd79aaf832844191ce9ec0.mp3",
+      "bytes": 52288,
+      "sha256": "00b673850d7c212fa06cdf0f31c0d59d2f90f00551f93ad4df4b2922b4cb5017",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The speaker suggests the current arrangement can stay in place, subject to context.": {
+      "file": "audio/b47f67e9cec254afd20afeea2b093f8211daa47b274bac938ccbc588fd4cad22.mp3",
+      "bytes": 71514,
+      "sha256": "8e53ae8e88941ff5f99ab6101f66a17b0903310753a43476e0fa6de94f5c172b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The phrase specifies exactly how long to wait.": {
+      "file": "audio/177e4b1bafc2d9aa28bae6bda81736d2e91fcd1bbbfc56645ad22b78cf550887.mp3",
+      "bytes": 38077,
+      "sha256": "b103777fd40b456ac1539ae0e4a5563bf6d6bf5e76f5f1990b83d6856a989e23",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The speaker is ordering immediate reassignment.": {
+      "file": "audio/5d75fe196eb5a642f4dd18c0fbbcffa3cbe0b8a93606e6e32647cf5218987c9b.mp3",
+      "bytes": 35987,
+      "sha256": "d554d78e445b5648505237b8c3ff8a9b9b186e228b5266bc8374394c7ea57fb1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of backorder in warehouse English.": {
+      "file": "audio/dacecadb3aa4321fe0b23dc643a748e74d89a31f1f6d9a29a56d7f9c7a1e0eb0.mp3",
+      "bytes": 45600,
+      "sha256": "a477739333e1abd28667027a269a0696b62540616455c58d290ff1da2e8e23ac",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "An order awaiting unavailable stock": {
+      "file": "audio/4accca98be7e128577de6cea368fb8b81fd18d35d8b696e456b906afa934dc48.mp3",
+      "bytes": 34315,
+      "sha256": "24b2ef795dffd204c670a3e55716d10f7bd2460a7ff04f52fa14ee099d765343",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A buyer's document ordering goods or services": {
+      "file": "audio/ad3f6f7f3852ce77d0fe0368782b95320149dcaa4d805f625291451a0fbb3ac9.mp3",
+      "bytes": 38077,
+      "sha256": "a8a59983746ac519ff6dd2151d01907e59e2df1330341d943ff6d6fcb54a0c2e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Order additional supply": {
+      "file": "audio/305c3994bfc52635abdd10021e0909406f25d5e3e4083ad2f98f3eb9ee4c7456.mp3",
+      "bytes": 24702,
+      "sha256": "14357a810af243dda6182b94d3eee0c7d3c193317c2f39b85d6c7ddb901fb4fa",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Choose the meaning of reorder in warehouse English.": {
+      "file": "audio/d1bbf86dee24f98765cea031928d13ef40d48fb154e4e8113ed8b7b929203eff.mp3",
+      "bytes": 41838,
+      "sha256": "5079419161b61f95a5e08693bc5547cefc0a0ba6bf368796caf206d7c7e0cee1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A document requesting payment for goods or services": {
+      "file": "audio/7497e3a5bb3f91b1d93791cd32e653a2c7d81952653eaa7201c273929fa28443.mp3",
+      "bytes": 45600,
+      "sha256": "745586bb9083eb8a761d9a1e222dbf6a6e16850a1324df9a46c69a0346a1c5e0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of purchase order in warehouse English.": {
+      "file": "audio/46257cb08845ee2852126559fbae66e80797ed37acb095950b7fb93966dd11df.mp3",
+      "bytes": 45600,
+      "sha256": "e28dc8bcbae568ef50a5b9f40214ada377cb1f0b7bbb9c624d37691d2021cc7f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Time between a defined request/start and delivery/completion": {
+      "file": "audio/4af619955268e5dc18833045ca4ea0013c85080a9d51b7df37abbdfd601bf790.mp3",
+      "bytes": 54377,
+      "sha256": "40e3986192eed5751174815a92fb863ebf83239ac3ea6f2398bb0a5d7d027b8e",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A new condition appears: The button works during one test, but no result is available for a second check. Choose the most accurate update.": {
+      "file": "audio/b8899712a3e8e9fb75ba4150b986f0a0e83f02ea7f8dfdd7bae0bfff26557281.mp3",
+      "bytes": 117490,
+      "sha256": "a56e8320fbbb179b19dc2a300eeaba435691f30d20f041a9bdb4b5d163ce31f1",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "State that repeated checks passed when only one result is available.": {
+      "file": "audio/61791a18dc5634e0fbaaddc658f97544f30ab541d75f7e24f91563349009f70e.mp3",
+      "bytes": 63572,
+      "sha256": "8b81eb03b1577d4a915eb6666370bc173cf8acf0fd86d3a7bdb61c12eda518b6",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The closing codes identify a specific missing bracket.": {
+      "file": "audio/578805b8e284c4462956470b54e38fec37b7dda8ec517a5d275bf4e93dc349dc.mp3",
+      "bytes": 44764,
+      "sha256": "bf166e0d6f6f4aa8da5d5d2191bf3eaa907da72297ed2128ff1f1579c2a381ff",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "order": {
+      "file": "audio/02ee32725c9468fa68a7cf34afc3301e9f3ebe09d2f20f7cd315e9b9e8e763d9.mp3",
+      "bytes": 8402,
+      "sha256": "4af314e5c5e73d93cae7f1ef66b5760e05c2cb107633ceabb6d890a269a66536",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "backorder": {
+      "file": "audio/e108eb7903e0f68aead6d5af40e36bff16927fda6d180ee0ea6dfdc5b912e7ff.mp3",
+      "bytes": 12999,
+      "sha256": "f4da390e9422d88eb766214419a2299f896e50706a3275e00ed7aa6dcfc93aee",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "reorder": {
+      "file": "audio/40b72c9e2b8ffbd7ef64b0730730204f6c805b3cfdefc528882afb55d26e96fa.mp3",
+      "bytes": 12163,
+      "sha256": "53fd1554362eefb19e3604d40d0b32cef9f557ec72e2b9e4d84ea0ad9b1e1402",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "purchase order": {
+      "file": "audio/12d37033d02d16e58093c929a78fa1adbe2fbf7e85f67deddf65d2aa8d5256ab.mp3",
+      "bytes": 13835,
+      "sha256": "1b1b35845e63845ba1277cfeb0b9c2ca1c3d4f436f5ef2d6ed2d125047a61107",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "invoice": {
+      "file": "audio/8ad4af1b1a806af44cbacebccd3244d2b223196435ebe836eaa58540835ec1f8.mp3",
+      "bytes": 12163,
+      "sha256": "e100c6290232f8ba260f1afe36501be5b9119393b08f934a4669f933fbeeda6c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "lead time": {
+      "file": "audio/2f84b778f1cd6fab5fcb868d4a7e94ed965856322ce032588d1a24083312c4b9.mp3",
+      "bytes": 13835,
+      "sha256": "a224444f25b7cda20ddf2724ad8379dd88cb12cd35cbf4f081add755744a2085",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
