@@ -19065,6 +19065,216 @@
       "sha256": "b1da210c50760ccdef58716b18c970e357276251654a2ee7c44f37ee5d1305f0",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "Please move over to the receiving station once I confirm the reporting point.": {
+      "file": "audio/17c511ed23f1ac3df7dddd967d2535c997d0761d03620ed3bd09230830dc7644.mp3",
+      "bytes": 67334,
+      "sha256": "e63e75575a8c4e10b190eb552eeba025fc290f1ab4063bb111ee79105400e2dc",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Your original station is covered. I am checking which location Flow wants you to use.": {
+      "file": "audio/6bebcea809c11c6fde428d65c20cbb2a6fcdcf879c57711891adca0591653ae6.mp3",
+      "bytes": 70260,
+      "sha256": "72c89a962b598644b724db69151ef38f28d5f6de4ad08f9535c994d2b47a47f2",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I will repeat the confirmed location and ask you to acknowledge it.": {
+      "file": "audio/cdc6722832bccb126adbbad7d059681dcf8f790cd25d569ed1d7b1006cb867f1.mp3",
+      "bytes": 53123,
+      "sha256": "1a4129ec6c8f69197a3967d07467965d4f7944b11d13fa18b19b760fa4ba810c",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Flow asks one associate to change stations. The original handover lists the west side, but a follow-up message names a different reporting point. The person covering the original station is ready.": {
+      "file": "audio/d419397e8a443ec980f0a5e061ad616a570ed1a37a8b43f846b6f41bbffb10d7.mp3",
+      "bytes": 150508,
+      "sha256": "68da0fcb7e8486ce30c747d53e71962091cda46865a12685be88444fb8f243a7",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Use “Move over” to redirect an associate clearly.": {
+      "file": "audio/ca1ac8b75e86a85f94ee3caba986a8069c5ab3de05b89f58078d05e6af1c56b8.mp3",
+      "bytes": 47272,
+      "sha256": "f4b2d45e93a4129e5caed81bc68d522fb69e893edabfca0333f9f2d1ade30a47",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Give a short handover. Use “Move over” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/a1ffb0f7caa7c64805524acc9ca92d3605f7df4a6f6757623c80097a4b39e131.mp3",
+      "bytes": 120834,
+      "sha256": "b15774da9a4b4ffe6fae986f681eec1ea86128bb944c8c8677400dd552000fc6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Please move over to the receiving station once I confirm the reporting point. Your original station is covered. I am checking which location Flow wants you to use. I will repeat the confirmed location and ask you to acknowledge it.": {
+      "file": "audio/48cd809bb486edae5403a38f41f6027ade125957cdd1a6a776e82a6b14099426.mp3",
+      "bytes": 183945,
+      "sha256": "bcfa2a780dbc18dbfc5ef6cee33361bf1ab3df5a10ea48f402eb4d68e887d982",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Go to the first station mentioned, even though Flow sent a later update.": {
+      "file": "audio/557a1871cd259ac51f5285dd6fa3c115fce2e2b26dd5493a5ce185e306651710.mp3",
+      "bytes": 62736,
+      "sha256": "f809e8e44d430d6835deda76b6d963972059285b77baa6f62096766a6602fc12",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The supported update is: Your original station is covered. I am checking which location Flow wants you to use.": {
+      "file": "audio/4a0c3cb51d39ea3b25f9fba03c92ff865e88d510f2337f85d14879ff34c7ea00.mp3",
+      "bytes": 94501,
+      "sha256": "c6b401da0b39acdaba3139b9d3ceb6d4221b1cdc681907f837002402bb31f894",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Move over": {
+      "file": "audio/5f3d63d1d102c08782a67040631039b4a5ef649be8bd329c9876d38086c8ac12.mp3",
+      "bytes": 10074,
+      "sha256": "fab6e5c52c765e99bbd8cc5d9e2ea1740d2d07a30b47241d2d82555cd060a350",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Distinguish a reported check from a verified one.": {
+      "file": "audio/ce1b9bbad26ebf72396b91b4a4d788d94e13f6b78d851f41960c90204e2ea522.mp3",
+      "bytes": 42674,
+      "sha256": "13422957624dbfcdbff9e22f14633eda89ba89857f10d213cf3ebbdb53b799a3",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Use reported, although and reviewed in up to three sentences/55 words or 30 seconds. Select either the all-steps branch or the omitted-step branch; do not merge them.": {
+      "file": "audio/c9969e62c6ababaa5fc35e965ff1f0d72f8bfe1b07351d32ddeb1e11fca4247b.mp3",
+      "bytes": 157195,
+      "sha256": "6d90c76427ca35b085a992c097ff5b33b9a6d57070990a27e71501483f4bf100",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The associate reported following each step. Although the items were still missing, we reviewed the checks they described.": {
+      "file": "audio/bb0afeda57b95a8ae5848a78235fad6443c556f86e47b220e7ffaa389496773b.mp3",
+      "bytes": 95337,
+      "sha256": "a801d4e970d0cf6c27380d63cdc818671772a04ced9ed6d68c633fbf76e4b19c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The AA says they followed every step. Which note preserves the evidence level?": {
+      "file": "audio/e6ccceaa5681691c3409e82d50c7de94ddd6db1f61995ee39db3ccb3d2f68cb6.mp3",
+      "bytes": 74021,
+      "sha256": "0ef2b25cc223541cf7b8a9b9abd1dedf56464aad7d75dbffcef18e8c6ece15c5",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The associate caused the missing items.": {
+      "file": "audio/5301022bfb1d8b4bbad664a12a20f9f94b28f4ed1f4ebd916e3e5ba35f3c2c83.mp3",
+      "bytes": 33061,
+      "sha256": "8012ee407d2ba7113239c69630aad47cf540760db3c0fabac2ecd409abbd101d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The associate reported completing all steps; the items remained missing.": {
+      "file": "audio/1fd1b5a5caece650f8d09015838a7080d1b1c524e51d7a8ab64a2ee48d183307.mp3",
+      "bytes": 64826,
+      "sha256": "062ab85d09ca5a928b605e887e1265d24060d08fc7d096b31d37d608ddbf2687",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "All steps were independently verified.": {
+      "file": "audio/83032ea98114d51dec15fcbf125936ab403ed869fe51c7172e1d1f419e29575c.mp3",
+      "bytes": 34315,
+      "sha256": "3ff92ac32b5ffccfe73a4f12fb97034a0041da531969f7b63fecdb9766b9104d",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Reported completion is not independent verification or evidence of causation.": {
+      "file": "audio/417b42478c1b7d856af7bebdb865d6d4561fbbe5ea2eb4ccd904ac6f8ab60be6.mp3",
+      "bytes": 74021,
+      "sha256": "2c52e2f162c1030c594191620af24d1126a0d16c3b4c1090c3f80ffc1de6468e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The AA acknowledges not checking Problem Solve. Select the useful follow-up.": {
+      "file": "audio/06a34f926e8a0fc0f0d5223f6a3f7d952c706e6752d9d6ba0dc7a8edde4a338f.mp3",
+      "bytes": 71096,
+      "sha256": "31c3a556a21003cfd69ff082db537bc64b44ad402c27dfca0c920df4b69f49da",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Then no other information matters.": {
+      "file": "audio/91708a668a64d3ebf069ea28608d5897af78d0465bc314231cb768e111293d96.mp3",
+      "bytes": 31390,
+      "sha256": "133f29988c93d3a459338294bd5c2764319aa3ce90d0c3bd975ec603199fa47e",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Why do you always ignore the process?": {
+      "file": "audio/570346f53fa87e5a13ac1baf79191fd22dad5b8906909cfda2c855867055820c.mp3",
+      "bytes": 30136,
+      "sha256": "30dbd673bdd1153171b7fae29536a46fdcab4b80b141ef2e7edd0164d0d827a8",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Let’s review that step and clarify what to do next time.": {
+      "file": "audio/cef01555896ba785f51a651fae08c81dee28b0bc6b3edb151d58705aa9f79f5a.mp3",
+      "bytes": 49362,
+      "sha256": "f5dd9e4bfebfe1e1d3523d930bab34a7b4a0e09f0b864f34670383254e15eab9",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The response addresses the identified omission without generalizing or closing the investigation.": {
+      "file": "audio/7a05c5aaddca9c81bfb9a4ac707ff2fb95ee958be49c000a23cad8e0be22cd06.mp3",
+      "bytes": 84888,
+      "sha256": "e374f198edaecfd39b346cc9c93c458e4ede8f30fa7fd37ee308d6c6f780786c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of lot in warehouse English.": {
+      "file": "audio/239328a5e7a478c24e9ee4c2fe7962038fe4ed18719413373c579d08ea6a3ffd.mp3",
+      "bytes": 40585,
+      "sha256": "d382adf5e2e56868d531a77a76ac57ca7414726401bf2d36a76063666eee4aab",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "An identified batch or group of goods": {
+      "file": "audio/ceeb23c4495a9f8232f557105345925453e3617582aea1259645440602d266ba.mp3",
+      "bytes": 35987,
+      "sha256": "9840a14fe41a00db4b27f213d18687e773f07ef5f1fea3e0f248d90a9d76a905",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The associate says: I checked the wall and asked Rebin, but I didn’t check Problem Solve. What is the best reply?": {
+      "file": "audio/b36acafea5122fdceed8b55f18647cab4a4164f66c542f3d9fd93117d99fa9c2.mp3",
+      "bytes": 92412,
+      "sha256": "495942d91aa40f718ecd08fd3687968d628e2258b557fe1fbb8ed95713eb5ebc",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Ask about fit and separate the associate’s rationale from rejection evidence.": {
+      "file": "audio/02956457fbc9f6ee14743aa2fc33b8d40788bc81f856a5959238c6767db5da41.mp3",
+      "bytes": 62736,
+      "sha256": "637deb4981be2f067e8aa3bb86a03cae4d89e93c23065f0fcdd3a1108243cb8c",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Use explained, recommended and clarify. Maximum three sentences/55 words or 30 seconds. Distinguish the AA’s explanation from a verified cause.": {
+      "file": "audio/fd6654d69e70a815ebe87f50fcf811670e27aa86cc9fb9e5effeae15e28b1f76.mp3",
+      "bytes": 172660,
+      "sha256": "d237656a116492dd5161b9a445ad8902e0b936f475ebc6e53938ec27f2291d7c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The associate explained that the item would not fit in the recommended carton. We’ll clarify the applicable exception process.": {
+      "file": "audio/60e344f9385d12eeef514177963f0af6509bb2b695a3628159ee2e09c4939204.mp3",
+      "bytes": 104950,
+      "sha256": "a23138b9de0516bbd64e1987d740aa22ab72b4a0e268ab476128314f13c438da",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The AA reports a fit problem. Which statement is justified?": {
+      "file": "audio/c4f7a8fc5c9bfb98007f03315e7941e7104a5f4902ac1661e60bcd26208fbda3.mp3",
+      "bytes": 50198,
+      "sha256": "4f25921e889957e14c443fc33fcb6a5c9e9f7c2be12d36a22430d9d9e8618c47",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
