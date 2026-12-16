@@ -32015,6 +32015,19 @@
       "day": 7,
       "estimatedCredits": 44,
       "reported": 18
+    },
+    "33489099c51b23d198287ff5024ce599511727eec0fe01ec7cc4410903dc31f1": {
+      "bytes": 185198,
+      "sha256": "e367b77e7c4ffa1742eaa75d63f1e6b41d7cd04d542a49d76479f2977066488a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real",
+      "batch": "peak-8-46-flash-20261216",
+      "status": "complete",
+      "modelId": "eleven_flash_v2_5",
+      "module": 4,
+      "day": 8,
+      "estimatedCredits": 119,
+      "reported": 47
     }
   },
   "batches": {
@@ -32679,12 +32692,14 @@
       "fingerprint": "128e3eb7d7401fe888bc9666ab7bb584cd02c7bbb809727e84249d34d2dbd081",
       "status": "running",
       "cap": 18109,
-      "completed": 0,
-      "calls": 0,
-      "accounted": 0,
-      "measured": 0,
-      "reported": 0,
-      "fragments": {}
+      "completed": 1,
+      "calls": 1,
+      "accounted": 47,
+      "measured": 1,
+      "reported": 47,
+      "fragments": {},
+      "lastModule": 4,
+      "lastDay": 8
     }
   },
   "voices": {
