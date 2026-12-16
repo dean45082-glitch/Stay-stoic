@@ -26849,6 +26849,216 @@
       "sha256": "01e8068f467ed1e34e9bc18c023f8237dd5b074e71a6d42abed8534d9302a4c9",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "signed off": {
+      "file": "audio/a957bc90910aa4d8c41e8e802c17e5335231348aeea87072fec9a62f4008dcc2.mp3",
+      "bytes": 15089,
+      "sha256": "ac22a609dcf5169a7e673cc84ae1c955ccbb599d5874ee0cca09f9f388aa332c",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "ruled out": {
+      "file": "audio/7b644becc87f0081f50a30e4a46efb30f621f5e16811ac8f1a65d443100025c7.mp3",
+      "bytes": 12999,
+      "sha256": "1062b2103972f4af5e4b4ce972235f2b510609c16f90c3be97704c8e56a44176",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The last entry was cut off mid-sentence, so the object of the adjustment is missing.": {
+      "file": "audio/2d7d0dfb2303143a95a03857c434d0341886d5233993503fc191bd9129bf8e0d.mp3",
+      "bytes": 68588,
+      "sha256": "7850b115786eee2fe9a36731015c416d884d15fac4dd8202aae5305056b8e770",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Cause pending. Record incomplete.": {
+      "file": "audio/30033376b4bff81d6b010328f3cc4cb473140c9b381c0a257934360d1e1cd112.mp3",
+      "bytes": 30972,
+      "sha256": "8e833c613f298d0c85c0a0ffaeb451758e58b8f4498f343f5300945fa9d5a080",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Trays have stalled on the incline following the fingers. The available maintenance entry ends before the adjustment is described, so I’ve requested the complete technical record.": {
+      "file": "audio/6707e411008757724fbc370a5ed691ed6a2ac43b97975f65ffd0368b88d6cee1.mp3",
+      "bytes": 144656,
+      "sha256": "43a658cf6a6fe48f0495b1abd9eef6a918bdebbedb188c608e41ddde2a09bdb0",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Trays repeatedly stall while climbing the incline.": {
+      "file": "audio/82578b32b3ba6e3f620469506f73f9f74b88ec36359621c2694fa703f78cc3f0.mp3",
+      "bytes": 44346,
+      "sha256": "38d2a26111f258c93a7dfd8aede526aa16d87e039d899b2f4040d42a50f28d2c",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can RME supply the complete closing entry for the incline investigation?": {
+      "file": "audio/bd11be01fc5976d8a5685e72c63be7162729f235c770b957476e4c42c340fdb0.mp3",
+      "bytes": 61901,
+      "sha256": "9756a72465c9eb49c27414da46be6688bd97106de1d481f8d180e9979e305dcd",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "How long has flow looked normal since the last tray cleared?": {
+      "file": "audio/c3393af3d63695742a66fa2695e6078c6e83c594122eb0cab228a45632bed2ec.mp3",
+      "bytes": 47272,
+      "sha256": "1396ae0dcf0333472575d4e4d5e4bc4aef49997d30c9ac6ab9829f4e48509f04",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Trays repeatedly stall while climbing the incline. Can RME supply the complete closing entry for the incline investigation?": {
+      "file": "audio/76e84ee36cb890f2a27be97fbf896b889fa042d460c282e87f657f6f77092046.mp3",
+      "bytes": 107876,
+      "sha256": "3e5c37adaee9b8f1714fd8c5d3adce895e3c62dc8d7661231626dfb7b333b354",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Four simulated stalls and an incomplete original record. Give the verified count, then identify the missing evidence.": {
+      "file": "audio/504d35237760e00d66c2b06606c7ce641d7f941901fe193d221857bb6164bbf6.mp3",
+      "bytes": 101189,
+      "sha256": "4a2bc6cd6ebfcc8d4c35987dd1c198cf511465e7c0c52405075a03b3d1d0bd13",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Four stalls were observed in this exercise. The original record ends mid-entry.": {
+      "file": "audio/b6fefef633dd645b78848ef80e6a694e7035e18dbfbee9fdce9526fdecba5b1c.mp3",
+      "bytes": 67334,
+      "sha256": "9763b7e314b5256f75e96a6faf93aef4eb545401f194179a64791b949f92ae51",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "What can we put in the handoff?": {
+      "file": "audio/203d5ea8cf685548fcfa64c7505982f889416742daee3bdb673ef0dea078cb9d.mp3",
+      "bytes": 25538,
+      "sha256": "9a7b4a140bc010e6cb8a9f32af509187c14b3a2b0c7f9fab2335a8078e0e092f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Include the symptom, location and open investigation without guessing the repair.": {
+      "file": "audio/170a201a899cdb81e01fa7173dc69a9c8a7aa848c108d5645cf3ff607ed178ee.mp3",
+      "bytes": 72350,
+      "sha256": "af41a2d6562f59262395c5fc3f541e2a9aa5d80e5952c45382abf4d50175d803",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "State that an adjustment cleared the incline and leave the part name pending.": {
+      "file": "audio/17a12f54a28edfeb177eadf11600aeeeddf768140d91ceeb7844cfbb654d1b40.mp3",
+      "bytes": 70260,
+      "sha256": "ced4942831b0c9ee1ef0b41127b09bb7470e5eb55cfebdd892de244d56dafa28",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Why carry an open investigation if the next shift can see trays moving normally?": {
+      "file": "audio/4836ffebe67ea42dbbac13ed5485e304b12628848f2faded9f3f2ab47be447b3.mp3",
+      "bytes": 76111,
+      "sha256": "6433198bf8dc6f692c5b22e500a97066c17b9ae3dd1ec7f92ccd09a556e464e6",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Normal flow would let us report recovery at that moment. It would still leave the cause of the four stalls undocumented. I’d ask RME for the missing ticket ending and hand off the outstanding investigation.": {
+      "file": "audio/24119e6be3799cb67c0d6dbaa0ae5ef4c0b1779d4f10bde9b5cd309266f85f5f.mp3",
+      "bytes": 151762,
+      "sha256": "46bc25bbb30c37a8041f932cc556f89c7d309812159acad938d82da5fd875965",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Trays are struggling on the incline after leaving the fingers. Do we have a root cause yet?": {
+      "file": "audio/a62dda7a71d376e54825d02877b38350f78d4f8e9fbfae3ac50c98149faeb3aa.mp3",
+      "bytes": 69424,
+      "sha256": "bb7be83abb19779f1aba11970aacd2df707bb56f9bb8acda632139ea4ac615ee",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The next shift reports normal flow.": {
+      "file": "audio/1434e0411f34049dec3594d46476cf7d3455e33ffe3c8a52735dfd6519e09528.mp3",
+      "bytes": 33061,
+      "sha256": "e43cdf6237205744bf085062c15f3db60711f08148bf8e85d5ffe449ec239e21",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Record current flow separately and request the missing technical disposition.": {
+      "file": "audio/7ea4db220a95198237896ecb614d46842bd884cd9452c9498abb84e5b497fb33.mp3",
+      "bytes": 62736,
+      "sha256": "7a144766d322d85b1452c04bd97050f800dab625b78b15cc9b4cfbb6bfc80ec6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Close the investigation on the next shift’s observation and record the repair as unspecified.": {
+      "file": "audio/845ebe4d359dab5fd15065f7e8e77078c350ea9f602cdc261c22c9f90022f384.mp3",
+      "bytes": 74021,
+      "sha256": "5e6ec8ca54a2f138b1ada469d192109504b392b9a35d6d0ecce1ee19d28c6a04",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Can you follow up privately about the coverage gap on twenty-two? I’ve already heard three versions of what happened. If you could give them a chance to talk me through theirs before this gets described as someone walking away, I’d appreciate it.": {
+      "file": "audio/a7c8e03e36f2f601a7eaa0e08a143a215feb3e99a6b8cb90a9ba5bef5ab4d730.mp3",
+      "bytes": 183945,
+      "sha256": "bf0bb5b895a1325ac7071d374f8f7482f20e7a3d665d406487aa8cd273d15dc4",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The lead wants an account of the relief attempt before deciding how to characterize the gap.": {
+      "file": "audio/7948fa54703d87e620ad7ba2669e33727c5fc9eb95527fc8bd060bb2e1c0e3a1.mp3",
+      "bytes": 72350,
+      "sha256": "4d4c462436fe65ab7ee643ad8989894a0e6f3e04a52b8466a7af65cc6dfa69e8",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The lead wants the associate to confirm the version most colleagues agree on.": {
+      "file": "audio/86ac800c5f82fb1c651fb738a53ac1d93e9e2b7f4905ef000ee2b2b28d89b19a.mp3",
+      "bytes": 70260,
+      "sha256": "9d226ff7ca5b35bd2997c6989ba8770b723069199cb1b3d663981ca7344f8010",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The lead has accepted that the station was abandoned but wants a private explanation.": {
+      "file": "audio/f0da9ecabe68d22a9a52f36cd1245188ce3ab63546be9f66eaee82c4b2b2cac0.mp3",
+      "bytes": 70260,
+      "sha256": "8722dc83beadb4e0593f5d92cb5f1386925337b3d2a4a40bd4d0699bce4c2cb5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "“Before this gets described” challenges the framing of an event whose occurrence is undisputed.": {
+      "file": "audio/0e46b4c5723e8f4a71007eb8c049e562b5f22dca8ae16783c070034190b0646c.mp3",
+      "bytes": 79873,
+      "sha256": "ad5e8cd364cc6deea7dce3275c8f7c59cacd0aaf47e873b3a1aa260d950a19a1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "I’ll ask what happened and check how relief was requested.": {
+      "file": "audio/5f3a0af70dc666625bafefefd0a8fa3ce3e3db088f62655ba2e510f97b76a0e3.mp3",
+      "bytes": 46436,
+      "sha256": "fd6e55d123f51364b761670bf1605cbd133faed6354542ff6eff3b5d0a65d876",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I’ll discuss the coverage request privately and establish the sequence of events.": {
+      "file": "audio/6c7d337f8f3c7736d753e02caa9d5b1bde539faf38c35822e361604c8ef4fcd6.mp3",
+      "bytes": 62736,
+      "sha256": "3f60861cbba5986ec613c440dd464794c4e0734fafc99fe81867fd933bd6eec7",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "follow up with": {
+      "file": "audio/03245ff1fd57b54b6cfb3b0d4edef7249d38364fabc6bcdd9421b4018b353b41.mp3",
+      "bytes": 15089,
+      "sha256": "b720bebc3aa96eb01b41d32c5e74f66f9a0c3f52f492f3930635b8cab29bd210",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Could you follow up with the associate privately tomorrow to see whether their request was acknowledged?": {
+      "file": "audio/a80398ae42498a0ced75c8912e6860e3fb01ed660f02ec5106803b435f959346.mp3",
+      "bytes": 82798,
+      "sha256": "2a7bfa8a88d46c0096c0544f58d774354b67f9c9c6b57cbc57d7ae3995d5b4ea",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Checking how relief was requested.": {
+      "file": "audio/ffef48c5a43dfefdd7625df4f672768728f209ac313845ae8912b0ccb22f0b86.mp3",
+      "bytes": 31390,
+      "sha256": "fa3adc079e0464055bca11d73ce7331b718699551956598fc09e5e8af33babc7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
