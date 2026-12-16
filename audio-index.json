@@ -21991,6 +21991,216 @@
       "sha256": "3278b0e6c2b5fefa21d34d03ef839ff11adb3c9252bfa99aaa2026c510190d7d",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "Use the name penciled in for collection and save the confirmed replacement for the other gap.": {
+      "file": "audio/8ddf01bdddebff16444b590667fb9dc44bf7225efc051e949f3b5f2775815d63.mp3",
+      "bytes": 64826,
+      "sha256": "c3c84009cdf31c0712a27167b7499a1bccf53738afe3b41ffafb959bbee9af0b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The roster has two names. Why are you still counting one open position?": {
+      "file": "audio/ea1ef2148090098ea6da3bc5e9379fe48cb0b145aeb7d5c2ddc4065b217e8412.mp3",
+      "bytes": 50198,
+      "sha256": "ee4583ecb451b2058c7d75cbee95160e908b3a846f08529e79537ffcee3aed2d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The second name looks reassuring until you compare end times. Someone leaving at six cannot cover a six o’clock departure. I’d keep the confirmed replacement on collection and name a temporary owner for the other gap.": {
+      "file": "audio/19e570a83ff681dad3a70e54508312d3f50abc5349ef727f35d5b04657db08ab.mp3",
+      "bytes": 182273,
+      "sha256": "4aaa8fb9d4fa6629dd50fa79165e90c95db02152f4ab88e09b15bfa9596fb1ff",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Two indirects leave at six. Can you line up coverage for both?": {
+      "file": "audio/ed1090468c16910eef429ae7a3e6e90e4eb07b7155fbde07bd74ba990159b215.mp3",
+      "bytes": 52287,
+      "sha256": "9a6fb627d933f6444ab07dd20238938d1e22f9199d06988b0937c2ba1e1129b3",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The second replacement is delayed.": {
+      "file": "audio/be6dcc0e99062328f182e1c6b16a522bde53332d95147745f21ffbd78f18537b.mp3",
+      "bytes": 29300,
+      "sha256": "083eef5e1a89af30e8f5114b5c5115f401a7fed67d7e91e6f0cfa60edb990e91",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Ask the lead to cover the gap until relief arrives.": {
+      "file": "audio/62916dd2898bf33647755473ab957090a2976e3757768fc9e8bfd9fa1942bd6e.mp3",
+      "bytes": 45600,
+      "sha256": "a0d9eb11f7e8f9919cfe182deb1d9c1a96ede83ac190375ade687effb3b3b4de",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Keep both positions on the posted plan until the delayed replacement clocks in.": {
+      "file": "audio/e23c7c1a5b2d78e20562f6fe5a9065fc4cfe1a9222a0d7411e5a4b0eb971b6ad.mp3",
+      "bytes": 67334,
+      "sha256": "00e76b61dcfc54055d7f2cee7fc65128a4e7818f28e0687f0b8cc6c5653dcbe8",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Eleven sorters are taking early break. Hold the ten packers for now. I’m not married to waiting for every last sorter to get back. What I can’t have is both sides thin at the same time, so let me make the call on Pack.": {
+      "file": "audio/9b0ef023c422efa3b65cda8b4a11ae61b8836d02f169121fa21ba724af892350.mp3",
+      "bytes": 194394,
+      "sha256": "ff316059801e6904507ebcf1860a8a48206f82c837bcaf54d00430fc1de7df7a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Pack needs an explicit release based on coverage, even if some sorters are still out.": {
+      "file": "audio/5c42deed190b277f6c363ba78766d5eea5150609103982eb64371bfa54ad8460.mp3",
+      "bytes": 74439,
+      "sha256": "9983956c62384314e189cdf61238a06a61d041f241b0549b0e26978d7db01a6f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Pack can leave once a majority of Sort is back on the floor.": {
+      "file": "audio/92d1844befbfeed82dc5b0bcd1841ff5ad23de75dade2bad747b7507b479e02d.mp3",
+      "bytes": 48526,
+      "sha256": "33c23c46b9c7aa4ada65fc20e5a7ec90b7b5475c2e169edd2aee380e0dcac03d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The last sorter’s return automatically releases the ten packers.": {
+      "file": "audio/ef77baa96b4527382092383322edad164260741b12dc3f2f528c8f3d12444030.mp3",
+      "bytes": 54377,
+      "sha256": "eeb807b9e2beddc3f46657029bfdd01fda592ef4767b1f22aee25cb9e4305144",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The speaker relaxes an absolute timing rule but retains authority over the second release.": {
+      "file": "audio/70b1b6bcdb936ce85c626b2f51bbc5976943773c4d55a5ad7c269f792e235c35.mp3",
+      "bytes": 75275,
+      "sha256": "fce925be8903cf3fb3b7c54b5e7364afab0db4fcb9ed121d930d5f2831e096c7",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Copy, Sort goes first. Pack stays until you call.": {
+      "file": "audio/8777014b51bdb4b07fb2da0f9cd00bb3b81fc9e92f9c6e63a6caf961d118b1ce.mp3",
+      "bytes": 47272,
+      "sha256": "92fbd9ac0f4464fb1f4a284027bf23a54cba14eb4f5206d6788125919a5159b8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "We’re staggering breaks to preserve packing capacity.": {
+      "file": "audio/e2b496d0a0d36c9db30e94a10ec88737e6bd832923abc70b409130ecf1449f67.mp3",
+      "bytes": 45600,
+      "sha256": "33e326ca7700b268037d46b075a409521919ebb476ac1c5d37a7f890ff73686a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Please blank the second group here until Flow gives the go-ahead.": {
+      "file": "audio/c96a313737aed2ff43078d8c0768b171a04619ab649d2796a9ce1a9890e3bf6f.mp3",
+      "bytes": 47690,
+      "sha256": "991c9d9530960fe29e9de93a9301a58cbb1e29630e1fd0feca43a864bee35f23",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "send down": {
+      "file": "audio/c73faae02b2b43e6cb90ab06f8112839c56fc2a714c5a9f61dcd822c7bb1fb79.mp3",
+      "bytes": 12163,
+      "sha256": "ee154bea192f05adbc48c9b495b273ac867ff79abf44b463090a92adfb5e17ef",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Please hold the second group here until Flow gives the go-ahead.": {
+      "file": "audio/6afad3f85896308935902215848edc72f778d08bdfb974e95806e6aa252c3000.mp3",
+      "bytes": 50198,
+      "sha256": "f6d8605252dc92d121d0fb6bd5a642886b286e31c632cf27a3d32eaecb16db0d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Sort first. Pack on standby.": {
+      "file": "audio/86937174931d52205d19d7ee2919624629abe27aeea1989b4287a4c2b5efbe13.mp3",
+      "bytes": 30972,
+      "sha256": "9e0ecf1a969266791198f766db51f13d6fabf95156a1c253214a320e85db8918",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Eleven sorters are taking the first break while ten packers remain in position. Flow will authorize the second release once floor coverage is sufficient to keep Pack staffed.": {
+      "file": "audio/13a4e1b3f781a7418c957caca1c27a6b05014f759094ee61196abea40d95714b.mp3",
+      "bytes": 151762,
+      "sha256": "5adf603942a6b013d58f2ee0ef0b9513a7e1942f444527b01ff2262a41138235",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The break list shows both groups leaving together.": {
+      "file": "audio/06a96ebfd8e772465e28df6e4a22b589caa0da427f00aba00d8b1a19d1f27273.mp3",
+      "bytes": 39749,
+      "sha256": "c634529cb74555f25c76da6bfbdef7d8c2b2a9f83bdb160a81eed879eaa4858a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Does the list show planned times or the times people actually left?": {
+      "file": "audio/44677b50d7afd1b7b73d4deebef1a867b8b6d149698131e8caa085d632c20095.mp3",
+      "bytes": 52287,
+      "sha256": "04f0314e3232afe05b523b53cad432858f92f5ea5e97f60cdf7f916458fcb0b5",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Were the two groups originally scheduled for breaks of equal length?": {
+      "file": "audio/90fd4853a79d90fb3b98fed66f7808b9653e60270660dc502d44313376566403.mp3",
+      "bytes": 54377,
+      "sha256": "23afe1ed6f1aa46168e5eefe92398cfbfcf3058b542e0640ca29b9c697de3f34",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The break list shows both groups leaving together. Does the list show planned times or the times people actually left?": {
+      "file": "audio/331cdc6b484205a42ea04d3e6f7d53a8e0f506a8c1144f5e0c2fdeb7ce2a5c2c.mp3",
+      "bytes": 106622,
+      "sha256": "7509b72dc142ac36706b051e11c060223ac33b203000e669a87b906bcbc931ae",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Eleven sorters left and ten packers are waiting. Report both statuses and what releases the second group.": {
+      "file": "audio/4868ea9ac89e873c6202805e6148ab8dec5dbefbcdcfc34a885e629a8481f9ea.mp3",
+      "bytes": 86560,
+      "sha256": "094854da56a278c1d119cdbcc8eae3d183291ec5e16f0f7ab27853902cfaeea4",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Eleven left as planned. Ten stayed to maintain Pack coverage.": {
+      "file": "audio/659b5de2ce6d457efc3d99ef88a04f0d29e27afb171a4a24164d72ade79d699c.mp3",
+      "bytes": 50198,
+      "sha256": "ae01e50694a49db781d410c02733c2c108432598639eb5853b010c94e3d43789",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Did both groups leave?": {
+      "file": "audio/74a540c37ca646c28e3dcdd2a13b97e27d8a4bed24f276256ba9b679bacc856d.mp3",
+      "bytes": 20941,
+      "sha256": "235bff40721d8c65af901eb62b6bbe9e755db060b133268934425d6e87e9f69a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Only Sort left. I’ll update the break list.": {
+      "file": "audio/f7920b93048dc9bb0a225579e663242d02d64e4958751e16877997f74a570291.mp3",
+      "bytes": 38077,
+      "sha256": "a2d52642ac5ddccf49418f1b2ecc648b0b9286db5fd859d0ebb47b5a03f32f04",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Sort left first. Pack can follow as soon as the first few sorters return.": {
+      "file": "audio/309e019b651aa10c237dbdbbed5371165a70eb2307489bac8f09d6fcc1ca52d7.mp3",
+      "bytes": 64408,
+      "sha256": "16fc19dda23e268a8fb52d2e245e1076a4b7fc61f6a6a4e8fbadfc527f8e6d1a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Why stagger twenty-one people if the posted schedule allows everyone to leave together?": {
+      "file": "audio/e58e8fc38b7e99a5ebeba63bbd35a4a6344dcbc84d1590104a7e3b3fa60e8421.mp3",
+      "bytes": 68588,
+      "sha256": "f1909f31fd703a70e9ca4c3abfa140156f02178697d8412bbb45a14b201e1b89",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A simultaneous release would remove both groups at once. Eleven have left and ten are protecting Pack, so I’d ask Flow to confirm effective coverage before releasing the second group, even if some sorters are already back.": {
+      "file": "audio/b5fde6f810b1c7ac991701b1d37d5aafb7bd9ada663a4cf0033200b71ebb3f84.mp3",
+      "bytes": 188960,
+      "sha256": "23be412255c9b6c6ae7473dba7baba90d52a0950a7ebb290d379a4b10b74515e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
