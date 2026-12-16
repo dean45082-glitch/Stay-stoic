@@ -22201,6 +22201,216 @@
       "sha256": "23be412255c9b6c6ae7473dba7baba90d52a0950a7ebb290d379a4b10b74515e",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "Eleven sorters are taking early break. Hold the ten packers for now.": {
+      "file": "audio/f86c6531489e53f3c807b0f779ef42603ee574c92fa0906c60203c7fac6bca6b.mp3",
+      "bytes": 53959,
+      "sha256": "24f0b78af648b58a7125344036565ae1dc79ee94b6393a48f56446e57b4c9a0c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Pack wants to leave before Sort returns.": {
+      "file": "audio/14bd3b8dbf5073aa5bd93105e5a1c888d331381ff0ea2d2f4092a8b21e3aa024.mp3",
+      "bytes": 35151,
+      "sha256": "f5e906137af5eb1b2ff0e30f38afeda73e42b16b7793288ad1fb829e5817b69a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Check coverage with Flow before releasing the next group.": {
+      "file": "audio/2e91eb0b2e5399f7926858b9e5633c9c863e0c2a18f158db50980f17f78f40ea.mp3",
+      "bytes": 41838,
+      "sha256": "bec50a07f6a9e5fefbed42ccdc601de6896111755de37ef5130360e2c3fd4781",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Release Pack once a few sorters get back and tell Flow how many returned.": {
+      "file": "audio/dff36b3c1c0424f734a1598395f0d1f6bbe3b3eed17789327af0844bf11fe9ba.mp3",
+      "bytes": 64408,
+      "sha256": "182541d68e1bfd4fd9ea5d4ec4d3fcc1dbf8061e39db5633576cde21fc2db731",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "ICQA planned for fourteen and has six. Check who’s trained before offering help. If the list comes back with eight names, great. I’d sooner hear what you can actually release than have to walk the offer back once the other leads weigh in.": {
+      "file": "audio/42b5eeb79bc4b33d0453116d1e2da4b293a18bdf735f256a2d6420751090ad2f.mp3",
+      "bytes": 213620,
+      "sha256": "984a49bc6c343ac5b2ff19f874514367202cdd078593d826c1e3206b2815803e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A credible offer accounts for skills and current commitments.": {
+      "file": "audio/eb56a338ad2105330c85bf63ec40eb90f11ec3b62771d726ffb03127d711be65.mp3",
+      "bytes": 50198,
+      "sha256": "10ccfabad98c35e5db92493ff1f96a207c36385fcb00578794f94dec0bf4b20b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "An eligibility list settles the offer provided all eight are qualified.": {
+      "file": "audio/c071be0b8ca3741974a6d29e60ff34b6b6f09ef17777facd3ceb58ba29c1de9f.mp3",
+      "bytes": 64408,
+      "sha256": "ea32e5c342e99dd9529a209293f816bcc66e5becbb4142ec085241ba85f620e9",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The speaker prefers waiting for eight releases before offering anyone.": {
+      "file": "audio/466588872af3dddb09e3ae2b77d97623efce5d4c0c08f6805a68ee14e0d76df2.mp3",
+      "bytes": 54377,
+      "sha256": "b9d3d78fbccc0717e4ea01fc57d4e4aaeefee2234b1fbac491d99f1a8cb770b4",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "“Walk the offer back” means retracting an overcommitment. Eight is a preference, not a minimum batch.": {
+      "file": "audio/5828a4a7123376e620b8add7df24661982aa6449242afac1e7c7bb761eac1a04.mp3",
+      "bytes": 89486,
+      "sha256": "f374f1a4bf0943cb115732fe69d1c61c3d4e0fffcbca67e848b04c6d9a9396b9",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "They’re eight short. I’ll check the training list.": {
+      "file": "audio/f1fb75a7ca83421c5079f0b1826f04280817258c4da33baa5637e0b77df17d62.mp3",
+      "bytes": 40585,
+      "sha256": "75d4291343efe491872790e061590f4dbe4ddf8ee795e39c89b63411eabd5cac",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The staffing gap is eight, subject to a review of available skills.": {
+      "file": "audio/2d0d601b0fb466ae628f294fa5b274d1fb7fa1ed417d034b4bfd1e564e1b8d8c.mp3",
+      "bytes": 59811,
+      "sha256": "c83ef5521f703e40756e33510375c31c01e423a8e85b2d8942ff02ff037bdfe5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Even with both eligible volunteers, we would still blank six people against plan.": {
+      "file": "audio/a6e5cfb9e7660986a3309ebbeb880e93138a72d9f59a47ba58b6498957544aff.mp3",
+      "bytes": 74439,
+      "sha256": "74a246d10459afd2513a63c701c2144535916335da7e0f12d3e6bdf5aed6ecc4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "be short": {
+      "file": "audio/8fcade53fc95c2ff3d0738b4bd9485b47d06925ef66d9247b2f857012b1ce434.mp3",
+      "bytes": 12163,
+      "sha256": "1109bb760868436bfebc6147fe40951a4a35f9ad5883e875eee6203cc5e66cec",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "be down to": {
+      "file": "audio/ea6537d3650e3e1ee7414d04e998a3fd1d1c97cc85b5cc36352766ca3f9f0c82.mp3",
+      "bytes": 10074,
+      "sha256": "04dcf3ab5adddf6d254940eef8734330b92d76e971cdf9a7881c0a283b2a1b9c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "run through": {
+      "file": "audio/fc4314da01431b7576997b0103ab8baee948e6388d2a6c3f379fc6d526b949ad.mp3",
+      "bytes": 11327,
+      "sha256": "e345ee4889738a3acff0d3700fd268e9a6f7bfb7091f7d4d942e057bf470cf7e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Even with both eligible volunteers, we would still be short six people against plan.": {
+      "file": "audio/59704c0801672c69d6709c2af536732a006fd993640bbc5121c05106c2f225c7.mp3",
+      "bytes": 72350,
+      "sha256": "432029a717203012eb8f1eb05786cf0602a8c4ea6d5899c741b9c3c2243847d7",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Eight openings. Checking eligibility.": {
+      "file": "audio/5fb02a0e1979394fc1fa6bc837153e9346990c941c7d8c984a3b170c68e12ffd.mp3",
+      "bytes": 33061,
+      "sha256": "ccdf8155b3921a54137e3db35ef1731ff9644d222b75f61961aa3f263bc6fb31",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "ICQA has six people against a plan of fourteen. Two trained volunteers may be available. I’ll verify their current assignments and obtain release from both leads before confirming any transfer.": {
+      "file": "audio/deb3eebed6169a527c3d000df169862cfe9bd59891d69bc47ed67221d1e5685a.mp3",
+      "bytes": 170570,
+      "sha256": "5e9e20207ed6b20091718fa480a27521f2bc80eb6316c9dc652f4be7ee15f674",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The filter includes associates already assigned to Ship Dock.": {
+      "file": "audio/87a32a5dbb1d20da7a09ad0b70d1d52c1032976f437a0e71d28fcf969e805c14.mp3",
+      "bytes": 51452,
+      "sha256": "11f378790d7587685ef25fd6abe15bb18e839274c11c3b1cf7901a56b1ed9e02",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Which qualified volunteers have already been released by their current leads?": {
+      "file": "audio/ac6ab83424cdc2a9bdc42fdada3d0dfe935afe14136bcc12084798b3135baebd.mp3",
+      "bytes": 62736,
+      "sha256": "d34ee1e6f4b98665b884d4da37164451099329f45ba50fd1f460052ea557b3a5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Which eight openings have been on the ICQA schedule longest?": {
+      "file": "audio/8d554f94f2ec307f4878f0bef6328b36a61710dc6df71957d013d96c54ebd260.mp3",
+      "bytes": 52287,
+      "sha256": "418c5fec4baa604ddd9433379635e368fb5ba92f131278665537f4aedf3103f4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The filter includes associates already assigned to Ship Dock. Which qualified volunteers have already been released by their current leads?": {
+      "file": "audio/725e211395ecea3e1f438197f1f59cf87a3ec7f65f72b2f5a6c10eaf257ab3cd.mp3",
+      "bytes": 114145,
+      "sha256": "9305578a4d9bcc044342b06a31ae4b380f18317fd2a538e6919182914158d93d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Fourteen planned, six present, two eligible candidates. Give the gap and the verified pool separately.": {
+      "file": "audio/739bbed8e14f0d9d3c912107046288d3ed4ac7fa42bda3206d1c55bfaf4c6045.mp3",
+      "bytes": 89486,
+      "sha256": "cb33c2ce92ec773877ee3dbb61ec074a7e0c889952b4d15e7ba11aab49465d8b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "There are eight openings and two eligible candidates. Eligibility is not a confirmed transfer.": {
+      "file": "audio/df3f46f4375486790d95d37ed35816e5b7b5677fe3dc8c5924ed4a70e1d10758.mp3",
+      "bytes": 82798,
+      "sha256": "87a2402fe3c49efc8339001c58b0698c5d7b8a17d31265a7de8cdbb90bd4cc2a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can you commit all eight?": {
+      "file": "audio/412a7a1c81474eb94a27ce91dacde0adfc5892e21386c34b63a2543ecf9c955a.mp3",
+      "bytes": 20941,
+      "sha256": "aee391fd43cfd140a62d4d9f205988782889071573fb652f6eb38c3578841e6f",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "I can offer two once their current leads release them.": {
+      "file": "audio/25950d6662b8b03f219bd85a359f7835857eeb6677b501788e0f14618eed0131.mp3",
+      "bytes": 44346,
+      "sha256": "d5e53cfd86dd5589617f875b4d4b6d4091682f2132c764b64c6de6ba627ae771",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I can commit both eligible volunteers and arrange their releases after they report.": {
+      "file": "audio/2b709140b354c4f4b1962096fc42ad23d0d40637bb05d823701133007fc35b95.mp3",
+      "bytes": 74021,
+      "sha256": "e0bc0c98cd847a6e95621334509f617cc3cca53da62af05c561435e7f569644e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "We have two qualified volunteers. Why can’t I reduce the shortfall from eight to six right now?": {
+      "file": "audio/c1fc7bae099b019a54ec1f9114804f7bcce9acd38e12ad9ecc156324b278c70e.mp3",
+      "bytes": 80709,
+      "sha256": "763ac7702c34fe45fb630fb11f35dd0e6fd4f251026e07cc152b0d08611e7d1e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Six against fourteen leaves eight vacancies. Both volunteers may be qualified, but their current leads still control release. I’d lower the reported gap only when transfers are confirmed.": {
+      "file": "audio/49ba86f271daf31eac45697e3e5bce8dd01af84d8fa528b2a745fbf20cc9e98a.mp3",
+      "bytes": 145910,
+      "sha256": "685ce12a5c335d0be09c84ce2528cccdfbbb6bb48b3417acbf80fe1199029878",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "ICQA planned for fourteen and has six. Check who’s trained before offering help.": {
+      "file": "audio/62e89d2ebbc9a7004fda26f8b5e77767e20c4e3b9ff22639db1f60f79b20828c.mp3",
+      "bytes": 68588,
+      "sha256": "b6f254c05ee27c1406bb0d86909435591d269e5d4b2e899a940517ab6e95d767",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
