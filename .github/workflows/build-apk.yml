@@ -1,18 +1,22 @@
 name: Build Stay Stoic APK
 on:
-  workflow_dispatch:
   push:
-    branches: [peak-season-60]
+    branches: [flash-amazon-peak-dec16]
+    paths: ['scripts/flash-run.cjs','.github/workflows/build-apk.yml']
 permissions:
-  contents: read
+  contents: write
 concurrency:
-  group: stay-stoic-peak-build
+  group: stay-stoic-audio-generation
   cancel-in-progress: false
 jobs:
-  build:
+  generate:
+    if: github.repository == 'dean45082-glitch/Stay-stoic' && github.ref == 'refs/heads/flash-amazon-peak-dec16' && github.run_attempt == 1
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: audio-assets
@@ -20,44 +24,30 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Test audio controls without API calls
+      - name: Validate offline inventory and fixed budget
         run: |
-          node --check c1-data.js
-          node --check amazon-data.js
-          node --check amazon-module.js
-          node --check modules.js
-          node --check peak-module.js
-          node --test scripts/peak.test.cjs
-          node --check app.js
-          node --test scripts/audio.test.cjs scripts/player.test.cjs scripts/offline.test.cjs scripts/modules-storage.test.cjs
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: '8.7'
-      - name: Copy web app into Android assets
-        run: |
-          mkdir -p app/src/main/assets/www
-          cp index.html app.js data1.js data2.js c1-data.js amazon-data-part1.js amazon-data-part2.js amazon-data-part3.js amazon-data-part4.js amazon-data-part5.js amazon-data-part6.js amazon-data-part7.js amazon-data-part8.js amazon-data-part9.js amazon-data-part10.js amazon-data-part11.js amazon-data-part12.js amazon-data-part13.js amazon-data-part14.js amazon-data-part15.js amazon-data-part16.js amazon-data-part17.js amazon-data-part18.js amazon-data.js amazon-module.js modules.js app/src/main/assets/www/
-          mkdir -p app/src/main/assets/www/vendor
-          cp vendor/react.production.min.js vendor/react-dom.production.min.js app/src/main/assets/www/vendor/
-          mkdir -p app/src/main/res/drawable-nodpi
-          base64 -d app-icon.b64 > app/src/main/res/drawable-nodpi/stoic_icon.webp
-          base64 -d app-icon.b64 > app/src/main/assets/www/app-icon.webp
-          base64 -d seneca.b64 > app/src/main/assets/www/seneca.webp
-          base64 -d epictetus.b64 > app/src/main/assets/www/epictetus.webp
-      - name: Package verified offline audio
-        run: |
+          git -C audio-store config user.name 'github-actions[bot]'
+          git -C audio-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-          node scripts/package-offline.cjs audio-store
-      - name: Build debug APK
-        run: gradle assembleDebug
-      - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk StayStoicPlus-Peak-Season.apk
+          node scripts/flash-run.cjs audio-store
+      - name: Fill Amazon then Peak Season under the Starter balance
+        env:
+          XI_KEY: ${{ secrets.ELEVENLABS_API_KEY_SECONDARY }}
+        run: node scripts/flash-run.cjs audio-store --live
+      - name: Collect new offline files
+        if: always()
+        run: |
+          node - <<'NODE'
+          const fs=require('node:fs'),base='audio-store/',out='delta/',ledger=JSON.parse(fs.readFileSync(base+'ledger.json')),batch='amazon-peak-flash-20261216';
+          if(!ledger.batches[batch]) process.exit(0);
+          fs.mkdirSync(out+'audio',{recursive:true});
+          for(const [id,r] of Object.entries(ledger.entries)) if(r.batch===batch&&r.status==='complete')fs.copyFileSync(base+'audio/'+id+'.mp3',out+'audio/'+id+'.mp3');
+          for(const f of ['audio-index.js','audio-index.json']) fs.copyFileSync(base+f,out+f);
+          fs.writeFileSync(out+'report.json',JSON.stringify(ledger.batches[batch]));
+          NODE
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: StayStoicPlus-Peak-Season
-          path: StayStoicPlus-Peak-Season.apk
-
+          name: Stay-Stoic-Flash-dec16
+          path: delta
+          if-no-files-found: warn
