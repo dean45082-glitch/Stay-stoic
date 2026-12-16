@@ -18645,6 +18645,216 @@
       "sha256": "c729b16191045e48871d6177ffcbd95f4c2440d4f75986ae116e0206f610912b",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "Describe proposed capacity as already available.": {
+      "file": "audio/92d1bf70dfcdb5209909debc0f898fe2c38e7cf570a57b1de9be5ffecfc21dfa.mp3",
+      "bytes": 47690,
+      "sha256": "fc0090bc595a46d138c41001dd79240b0c4fb2a740b54c52d55e0314f58cf3af",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can you look into where the trays start recirculating?": {
+      "file": "audio/a28e86570df938dc19740348812919347d270e7b2ff886cf55a05a146f19422f.mp3",
+      "bytes": 40585,
+      "sha256": "053b50e55981ca7edbfd7fc030e555684fd3e390a018e7b54320ea24e5a03893",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We have two reports. We can confirm the buildup, but we cannot yet confirm where it began.": {
+      "file": "audio/3cd2336f40a0aac80b856d63e22068a26db5f4aa4aff5457ec1170400a092550.mp3",
+      "bytes": 70260,
+      "sha256": "754b831f0eef003c819be0f77e0628995813551b611f75970d08ab03aae9969f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I will compare the times and locations before giving Flow a cause.": {
+      "file": "audio/f53de13d1714e51681f08bf04730ed767cfb6917e37ba8a49ea79b72797906ec.mp3",
+      "bytes": 53959,
+      "sha256": "f18d4a31cea93d2c4e1ac6f28a2e9254279f96dee6a944650fbb70247268871b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "During gridlock recovery, empty trays begin recirculating again. Two teams report different points where the buildup starts. Flow needs an update before increasing volume.": {
+      "file": "audio/ad145a8358c5b155093d3a990a3a750bb4c6149d8f4d271888e7b9ecd6b1524b.mp3",
+      "bytes": 168062,
+      "sha256": "854cfbf86fb8e6fe36118d3f5c6d5c31877f418a86893a29a7b353471c1af4a9",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use “Look into” to trace recirculation during recovery.": {
+      "file": "audio/51eb192eb60821a5895d63106841bdab0b9c89ad32bf0019458105d008d46981.mp3",
+      "bytes": 52287,
+      "sha256": "628023a526c91b1e671ec8bf54521a0134e218f79476753c44dea9113bf077d0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Give a short handover. Use “Look into” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/b67b4d8dd12d6b3b6018248a3f2da55bb5e0bea5e732553230fa6d623dd92283.mp3",
+      "bytes": 125013,
+      "sha256": "d0207941f01f83bbac29a4ee9dc4a398e6d0f954ecfa634644c7aea750be9ed4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Can you look into where the trays start recirculating? We have two reports. We can confirm the buildup, but we cannot yet confirm where it began. I will compare the times and locations before giving Flow a cause.": {
+      "file": "audio/8ce320d76c45269bd677c5f259dadb9189a85f052f6afb773a39ab511c8c8583.mp3",
+      "bytes": 180183,
+      "sha256": "caf2154c0dc28e2d73e808c67447a621b7c3617a49373b38b949597c7a70345c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The first location reported must be the source of the blockage.": {
+      "file": "audio/0f53bc7e609c60bbefd5f23bee7c9ea87a5ae2ce66540adb39182779d450b665.mp3",
+      "bytes": 45600,
+      "sha256": "6865e50f33ca437c7a8e2bc2b1a0300a9b37ebbeaf44368df42e2a63eedd15e6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The supported update is: We have two reports. We can confirm the buildup, but we cannot yet confirm where it began.": {
+      "file": "audio/30f5b6dce213bed6c06e8074430ffebc5001255a621814551d25bb6a64f17d67.mp3",
+      "bytes": 91576,
+      "sha256": "9b155da5b466b958ea539f105710c7e6668ec874bb2dcbb3be88ba94c8720761",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Look into": {
+      "file": "audio/8185c7d950b17fccb1b3428658387e3b4ab83830bcac4e61f13ce063a30cbedb.mp3",
+      "bytes": 12163,
+      "sha256": "8f0b4299fa2433e212df392f45bc5e358c044cd10181cf71fab628d98cbcc4e0",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Distinguish a closure decision from completed assignments.": {
+      "file": "audio/9de6d4b0ba7e61649b77ee27a894ca5d00481f87df5377a348e801a6f89e2df1.mp3",
+      "bytes": 49362,
+      "sha256": "d3de08be5b052f3f3fc515e0f46ca07e2eba554f5b6fb5dd90724ddf2d3fd03f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The recovered account describes requesting or coordinating a wall closure when PPW was low. The user concentrated work and coordinated reassignment as part of the closure. Closing a wall changes capacity and staffing allocation; it does not by itself establish that demand has disappeared.": {
+      "file": "audio/35cac8009bc8deca942c2d93b23d125223ed2063495fc6fa50283b5156dfc6cc.mp3",
+      "bytes": 244131,
+      "sha256": "3b4f556714ade311c8120319a325cc833b54d09c5b30c053c77c56c23f5cac25",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A proposed closure proves every associate has already been reassigned.": {
+      "file": "audio/7b23cdd6be7ed6d20839f5245dad2cb785920300614041fdee5ae380034b20f8.mp3",
+      "bytes": 69424,
+      "sha256": "17eb77fec454cb3fc4437871a904f2ca7c9d5b9bc8cf43b0229e23bc19a02ce1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of shortage in warehouse English.": {
+      "file": "audio/ca5f14fe01b086decc5e32e8d64be3223173e25023ac46b93a1af39d6ab87128.mp3",
+      "bytes": 42674,
+      "sha256": "dff133a20e2f674b45bb6e1d3ff7316cb2200a14900c6acfb11f2b17dabb91ab",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Less stock or capacity than required": {
+      "file": "audio/04ff6a38b8357806d9beccdc1adca4f7663cade4a46dc96eb1d14a7a08ffa932.mp3",
+      "bytes": 36823,
+      "sha256": "f50e5455b9aaf023694b5a0215ca4419ac6dc1f68490bfefd34eeeb5b24d83c7",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A new condition appears: A wall closure is agreed, but the receiving assignments have not been communicated. Choose the most accurate update.": {
+      "file": "audio/0a02e9a79561dec1992ff945d046d56497044e5f3959eaf8d8ac6ca832e8f683.mp3",
+      "bytes": 120834,
+      "sha256": "de9e8e3bd5adfdf50156f270088930c8079c0d7602c4eb3b2d54971e2dd650af",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Report all associates as reassigned before they receive destinations.": {
+      "file": "audio/d8f17c4b977bcafb1ae67dccce0a02dfde93d5e811612671a8c562a2a0fc5439.mp3",
+      "bytes": 63572,
+      "sha256": "bb372feac669f03f3d8d610498d70bd4466d01466dcd045da61c7b0af926abe5",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Confirm destination, training and staffing impact before coordinating a move.": {
+      "file": "audio/333f2198c6b2b1c0d5f128384d40d1ce949ce495fee4f9567571070858a2bf52.mp3",
+      "bytes": 71096,
+      "sha256": "df4b475be48f30ea44e4cbe4c4702b23e33f9f9d9edd6dce35f25cd43c9672d5",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Flow requested associates for another department or process path, such as Ship Dock, Stow, ICQA, Pick, AFE2 or Singles. I identified associates who could support the destination and coordinated where they needed to report. Supporting another department also required considering the effect on staffing in the area they were leaving.": {
+      "file": "audio/2423f76db2cd7c9fd8b70a6a5c4912389ee207fb65b645ff0319a29417bbb937.mp3",
+      "bytes": 305571,
+      "sha256": "8f01247e597a1a39cc4843005ef2fb09abd622b56924f8d52ceb46aa04f59543",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Any available associate can be sent to any process regardless of training.": {
+      "file": "audio/bd2b77312e8fb48106212b25516ef6658fd1dc235f285ff5649d41735fa1a7ef.mp3",
+      "bytes": 61065,
+      "sha256": "967afd88895daec5e15c4e45f5656b5921b0dd15a6c3f5f0f8234cd2cd477ca5",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Choose the meaning of hazard in warehouse English.": {
+      "file": "audio/f7c2ab0a3dc36140c57b93a26066df221732430dc98e63154ae95b0fdbe5b25e.mp3",
+      "bytes": 38077,
+      "sha256": "7e1b4162174a6e00de67a3586397174da259ae4679ba8ba8e1929f195de30257",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A potential source of harm": {
+      "file": "audio/cd6465a69255712250be01bb8fef8b6d456109ef71fabbb7c77dc961f7377497.mp3",
+      "bytes": 24284,
+      "sha256": "12f073adc2ce33788a6f5778917fc8b9023faf49db9b5df1c848c289b706c8a6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A new condition appears: The receiving department changes the reporting location after the labor move is arranged. Choose the most accurate update.": {
+      "file": "audio/2e5be35914f3efbaf1dc71ec9b89216ee7444a29e6c475c3501dce4c22575b0b.mp3",
+      "bytes": 126267,
+      "sha256": "567f3ef7b267414d2abf587b59a39072accdc075a9d2bd7a63f6b1d17a798d13",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Repeat the superseded location because the move was already arranged.": {
+      "file": "audio/c2b82d52d075be24c777e46d62c57f1d1119901e396e5618dfbe9f5c43bdb860.mp3",
+      "bytes": 58139,
+      "sha256": "5f1f9dc78d7c0dd818f4fe2e81af4b2f10baa9c2845501a034d36d04ccefffb6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Communicate the huddle rationale and confirm a return plan.": {
+      "file": "audio/513221bbc80550198a80b17d399d312c7c3be29a77778364e710d7917e314a27.mp3",
+      "bytes": 54377,
+      "sha256": "15915467503614bb9bd5963c80e071f86cf2fbfd1bbb0b82141a22422459da59",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The recovered account describes low PPW and an absence of Pick totes. The user took associates off stations for a safety-training working huddle while PPW stabilized. The huddle account does not specify an exact training script or numerical return-to-work trigger.": {
+      "file": "audio/37dcbb1298de815dd51a5a9d8a25b71dd61cf1859d57a94ec37ab1708f2a6b00.mp3",
+      "bytes": 244967,
+      "sha256": "fe2deb60f68c50f9807830a5e38f3b0dbc997e29da10caf81343eed18910f929",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "An exact PPW return threshold is known from this account.": {
+      "file": "audio/0efcc7d11c08ef8af76769ce739cd7e06ccc2a0116a563251f4b27f3ee0b24be.mp3",
+      "bytes": 48526,
+      "sha256": "34ea4e86b5635a4213ea57c1c08665d54d8d6e132af21535f3c5fd8710b46326",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Choose the meaning of dispatch in warehouse English.": {
+      "file": "audio/c5c66119772538b0c6f7d8ab2f1305a8f7cf03b9123f7560f674c461abc00e21.mp3",
+      "bytes": 41838,
+      "sha256": "fdb9ecb31c36fb69caec117a5e06809ba61e73ffec1cd3bedb2a516a6469919e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Sending goods or resources out": {
+      "file": "audio/1276d0a37fd96ddc8d56b6a8b32e0e795cd9da75665d00b4b2a087930465e636.mp3",
+      "bytes": 29300,
+      "sha256": "c7ab12ae145c7eef970aa249c073438241b5b211f7823c70368be73298cd2a63",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
