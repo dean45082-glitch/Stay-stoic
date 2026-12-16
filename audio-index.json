@@ -21781,6 +21781,216 @@
       "sha256": "52abda2b41b2ebadf241f84b74e5f43b42437afe0ea2192c7093c1e59794358f",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "I’d keep both in place until Learning verifies eligibility.": {
+      "file": "audio/892f5c05ecbaeb0b9e87c84f59a460433f801cb0950d196bf6b5e19cc52f5869.mp3",
+      "bytes": 46436,
+      "sha256": "17da4cb60d3e749134dd6a9a0cf855788d64856a7035869ceaeba84c96bf7950",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Move the cleared associate first and let the second stay put until the record syncs.": {
+      "file": "audio/aeed155bb611e83e5fe06c631b33f8739f5cd283c3b27e8430446c2f016b577e.mp3",
+      "bytes": 67334,
+      "sha256": "23f2ee5975e4bfc1bd17c9f4ce7c03af4b934894e5f46bef0cdeb6843f7d89d1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Why hold up a two-person exchange over one missing record if the other one checks out?": {
+      "file": "audio/90a6d95d95767f379c34b4a09cea0f08413f0bb45daa3da2cbb36ff628c78022.mp3",
+      "bytes": 70260,
+      "sha256": "272d1928d51868d43af475585e09b77eecf7ffdddfbaedb1e129d8b46cd98b00",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The exchange only works if both people can cover their destinations. Moving one now risks leaving an uncovered position. I’d hold the pair in place until Learning confirms the second record.": {
+      "file": "audio/9868a356efa28e2aff51fea5da9c7863101434c1ea79740a724969306faab43f.mp3",
+      "bytes": 159285,
+      "sha256": "8aef35473237fe49b9dbae5e3144faafb02715f91dae22f5f42406552a437f11",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Swap the associates at Rebin fifty-one and Induct fifty-one after break.": {
+      "file": "audio/cb9a05b26066fa703c1505b48c28fdd358c2d29c1bc942b16e6f58920cd7d9cd.mp3",
+      "bytes": 60647,
+      "sha256": "1abf1fec6a314f3dd44117d294ce67af016b7f897b89b81be4fca54962985b14",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Learning confirms both are qualified.": {
+      "file": "audio/9f991d7a1943cb2dd8fd528ff1550cabf0c1783d6e382fdd56020ee40a8e31ab.mp3",
+      "bytes": 33897,
+      "sha256": "afe3bdd1f6db5898bdc127a6b497253bce6c915f917427bfdb6b431328a97164",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Make the swap and check the pace after ten minutes.": {
+      "file": "audio/2c0b758b95b70209e8c2d2fc900580ec3b3e161d869ae39b2c3010b2f8351695.mp3",
+      "bytes": 42674,
+      "sha256": "1bff8cf9b4b9d9fce7dfd5a4988e465ae3ee3d6457fc35c70c74d7f51969cb96",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Wait for a second manual check after Learning confirms both qualifications and keep the original assignments for now.": {
+      "file": "audio/441c3b49daeac367af325e7dc699ac3cdd328ee3c2ed2c93ebda92c3dbeb7d00.mp3",
+      "bytes": 105786,
+      "sha256": "39d585606114243b1d1bc7733bb64110bfd38b5bc71a3d315ebf655a6a42b3e1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Two indirects leave at six. Can you line up coverage for both? Someone penciled a name in beside collection. That would take care of one of the two, assuming they’re still on the clock when we need them.": {
+      "file": "audio/0cf7af6760cad5fe804474346c0135f78ebe0db6bc5e8bffd7ab214a62157390.mp3",
+      "bytes": 151762,
+      "sha256": "e1486da74f26a756168d342a86f8f2c73dbdd075a53dfb077b13c4e540738ca0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The entry is provisional until the end time is checked.": {
+      "file": "audio/2a0c30bf16f5ff556ca28d75477188ad851477cba2767d82c5ce9e1e1f01b425.mp3",
+      "bytes": 48526,
+      "sha256": "54f4df7e9c90c44cf316a3673129fa6794a8c9575ef5202de3ba9fe5213d203f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Collection is covered, leaving only the other function to verify.": {
+      "file": "audio/417f99fcf175be0221773df1307b6c26027ba1c5d1a42b85379ad713dd92f036.mp3",
+      "bytes": 51452,
+      "sha256": "ee8e0d50dfa63a8258548204737fb0b4b0773b79de4da71cfcb0df6e1d26838b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "One relief person can cover the two departures if collection goes first.": {
+      "file": "audio/f43e1d1f2297283332b73af058a9d24dc2268c3ce9ff0d11477fa0c3855d9593.mp3",
+      "bytes": 64408,
+      "sha256": "774eb8568034d4f1507dc34ed491507a5da47aa9aa0eee0956352fd620c45c3e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "“Penciled in” and “assuming” qualify a proposed assignment. Neither establishes an overlap.": {
+      "file": "audio/268b10344b8256bec2e7d683bb0f243ea66a574a16c814136f4734dd82acb7aa.mp3",
+      "bytes": 79873,
+      "sha256": "a9322434b82057ce625aebdd50e114ea43d11fbc62c085a07f3f3494cf2c89f5",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I’ve got one replacement. I’m still looking for the second.": {
+      "file": "audio/66bdebf4bd0808111720d0af392c017feddc7256881f5cabb60ff739c30998f1.mp3",
+      "bytes": 51034,
+      "sha256": "b664025216ef27df0f28c205df35ee0489425831586b9e5e38ae98f81fd0bafe",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We still need relief for one of the two six o’clock departures.": {
+      "file": "audio/d9bd9ea0106fbee33faaf546c19efab3968a535256a6c1b377e24d0496478592.mp3",
+      "bytes": 53123,
+      "sha256": "aac3c0fb406cbe73bbd0eea91dc02f20db9b00900c54baaefc9953e4a5c30e84",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can you blank relief in advance so both positions are staffed at six?": {
+      "file": "audio/299a268a467230665ce2073a5ea2db66147f876d8298f0dea05d0ab782c5fde0.mp3",
+      "bytes": 56049,
+      "sha256": "02babc998d4d646ef4799c1423bf5902dd444a60a5ff6622a3f109391c3368df",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "line up": {
+      "file": "audio/7271b92ee6e6280c44bc34dbfc89f5fbb1d6e4a0bed97d0a200397b44cd6761c.mp3",
+      "bytes": 12163,
+      "sha256": "ee758f4ec5079e64cbbe1dcedfe22d243a64dd542ec71bf59efb7ee5cd0aad76",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "take up": {
+      "file": "audio/0b6ff116f6363991aba7b0a053dacae211e907e3741ccdc48cb1a67fd20c5c66.mp3",
+      "bytes": 11327,
+      "sha256": "6a74c57e11e9d63922368de1a9884de8ea5dd546ae2cc7bd6490a35a4166f8b3",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "hold off": {
+      "file": "audio/9f93a339cdf9b278466c1c53bdc28b8b82d73d64384b5c2304b3fc18126ce6a4.mp3",
+      "bytes": 11327,
+      "sha256": "207fb1e5aae3ecaf18def226e40d5cd0664c37dee1e8f7df79814f7cdfc1f0a0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Can you line up relief in advance so both positions are staffed at six?": {
+      "file": "audio/1b110baf777c7fd272a9f950ed8beeb1944234858a497dc8265636139a69333c.mp3",
+      "bytes": 57721,
+      "sha256": "3c3ab593578f362839e34bd4c6a5b7138f2894ee18a53cca13d9208b3bc30ee8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "One covered, one open.": {
+      "file": "audio/eaa95aff24403a7b815147b0a489126e24fe608e4134bb02df4f0702ab634ff7.mp3",
+      "bytes": 26374,
+      "sha256": "d7428318f1cb7adc0d64e7436dd618dcc5af6eaef72baf4f6ab2a22a991e361b",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Two indirect associates are due to leave at six. Collection has one confirmed replacement. I’m checking the remaining candidate’s end time to establish whether the second position can be covered.": {
+      "file": "audio/ea04cafbcc49249abe2481229530437c92c100df4cb4c414f45802392a655592.mp3",
+      "bytes": 145074,
+      "sha256": "9e4e69dfcccd848775109530b4e2d4be8073a416258f1263b93c90b70a4c767b",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The schedule lists a replacement who leaves at the same time.": {
+      "file": "audio/245f5ab113b83d0bbe8d5346bb6a5aec664dbf462ea2d20428dd9e100d907711.mp3",
+      "bytes": 51034,
+      "sha256": "38331b1d1c1d445adef51c4ebd73947c75081ca437ecba7cf1699e1b6d68a1ff",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Whose scheduled end time extends beyond the six o’clock handoff?": {
+      "file": "audio/84eb29f15bbc9210d6052d9491c26321720d8ae30bbbf8f34b25dacf00c2e875.mp3",
+      "bytes": 52287,
+      "sha256": "14516646b0b1bd9797f2d926ebe4b438c7419f4c8333ab84863bffbf451bd370",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Which position tends to take longer to learn?": {
+      "file": "audio/df52e0727c7870196a4e712d620ee68c408805621a5ff58b2ffda5ac0b11b4ee.mp3",
+      "bytes": 35987,
+      "sha256": "3e2b792012075630c51fcbdf471ffd483d748aa200cbbc879aacd0b45d0e6c8c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The schedule lists a replacement who leaves at the same time. Whose scheduled end time extends beyond the six o’clock handoff?": {
+      "file": "audio/a6a362505f8a87d332ebea32650f96855adf29d973892718795af733ba33c943.mp3",
+      "bytes": 91158,
+      "sha256": "b42fa6f8140ed92a3cc2a98de8683b40a695f065bb688a7f4fc8bcb2b1520275",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Two departures at six and one relief person confirmed. Report the open gap and the time it matters.": {
+      "file": "audio/335fb74661a5483d672e2019833de58e6c413a120b3e039446460a0aa4299b4e.mp3",
+      "bytes": 94083,
+      "sha256": "911721432b02e88728eefa2a7ba842137cae57f487e0a3f034d77457626579df",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We have one of two relief positions covered for six.": {
+      "file": "audio/e28dc03a0952b5ef5052e912e929dca46e3c8bb977e8d2668e4f1e3785cd8daa.mp3",
+      "bytes": 44346,
+      "sha256": "2a72c7388c88c4c309d117ffca05095f17709e9d35b818b0f740a0923e7154a8",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Who’s taking over collection?": {
+      "file": "audio/1fde430c36efb7d6c14a627b70de4b8e22f728160cf54f539065f77db4326828.mp3",
+      "bytes": 23448,
+      "sha256": "387f2481052bd22e8d08a33431de1c3cd73bc5f961a327524109bfe38a2e962e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "I’ll keep the confirmed replacement on collection.": {
+      "file": "audio/905be8453993a65cc478711e4536c9ce60c701ad6dc56961c9b23cad910b62db.mp3",
+      "bytes": 35987,
+      "sha256": "3278b0e6c2b5fefa21d34d03ef839ff11adb3c9252bfa99aaa2026c510190d7d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
     }
   }
 }
