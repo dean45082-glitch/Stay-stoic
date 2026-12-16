@@ -18015,6 +18015,216 @@
       "sha256": "ec51c1f28d2d4e9c56c3726d9c92760ecb7743b624811ef625c2529b73258fd5",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of compliance in warehouse English.": {
+      "file": "audio/e3fe043a0230cfffbfc9afed1e5745a2a72e8ad3602889a8f832008f69037752.mp3",
+      "bytes": 44346,
+      "sha256": "98ce802d07dba2e2aba7004ef6f566c5d2637117bf2106053050da7c9a305205",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Goods sent back": {
+      "file": "audio/aaf48a833333893ae91c76a296af043627ffe2a5ec3d73c86540362206766d62.mp3",
+      "bytes": 18015,
+      "sha256": "e8457a71430a31f756cc8c77f642e32415fd6f74e24014f4d1458d855935245d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Following applicable requirements": {
+      "file": "audio/c47aeae57abbb90be16d428b9999c94362d897fbbffeac89376d7841ef78c43d.mp3",
+      "bytes": 29300,
+      "sha256": "f9b9854869d0d1e53d55f84d96ab96ccc4ebcf4d032ad52c30bfed987dfd7915",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The end of an item's specified validity or usable period": {
+      "file": "audio/6dbf4ef8f0f725849db43a53fac229209cc314980967d2c35b3f8eaedac8e534.mp3",
+      "bytes": 57721,
+      "sha256": "8a5588a3e29a091f0a3e1dc69fe50229687f1ae99254d8194ff32826a13f1eaa",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Choose the meaning of returns in warehouse English.": {
+      "file": "audio/7e058f8be72f463e5287976ca205a295f2b4caa43a680c6488fae34e72319042.mp3",
+      "bytes": 39749,
+      "sha256": "fd8e5a5c00690b63fc030f8c694eeabaf682f970f177401ae67c4253658977c3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "An unintended escape of liquid or loose material": {
+      "file": "audio/43b04c213e3d6403e4d7cfe6b766e3622b639f051d62f696feadbb191021dfca.mp3",
+      "bytes": 44346,
+      "sha256": "4b80e2c2b06bc289e85fb04e1c6d5cbf1efffcd825dbb73cb2130ef88b3a5a16",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of expiration in warehouse English.": {
+      "file": "audio/c13e3d99ded2375054f85dd3b04e27827875267af8de69138519d01da562aad5.mp3",
+      "bytes": 47272,
+      "sha256": "d9da6406ca198b99986bcef617d1fb745af28881debcfe5d1a928a10e5e287f8",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "An unintended event that causes harm or damage": {
+      "file": "audio/1b43b5c7d06400b0ab41b95b7e285839dda33179bcd4a4d344de4dcececd5339.mp3",
+      "bytes": 40585,
+      "sha256": "a595034759f2dfcae37019b6c1d42a45c48abd67b81d109012d67dca24ff9acf",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A new condition appears: A P-slip prints, but it comes from a printer different from the expected one. Choose the most accurate update.": {
+      "file": "audio/17eb95ff16a68db29b30b2bc51080b02e04b22daa1a0a9eb15b23406ccee4c2b.mp3",
+      "bytes": 119162,
+      "sha256": "720d6c9b5e34a2285c8ca7e40da15c55332de7b5e5d08a39a351ec92bf0e9cf0",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Declare the configuration correct solely because something printed.": {
+      "file": "audio/60742a2c2a1cdc825433b423e7b6ba0956c5a377f23ce9feb83214e8d1891b09.mp3",
+      "bytes": 56049,
+      "sha256": "1f6708750b6ff69fa7df35881501cc37b2243139503692f50e80e4bb70603424",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "IT verified the repair by installing a replacement printer.": {
+      "file": "audio/f77f036722bbcea5f3ed07eb5ddda55fdb807f849fc8a614ba98ac5e164e1f81.mp3",
+      "bytes": 53959,
+      "sha256": "bb16785862b9f2065650289cce2298e1f8becc55b2cfe49505f320e1b99f68a0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "returns": {
+      "file": "audio/b35411f344c267d3c1426ed446755395f51e1db651593395d6ae2401a96512a6.mp3",
+      "bytes": 12999,
+      "sha256": "f85958e738c9d13f893b88f4c1f8ad460e5038ec03848af8b929b43d19ad465d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "expiration": {
+      "file": "audio/f87ff928756e78a52e615cafca78b171cae681e01d990e4f7df3a1351bdad91e.mp3",
+      "bytes": 15925,
+      "sha256": "03eeacaf4165677d8bf1e84a65e29c485a98426d0a40c1378536c0ada1252022",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "spill": {
+      "file": "audio/2196df1cb13cf0876df41cc0fd1c11653138764a56c7a442fcec168268e1efb0.mp3",
+      "bytes": 10910,
+      "sha256": "054e5d2c87dfde8bc2bc6c4742542d0a050bfcd109343adf024fcabdbf3c73d0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "accident": {
+      "file": "audio/37978c5d034496c2a02b309374a1a1a82a8a1393932a33435396556fbef75ba6.mp3",
+      "bytes": 11327,
+      "sha256": "ec7812bfc200f816a609dab8c1d24ccd5d290c6908bfef2ebd1ce2efd5e82dcf",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "ergonomics": {
+      "file": "audio/c3a7f98d554da4eac513f547507bcef0875dad101df0fc64a64f0e922e938d55.mp3",
+      "bytes": 15089,
+      "sha256": "7015fae0fd7677f092da8b42b8fab19d77294dfe7eae9f8ea6fec080bcab9ca6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "compliance": {
+      "file": "audio/317dead35faa66644d4e3664d289afc5e52b7f7bb122d6ef1a118fb8240563c5.mp3",
+      "bytes": 14253,
+      "sha256": "7b202e1da12144eef30068333111b1b9a4af8947adc4fa2caedceb6bf0dd1685",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "test print": {
+      "file": "audio/0f8706bf938fbfb60ca9ae8d808c18db8eb0b2c9cdcacebd16c970d0b7c71b02.mp3",
+      "bytes": 13835,
+      "sha256": "31eae624403f455fc38ae56ee9556d4c8911eea1bbff2ceb99cfb8ace3cfe07f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "RSES": {
+      "file": "audio/2ee3859d8ac8fb50aea82a12c51cc19c86945af8eb93881117f2103ab6139912.mp3",
+      "bytes": 14253,
+      "sha256": "c2af5873443c88a8353156d7815deec1ec073c63626c323a0c0622c7c98f3303",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "reboot": {
+      "file": "audio/654aa1a2aec0e01a825ff0ebb0498357d354f11430c45324d6c5b111fb2a5082.mp3",
+      "bytes": 12163,
+      "sha256": "58896d603c64207fff2efe0fe11deded298fdb47fbc4cf152a01dd1209ce7a38",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Explain verification of two printer assignments.": {
+      "file": "audio/ba13f58b99d56be3debaad6a542f1b9567cb954c719904b29bdf9915cf8518de.mp3",
+      "bytes": 44346,
+      "sha256": "2bd8cfef23bc4b12a67f5ce2a368d9f1c421cb481a7fbd7550e7ee1056fe729f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A gift-wrap station required two printers to be configured. The recovered account describes using the mouse and the left and right setup codes to configure the two printers. Physical connection and correct output assignment are separate aspects of the setup.": {
+      "file": "audio/4729e80dcb776f21231fabf9eee7db96f64ebc8f5ee3831f2200c6df181cf391.mp3",
+      "bytes": 200245,
+      "sha256": "b1b39b67ce843370d85154afeee736072434e174d58f1be45615ec979cf9d6fb",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Connecting both printers proves the left and right output assignments are correct.": {
+      "file": "audio/3bec0e3a0085024e4d2b7ce1c2f6e9fa9171bcc8230a478d1ba9975b7cfae3db.mp3",
+      "bytes": 60647,
+      "sha256": "dc5f303527cd0d69ae9cfeabd10c545fcd9fcbadf3dde4e50eb3e5a36d18fcb0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "What does this original message communicate? “I’ll look for more SD”": {
+      "file": "audio/10797355ddd15e273bf9061b37fc29dc2a315b678333b9bd5e5fcd16637539ae.mp3",
+      "bytes": 58140,
+      "sha256": "2dfa02cd8fbdc65a0ae688ca7d9c63ad0f66853297fdf1b7f70dbfc3e5e2a2e1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The speaker will look for more Ship Dock support or resources. The exact request may need clarification.": {
+      "file": "audio/d248ece6be54df6572807cc03a2817a09c95dc6839fdf40aa525082aadc12e50.mp3",
+      "bytes": 99099,
+      "sha256": "fb0f9a3120e93e0e2263dcd90ffda18aeb5d4a11fb26b647f90dcc645fed14c6",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The speaker has verified four trained associates are available.": {
+      "file": "audio/7ec8694f29fb8c801130de127ec011426e90d10ff413b60d58b1db648dad77ba.mp3",
+      "bytes": 55213,
+      "sha256": "9f139f8bfa8896493d57f638c4ec1fe97bfe87e0b0e6d93efc10320c9649b7e7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The speaker confirms a move is finished.": {
+      "file": "audio/c600ff2a0119f7f34200712e07dd8d66f64d82796a2c0a779adec7d8cc9aedae.mp3",
+      "bytes": 34315,
+      "sha256": "3b57cdcab30f5b49464d6c5485487b8a4bb08b567565de7631f683ac20a61878",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of throughput in warehouse English.": {
+      "file": "audio/e8bb4ff930ac72a128b3eddacd8c454e62d253f92b24dbdc0e6a881c359527ca.mp3",
+      "bytes": 44346,
+      "sha256": "b86e4e9fc917dafec8cdb27a22953908a3a1be85490f39b376e51299019361c2",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Equipment that moves items along a route": {
+      "file": "audio/128cb1c5e8bd73dd59cc53a4703eab5853d12fbaa2a8b03025204597d877fb8c.mp3",
+      "bytes": 33897,
+      "sha256": "a563f9c0599d62688ab3485ca45328156d0f0164ed422790906b4f78d52a38e9",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of capacity in warehouse English.": {
+      "file": "audio/47f5b95c9fa982b27389b4051f4c9f8cf608487b30733438e355c85f667ed41f.mp3",
+      "bytes": 44764,
+      "sha256": "07b9219bcfa4ae3ecff1b2926a84ae21e5e80be48348e0f7871787ca1e08ca1b",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
