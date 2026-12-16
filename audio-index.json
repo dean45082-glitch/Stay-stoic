@@ -23699,6 +23699,216 @@
       "sha256": "541e5bd6d2e5243375929cc57d112d0a6923a7b818ac4236b4ce180f1a8bf3b4",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "feed into": {
+      "file": "audio/664bc1fde52382ce423ca8d395e96a97f10629ba6a8095065883ecc87437c0b8.mp3",
+      "bytes": 13835,
+      "sha256": "625fd24d625fa0dc9b75438eb93e7c96d64778d9e8a3120294dcc293e8aa453c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Which lanes did most of the recirculated volume come from during that interval?": {
+      "file": "audio/9e6cb38fd9a554a668cdfa049e58c2d782117c93811291beaa5fdbb2de120220.mp3",
+      "bytes": 70260,
+      "sha256": "b9ca6766ca96250036f454769ba080c68ffc3a9b4d70deb3d18a271d5de5209c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Main contributors were two, twenty and twelve.": {
+      "file": "audio/705cf78c4e879085f1a3803705510118671c941a9940762d6bba4333f205cac1.mp3",
+      "bytes": 38913,
+      "sha256": "45ed84e0632e1070ef4a7d3cb225af3ffa429e7d866b8b64b76db8241971fef9",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Walls 2, 20 and 12 accounted for most of the recirculated volume. I’ll check the relevant staffing records for that interval before drawing any conclusions about the training group.": {
+      "file": "audio/39cc50a42b226e8c23399bf052b3ee871f63499a400b5301d2be8497806cee02.mp3",
+      "bytes": 157195,
+      "sha256": "96760e91085c042bc2230b7a07ec266ff0ac2509fafbfcb0e757faa8723660b6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The staffing map still shows yesterday’s training groups.": {
+      "file": "audio/0ad4227a983b32169b626b43c01b10ad0949594ef60f723bc2ce7afc36a730bf.mp3",
+      "bytes": 44346,
+      "sha256": "df6d34abd88768d248289eb149c54495afa0d36942ab782c427037939ade4dea",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Can we match actual sign-ins to the time window of the spike?": {
+      "file": "audio/a8b43d057561fb1d2c2310e6121bfd5a04185c972263d0993aa3083e5bceed17.mp3",
+      "bytes": 51034,
+      "sha256": "9b0ce7498bd9f373816f324dee5d21b063af9b7c08504e0abb950d8b085a69f5",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "How many people are due to complete training this week?": {
+      "file": "audio/d3e435fd1fae36486462bc3b570cd4f1f0ac9705d6ba071df8b1882ff2f642dc.mp3",
+      "bytes": 42674,
+      "sha256": "4674e8e2b378e0793e6c5430ef044de07268847da9c412fa231526ecd0ad97c5",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The staffing map still shows yesterday’s training groups. Can we match actual sign-ins to the time window of the spike?": {
+      "file": "audio/2c263ef56a0f252e5a8ff2ab10194ffea4c631995d1404819643d8977cfac361.mp3",
+      "bytes": 85724,
+      "sha256": "8d19c70684c0bb5b1c77d5ccbe6865f5c7c7919dc5d650de382ec5b70b003747",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Four developing sorters were spread across three walls and then moved. Report the move and identify the evidence you need to claim improvement.": {
+      "file": "audio/a6febeaeca999883b11275e349a6a26443af5fbe9cc67fe6ca89116eb4515f77.mp3",
+      "bytes": 123758,
+      "sha256": "b20828ed6eb9fb23a6c1c35189d7eb10b7f6a01fb94afb57f94ea404e70c22af",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Four developing sorters were across three walls. We redistributed them.": {
+      "file": "audio/df0bd7467f0c2253ce0394e5d71f11209e1afdf136f0f9c8f704c2d1de0beae9.mp3",
+      "bytes": 59811,
+      "sha256": "976deb24a22efe837bfc21ed62ea7c855982ec9c4fe97656dade2174bd9ca354",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Did moving them fix it?": {
+      "file": "audio/2ef7f4a338576d4754f34a4ef0fd5b78d9e46152d00be1cbe7cc1b40216edc36.mp3",
+      "bytes": 21776,
+      "sha256": "ef3e0942ac82ceb405c9e0ae972229044d1bb623fd6d09acbf3ecd01d96b2cb2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The moves are complete. We need another interval to measure the impact.": {
+      "file": "audio/41c8048ad5d29530220b1345586c8b0bff01b6fc781e833d84975aa245d6bdcf.mp3",
+      "bytes": 58139,
+      "sha256": "97221b413660d8e55d66ffd8acfc4394192e9887424bcfa4a46956545636f6c1",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Yes, the redistribution removes the main source of recirc from those lanes.": {
+      "file": "audio/128dab68b753de60298ca7a128406f249e2e62db27e07cb081f4ea007a88541f.mp3",
+      "bytes": 68588,
+      "sha256": "f92989ca7cafb4d20e36d96cbc54d5aa307e559a0f4c8a6975578834a31f8c7a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can we credit the staffing move with fixing recirc as soon as the new assignments show up?": {
+      "file": "audio/9025db2937aecf52a40721e11d8d31a2c355622decd931db7163d9d712ff3010.mp3",
+      "bytes": 66498,
+      "sha256": "a745413cc4b0d4a8f8258b2f5792ffd85a0bedcd1ec2f4d32f496d4ed56fc380",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We have evidence of a staffing change, but the map is stale and the outcome has yet to be measured. I’d compare recirc and throughput over matched intervals before crediting the move or reversing it.": {
+      "file": "audio/4740721119a007150fc7a5d2c419f964519f290b62f4b61dcf4252906df186bd.mp3",
+      "bytes": 145910,
+      "sha256": "3640d9fe0c5eb5762d307ff07b57e44a3e17201c8ef08190276c8f13517d4a40",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Is most of that ten percent recirc coming from the new sorters’ lanes?": {
+      "file": "audio/839d950f5d2c351368d81a38d9eb8af688cb087223f669c91ee51920c6dee525.mp3",
+      "bytes": 60647,
+      "sha256": "508bbca25fce01d94ddeaa6557dce487669d791c2dfebb88fa667fa17c02095d",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Rates dipped after the move.": {
+      "file": "audio/d2dacccbc59f8472f053f10f3d494c077a6df448ee753aaa01c93cd2897d1037.mp3",
+      "bytes": 25538,
+      "sha256": "3b8b76196bf58f10d4b29c5e3f4fb9b5db4263c94f494237e1294ec8f7b2bf54",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Compare both rates and recirc before recommending another change.": {
+      "file": "audio/2c2c590bc5ffd70e07794cb28a7e1ea9df49b32d6a14fb401e2008ef0bb6cd6a.mp3",
+      "bytes": 52287,
+      "sha256": "73897b0407204f1954e00ffc2be3ae00e1217cce3c23a41064560098c41cbe7f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Reverse the staffing move using the rate dip alone as the measure of its effect.": {
+      "file": "audio/fe745ff10b5623daa820f91b736db2944ae9a1dc761f3ee082505dd183be1079.mp3",
+      "bytes": 67334,
+      "sha256": "0a8811b6532273b5addf6ced54ac12bcbae13d767cbe0bc63e809273590ae11a",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We just closed a wall. Are we still in buffer at a little over one forty per wall? I’m less worried about a tray either way than about whether we’re still dividing by a wall that’s already come off the board.": {
+      "file": "audio/04cdd287809e45260003cf20f6ba9bbfd43c19918d0f0b4400da819e36004c80.mp3",
+      "bytes": 159285,
+      "sha256": "2fadbf150f8f51f602a49df5637690524386015a714b8a9a23426614d0238cf6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The reliability of the average depends on the population used.": {
+      "file": "audio/c2c52243c8ef390ddbed710bb9b3e3941ddd20499dac902aa1b2aaabc896467c.mp3",
+      "bytes": 51452,
+      "sha256": "a2a64d007fd08d957e6e903564d6ace88fa90e3a67be7a815606c102dbb725e8",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A one-tray margin is enough to approve the figure in the display.": {
+      "file": "audio/a9880732382f42595299ebdf5a659ddf47a321b28a3f110b0b6ae27235b27864.mp3",
+      "bytes": 59811,
+      "sha256": "f66d83c3cb0acf41d168b865dae29360c885b5a76d603016d7b37db970e1e916",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The caller wants the closed wall’s trays excluded regardless of when it closed.": {
+      "file": "audio/c91f80a070d52a99f0bf7d764f124377d95b044b96e5ea0261ea3ed73d36befa.mp3",
+      "bytes": 68588,
+      "sha256": "cce5cc3f1536a1c1ac7a07599209c75182d2ed56ab89fdb5e4a3c8fe44cef605",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "“Less worried about” ranks two concerns. The wall count takes precedence over rounding.": {
+      "file": "audio/6d7c1fb81f4cdef19c7409c9fd3cd22fc85d6ddbbcd8d24c62e1a2620e69b8a3.mp3",
+      "bytes": 79037,
+      "sha256": "b89d83f806871014d4f0e3d16ec54eb3163145d9e0945f3966f5e16386009fec",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We’re in buffer under today’s plan. I’ll check again next period.": {
+      "file": "audio/9cf00fa483ee81ce8c916eadeeb4a244e01c56deb9011b436084f7fc98f51884.mp3",
+      "bytes": 52287,
+      "sha256": "ea85b247a754f0dcf6378754480f6994172c3215ce7f6f67c98d4b00d0b8020e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The current count remains within this shift’s buffer following the closure.": {
+      "file": "audio/59086d3fa32fff7709e1369ce4f311e93aa697c2d4e70d801ff67523bf55123b.mp3",
+      "bytes": 60647,
+      "sha256": "fb5bbca462df21c58c17c6cd93d4af816744ce55d953ee9d4b5a79b68b30a67e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "in buffer": {
+      "file": "audio/68c6f767fb29119dafabb6b31d10582b4ba73e8fa9ffdb0c68e58d453b0bcc49.mp3",
+      "bytes": 12999,
+      "sha256": "229c0fdeee6ae3439b00b9f5e179978c7a5cf39cf4a9f7eb190585841ef128d8",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "With the corrected average still inside the planned range, we are in buffer for this interval.": {
+      "file": "audio/8f38bff477602beba9bb7684655b3b41b6a51bf672d15466426ac0b2c242fd38.mp3",
+      "bytes": 76947,
+      "sha256": "6adb6f5444cb8c643bc24905e030f6893d6ce4e1c2b4fd3a0951e2988bd21a63",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Still in range after closure.": {
+      "file": "audio/b21fbb23d51fbb2f8de428c3f2a75faa5729e647a5e10d41f5a1b43fe9f54b91.mp3",
+      "bytes": 27210,
+      "sha256": "482bbdb15c09b67828d68464edc79fc6c68f2473416902ddc902bf4d04c4ebb5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The displayed average is just above 140 trays per wall, within the planned buffer. I’ll verify that the count reflects the recent closure before publishing the result.": {
+      "file": "audio/108ac941fd37c8bfea4906096daac993f8a661ac61e2068abe1ccab151c93ee8.mp3",
+      "bytes": 144656,
+      "sha256": "b54d6256cac0f2c1b1bab66a6ef0121c8bcb2b6f791a4118a527baf24ecea820",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
