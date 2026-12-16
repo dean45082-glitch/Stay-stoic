@@ -20731,6 +20731,216 @@
       "sha256": "a07649f106d87b79ab37c87a964090ae586813a757d46d95d21b0888a035dd4c",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "The order contents match. The package was held because the flap was open.": {
+      "file": "audio/17b018a319c754bcd583e59365d730735eae98d295d0be2f9b1eaaf3b5c18c8d.mp3",
+      "bytes": 67334,
+      "sha256": "cccb78cf18c4a1b213804d66852959e10833d23936bed7d7b72d473ee32e36d3",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I will update the handover with the packaging issue and the result of the next check.": {
+      "file": "audio/2a562c2886746626b37ed9efb89e9929c39da81d98d2d56197926792d3c0735e.mp3",
+      "bytes": 71514,
+      "sha256": "f9b261fe4932f8d316ce64156e9120ac3e6341cdda8e73a7b37c4586094db169",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A package is rejected after a larger box is selected. The contents match the order, but the top flap has lifted. The next handover needs a specific reason for the exception.": {
+      "file": "audio/20eb08eb5609fab0c5104d2f208b0db88738ef4d4e431f2f66b5faaf1fd4a767.mp3",
+      "bytes": 147582,
+      "sha256": "5e2b84ba73b328c81bcbbcc24e55bb61ac62733bf1a2f85f3889c0dd0d0a990e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use “Seal” to describe why a package needs resealing.": {
+      "file": "audio/1de72e87c2411007566da74303596d6469ad3d4bb31a1c1b0a00dca19c5cb9e9.mp3",
+      "bytes": 49362,
+      "sha256": "b2f66082f00602a84e869e1718cd49786b3504d66b18ca38e7bc417993e0569e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Give a short handover. Use “Seal” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/c998a583b2bf5f396db4adae9cf6197e96546cc2f2a017c787ff0e8c7ef5157c.mp3",
+      "bytes": 119162,
+      "sha256": "82facd861d90968639fe87212f0d1685b27dbcef46797285e3ab35e309631b41",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Please seal the replacement box and check that the top flap stays closed. The order contents match. The package was held because the flap was open. I will update the handover with the packaging issue and the result of the next check.": {
+      "file": "audio/f0ac928f3517df9b65ea91750aab33c506353458eee576863b0b5a03732eb661.mp3",
+      "bytes": 206096,
+      "sha256": "c87f09ad26442f5417993469cfd49ca311ad4e1d90beb27b735f2e6e84ac6478",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The package was rejected, so we know it contained the wrong items.": {
+      "file": "audio/e9ee98580ee1878dc1fbb8e209a91dd3c824e7c9f9f89ffda854edba5e1361c5.mp3",
+      "bytes": 55213,
+      "sha256": "0d6ee9d95cce45f3933fd850b2ee5a987b4357bcfa5d95fdfd09501d4ee585d2",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The supported update is: The order contents match. The package was held because the flap was open.": {
+      "file": "audio/8addb9f68830569ec34d155f02fef6013de22aac18fe3bad32e77d7d794967e5.mp3",
+      "bytes": 90322,
+      "sha256": "a0334473394917d8ffa38c5f2b306537324542a6a67f9cb920f7fc496ca38111",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Seal": {
+      "file": "audio/81861d6a14d9dcc2aa37d214c84a7143184477f4348d688d138b39f43e1fff6c.mp3",
+      "bytes": 10910,
+      "sha256": "231e4717c7da741b78928fda5b6bc00592cefd7b965eb7710a759c3527b6747a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier low voltage prevents rebin sign-in and sign-out report when a new condition changes what can be stated.": {
+      "file": "audio/e4cda107cacfc2da4031ffdc80f27e4896402fbdbeb18bd6bfc603b366d8e11c.mp3",
+      "bytes": 103696,
+      "sha256": "11f635de3551d4c2580373adf34ea7e244097be2e6c66e64ff34af8629fabab9",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of traceability in warehouse English.": {
+      "file": "audio/a65e732ea1052b642f9427e6d7e94d2ef22e30a8aa32161230031bab491c9897.mp3",
+      "bytes": 44764,
+      "sha256": "bfcc9794bb0ebe539bd3c78824fa580f5817a1288a59add06c352796beb90691",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Update the earlier agl and gridlock recovery report when a new condition changes what can be stated.": {
+      "file": "audio/334ef77609eb4ae00d2cb82faf72b5f45edce67b9903879152e40fe15a999dde.mp3",
+      "bytes": 85724,
+      "sha256": "28cde67590011b7393a0ade40bad9692dd4d28dd6306e6517635de3e72938099",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of scanner in warehouse English.": {
+      "file": "audio/13c305d736d412fe57a2b664ab2c7ced3b933d9cfc458ae0513df97d5e24eacd.mp3",
+      "bytes": 38077,
+      "sha256": "7f4a0fd5b2cc6cc8df2500168d4e6829257f9eed6c267da3bdb09bca439d126d",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Resets restored movement temporarily and the root cause is pending.": {
+      "file": "audio/6766ed60abf14e7742ac38a8c5a69cd9386cc8131f97f13aed9f7c2bf0b40ace.mp3",
+      "bytes": 54377,
+      "sha256": "2588bdbba952d05fbf3b769bba6e87ae50cffcc87cb1e249ee566006737ecdf2",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "What are you seeing on Rebin 4?": {
+      "file": "audio/a17915070ee3b54e912f7c6dfcc1273e591bde677f379631b092bc7ceb2aece7.mp3",
+      "bytes": 25538,
+      "sha256": "c72c4f8508330885b479c33b6b8379ce3be11f0d123e53afdb9d4f05c47c5efc",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Trays struggled to climb the inclines after leaving the rebin fingers. Resets temporarily restored movement, but the jams kept returning.": {
+      "file": "audio/9a2da95323ffdb674c02b13479456843ea03b22f6c31d1123859dcc736a8350e.mp3",
+      "bytes": 132536,
+      "sha256": "3d65c8f1e487f4f30ef0940b5cbfabfe004b7a3f22afb09091f5a77391c6777f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I'd report how many times the issue recurred and how long the reset held. I'd coordinate how to handle incoming trays and ask RME for the latest finding before giving a resolution update.": {
+      "file": "audio/b391e020d95fcbec5c3a1ef5a237020c1a24474550eb8dbb95b300dde47f70d5.mp3",
+      "bytes": 151344,
+      "sha256": "b50274e0b388cb8d6c474be0fbd568f7149fe522ab7016a1c4d492d25ed90b1b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The available synopsis is out of date. The root cause, repair and final status remain pending in the supplied record.": {
+      "file": "audio/0a23f9218879583917aea3e17548861d7e80ad61890d3a167967b099594ceae7.mp3",
+      "bytes": 100771,
+      "sha256": "9c12baed3c36e0142cd79bccbdcd30b9a088f2e8543610d62acfda755093b9dd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The team identifies where recirc originates, but the exact cause remains unknown. Maintenance case — Rebin 4 — recurring incline jams after resets Trays struggled to climb the inclines after leaving the rebin fingers. Resets temporarily restored movement, but the jams kept returning. The available synopsis is out of date. The root cause, repair and final status remain pending in the supplied record. Practice response I'd report how many times the issue recurred and how long the reset held. I'd coordinate how to handle incoming trays and ask RME for the latest finding before giving a resolution update.": {
+      "file": "audio/f20a82e29ad951ca2d10172396d9b0c0b0e790dc612ad1a305013e3440e4d477.mp3",
+      "bytes": 573065,
+      "sha256": "273af848a127fba3c5b1aefad1fd8af165c57bdc6018ff3d4298ee69b3bcf700",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier recirc investigation report when a new condition changes what can be stated.": {
+      "file": "audio/3cb5d8789e6be88e56c82098ac04dda7c039cbbd28e650dc8245879725498d05.mp3",
+      "bytes": 75275,
+      "sha256": "9bb4608647b433837e316643b60180bf5a62dc1d2f23146f0832a10d84b45139",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of weight in warehouse English.": {
+      "file": "audio/821c6a54b303a17eadd7c402a97f4eea6dd32ba5f21c1657f29022ed2cb2c533.mp3",
+      "bytes": 41003,
+      "sha256": "0154a9acfd36a9653a4c54ceb323a4026945cfab539e0074cfa1c8bde1d8fe29",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "RME verified that replacing the incline motor eliminated the jams.": {
+      "file": "audio/3a807e831bf6bca2bda1e91a0f5b8989ebd0a7a19163f983bf99453ce3a8f9ae.mp3",
+      "bytes": 59811,
+      "sha256": "74d1dde624a80f762d5ae23781a6b7ec13a606fad58844ed128e2fecc93ec514",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "incline": {
+      "file": "audio/c9b812a9542fa4d95f1a6627de5e0b600b14e055bcebb25c7ccad874f26983d6.mp3",
+      "bytes": 12999,
+      "sha256": "ac80bc4d837ef0b90bbc1371af08f246d388edd074b8b115bcc4bec1f40065cd",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "recurrence": {
+      "file": "audio/e94ec818850555456e22883dc19dfc8a8e1163eb9ba6cc1d6b11deaa2dd786ff.mp3",
+      "bytes": 13835,
+      "sha256": "67f978cadfd0a1d1525d3baff115a73cadcaf37813d882ccba9cafe68b0cd253",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "temporary recovery": {
+      "file": "audio/e4929014db0f9e33fdd82e47c438fe7e8adac9911c6d4b5247fa71cdae266e45.mp3",
+      "bytes": 19687,
+      "sha256": "44dcf85b7b37a15f380d0ef1c6f347ee8e5488d584b7ec28e62697f1f6cd6034",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "reset": {
+      "file": "audio/133da19f47ef457d46871259d454fa49019e36f12612a52f76be9b9a8e4fe715.mp3",
+      "bytes": 12163,
+      "sha256": "29163b5124a1edb20f1e951c665c39322fcb2149c8eaf4c1d39c065920e38e18",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier opening a wall report when a new condition changes what can be stated.": {
+      "file": "audio/294a4b577419c448fbdcb0561731643f92ea0fab9462038dba6ad43313b211c3.mp3",
+      "bytes": 73185,
+      "sha256": "736ad546ae13d41aa6f5cda97d9f6afbbca9fda6ce6dfb9edc54c4ec54d716b6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Give a brief update for the changed situation. Use “if” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/5d4fc64597a7ad5565c7f6f7b9ea4b7ad0e19d9424fbcf26337bc4c0a32990fc.mp3",
+      "bytes": 116654,
+      "sha256": "a083bad613089c01687fc86c06da7caded2cad91a5754072357295a97f4ca0ee",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of schedule in warehouse English.": {
+      "file": "audio/01f01fda116038b285987c878bfc8b8e349f8fedaf931de66fc31c0633d9eac9.mp3",
+      "bytes": 37659,
+      "sha256": "a1a82cba31b2f54efa6661bf8006a0440d29464297d733556eeedbb67b569ce6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Update the earlier closing a wall report when a new condition changes what can be stated.": {
+      "file": "audio/3881d876898cc77bd7b312f5c95a0a1299ef9e0e148203db720b46bc399dca59.mp3",
+      "bytes": 75275,
+      "sha256": "c69f59cee317a373e63ecdd3af52ba519786f696473d18a39f5a8d544ad20eee",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
     }
   }
 }
