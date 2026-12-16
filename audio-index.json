@@ -19485,6 +19485,216 @@
       "sha256": "703deb7b6a3e05695b418b1b9bdfb2e864e3b211a4432389ef979067216bb51b",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "The associate said they might have dropped an item, but no drop was confirmed. We reviewed the relevant one-piece-flow practice.": {
+      "file": "audio/e4530d1d0d04eced0af6dbcd60aba959fe3a73a65d20a1fcc8442e1ff5a4ca3f.mp3",
+      "bytes": 99935,
+      "sha256": "2de7696396813c2355f35a5c7fe1b124b18b74aead99a1f63b6f9a3dccc8e214",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The AA says “might have dropped”. Which note is faithful?": {
+      "file": "audio/4270fade4061b014f3c0185e79cfdd57a3b9b2b5ddd3a24e15f94f8b3b9326c3.mp3",
+      "bytes": 53123,
+      "sha256": "ff2f07a3e78c3cfa657940928f5ee7ee451a4a11f84c48991f4c31dd83825b69",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The associate confirmed dropping multiple items.": {
+      "file": "audio/fd9ebb007fcec0413bc30bab13b2069da1df2bc5e16f804ff999a431034f4458.mp3",
+      "bytes": 41003,
+      "sha256": "aacaa2b4fe3642bd54616e70b1289b5b1d5f234a04b3aff3331a6c62060aa685",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The associate was unsure whether they had dropped an item.": {
+      "file": "audio/dd369b76640010d65ba62def6eba906afc4fc56804e6d0e468765a247b3107f2.mp3",
+      "bytes": 44764,
+      "sha256": "5150560fe3771fd3f26ad15a110b303be9e54e811b76a702b99868fcb3998406",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The associate denied any possibility of a drop.": {
+      "file": "audio/9d41bc36e44de63f79bf92db8f13e83f8990ea4d6484b926e8e15b918bafa849.mp3",
+      "bytes": 38913,
+      "sha256": "9bec487f1c44a54db237d85f49113ee538296438ff6fad41839b305f8bf54b0f",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Neither confirmed loss nor denial matches the uncertainty expressed.": {
+      "file": "audio/038536f116918958139f95b473b912a81a6d766817cfcda3eaa25fc860ed2ccc.mp3",
+      "bytes": 64408,
+      "sha256": "6d96eec378249a40d32afcb1d3c7672a8fdd338bcdafd14bd7cf96d891d23b2a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "No equipment problem is recalled. What can you conclude?": {
+      "file": "audio/4a32f63a0d675231cebde6bcd8cb9b56fc217e81dbc607b7578ddebfefdf864d.mp3",
+      "bytes": 47272,
+      "sha256": "839f2d070d8e33bc121699438f933e8333be603400fee897f7b4d803ab398028",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The associate does not recall an equipment problem.": {
+      "file": "audio/eb840e2a281b93c39ec9dd7294753b2dfbd324395e191deb149cf1940529ffd9.mp3",
+      "bytes": 44764,
+      "sha256": "fbcd1a3a4e8dee4ba82dab43a19356aea938a1e534e4d9b72f11d1e0fd345164",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Equipment operation was verified as normal.": {
+      "file": "audio/60d6641a46f81f8c1baee7eff907405934d194ad8c37da0b527caba4969edf6e.mp3",
+      "bytes": 35987,
+      "sha256": "c28e046f16848d30f5c598e2e9c7d44b5189178ce6c0bfbc73f80e144488594d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The report must be false.": {
+      "file": "audio/a957f991ad4d4257ef6e0544a4d96b05774fcf325daa3009171241abfe6f3b76.mp3",
+      "bytes": 24284,
+      "sha256": "80cee83253c86f2f5dc9cbe305701b1af896b2ba1b4292e2df1e45931faa58c6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Memory and verified operating state are distinct.": {
+      "file": "audio/bac95fb9db482018dab56ffa83c697d24094cc48977bd6786bba5e37c556bbf7.mp3",
+      "bytes": 47690,
+      "sha256": "3ac50c87574e831b5925c8c21ab74ffcefb3e0a222bc08e50e66e16398471523",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of bay in warehouse English.": {
+      "file": "audio/4c071a722289f87bd4f877b5bc6c6a4d01c038e310e6835eb710628f90fac922.mp3",
+      "bytes": 41838,
+      "sha256": "edae40438c83630ae74e16c6b90e9cd1f9894753667af5cdc3311826977d0018",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "A designated section of a storage or loading area": {
+      "file": "audio/a964c7c859ad426e22dcc29e2cf34534f46a2f2eb5a6e8758b767db93d4b2d26.mp3",
+      "bytes": 43510,
+      "sha256": "d5a7ac0156b88e8d97a61b1ac0c05173d74158f5dc628018cbcb4448298beeac",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The associate says: The station was malfunctioning during part of the shift. What is the best reply?": {
+      "file": "audio/b35f013a92e98a0f63ca7975b8eaa2e17d6b33519361ff1f6516a6c8eb6d1c8c.mp3",
+      "bytes": 75275,
+      "sha256": "7ca80efa4e95d2cde9bf8a383a43064e7fa8eb0ec5e401d9e73866d58b7c645c",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We can keep up with incoming work if we separate the held totes from the verified ones.": {
+      "file": "audio/d5d4e5e6481ccd5641e1326f4385b27157cd77a650416b29e687593ce3da7373.mp3",
+      "bytes": 73185,
+      "sha256": "49e945cacadfac07ee54b4dfca7c4d0bb477d79fdb8c439ea05d0f7a4c2bef6d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We can move the verified totes while the missing items are being checked.": {
+      "file": "audio/0dcea85ec1c7e808bc430a128b707d170fa59765c7f28d497d77b2471fe3318b.mp3",
+      "bytes": 57721,
+      "sha256": "58c1339c56d39699d218315e243c85b88524e0238a7499111edb97466ab4c569",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I will tell both teams what is held, what can move, and when to expect an update.": {
+      "file": "audio/bcd7054751853482ccab2a047584b77a4be6e7b732304681486cc17c3de3afed.mp3",
+      "bytes": 72350,
+      "sha256": "8c6dfbc012ee484ba54e9d59f6d89b00bf01ded15fb6407d23a3850db018e923",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Pack reports missing items and induct is seeing a rise in exceptions. Verified totes can still move, and several held totes need follow-up.": {
+      "file": "audio/2fac9924b961780bf832792a9c3e9af43dd7e1818002b9dcb6e948fb41615f8f.mp3",
+      "bytes": 120833,
+      "sha256": "2df7ea7609ed935bd38ea77326214c5001b9f2eea8e9abd28994bffc99fe2314",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Use “Keep up with” to maintain pace while handling exceptions.": {
+      "file": "audio/5b28c97419571e4511cf81e5804bd50a8fe03e12d199af34d31a1a8dfad314a1.mp3",
+      "bytes": 55213,
+      "sha256": "b252ed6df3f8042b3c7b256141c7961afc3e480eb5135060f90b81667c4561ab",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Give a short handover. Use “Keep up with” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/8ec672c6c8c9999a1898b2e7437f53b8542edc7e5ddb25897e2fa63ec4439ebb.mp3",
+      "bytes": 125013,
+      "sha256": "bd8bdfcc9387f8e03e0cf77571f3919743834feef043f87eb0d38542be8e66cf",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We can keep up with incoming work if we separate the held totes from the verified ones. We can move the verified totes while the missing items are being checked. I will tell both teams what is held, what can move, and when to expect an update.": {
+      "file": "audio/00bce318b3c4adca4066a379af9a3bef0059a1d471e8d8860b4f5f59b8bd0d17.mp3",
+      "bytes": 206096,
+      "sha256": "c475e41dcc9c02babf6b811598d872c43515e211e948f20b92831432518b41e9",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Release all held totes now so we can maintain the rate.": {
+      "file": "audio/595adc6954ba86fcf2ad7092c31232de999a81be22fa52cd63ec96ef60b2da7d.mp3",
+      "bytes": 50198,
+      "sha256": "4915bcf2e849d90df0e0c5e7b1d78f993a6d7e9df9a40854ea7052c07f26bcb7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The supported update is: We can move the verified totes while the missing items are being checked.": {
+      "file": "audio/016cffb257275d3e3eb967cd7797f67e2465a51fdd63eb358d79b7b67bca2467.mp3",
+      "bytes": 80709,
+      "sha256": "8614576c178eb76455043471194884dabce14778c2b7667d850189fdf310f940",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Keep up with": {
+      "file": "audio/45c8ac2cf70cd5730143797181e52ec7eca687e1778d337ecbb458078fc86200.mp3",
+      "bytes": 15925,
+      "sha256": "ca68ddb51baac54888a0c7cf22149f5fee3397a5c47bace1cdb816d9d5354f40",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Check understanding through a concrete explanation.": {
+      "file": "audio/a7adb7ca859c69d28b2d33cb0d936e25a295887b6b3b28da91f815b98aedfdab.mp3",
+      "bytes": 41003,
+      "sha256": "e9ad59d37eafc80f087a3224c4ba363eaaffff3e805e43c88a325cbe68afbc47",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Use reviewed, clarify and explained. Maximum three sentences/55 words or 30 seconds. Do not claim understanding was demonstrated unless the scenario supplies that evidence.": {
+      "file": "audio/396f775e48c9fa6712f6a9a3a058462eb155ec7660a8e9b0568416c94fd13bec.mp3",
+      "bytes": 175585,
+      "sha256": "dc4c2245b388ea7a5f64d780c7f364148db8228104751b9e97dcf63a56c3277e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "We reviewed the two modes, and I explained the distinction using the local guidance. I’ll ask the associate to clarify which mode they would use in a practice example.": {
+      "file": "audio/7abb584b19c965d95e930557bb643ce8e61480d956bcccdac468fef9628913e3.mp3",
+      "bytes": 141313,
+      "sha256": "7cee8635af37d31a4587d8a31be0a142b8c257ff25c3572a85303a93ff9efee2",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The process was explained but understanding was not checked. Choose the accurate note.": {
+      "file": "audio/00c4be7689f71cb385ec7ff71a2175a30c2cdff64cc7cff9b7663c66c130b952.mp3",
+      "bytes": 75275,
+      "sha256": "37a07c8529a3f582bc25d33ccdd32097f54f00504b17667bda5ba1c72c7a080f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The AA demonstrated complete understanding.": {
+      "file": "audio/61d2590a28b7b5c1f10d5f782dd814c73d38804354091c7174cf8f368b2de6e3.mp3",
+      "bytes": 40585,
+      "sha256": "a435658485de4d577254d7777fa0e342408d0f92a460c97643e5ea9a7e081cd7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The process was reviewed; understanding still needs to be checked.": {
+      "file": "audio/f4feff881f9098d491e0239baf6d096169c39d5ab7c9df25f192c3e45944450e.mp3",
+      "bytes": 53123,
+      "sha256": "ddd21c315a1d54196352b4b83d4c47c1988e6a181653f1d64e6518f789846204",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
