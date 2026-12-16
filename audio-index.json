@@ -25169,6 +25169,216 @@
       "sha256": "ce67237e9262f62f3ba93b8bd59f63a0d5158321e521f7423e4e4431e3180b41",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "The detached guide is a precise observation, but it tells us little about the work required. I’d give RME the exact mount and station, then use their assessment to estimate when coverage can be restored.": {
+      "file": "audio/9629074ac141fcfe9665bc9887fcbd128fd8542f5abc0041433dc067577a304e.mp3",
+      "bytes": 171406,
+      "sha256": "322d5b6dc710c1dd1cc3df0e50794809148482ddef9853410435bb9ef7b44b03",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can you tell the tech which rail came loose and where it’s mounted?": {
+      "file": "audio/ba8e247a4e9ff015ee6902f0e1b61c2b01af1c31c8b7b574ec5852b730abcc16.mp3",
+      "bytes": 48526,
+      "sha256": "1580519f2103338894ef7ce70dd976c44dedfcb5551948c7ccb98673802b1971",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The tech asks for the exact station.": {
+      "file": "audio/cb3be536c720f53765792ccb86c7c020729bf95cc11400c280808634e5b360c3.mp3",
+      "bytes": 36823,
+      "sha256": "19e5992b47371668f15faafbf4395a2c02babef5cac8a5eb4178c5a386795662",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Verify the station label and add it to the ticket.": {
+      "file": "audio/0f298fd313e2167a5b83f79c30e439e9ae47d02a9d7e50aedc323e6b26c1cfad.mp3",
+      "bytes": 44346,
+      "sha256": "b315b4677f3833db81f41c6f1c90ed8bc18c826bf86999752e8c666eab3c9020",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Use the display location as a station identifier and let the tech amend it on arrival.": {
+      "file": "audio/8eaca53e4df4666282069c27347fa4bf76aee06c5fef126ebec7ec58cafc7fbf.mp3",
+      "bytes": 79037,
+      "sha256": "9fd5507f38beaf49eacba1bd448d9d48551cf15cde3f4da9e2fe9b21e2c59864",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Rebin fifty-three says broken bottom. Did they mean the button at six G zero three three? I’m fairly sure I heard “button,” but with the line breaking up I wouldn’t want a tech turning up to inspect the underside of a perfectly good station.": {
+      "file": "audio/99428a46a3c24674681f4503d466f0d5b6402c06904d6460695d87926bf53795.mp3",
+      "bytes": 211530,
+      "sha256": "25dc86610d75fb631c1d4cd369c991ff72adffc0c52a4e8deef1cb6601974764",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A small transcription error could send the technician to the wrong component.": {
+      "file": "audio/4f27a30e4eb0d313f76ea325d2e9309da1cec65e8b8f91bb5b6a9d9b3ea9ea4b.mp3",
+      "bytes": 67752,
+      "sha256": "d56c2a667df9e3868ee8e43d22217fb9daf3d5f62f993bca94c0dd3055b86496",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The caller has verified an issue underneath the station as well as a button fault.": {
+      "file": "audio/fcd903e4eea7b5e7d853d06e2c1b64a4ff4851336ffa168230fadb1f03a5f2bd.mp3",
+      "bytes": 65662,
+      "sha256": "79bc2cca08167cc6a3990f7d0f26a5ab79d64ad4f7d299ba5c7c004917642cfd",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The unclear call makes the whole location unusable for dispatch.": {
+      "file": "audio/b8cf3a62831baa3e5c2be85978c336d371afe64d068d720747e11df4473df5a9.mp3",
+      "bytes": 53123,
+      "sha256": "4b871bc2ba4c6b51386b4cedda493b864fd20c7219a4866f42254ed5e506a5c0",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The imagined inspection of the underside illustrates the consequence of mishearing a single vowel.": {
+      "file": "audio/7f6e78f250bc4847795c6ca0f7df0fc15ee682ca8770caa6d8ba6a37f27ea00e.mp3",
+      "bytes": 77783,
+      "sha256": "ae9ad6610d21f89a1e3fe541cbfa644b49858376cbf334842e753700a0a28c4d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Yes, it’s the button. I’ll correct the ticket wording.": {
+      "file": "audio/09465246fdc321205f40c68cdad19de949aeb06c7f6cbee0933339132b13b1c7.mp3",
+      "bytes": 42674,
+      "sha256": "a59386eddad281c7beef8d5658bd101821c782b87827370a8882f5d3d478cd5c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The ticket will be amended to identify the affected button accurately.": {
+      "file": "audio/5201b869b2aa68c0b6489f00417090b79cdf850f68cd14745bef02f2992b09fa.mp3",
+      "bytes": 56885,
+      "sha256": "5a7fe6418d6c32374c1ee377815df237149d073ee4a19b0c2f82d122daae6b8b",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "RME intends to blank the unresponsive button with a new one.": {
+      "file": "audio/d47db473aa0a92940113f1e13ee1c31516791b828c6356e99ef028898fabe789.mp3",
+      "bytes": 52287,
+      "sha256": "f03969b4be94383f74b2f365b4bfc8e4e2d955589db51026978b397f8e079032",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "replace": {
+      "file": "audio/21f6a5da45199e0942d2353d19bcdb8b150e9cac4749598cea5142cf56c4521d.mp3",
+      "bytes": 12999,
+      "sha256": "612939547b186e235a77393373c157b4fb21b67d36746f6a1391b1a18fa37971",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "reseat": {
+      "file": "audio/226141d008e2e5a387770381031fa8af21532d1edebfcc7e9f350b4c26ee3cd6.mp3",
+      "bytes": 12163,
+      "sha256": "46aa71c78bf2ed20522135787edcd981cefbd0af9a2ff75fbe0ce966c0dfcd2b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "RME intends to replace the unresponsive button with a new one.": {
+      "file": "audio/f282053545be236f734e2a440ec84c2a05e47912e42d4587602f563cb937b507.mp3",
+      "bytes": 51452,
+      "sha256": "f6f0009e172f1d90c7df7983e5ff6fcae164b1559e49bd1b068d1de60266ea40",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Button confirmed. Correcting the wording.": {
+      "file": "audio/2e51ae1a2cb698f42bfa7773a8c7a97e2049ffd9a5d712f897550ddfcfc06d51.mp3",
+      "bytes": 35987,
+      "sha256": "82bc3a33a7f5b403916b20adb08c9d6c1d685dd87d4af716d7c80bf5e9e10abe",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The operator has confirmed that the affected component on Rebin 53 is a button. I’ll correct the ticket wording and retain the original position reference for the technician.": {
+      "file": "audio/79963138284003c2ad6a82787a943ff504b4a04727137b05b0a1c3ba4f0f159f.mp3",
+      "bytes": 148000,
+      "sha256": "337bdc2272b63759c56dd4d04513b85597f099517489cce8d8312ff2144ca7fa",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The button registers no input at the reported position.": {
+      "file": "audio/6d5d16d008f9c2f4685283ee683f571d140eaf0c50a1cb9cccc48a3e0d268755.mp3",
+      "bytes": 51452,
+      "sha256": "6fc53427e2d559d6faf63117458ce82434ddf0c3249713754daa88fea8f322f5",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Which control failed to register input at the position named in the ticket?": {
+      "file": "audio/85bcf9f5f2378473a0edb037586d7f0810babcec2a54ebdc0ddfa6ab93cdd0d9.mp3",
+      "bytes": 60647,
+      "sha256": "e0bcd3590989b017a3559ce4b45ca6df12adbdd29acb1253c21e0ab88c458cfc",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Was the lower panel checked on the neighboring wall during the same visit?": {
+      "file": "audio/4b026588333af7336f093554425d4fb382d6e97fb6b67019b2c1c7f70058236b.mp3",
+      "bytes": 53959,
+      "sha256": "909e1376c81527416f390e01cb0553f32eab1b4dfef959cd4a81bd0976e78da6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The button registers no input at the reported position. Which control failed to register input at the position named in the ticket?": {
+      "file": "audio/5a587ee7e0c1ae411d48463cf520e878dc7a25b47a24010a9d7447d43a2b80c7.mp3",
+      "bytes": 107876,
+      "sha256": "03f3acff8731e7c785f902dc792d39d4894b12013ced147d7daf12fa6dcf8383",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "RME acknowledged dispatch at 7:47 and confirmed replacement at 8:47. Give the elapsed time and the event that proves replacement.": {
+      "file": "audio/1b3f1660559052120f50ea164071409dc50d12606fa25a3f97678a3e2ad930b2.mp3",
+      "bytes": 121251,
+      "sha256": "3938e2ed7fa084184f304e380c97220e9c7f54fdcb61afdf86fb15fc2795b9ac",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "RME confirmed replacement an hour after dispatch was acknowledged.": {
+      "file": "audio/8366b81284fc7ea29daee4ae6d87eb3db94b66fa34b816a17c0fa65b7e54b465.mp3",
+      "bytes": 55213,
+      "sha256": "78e146ca86b86b3f46a3d51d1ad9013712e7c4424d5cb632bd2c2fba3828b95a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Does that cover fifty-five too?": {
+      "file": "audio/00bf239ee8379208ff38a369772ad2805a0e89eb2e24cdbe80c1ef00749993fd.mp3",
+      "bytes": 25538,
+      "sha256": "4cad46ebc7f805f572a59ab9e460a49f08d62bb80b9206e5d39e0e272731124c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The reply identifies fifty-three. I’ll request separate confirmation for fifty-five.": {
+      "file": "audio/17143037f7642a47dc37f37ff9729866589397f70d326aae947f492ba622992a.mp3",
+      "bytes": 70260,
+      "sha256": "9fd3c138902fe85da1a25ae67ba68e7fddca05b7291507f68c4aaf22e5889583",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Assume fifty-five was included because it was on the same technician’s route.": {
+      "file": "audio/ac8b9b577b99e1c7db0f6beed05456a33d00a44788430a363be7ae84d4f8c3f4.mp3",
+      "bytes": 59811,
+      "sha256": "896159c8faae182a342fdd4f92841aafce62f04f4cbc6f972b0bff317cb5dfc0",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Does an hour from acknowledgment to replacement prove that the repair itself took an hour?": {
+      "file": "audio/2a1b51df7453494284f894a56431e23fd1f22b4d1f617022abdf14e3a2af7485.mp3",
+      "bytes": 67334,
+      "sha256": "2c39a14de5864ff84c2f3ae858d06430ad88624ee8ba698df451778310c991c8",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The hour runs from dispatch acknowledgment to confirmed replacement. That includes any waiting and verification time. I’d need the start and finish of the actual work before using it as a repair duration.": {
+      "file": "audio/756104c26a59ed732b9ca741b94f0b5d3086b21022b02744854e8dab9e114e94.mp3",
+      "bytes": 158031,
+      "sha256": "432de42a897b92e54367a0b7bcefc5bc9a73fe06718520632b7ab987d111f576",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Rebin fifty-three says broken bottom. Did they mean the button at six G zero three three?": {
+      "file": "audio/da8952a0f4acc2ca8dfd489655d85671e55d9293f495bd2780ac8bdb1781b643.mp3",
+      "bytes": 73185,
+      "sha256": "33df21e7a2c4de62cb270aa8c04f412791014a3ea26075a29e5be8bc1e2fe50c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
