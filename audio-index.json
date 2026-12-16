@@ -22859,6 +22859,216 @@
       "sha256": "26164aadd102b9e1535a607488fb22449e61de840b7bae8504460223cf8bcada",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "The overlap in Pack is intentional until the next rotation.": {
+      "file": "audio/87b7342753918407e12e25a49c57bd078240bbd568dba161886c6601d20314cd.mp3",
+      "bytes": 53123,
+      "sha256": "f5c430960dbc895e5950bb0b40c812fe9871f3bad5941a0208d13b4dafc4804f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "“Accurate when I wrote it” grants the old plan past validity while withdrawing its present force.": {
+      "file": "audio/7e5528770b9a1e3d6e9a7a1ae758c0e634069455f66cd48114b4a8fc37ce5847.mp3",
+      "bytes": 87814,
+      "sha256": "1bc3b2694a2ec30f4b9c5570c10845e7730b03ec73c85a3b16029f81604f88a1",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Copy the change. I’ll take low-side Sort and confirm the split.": {
+      "file": "audio/81d440407720868f6a1fdd7f30f695d15984f47565e82dbe23390a0ae8843a96.mp3",
+      "bytes": 56049,
+      "sha256": "420c999f81aadd10244dafb69a71d89520fe7392debf0709d7702676d5d9ebeb",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The revised plan puts me on Sort and assigns Pack to Max.": {
+      "file": "audio/9406001e4125d9470ab20820cbf53502154465b1f8196b61c160eb40a89b3867.mp3",
+      "bytes": 57721,
+      "sha256": "574be851b6ca516fa6a455961516f63b407c3eca0a3377fa20b6501548d01d39",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "scratch that": {
+      "file": "audio/f8fa9962a04a185d15837f80751f32f1d05043e0ddb3630a3cdf2a8e5d9390d1.mp3",
+      "bytes": 12999,
+      "sha256": "7a02bdead26fd5de4990cc822d15b550acf35fb6d522a562dfd276c31a354633",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I said Pack a moment ago, but scratch that — Max has Pack and you have Sort.": {
+      "file": "audio/7145ba4e1fdd9109aadb0a222ddfe7d91801f28e88b984572a57236a4156a831.mp3",
+      "bytes": 61901,
+      "sha256": "52323c9db901147cad3fa06d3015bf81835d79b14068f2b65c6c79bbc82d3b3d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Low side confirmed. Max has Pack.": {
+      "file": "audio/4ff2b3ac2bc32ad40253bae8a3fb693e34d57b74d8ac3a81f3a3d293b5c746d9.mp3",
+      "bytes": 28464,
+      "sha256": "b532bad17fcb85d78f875d3389722f7863ba53d696e86bd8e61d7b1a9082ae73",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The revised assignment places me on low-side Sort and Max in Pack. I’ll correct the earlier posting and ask both leads to acknowledge the change to avoid duplicated coverage.": {
+      "file": "audio/671628873581e6c8c8bb5ce2a0d32c625d8b3f2f004abb27d90f68577094f4a2.mp3",
+      "bytes": 139223,
+      "sha256": "53522bb847c8859acbe706823e085a368d46f8af6dcb08105bfd23633d57a6c3",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The posted plan still assigns both people to Pack.": {
+      "file": "audio/661e72da91ae956a2bf3215c4c16b685d32a7b1ef767114c378a62ecbc5c2c2e.mp3",
+      "bytes": 51034,
+      "sha256": "4198afb4eb53854c3ca71e95a07409fba8aa8f73ab9871488144b400eb80b8ed",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Which assignment was confirmed most recently, and who has seen the correction?": {
+      "file": "audio/59b8c7426664481986488bf72eff9ac0eabb53e79985eea9db38f8b2dd876b2a.mp3",
+      "bytes": 63572,
+      "sha256": "ff12abd950d30518a37efcf6f683ca1d676381a35760b51809eca16bb1defc29",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Who first circulated the written version of the plan?": {
+      "file": "audio/142204d6ababf6a823dde658ec1dba155b03808a117158f02a4e421110c9e5bc.mp3",
+      "bytes": 43510,
+      "sha256": "89b8d567979fb3a2deb5c9696587b23b48f4dd73fa590063fc5ae2533d9d9f2e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The posted plan still assigns both people to Pack. Which assignment was confirmed most recently, and who has seen the correction?": {
+      "file": "audio/28fbc56a1f7bf5287af0966cf248b3ea76fdc3235ff86da846949636925ebdab.mp3",
+      "bytes": 96173,
+      "sha256": "c5e60739234147729ca925ddf9deb0d80c31233ba1352a49d9b0ff9d7b6539aa",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The old plan duplicated Pack coverage for five minutes. Explain the gap and confirm who owns each area now.": {
+      "file": "audio/73b335a60298adb0df3523db0278e733fb4f6b5423c82f219c28a9abe89ad60f.mp3",
+      "bytes": 84470,
+      "sha256": "7d59847664b425bc4a66deb28d6a6d1c897127a0deba9a7fa4c3a6534a11320a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The old plan left low-side Sort uncovered for five minutes.": {
+      "file": "audio/ae5c56bd7f057f4241a7695653a77a5df6b0698d832933514cd8685e5e73b56c.mp3",
+      "bytes": 51452,
+      "sha256": "955188459ef64e20f37805c5f8ced98cbf457366ca2df5efb27b78909ce17cc6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Which version should we follow?": {
+      "file": "audio/3bc893f449e93d7972c575f4927968d36f8926ec3e4962d1e951d834e44362cf.mp3",
+      "bytes": 23448,
+      "sha256": "ae366df3478593d72d80a108368f38fc67c58ebf374a2fb2266e5e00037ccc0f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use the latest confirmed assignment and correct the post.": {
+      "file": "audio/bfd1c57baf352c0cda74806496777210654d616930cdf8058817896ccde987ed.mp3",
+      "bytes": 47690,
+      "sha256": "86114ab1d4e7c945e6768f379886f02f81acef6c358954648cf61292b9ed6e18",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Follow the posted split until the next written update, then notify the low-side lead.": {
+      "file": "audio/b511cc2fdbf641e1008c59a0f388753ab1f57c9a7f249ea0dfaada763ff2812c.mp3",
+      "bytes": 78201,
+      "sha256": "4b335d0adbe345fae5d4d6d703b7c0ea3c926b02245025ff467cf91bf2d4c8c8",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "If our total headcount never changed, why mention five minutes of duplicate Pack coverage?": {
+      "file": "audio/3248bf621259c3bcc84a9ff54d220e3d0da3d7f608bd66e91a70b98b3a266732.mp3",
+      "bytes": 73185,
+      "sha256": "1c08f22a6cc0ba58aedd094a3191eca86130558e1712a1d1e59a1c5773a6fd0a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Five minutes of overlapping Pack assignments left low-side Sort exposed even though total headcount balanced. I’d confirm the revised split over the radio and replace the obsolete post to prevent another overlap.": {
+      "file": "audio/c0fd0ff9ca6cecf3028fe844fbbac864e8aeb6ec13a26bacf98af91b2a2d89d0.mp3",
+      "bytes": 180183,
+      "sha256": "cfd7e6baa477ab6aa22ead9f65964f65bdb9687b88bde1f9c1cc45ba3dc590ac",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Scratch that. You’re on the low side with Sort, and Max is covering Pack.": {
+      "file": "audio/81992d998e89e07b5ebc2b113f056349c1bea4dcdf46ab29bdd75644f90eb0dd.mp3",
+      "bytes": 56885,
+      "sha256": "6daab09b4ad76ebb6006ed981c036c827c467f586601d56512c2cb4062a63c99",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The high-side lead asks to switch.": {
+      "file": "audio/9808e17d717c4af4786b27c23bca61e789b628e851805bce8b5d21a8ead97186.mp3",
+      "bytes": 32225,
+      "sha256": "4b1e9d26bbd62a6ba0ab63330c1c1a2518eda628f6158213392f1244e7397d48",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Agree on the handoff time and broadcast the new split.": {
+      "file": "audio/a0d4f0244f5ae45b8e7a6655189da1aeab55714b83e2f16ae18b2fe36bf35b30.mp3",
+      "bytes": 44764,
+      "sha256": "49ee484f2cdd0d2763fc62a38f199379985911adf6bd236e506d2c3900c48362",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Move to the high side on request and ask the low-side lead to confirm the effective time later.": {
+      "file": "audio/c57f51cd765c8209b0e4947b7407949946a5ee0efd2981197ac307c20f68feb2.mp3",
+      "bytes": 79873,
+      "sha256": "e5bc002a88941923cfd696155fa1e1762056e5b8491bbb7413db85f8ba92f827",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We dropped two walls back-to-back. What happened on four and twenty-two? I’m hearing they both went the same way. That may well be how it felt on the floor, but I’d like the readings either side of each drop before we roll them into one account.": {
+      "file": "audio/a57f35e5bd2a8eaa30d23dd4bda8fef1470a512eb59bdb3f487f49efafc04f95.mp3",
+      "bytes": 203171,
+      "sha256": "94dcbc669ca2c79889dcd3179d582d7a35687736abe989aa86960eb5dfba9752",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A common explanation remains a possibility pending separate timelines.": {
+      "file": "audio/f0260de782e16da902b5587f04a04435b8782674678d52b3ff1f48fd9c581d13.mp3",
+      "bytes": 67752,
+      "sha256": "ad16d33263362400e27a7d3a712fde92dd609a038068930aed73430a2879052f",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The floor account already establishes one incident with two effects.": {
+      "file": "audio/9126dd7430ddf775fd1c39ad056d339beddc360c2dc4855f553838bf01ab2e13.mp3",
+      "bytes": 54377,
+      "sha256": "0d2eebdc2d1e0349beb7b1500b0e37869da72181afede726606a796db9d272a6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The caller doubts the closures happened close together.": {
+      "file": "audio/d9ef2c88b09d6ef7bc9a88a766093e7e1fe1d589f06f5bf17b3c5717f67e6916.mp3",
+      "bytes": 43510,
+      "sha256": "403a74cbe981f51c8267d72dcb28e3e068523d9ad7292d37159811d1b9aee0c3",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "“May well” concedes plausibility. The request for readings on either side calls for evidence of sequence.": {
+      "file": "audio/ca9bd2fe0880d7b3e990b545f8b6734c1b7ee363b119a91ff859b8c3f13b70af.mp3",
+      "bytes": 91576,
+      "sha256": "32dbd1717a1d826834c7a0bc7c7a68a2d41a7c9c903d1b3e489e2bf6cd821276",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "TC rose after both closures. I’m checking each wall separately.": {
+      "file": "audio/9a205c5b58f2452194baf8e217a8b88c1ed8d45e5d7860b9ea0f3161cf364705.mp3",
+      "bytes": 57721,
+      "sha256": "ddaffcf476619fd819de94ed6ed0e8045d64017ad5d26893ed551fbd406f8214",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Both closures preceded the increase. Each wall still needs an individual review.": {
+      "file": "audio/05b36c33eb6b8328bef4430c0761c598e7c0949c96ea6b04378fe98c7a63facf.mp3",
+      "bytes": 74439,
+      "sha256": "f36faddc0e7c7ba25c08ffac85dec83156c331fbe3ba1b611b61758f0919bd6e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
     }
   }
 }
