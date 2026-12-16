@@ -29579,6 +29579,216 @@
       "sha256": "730fa1d7bd0f23a3b2e76a052997db89d820df4fd90928f86c982157ed8b3a7e",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "Which inventory record could independently blank the unit total before the call?": {
+      "file": "audio/5876656b980d0e3c19f65d89760a99017198a88cbac29284fbd5c90bd3dd2939.mp3",
+      "bytes": 60647,
+      "sha256": "2e6d90d1972b200bc08bf475946f8322cbe690dafc3cf24340d8aa87566f4a86",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "verify": {
+      "file": "audio/a9f91867d9dedaad2b7be527a27e9fa955adea8e7b809827a8f787f49bebb027.mp3",
+      "bytes": 11327,
+      "sha256": "9d33aca269efecc148077c3c1a6af41f94f0fe2ba3082155b3cbebbc1ffe406f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "project": {
+      "file": "audio/402b11dda8d19e50b912f54c8a9c2f58a80a06444c4ff439658f47c81a154037.mp3",
+      "bytes": 12999,
+      "sha256": "06dc96d33403cf9f99ca15ecb62ee7cebbce90a5bff43f6007a5e347f01691d3",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "extrapolate": {
+      "file": "audio/1f657830c7a520484fcf78125a642b2dee91ae25bc6f4fb28179b25a12f2ad5e.mp3",
+      "bytes": 15089,
+      "sha256": "171f285753cd23d713ecbf73675dc8ea677ec55233b615b62ecfd37731b34f9e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Which inventory record could independently verify the unit total before the call?": {
+      "file": "audio/77b4ec20e8b20ac84f693a0651bd4591a549e470e75c28159b5472f5edd09640.mp3",
+      "bytes": 68588,
+      "sha256": "5af33a63c75af86f8ad844ded4718461f864eefe014ca393322f223ac7d8e278",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Yard count unverified.": {
+      "file": "audio/c02c7a32e988093d67763fece7720f2249a90a906c8419a0c221d2976457f2c0.mp3",
+      "bytes": 25538,
+      "sha256": "d2a5049db388a42c352ddf6ac847c196151e4058bd46a6d7c2c9922dbaf1848f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The yard count confirms twelve waiting trailers. Unit volume remains unverified, so I’ll request a current inventory breakdown before circulating an estimate for the leadership call.": {
+      "file": "audio/fecfc2fe9c378eb710e41f72a5bca29546e5ddcad6fe37d88a196ea1d5c154f7.mp3",
+      "bytes": 147582,
+      "sha256": "042ebc731e9deb9847f37e89b9addf52e278f33cb330526e6aee9f5e665ddee5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The yard dashboard shows trailers rather than units.": {
+      "file": "audio/54dda746d228c3b81b05e57fa9c2fef94b94eb52467bd6eaab7df3d877c482e7.mp3",
+      "bytes": 44346,
+      "sha256": "2dc972a6cc16223a85cec9c08c2dcfe3f368ee7d07feacc9b9bc2dead627511b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can we obtain a unit-level inventory for this particular set of trailers?": {
+      "file": "audio/bf64711a8fd2ec519161b2309cf1b21040deb04d8be8f5666778b2f948c1cdf6.mp3",
+      "bytes": 65662,
+      "sha256": "c5575fc4d61bedf30e650d795ec4a855fd7cb1bc2dea791ab305442adcf3b078",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "What was the average unit volume of yesterday’s trailers?": {
+      "file": "audio/7c2e0e02040ad3f2313393638e77b2ea8ecc3702f8d5e1d3835683703f80aae0.mp3",
+      "bytes": 46436,
+      "sha256": "0d005d596845601f4f2cd99db117999c2850d4e2c94a489fbb44270e03280075",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The yard dashboard shows trailers rather than units. Can we obtain a unit-level inventory for this particular set of trailers?": {
+      "file": "audio/da1148d10dee606a05242ef21fdad4b13fe07d99452686ca155d3cc1a2d68970.mp3",
+      "bytes": 106622,
+      "sha256": "79a6618bab58a7b3ad2598878d339134320a035f7fef44bb84c57b8d6038b531",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Twelve trailers confirmed, unit count unknown. Which claim can go into the call, and what evidence would support an estimate?": {
+      "file": "audio/827e2d6ce4ad2125eb91c0606a4d124d0fb3ad9140162b5f839d8df6a7a5c15e.mp3",
+      "bytes": 101189,
+      "sha256": "b50d707fa4a8c5a74cce4e052842ccd3faf7b6b89b0f3c1682afd6bcfe73bb2d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We can confirm twelve waiting trailers. Unit volume is still unknown.": {
+      "file": "audio/fde5e0be84effc6695ede59472ceadd0498cbed5b106686cc9b186474a6de82c.mp3",
+      "bytes": 56885,
+      "sha256": "ebdeb4b8455a7f2d44575a2677060e13d667441b79a8f976565d5d95891be5c3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can we convert that to units using yesterday’s average?": {
+      "file": "audio/9be42d138e0114120bda25da54ebd306871a52c0481873f596dbdf246c42e244.mp3",
+      "bytes": 45600,
+      "sha256": "c63a346dcc04e8726b671e6e813935448678833602fc910a8c034b3d78fbf432",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Only as a labeled estimate, with the assumptions included.": {
+      "file": "audio/2d6a8e200cc3f231cd726a57e0e1a5144ccba89544d1606c40353e65045681d4.mp3",
+      "bytes": 49362,
+      "sha256": "158ae801c0c98cdc5b0e1987a2791ca82516ccfec61f9b13b42e82b7f71429bc",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Yes, yesterday’s average should be close enough to present as the current yard count.": {
+      "file": "audio/23f76b83fc065c8f8d903297dd4bfe4c5e402bfaf1671574a527ab5e9bfb2c16.mp3",
+      "bytes": 69424,
+      "sha256": "4eadeaea4f41e2a510db7cd8d68379bf1b8c4050b5c30b54af30dcdd8df7b6a8",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Can we use a precise unit estimate from yesterday’s mix if we put a small caveat in the notes?": {
+      "file": "audio/c39c55ad28cd004a7e591139c6bc1c54c5a5824a436de2cd0fa4e4a602403c00.mp3",
+      "bytes": 70260,
+      "sha256": "61462b3ccd59df9d3b8ad254b48aa021f3346dc437624b1ed5c8da85927cfd43",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A caveat buried in the notes may disappear when the slide is quoted. I’d lead with twelve confirmed trailers and offer a labeled range only if the current mix supports the assumption behind it.": {
+      "file": "audio/81a4409ea1f2b88b2767ff8eb4d7b2b22c159928e3207d86e608fa9e6efbc2a2.mp3",
+      "bytes": 171824,
+      "sha256": "c04bb39cf617e87c816ff3c3053844ec148ee3c0464fabb8430b3beb6c1e63ab",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Someone mentioned millions of units sitting in the yard. Can you verify that before the call?": {
+      "file": "audio/1317818949f24088ec6451238c66c697c6067571e84829092d24b6086a8a3620.mp3",
+      "bytes": 72350,
+      "sha256": "322dd9e4580a72b615acf4427f98905771729db10b742879068f147d6b422042",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The trailer mix differs from yesterday’s.": {
+      "file": "audio/f2f51b776b50a99129130e2fddcdb1c0fc63db2193ef625b348c3e978e5b0467.mp3",
+      "bytes": 31390,
+      "sha256": "9771f7cc491845281b3b034b844cf6f4c9c9f26bebc0df6baf800e4ff8fb42df",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Drop that estimate and ask for a current inventory count.": {
+      "file": "audio/c6fe3344fd258727e25d09c4319c55b4ab6a2474e3ccbb47c5119fedf74edec4.mp3",
+      "bytes": 46436,
+      "sha256": "e16796926748f985e3486ee04edfc91cdbc3be5cdcabe36d6e319d298ff6c706",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Keep yesterday’s average as the midpoint even though today’s load mix has changed.": {
+      "file": "audio/63146dc8f32d309d44d55bad71ada25f93144c71d9506a0699c975d816bde943.mp3",
+      "bytes": 70260,
+      "sha256": "3f629ecc916a65e0172e7bc675bf3cc881284f74e48efca7c8d94bfce3e9ada3",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Pick is staffed to plan overall. Why are two zones still missing rate? I’m happy to sign off on the building total. Ask me whether the right people were in the right pools at the right time and I’d have to come back to you.": {
+      "file": "audio/68faaf2566626ee531a1c818fb3f7a3af14dedd7be7bee54e24f6094f0cc5e6d.mp3",
+      "bytes": 192722,
+      "sha256": "e15c93c7050773ee51d7372bf1f03110b317b92e8c6d5f1e04895a4a93188f35",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The aggregate is accepted while allocation across pools remains unverified.": {
+      "file": "audio/ce1f0c7d85920dbc87a37db0b1b757734bb734dabd54592840b685fdf1556bdd.mp3",
+      "bytes": 70260,
+      "sha256": "1e7ce089e6be2c40b065efebd139873619d834176ad28d8c70414a1c19c60c83",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The lead has confirmed that both pools met plan at different times.": {
+      "file": "audio/5f0c927fd671ddbb5a2d42ff3310e0b7347c9e53ff283d8bfcc60b437df2ee22.mp3",
+      "bytes": 61901,
+      "sha256": "92caa12d4435041f25dc848c68a7abf97cced560e135245861e0cc55d150e10a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The building total needs to be recalculated before local distribution can be examined.": {
+      "file": "audio/24d75be131fe646a3399d9e4a957a07c30d4f43eabdb3b97f621953bb13b1b15.mp3",
+      "bytes": 68588,
+      "sha256": "9658b42b7453cdc13ec07ed676b990ca21e5a68a42f966c69420d4d9ab649d50",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "“Sign off” is limited to the building total. The speaker withholds endorsement of the distribution.": {
+      "file": "audio/7abc57a344c91f35d4ae93ec14b304719943f2c415c5c80009581d973750a135.mp3",
+      "bytes": 73185,
+      "sha256": "2c79295c9b202e0e1a4e608db7dc4323d855f7dc3a568fcc2bfc9ced71990621",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "I’ll compare actual headcount and pace by zone over the last fifteen minutes.": {
+      "file": "audio/b3523e335d3323ede9cbd38c6c22ddc6c763207944613d1cc4f09b8eb87ef5ac.mp3",
+      "bytes": 64408,
+      "sha256": "8cb3c7929d5786cfd3deeda55c4242af6fb197bd98dc93e8500b498d88b14145",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We’ll compare labor distribution and productivity over the same interval.": {
+      "file": "audio/b1c63494d66c34ce454b33607b8586ef946b8f2d7c4214ce9906834de4a3f54c.mp3",
+      "bytes": 60647,
+      "sha256": "2606e5379534cf2b4362843b0d22f4965e158fd2eb195951344730fa2caa1646",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We can blank across the building and still have too few people in one pool.": {
+      "file": "audio/aa0ad058a27800691d7a837a916e19a8bbf9741237fea28c4e85ade980aa0524.mp3",
+      "bytes": 59811,
+      "sha256": "0e1a436b31f71be5069c90ce10d5832a8bab5ad371b6a81fba97473d8e6de372",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
     }
   }
 }
