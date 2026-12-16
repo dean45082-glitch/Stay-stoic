@@ -17399,6 +17399,216 @@
       "sha256": "a224444f25b7cda20ddf2724ad8379dd88cb12cd35cbf4f081add755744a2085",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "button illumination": {
+      "file": "audio/ecff404acf46555cafded5f05c7eb74c5951c1f252108b543a6b734df59b6804.mp3",
+      "bytes": 19687,
+      "sha256": "7bc74610608e81cb6966b8be970c5f3148f22ab1e15914c617c2949a34368e65",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "closing codes": {
+      "file": "audio/189e2817c8732d51acd82f70f2f4d7603750bcf7abcadd44c80d4915871887f7.mp3",
+      "bytes": 18015,
+      "sha256": "a99179de37010f43d1c3f38829e5c1a2f82bb28a0050d1a096c8cdbf16831d44",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "missing hardware": {
+      "file": "audio/be21d43b683403e8b0301e7cb5c1900f787d38744c533c60a026b920b66792ff.mp3",
+      "bytes": 16761,
+      "sha256": "a702350713bcc069441fc4e23182ab8bb35b85ce111b1848870de003a46fcbac",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Explain partial scanning capability and exceptions.": {
+      "file": "audio/7c75f91b9dc5a609035a774e745c499487b072fa22db49f2e38ffe9b2da4fd49.mp3",
+      "bytes": 47272,
+      "sha256": "5d305b273cfd3d6381a12155347876aa7b5efb29a2d65470705dc8468fbeea3f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The hand scanner at induct was unavailable for smaller barcodes that the main scanner could not read. I checked its cable and USB connection and submitted an RME ticket if reconnecting did not resolve the problem. Items readable by the main scanner could continue; unreadable exceptions followed the reported Unscannable process.": {
+      "file": "audio/e13b0d50537c92833c168aacf0d247dfedfe526c523ea363645ad661eb96b142.mp3",
+      "bytes": 292196,
+      "sha256": "45b5f3906a302c2395eb671492c4d45c9c7a0113f7e6ec05640b109696d0bb45",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The main scanner could read every barcode once the hand scanner failed.": {
+      "file": "audio/623071899b489adfcf3f5bd4200fc5e64b2657fc8e8570c7b4d6944e6f9fc50a.mp3",
+      "bytes": 62736,
+      "sha256": "776c5187ccdaa47717aa0f13d493c53b687efe2ecea205e3cd320715b43307e6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "What does this original message communicate? “we are ramping up”": {
+      "file": "audio/e0791d2fbe874ef2859fd19881d2b61ef4c2710b29d9d5fd5530a7b9fddfd4c2.mp3",
+      "bytes": 53960,
+      "sha256": "d34b9891930787d0c83e8f2809a354c2d1c94cbef33e878914c24cf4173d6977",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The team is increasing activity or output.": {
+      "file": "audio/f26f3ce5056b0be72a293d2ae40f0e4940b0db36274ec9ada2551681800afe58.mp3",
+      "bytes": 38077,
+      "sha256": "cb50bf2b7ec3610b7a494d4fef60d235935471d2bccc68e7c0830ed46da7c5a4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Activity has stopped completely.": {
+      "file": "audio/bc299b4ead69ad619fc15bf348f05d5a59be5c423122e760c89acffc3ac5d7a3.mp3",
+      "bytes": 27628,
+      "sha256": "476ca9e6bc36c52e0877cf3a06452ecdbba4b4d894d405e599dc12eb8629e526",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Throughput has reached a specified target.": {
+      "file": "audio/4b0280e02bf271f85717697983201b8250fe31a5f25bcfda6cf8a9e53b4e5c94.mp3",
+      "bytes": 38077,
+      "sha256": "735de732181eeb630ba220eb0ab29dafb2c24e3301dfd2c147e911983cc4b020",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of container in warehouse English.": {
+      "file": "audio/984d13e73abc5842b9eee939da809d2b4178cafc12c35fd2fac344ec756ffc65.mp3",
+      "bytes": 45600,
+      "sha256": "92a3e3f8d3e7b362d6746a3ae1aa45443e47d9708aedfda8f3faf8d0bc76b574",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A rigid shipping or storage container": {
+      "file": "audio/746549f9c756e5685b706b6f2db266b23fc54b77adbb59254dad59277159547a.mp3",
+      "bytes": 33897,
+      "sha256": "72841d11090c0f83ca83019d57cb27eecb5aa43e26d9fd670e281f6cc86758c2",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Goods transported commercially": {
+      "file": "audio/c97e212518c282d49ce3b864d4e84201c1494abcdac03fb34fd676bc085fefb6.mp3",
+      "bytes": 26374,
+      "sha256": "5692dad11ee6315570a4f225f68b83e370391ebb2c158d4226348761b4077d6a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A receptacle used to hold or transport goods": {
+      "file": "audio/f10f557293bf7ce7b4a483eaabc2aa5bf5f08ce56e16d157e47f4e57c7cf5a3e.mp3",
+      "bytes": 42674,
+      "sha256": "085e79a069b23340e9242b39489e45daae2499d78df9a43a4518f37a08e7a493",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of crate in warehouse English.": {
+      "file": "audio/176951c3ff8a378586eb3fe8aff7f03583b9b8324db6cf363bc0b8258de805df.mp3",
+      "bytes": 42674,
+      "sha256": "d7f2c36767852181dcaad616d14be585b5b6bcae8fb22cef1b32ab96260f9d30",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Coordination of storage and movement of goods": {
+      "file": "audio/334c08752ab42473f6a134fdf95c0bc85abb3b6c5d133f9c8b53151b3c418fc6.mp3",
+      "bytes": 34315,
+      "sha256": "7fbe15bf8674c9b60cb9c5101ec5ffda6389955ed16a777a637b490e3ebb79ac",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Choose the meaning of freight in warehouse English.": {
+      "file": "audio/af6d07ddf942cd633ac68de8401441297529410e163c7ef4b8bccc2313274cbb.mp3",
+      "bytes": 39749,
+      "sha256": "380879d990630aaefccaea9bf215ff97a7d271f51fb3a6cda6c8b39e7243d04e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Transport or handover to a destination": {
+      "file": "audio/9d7b99195f3e6737c17b8f5db46c5f82bde61f4573b9103748d3d30cc699a101.mp3",
+      "bytes": 34315,
+      "sha256": "1d3be27c611764c998c58c002695357420bf294ffc86926a5925ab6d24261e4a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A new condition appears: Most items can still be read by the main scanner, while exceptions are increasing. Choose the most accurate update.": {
+      "file": "audio/cfc81efb694471a73aac19730c6b4c00370ba88b361b23684c53e271498ceeb4.mp3",
+      "bytes": 121252,
+      "sha256": "702edd0f207263a6a6a875931a0a75a7172fd6b2a1bd964f120cd25cd3ed8cd7",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Claim the station is either fully functional or completely unusable with no distinction.": {
+      "file": "audio/05e15a490b630ff91f039551af4072edf4fe437425dd501abda1f0956031f4a5.mp3",
+      "bytes": 71096,
+      "sha256": "97d3a09449c5224875eb12e28403d9469d97c3c48f4eb37e88bd83ed300cde78",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "delivery": {
+      "file": "audio/4e3ce0d1f42826e5e802d83fa879e83c2cea371816906d623fe73b08d38773ef.mp3",
+      "bytes": 12163,
+      "sha256": "40d3eb3a3fdc4da111a68d661c7152b19916adcf4b6b742bc244a86a5bac22f4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "consignment": {
+      "file": "audio/87a9c202030ccf8219c0bf7450efd9b860f3bc6392f4db8b8e107c82142f7414.mp3",
+      "bytes": 14253,
+      "sha256": "2338ce156cc5c9225a9cd6a47ac865378bb69e045edaf0f4c815a78a5a1e7d50",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "container": {
+      "file": "audio/4ca0dd0c142b192fdab44554c223a1502bc873850f8e9504c900347ea33efb87.mp3",
+      "bytes": 11327,
+      "sha256": "77d905e56169b40a90e6a33dfca9bb2f149d65ba260d050876a31dd200800425",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "crate": {
+      "file": "audio/559203f0daa80f6dbfd192bbf4b3663d54e344078428acb8d19135931ddc8915.mp3",
+      "bytes": 10074,
+      "sha256": "36c895f7dd103214f5518a2b8b30f40e58ca3c40c59b0e892ab2962a6453dffe",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "freight": {
+      "file": "audio/ab9ec14a2461ee945e8501b2495e1b04f612fafb7ceccbc07eafe10734b5886e.mp3",
+      "bytes": 10074,
+      "sha256": "a4055317d6cf49f5b1abe967b02b2f01069eb918db0ed2bfe152e9916135420d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "logistics": {
+      "file": "audio/4de6709673fe91a479225f0faf28c991aa5e2f84059922878f99a4a7f69ba0fe.mp3",
+      "bytes": 13835,
+      "sha256": "d289bcbc51f64a8215c47f35ed67ef86d269e68e10b2dda3ddf0222fa7f2cd58",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Describe reassignment while the original scanner awaits support.": {
+      "file": "audio/4128a441e66f4163f3215a54a6e218cb0e75308822ffe28fc75dfe1e9ea047fd.mp3",
+      "bytes": 58975,
+      "sha256": "93a2845300051e6f0d7b4ba631fe964dc9cdba0fe9a3087e6bd50db83ba5d183",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The hand scanner at a Pack station was not working. The recovered account describes cable and USB checks, followed by disabling the affected station in SCC and submitting an IT ticket if unresolved. Relocating the packer preserved access to work but did not establish that the original scanner was fixed.": {
+      "file": "audio/d2e14dca94252f521ee53fcabd898581f6feaac4fe85e9b63492423278b405c4.mp3",
+      "bytes": 261267,
+      "sha256": "25b5c4abf3cbf73d48d471da8c75e871fcece900c534d1ffab434d1648934081",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Moving the packer repaired the original hand scanner.": {
+      "file": "audio/49dcdde33a01b95d0742ad5e37d597b1a0654521ab6a68742e161d4435f1e668.mp3",
+      "bytes": 43510,
+      "sha256": "a82cfd46f4d660a858766d75415f75f8c67f60d27aeb6cf762282fbe7109b327",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "What does this original message communicate? “just for tracking”": {
+      "file": "audio/1933638a5cee692432fd8997cf6f13f971769303931f7dcc2a31b56e14315536.mp3",
+      "bytes": 52288,
+      "sha256": "9b7e7188749cfc6cb0ad9a275e5e1aecc9a427d07dc5e4b7da6b344550113679",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
