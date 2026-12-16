@@ -22223,6 +22223,58 @@
       "completed": 205,
       "charged": 4853,
       "measured": 205
+    },
+    "amazon-peak-flash-20261216": {
+      "batch": "amazon-peak-flash-20261216",
+      "model": "eleven_flash_v2_5",
+      "amazon": 550,
+      "peak": 198,
+      "joined": 46,
+      "requests": 754,
+      "chars": 59690,
+      "estimate": 30044,
+      "aliases": 0,
+      "balance": [
+        [
+          "Eminem style",
+          125,
+          4992
+        ],
+        [
+          "New Yorker Sifrino",
+          125,
+          4988
+        ],
+        [
+          "New Yorker super slam",
+          125,
+          5000
+        ],
+        [
+          "Maine Guy",
+          125,
+          5013
+        ],
+        [
+          "Atlanta real",
+          124,
+          5026
+        ],
+        [
+          "LA guy",
+          124,
+          5025
+        ]
+      ],
+      "fingerprint": "d2edc2c3b891ede3a88e4bdcc2846438645d2a6df355db3e066af1d26f5510f7",
+      "status": "running",
+      "cap": 30160,
+      "completed": 0,
+      "calls": 0,
+      "accounted": 0,
+      "measured": 0,
+      "reported": 0,
+      "fragments": {}
     }
   },
   "voices": {
