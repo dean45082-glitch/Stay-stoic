@@ -24749,6 +24749,216 @@
       "sha256": "b4e66853ffa3c96bb59323895e6d904e7607d2d60631a2e894293f43473a1fc1",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "Compare individual rates first and coach the lowest while the lane is full.": {
+      "file": "audio/fefa996c74bed8b8a2e6a2118b746ec3bd573b748630444db7c6c46a7cae9ff7.mp3",
+      "bytes": 58139,
+      "sha256": "8f66b28b2bd8e5aa99a4f6641d5ea1a2bf29d2238d3fcc14b2537a671a290053",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Recirc was only seven percent. How can you defend a flow explanation on that reading?": {
+      "file": "audio/7916c381d58d9ad4e74cefff49f2248c8c3f90436d14d2ab8b8549b2654c29c1.mp3",
+      "bytes": 67334,
+      "sha256": "9f932dc1650da13ab3e7044f373dd1f15ffab84b15f1ab7da31a869f8b23c161",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Seven percent was recorded before the stop. With three feeds competing for a full lane, I’d compare clearance times as downstream space opens up before drawing any conclusion about individual pace.": {
+      "file": "audio/69de0ec9d71eb6f442fa4617877ac4f5e81a76ef915b268f19ab802720688225.mp3",
+      "bytes": 175585,
+      "sha256": "429e5f4af6c791d19f3d3081ceb2a1403f8d318f0b72cdebce4c8f2b60b9360c",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Twenty-one’s maxed out at the three-to-one zipper merge. Can Induct keep up?": {
+      "file": "audio/da8e53541d5d97c072322bdd5bd7e8ffb99d315abbd9d34161ba661074f777aa.mp3",
+      "bytes": 67334,
+      "sha256": "9fe41e9e226cd1ae3395fad6c08a6db1e31c58087be341239e656034867639dd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The other two feeds slow down.": {
+      "file": "audio/053b32590bb1a36949f6f53afc9233d94891473923e5b8d07d77847cfe54aa46.mp3",
+      "bytes": 25538,
+      "sha256": "3e674cdb7fed91f6fd7317bcd2c3b49eebf2e80893dff514018ecff980c5a807",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Compare clearance times and report whether the queue shrinks.": {
+      "file": "audio/76c0cf1191f1f95bf43af48af3995409674cef6626c9c5a70a777254497dc474.mp3",
+      "bytes": 47690,
+      "sha256": "9200c727d6d0fcec293b528d2ec4af1523299239d74e01b1c49c6e4c25930828",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use the slowdown on the other feeds to conclude that the downstream queue has cleared.": {
+      "file": "audio/23c47279459dc3f283e5a0ef53d7b5514aab6b237cfb96c66688cc4ec30ffe6e.mp3",
+      "bytes": 61901,
+      "sha256": "cca42f016786fefbf902776e1da2c795dc29fa3197bff79750791e96850ebe14",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "With eighteen walls and four tray DJs, who’s calling out spikes from the catwalk? I’m happy for the four of them to sort out who goes where. What I’d rather not find out halfway through is that each of them thought somebody else was watching the odd side.": {
+      "file": "audio/0e577e141ee267db4849954775a5ac6178d65a95c606b4b2acbfa9978cb55bb8.mp3",
+      "bytes": 194394,
+      "sha256": "72d93890e938b6a912f8155b9c359cf979c9839b4d38f1bad578594d377e66e9",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Local allocation is flexible, but somebody must own the blind spot.": {
+      "file": "audio/eee726610986b6a6077495e4015aebdf3bf69892670c0d2193c0aad2c524c69d.mp3",
+      "bytes": 56049,
+      "sha256": "b89a2ea08a21c9290fbd72a7cdab467009a191149609f43bb8149c70e02a4498",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "All four tray DJs should rotate together whenever an odd wall spikes.": {
+      "file": "audio/d0e66eb15e69864e7471d07963ff57e5400633586665cc11cfcd0262770ae54d.mp3",
+      "bytes": 65662,
+      "sha256": "6ca9c0e362adb37c256a403a0ccde832b8f9d2100728eec0f5d9a07fae625015",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The catwalk lead is taking over all four floor assignments.": {
+      "file": "audio/5f7fcfbe27a457003d79b5d8ec1ec6f0f236746948641206788e43465d886a06.mp3",
+      "bytes": 53123,
+      "sha256": "6733a9395cb57ef67488864f27e2fde5886a3913a3358770b06a50a8f001f0dd",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The speaker allows discretion about movement while insisting on explicit monitoring responsibility.": {
+      "file": "audio/41820a516b0828397b73f516ff9df52f588c7494b7121eb50b34d966ae64b2be.mp3",
+      "bytes": 88650,
+      "sha256": "6aa140fcd6c75b5b576cf4cdbf6eeb45e6b6fbe2f02dc8b1134382a333884e49",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I’ll call them out and coordinate the floaters.": {
+      "file": "audio/2dd1d6f1d4b8f8cdab68d2e50201b8fc502803017004be770c0836a57cf26c8c.mp3",
+      "bytes": 35151,
+      "sha256": "1080f76e325f18df5310ba40507416433ef4ddca19f6a414ab2eaed88a30d398",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’ll coordinate mobile support and report recirc changes from the catwalk.": {
+      "file": "audio/decf0c8ee3ad4980d1251ae262b0376a6e6c92de107f800a8b76feef3203fcc5.mp3",
+      "bytes": 59811,
+      "sha256": "c10722b512442ad519b77fb417d52c48a78d0c66391f0cacf29f78138ff0899d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Who will blank sudden spikes over the radio so the floaters can respond?": {
+      "file": "audio/cd497fc382f48342477171e99e8be566232758dfa18ba23405f86388a6640804.mp3",
+      "bytes": 56885,
+      "sha256": "e2d1ce0b4b7a914308dc9002f0272fe37aafab3bad6335ade9a9f47b1060f4d4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "call out": {
+      "file": "audio/72fd730dca35697aaa20ca9324d0d17e55c1bf116497a040dcf5f86af9a1694a.mp3",
+      "bytes": 12999,
+      "sha256": "ac363725a3e9000e6aab5e220a2cdb1c98e1a86fa37e4b97f27ef2291ef06580",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "call off": {
+      "file": "audio/eba18930a0d2e8280f2c2ec3c1bd6fadc1f30fdd8079cbba0276cee9e236a521.mp3",
+      "bytes": 12999,
+      "sha256": "8bb1a39f7125d89299babc3837d1f66a2ef4223d8446ab2536a5b5159175bce0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "call back": {
+      "file": "audio/e48d9dc56205356d5e668efcabc970102f5fa3f4cd45aba8540b879dfeabf893.mp3",
+      "bytes": 12163,
+      "sha256": "d2ff8147825b68e41bb41b3119e11199002a515a447b4535744e2a54340fc30d",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Who will call out sudden spikes over the radio so the floaters can respond?": {
+      "file": "audio/d64b8b2598b08a33d306eda3220f0d4f68c50af77ce019ebb30b77f66f2b1902.mp3",
+      "bytes": 64408,
+      "sha256": "1696c7bbf3a3b7218ab540ae89d7ed22030df3787f3b4cbb371e11b78d595514",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I’ve got spike calls and floaters.": {
+      "file": "audio/659e0885b634c010d86ff9496d13d0012a18e676d83eb1e9372172e6f653aa24.mp3",
+      "bytes": 29300,
+      "sha256": "054599645348525c39add6be054e0452d966b78ab5671156117dbf7fbe09a0a4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Four tray DJs are covering eighteen walls. I’ll coordinate spike reports from the catwalk, confirm who has visibility on the odd side and redirect available support as conditions change.": {
+      "file": "audio/e76c2b2cbf22b2c9b06dcf5a8dbe2186c43c85b5b465172418e662e206d1cc7a.mp3",
+      "bytes": 149672,
+      "sha256": "f1bd6acfa4e47c8a09e0b3ed93ca221d3334a57bbe5af01b7f1bad588e4aadef",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The catwalk display has stopped refreshing on the odd side.": {
+      "file": "audio/5af613298e99392ba1c9d435110b3dfae5d146333d574eb10d2803d3e68815da.mp3",
+      "bytes": 48526,
+      "sha256": "a1387cff8dddc57670eaba7cfd61d11cad60d8f5b8a4979fda67a524e151d7a7",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Who can provide a live odd-side reading while the display is frozen?": {
+      "file": "audio/d06d658561115e0cf10a9ee8a65f17671bbe98539a72f3ef3a28277147f0476c.mp3",
+      "bytes": 58139,
+      "sha256": "1b1a0ab5c5256c749e1876afc8addf6a38abbffd1dfe6fce81baf971bada0acc",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "How many walls can each tray DJ cover on an average day?": {
+      "file": "audio/87a786a73a7e1f7380d4d2b65b4e1709817cf7437d51a86e107b0828ceb610e5.mp3",
+      "bytes": 49362,
+      "sha256": "42b92f8c5510862f1a3244075ba13ff7cdb00e91230fdfc3acfef02895e801d7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The catwalk display has stopped refreshing on the odd side. Who can provide a live odd-side reading while the display is frozen?": {
+      "file": "audio/0bd3cf5dd247e295f72c352972f0d8771311be7c7f7f41bc45e399b8c39102f8.mp3",
+      "bytes": 115399,
+      "sha256": "db681f5fc87d38ff32b32ce0550f4d66ed73b6f35f4908a8f54eec5782fda854",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Eighteen walls, four tray DJs, limited visibility on one side. Assign an owner for the blind spot and say how you would confirm coverage.": {
+      "file": "audio/b93672db46bbe78a09eb3ab92c7b59ec0a2cb26fb0a8c49920443af46800c423.mp3",
+      "bytes": 136297,
+      "sha256": "bb7f372ce40ceb52338d0f3d0535e7674b5648a4c441c1754200b32ff78e9339",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Four tray DJs cover eighteen walls. Visibility is limited on one side.": {
+      "file": "audio/341a3b2a0361ec6e858be68373dc82835e9feced96c1c0189192eaf9c0a53920.mp3",
+      "bytes": 58975,
+      "sha256": "de4d63b31fb3f6978a79a131f66e65961a81f2ab3c54a718a392354e66328101",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Should we downstack here in AFE one?": {
+      "file": "audio/2544818923e4f62d7d666e5ae682bafd43ad7aab2982056a48af3288b6f5db8b.mp3",
+      "bytes": 33897,
+      "sha256": "7ad7c29b0d60456885a61d7f5231b398eb1b796b7b3991f5d3973734730fbdb9",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Under today’s plan, radio upstairs immediately for that support.": {
+      "file": "audio/43590ca36c7ef1a0d59c1b9567f144198dc48b5a0dacb5d151dee4c309396b1c.mp3",
+      "bytes": 48526,
+      "sha256": "b0242955e23cea1cae7243b970dfbcecafb04468c293733132aec1625dd42b44",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Start downstacking in AFE one while upstairs confirms whether it can help.": {
+      "file": "audio/530c548812fbefcdaa71a63557b8e65c0c0d2cd02bfe25c7c7c8d5e2e62d4cfa.mp3",
+      "bytes": 59811,
+      "sha256": "accadda6edb5d87ffee5efc841ca8ead9b624c69ace447fbf308c0c6e177da10",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
