@@ -31976,6 +31976,45 @@
       "day": 7,
       "estimatedCredits": 40,
       "reported": 16
+    },
+    "20f374d1f81046ff6f04801f03706d94d08ff0df89cfa93b5fd74bebe9e8668d": {
+      "bytes": 34315,
+      "sha256": "433cad8922179bba2d4398455460270a29df6afb8e9eb52a55836f7fc7649644",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real",
+      "batch": "amazon-peak-flash-20261216",
+      "status": "complete",
+      "modelId": "eleven_flash_v2_5",
+      "module": 4,
+      "day": 7,
+      "estimatedCredits": 20,
+      "reported": 8
+    },
+    "41a122868f6674e391e4b9e8644fbd2563509b20e59cdc8c9b459b637bf66abf": {
+      "bytes": 38077,
+      "sha256": "4bedb7bc3b0b741261ef98f662a6db27804333dfbe05b3ec540c312eb14f4acb",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam",
+      "batch": "amazon-peak-flash-20261216",
+      "status": "complete",
+      "modelId": "eleven_flash_v2_5",
+      "module": 4,
+      "day": 7,
+      "estimatedCredits": 23,
+      "reported": 9
+    },
+    "ef10ab8e7ec823f790136c00f1e2260a6b3ce527015b7e1254e80a5c579ea70f": {
+      "bytes": 71514,
+      "sha256": "29831e04935439c477b052411d9282fb526bab13ec050c68f0d478dc9d7c77c5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam",
+      "batch": "amazon-peak-flash-20261216",
+      "status": "complete",
+      "modelId": "eleven_flash_v2_5",
+      "module": 4,
+      "day": 7,
+      "estimatedCredits": 44,
+      "reported": 18
     }
   },
   "batches": {
@@ -32115,13 +32154,13 @@
         ]
       ],
       "fingerprint": "d2edc2c3b891ede3a88e4bdcc2846438645d2a6df355db3e066af1d26f5510f7",
-      "status": "running",
+      "status": "complete",
       "cap": 30160,
-      "completed": 745,
-      "calls": 751,
-      "accounted": 29957,
-      "measured": 751,
-      "reported": 11900,
+      "completed": 748,
+      "calls": 754,
+      "accounted": 30044,
+      "measured": 754,
+      "reported": 11935,
       "fragments": {
         "9240d6caab7d68f6b8f46d508102d17802fc9a7fd20be90624d52176e0f4aa74": {
           "bytes": 35151,

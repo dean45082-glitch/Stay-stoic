@@ -22411,6 +22411,27 @@
       "sha256": "b6f254c05ee27c1406bb0d86909435591d269e5d4b2e899a940517ab6e95d767",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "One volunteer has an active assignment.": {
+      "file": "audio/20f374d1f81046ff6f04801f03706d94d08ff0df89cfa93b5fd74bebe9e8668d.mp3",
+      "bytes": 34315,
+      "sha256": "433cad8922179bba2d4398455460270a29df6afb8e9eb52a55836f7fc7649644",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Offer one now and verify the other assignment.": {
+      "file": "audio/41a122868f6674e391e4b9e8644fbd2563509b20e59cdc8c9b459b637bf66abf.mp3",
+      "bytes": 38077,
+      "sha256": "4bedb7bc3b0b741261ef98f662a6db27804333dfbe05b3ec540c312eb14f4acb",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Count one release as filling both eligible slots while the second assignment is checked.": {
+      "file": "audio/ef10ab8e7ec823f790136c00f1e2260a6b3ce527015b7e1254e80a5c579ea70f.mp3",
+      "bytes": 71514,
+      "sha256": "29831e04935439c477b052411d9282fb526bab13ec050c68f0d478dc9d7c77c5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
