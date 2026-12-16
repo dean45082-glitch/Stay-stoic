@@ -20311,6 +20311,216 @@
       "sha256": "0e55f950bfa8ae6b8f514c56d0d88c2b912defb45b6fda870b9d1a95b41b942e",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use “Catch up” to recover the queue after a restart.": {
+      "file": "audio/b061ace517056037f77f9cb438e108036b61599a2038425f5fe3c8b62a5c649f.mp3",
+      "bytes": 44346,
+      "sha256": "993af19dfe7c630a42ce59c166abec04452d9cd62f7f278d6213ae152db9e82d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Give a short handover. Use “Catch up” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/66d07fbbb7773beb199c61509f34c2c7e55d75fcf435e168215045ab98ffbe0a.mp3",
+      "bytes": 117490,
+      "sha256": "e9dfdf45869b07187abdb198b02d16e8fd5d70e5be0902404f4178558ba77240",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We have started to catch up, but the queue is building again. The restart moved one batch. The line is still accumulating trays upstream. I will report the remaining queue and ask Flow for the next check-in.": {
+      "file": "audio/d2479959246f6c937279bcb3bbd2a8064977b6034025a77ede8d6f2cbb588739.mp3",
+      "bytes": 158449,
+      "sha256": "dcfb8571436376c2d2610d1d30d056bc00dc652900cc70bd193341982c8914bb",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We are caught up because the first batch moved after the restart.": {
+      "file": "audio/01cd781c10406cbeaab9f8a2ad341e297126dd0e122f836f8a662f74da308325.mp3",
+      "bytes": 50198,
+      "sha256": "4b24d241c2fdb7e420b06ced88d47feca7269203b8545b003eae3ad48252b4bf",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The supported update is: The restart moved one batch. The line is still accumulating trays upstream.": {
+      "file": "audio/c42c14572d202819a841a4901bbd459187f1221be80cc1847958d6c4e46c46e8.mp3",
+      "bytes": 93247,
+      "sha256": "72899359d48408ebd7735d1b990bf499e85d9a46a61d2c7d9f6b9033613fb721",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Catch up": {
+      "file": "audio/9378b092023e0756061757f89b19a9058003cb6b40beb6cefed0501ae9df293f.mp3",
+      "bytes": 12163,
+      "sha256": "4ce0dea21c7b849082eb62624be519bb6dbf4ed9b946e0f6c96941caa0048fdc",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "gravity roller": {
+      "file": "audio/4b6a1eed34bd5ada6e9365b6744df82abc6bb5f4aa65c9ef20a8bc5a98e7fe24.mp3",
+      "bytes": 17597,
+      "sha256": "f4e6b8690f5211e4290b00c03899f850bbe41563b7442d048211dcd3f1b609e0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "discharge end": {
+      "file": "audio/536558881c6101379bae839c869da4ba0d09e4f386a3fc3cd5bfef799581b3ad.mp3",
+      "bytes": 15089,
+      "sha256": "eda0538aaa7ad37eabf7e46ff453a7cf91b8410650937c4d160a0c7aa39e6202",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "worn bearing": {
+      "file": "audio/70f708ff3f4a9d3efcf7d1121c915c3384700d947d3d8262b077f2cbb912c445.mp3",
+      "bytes": 18015,
+      "sha256": "3cad3d68cab75b801e8ce57210f6a4534d41e668a4275b5d0d8dd9250464c0a3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "staggered rollers": {
+      "file": "audio/8705435055bceedf81c039f560c7ed29cf7fafb6318a8b804142b51502b52d5b.mp3",
+      "bytes": 17597,
+      "sha256": "ffb104d35b36ec308f43edf142708189d6bf79d66d8d87cbd80d1cf7dc0837fd",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "replacement stock": {
+      "file": "audio/1e5c7e6381c137dbfb9f3a2c0f9edee606afee3d0fef43a25c73a4cdb271aad1.mp3",
+      "bytes": 20523,
+      "sha256": "9201d11b4d5fe3d3e16c67de294c49336b8e27ac4cf0e65e8d7648b47e6fdbb2",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The takeaway resumes briefly and then stops again while totes accumulate. Maintenance case — Divert 10 — worn bearings and remaining roller work Trays repeatedly jammed at the discharge end of the DTW gravity roller section on the way into the wall. RME found dirty and worn bearings. The technician replaced three rollers, staggered the new rollers with the old ones and tested the section. Limited stock left further replacements pending. Practice response I'd monitor for repeat jams after restart and tell Flow that the section is operational with outstanding maintenance. If it starts backing up again, I'd give RME the location and reference the prior repair.": {
+      "file": "audio/e3c677ce017291af93f1f40afdc2d714b308dd9819cc3d13ed883c0328649a08.mp3",
+      "bytes": 675047,
+      "sha256": "e6301ab86db40defac698aadbc7f777328485a8ee40ddeaf63adb0d727d143e7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier dead roller on the tote takeaway report when a new condition changes what can be stated.": {
+      "file": "audio/eecfc5588ad3abd5bb0aa3ef522c1aaf79f5c85c61f1659bf3bdf1f8f476e958.mp3",
+      "bytes": 97009,
+      "sha256": "0157462d4fac42c5aeecf1709ef43b8454dcc72b1621492a912741207b647885",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Give a brief update for the changed situation. Use “after” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/7feb351896b85387d45a850b7c7f48143a271431ca217919601c77e280aab053.mp3",
+      "bytes": 118326,
+      "sha256": "d8ca384440ebdc80ae74498bbcf743445ba4090522720865a31a5ae5e39c80c1",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of rack in warehouse English.": {
+      "file": "audio/5940884ff939b6d1128e3268b7357317fb9a97fe615ad548a97442261c106f4a.mp3",
+      "bytes": 37659,
+      "sha256": "6ba5db7692c209282b2d56ca5b63c21ee9f3c44d827357f62bce2d8089e5e406",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "All worn rollers were replaced before the section was reopened.": {
+      "file": "audio/d1f43f98394f49d1ca47e0c434aca6d648945afc1fdb1b069d7c3344b4fca2c2.mp3",
+      "bytes": 54377,
+      "sha256": "3c104043b4a439218a994832a89937ef4825ff7ae2d06b21ddd8acf726f257ed",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Update the earlier rebin wall button not working report when a new condition changes what can be stated.": {
+      "file": "audio/9ee43299684e81cda9723c6a3b4b3d9cbbcba932f3b39220494257486155ed1b.mp3",
+      "bytes": 80709,
+      "sha256": "20573602db4d8f22b36b32a312fb0f1e54ce4532889a6e2225ff648597671741",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Give a brief update for the changed situation. Use “without” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/2b1063b18292f8c4a6fef22d8f0c76ce0d268a0dc255c1c1f952db2d46fdf5da.mp3",
+      "bytes": 118744,
+      "sha256": "52292f23ac68709b67044009e476c1cd43f3f37f9c50aeded94faf00424dcddf",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of overstock in warehouse English.": {
+      "file": "audio/8be348f6c254c40b44938b7bc5180abc2d9c376f19df16f3a6bccb943857df83.mp3",
+      "bytes": 47690,
+      "sha256": "88616887842a649acfe37101aa7214dd16a1521f9f14ce863dff019b6e77b4fc",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier hand scanner not working at induct report when a new condition changes what can be stated.": {
+      "file": "audio/762b881598b7368484d3d78bd79aab19e9a3ac79b4919dce8ae100c494844f0c.mp3",
+      "bytes": 94501,
+      "sha256": "1229c2afa6c3c4547800e099ab6c6f3eeefc9380e12704c6bff352f31779a614",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of lead time in warehouse English.": {
+      "file": "audio/f25ba59bb968e608906f8ac2b1e7c4842e40f0411d3e24a4128c5f6432332672.mp3",
+      "bytes": 42674,
+      "sha256": "d3d21842d60caa675536fbf1f96a6bde1cf40dc2579a0bcb91d9fbee7fbf4198",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Update the earlier hand scanner not working at pack report when a new condition changes what can be stated.": {
+      "file": "audio/8e16dd303ff2b1536bb1a8eced8c55950fc2a73b0864fdcfca1a3b1c26fc2cf5.mp3",
+      "bytes": 93247,
+      "sha256": "48670cd792a72e76c5a6095f6bb09853eeb28e058e1997d0ae3121d2a4d72460",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Give a brief update for the changed situation. Use “once” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/37819a3d51dcd0dfccef095e765f35468352046487da3ba6c7eccb1e68ec0d9e.mp3",
+      "bytes": 115818,
+      "sha256": "dc0d330f74c6e4ad0a016803f7a13ad7e09a569df41f4dafed93cf7f65f1b862",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of delivery in warehouse English.": {
+      "file": "audio/4efb04ae6f04b9fa70dd9cfb8c891b3f78ceac6a02f80dcdd7403ccebac33e4a.mp3",
+      "bytes": 40585,
+      "sha256": "cbfab1fd90ad3f2f399bf0b69a7cff79ec93881a4005ac51cbe12cd6b898c0e1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We are running low on labels at Pack.": {
+      "file": "audio/f3d5386323154174ee056203a5267e77a48e6dfab992d9752d246b8411297a7b.mp3",
+      "bytes": 32225,
+      "sha256": "85e1a05df40078a7814ad21f417e5c603d9ce5f0a19e3d41f9cd68f2719bf01b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The printer passed its test. I have not confirmed that a spare roll is in the bin.": {
+      "file": "audio/14047f13bbde67b8683513874bdf9edaf310bce1fd02bb7b0a9410c5766ad9d2.mp3",
+      "bytes": 72350,
+      "sha256": "e96d8c6bf9fad50f470136c35a4bc5e383cb04de16cb206a9ff60d6d583a490d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I will check the bin and tell the next shift where to get a replacement.": {
+      "file": "audio/c12bb991dd6eccd5e668130438c7859b6cabfb28300e0c78fb5b96f5c3a44e91.mp3",
+      "bytes": 53959,
+      "sha256": "48f24054dfa17b1b1954e99cc6812485ea51c9f3dabbef18cf8c5683811f6277",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The printer is working after a confirmed test, but its station has only a short roll of labels left. The handover says there is a full spare. The supply bin has not been checked.": {
+      "file": "audio/632c673db9c48c5c0bd3df24da281ca069b2216ca770283a77fd7fc9f597f065.mp3",
+      "bytes": 151344,
+      "sha256": "d8a0bdd2a02745d3fb50a8b843e9b182b6ff9b695604f2bbe9f008cb1e681b08",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Use “Run low on” to report low label stock at handover.": {
+      "file": "audio/2d44fc4fa220246b2d81110fc028bde2c7fea8c3ae00d43cc64d09ce1494a00b.mp3",
+      "bytes": 56885,
+      "sha256": "b3e4e4ebba8688a655f6efd984d37963c5d8de66e7e852929317ddf046f47100",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Give a short handover. Use “Run low on” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/830a93c34c2a1c4a743c37c906eb8afc5f49555ede2f3237173f2e6bbd12e7a4.mp3",
+      "bytes": 123759,
+      "sha256": "14f0245a9f59a46e49e9ace93cb44694bb78ff18d503775676c3d07282ab2995",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
