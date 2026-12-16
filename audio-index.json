@@ -21571,6 +21571,216 @@
       "sha256": "7997db4038f5cf757d12e64a156b7de1dab2d5cb1bf87e2b925864ef66a6496c",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "The line looks empty, but the feed display is delayed. How recent is the feed display relative to the next scheduled batch?": {
+      "file": "audio/80493bcefa6b188d0ba70ac03ffa69da000ae189ca9279ee490d543dcef3edcf.mp3",
+      "bytes": 107458,
+      "sha256": "99fd514fdae5761be0cebfce533533653f7bf10a2aa6c1f599a2d05fd2313af0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Two inductors per line raise Induct capacity, but Rebin is behind. Where is help needed, and when can it move?": {
+      "file": "audio/12a8586abbd095dbbeb6978018fb9db6f5545bbec5b9cab28812d126f1619b57.mp3",
+      "bytes": 102025,
+      "sha256": "91a12f7a54e7fbc72715cff47b0815d7829a626e9936c9f76b114057cec12fc4",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Two inductors per line increased capacity. Rebin still needs help filling the wall.": {
+      "file": "audio/648d54e7f586b78f93cecbfa35cb99fce07f8d868fc922f358bae5a075ecf5f4.mp3",
+      "bytes": 71096,
+      "sha256": "24e408554977070a6b084b3f6e7dd22b80916e39efeb81d16d16bda5f6565847",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Should both inductors leave right away?": {
+      "file": "audio/43fb9e29cbc99c201abb546e1c71ed925095afcba5fc1f56c60a7a588109a28e.mp3",
+      "bytes": 33897,
+      "sha256": "c3554245111de99574fb80d7ed1147ad0ae605df256e59c3b17ac5fa075aa513",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Check for incoming work before moving anyone.": {
+      "file": "audio/b0eb4512e1d8472bcf62fcefb2e0fc0deea0e7bba517ad5cca31fdb03ac7ad49.mp3",
+      "bytes": 36823,
+      "sha256": "9cbded33855a32a56cb2f70dfa6823023ea0d9fd9932cbb44e3a85de98457d77",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Move one inductor now and keep the other on the line until the screen refreshes.": {
+      "file": "audio/57268c47e92f81042c8c6ca6acab3040db2fdd72357840d8fa92998dd2ae5143.mp3",
+      "bytes": 66498,
+      "sha256": "d4f499c6ca2e3644c85e426b69ed0362217be4ee98449cc2853e14500cbc8cd4",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "If doubling up at Induct raised capacity, why is there still a delay at Rebin?": {
+      "file": "audio/bb2f065f77e54ee9cab9dd0e247b53715bfdbf75ad7206a08eea9bf1a3906984.mp3",
+      "bytes": 70260,
+      "sha256": "4172f85f1f4cac028fff99845d9c850fcfa75f1e07b4c39ff49200d111be0901",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Additional Induct capacity can shift the constraint downstream. I’d use a floater at Rebin until the feed is genuinely clear, then reassess the transfer against the incoming batch schedule.": {
+      "file": "audio/71107bfbabf4a3bcb0e8b8e0f1bde2e7ab16cc90616ca2114be1d8b9f7068afb.mp3",
+      "bytes": 161375,
+      "sha256": "81abeb86b929cfd43d58552c59304101ba8d96e3b08413f3a691e1eeb8bb3158",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We’re running squads today, two inductors per line. Have the quads help Rebin when their line is clear.": {
+      "file": "audio/ba106678cbb798982fb6fe6e4ec888b8133ce4b7b9b7c7cdc1c4d5d8f78115aa.mp3",
+      "bytes": 80709,
+      "sha256": "0b6fc8f885f6454f58c93e8a9df56753ba63ce039798246c26a167a884a562dd",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A fresh batch just reached Induct.": {
+      "file": "audio/3cf38d3f25266e67810d238dfba683bbb6a8f6abdf062344de853dcaaf646afc.mp3",
+      "bytes": 30972,
+      "sha256": "a63c8e83619dd4cb8c88d3f576c310621a7cbb4e9865bb22cda982c697e9dbe9",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Keep the line covered and ask the floater to help Rebin.": {
+      "file": "audio/9ed26aa9af1f9065930f479a8afd6452ab69865f8d8c3cff7d8ee8ab068d06bf.mp3",
+      "bytes": 44764,
+      "sha256": "0a3e466c4a52d0d164f45657bcb0de3aeccd1bc0c2b204bc0f6e614b1a42e664",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Send the quads as planned and have the floater watch for the next delivery.": {
+      "file": "audio/ea15997957428e6c8b4b99b782c3e49c62bf6e5d62d71b7dfbeec5c0f2782564.mp3",
+      "bytes": 58975,
+      "sha256": "9556e65bc1a60f33dc8569bb6bfe48a5c74920a46fcb7e35f8ff7a67b26b8477",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Swap the associates at Rebin fifty-one and Induct fifty-one after break. They’ve both worked over there before, as far as I recall. I’d stop short of putting either name on the board on the strength of my memory, though.": {
+      "file": "audio/df3adee7d2b094e84f810daaf5e8fea0e773ca127128186ceb5ada6cdcebeeba.mp3",
+      "bytes": 162211,
+      "sha256": "da2b0549de2fad79f5dd7b82a0eaae699ae854f7a4e888b5719abd435bd59f7c",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Prior experience is plausible but clearance in each direction needs confirmation.": {
+      "file": "audio/d38ed22a267586d132576fe746d7025d197284be018f4fe8c4c49c57e5096425.mp3",
+      "bytes": 71514,
+      "sha256": "51bf30953e404b7f4b81326aecff8bda4d8bfe56afed1d985a2be02d76149bef",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The prior assignments are adequate evidence as long as the move happens after break.": {
+      "file": "audio/4bd98d469daf54546c29032700a9fe35ec046947b4778504fae4fb1925b833da.mp3",
+      "bytes": 68588,
+      "sha256": "5754992dae016c34540284b423bffcccc36b7556250046b49938e4a7575a4a41",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Once one record clears, the first half of the exchange can proceed independently.": {
+      "file": "audio/b72f1febe4ad72211d10dfcf5c3047d243165f7e5ebb99be90b21bb115fb5b74.mp3",
+      "bytes": 64826,
+      "sha256": "a835147691a6f736472587a3565fe640e476fe34d8b6c746afb58178d265b071",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "“As far as I recall” hedges the evidence. “Either” makes the reservation apply to both people.": {
+      "file": "audio/05b66e07463f8898bf8f7a0e27ba0245f7866aba9d0f2fe0b4d0aa48a9e06bfb.mp3",
+      "bytes": 83634,
+      "sha256": "0a4c9733da17cad90194a428a6f4cec7202b3276629cc934346b71d517ca47c7",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I’ll check both training records before the swap.": {
+      "file": "audio/590187679c58cbc5968e24b6c6b1f2f049bfcd70a5cbd6836d5cb3c8e6d31157.mp3",
+      "bytes": 36823,
+      "sha256": "217d275357bcccfed757f27efe5bafb3b8f00d9c06e5d7d2d350355f653e4da0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The exchange hinges on both associates being cleared for their new roles.": {
+      "file": "audio/6a1225dc7b265f4bd22933c215e07701fb85f90aef1ab9ea90695db606eb58bc.mp3",
+      "bytes": 63572,
+      "sha256": "62c12a02488baefc13e14ab93a981d77bc2920fffe53bf8b6f296487945c244e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "swap": {
+      "file": "audio/28487ad72db89a971a729c4693e2f6dcda1ca0dd65ad272ab116a2c41b8ed1d4.mp3",
+      "bytes": 11327,
+      "sha256": "ddeeb361d63707035bc4d03a6d65d2e09ddb69d2529a40bbef2f256f0640d80a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "After break we’ll swap the two associates so each covers the other’s position.": {
+      "file": "audio/f37e4daf4a01bcc2a5c943670ea3214561f53fe9736a900bd87635025b73e063.mp3",
+      "bytes": 67334,
+      "sha256": "1d26943ae417ed89b9ed8bab6bbd7bab1c6f6bcc978c5fb93a0c4c372d675c22",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Check qualifications before switching.": {
+      "file": "audio/8efcba7adcb1aad3439b1105ef3ce0c47438923785b8c9af7003965a6d813358.mp3",
+      "bytes": 33897,
+      "sha256": "82f5ca75662c6546a0d705a26583765f09e139023b8bba371351c341e21414d7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The exchange between Rebin 51 and Induct 51 is scheduled for after break. Both destination qualifications must be verified before the exchange can proceed, regardless of previous experience.": {
+      "file": "audio/9fc0a247c5d7d4ac206f4ee0ba689244cff4f3e9e1dac220fe93b3bd7ec7b8b0.mp3",
+      "bytes": 171406,
+      "sha256": "1fe26449acda4a73dc67053aee4ec72ed51a195588711d0383cf8fd783f74798",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "One training record hasn’t synced.": {
+      "file": "audio/1c26df1f5139539ab2c55e0c9d467bdb02393d7c2eb78ee81e30b23949754207.mp3",
+      "bytes": 30972,
+      "sha256": "6db624a0ca5265639998d775a85149510bacf27ce8047e8d9b5c3274c4ead6eb",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Can Learning verify both destination qualifications against the source record?": {
+      "file": "audio/a3acc7aa609518c773b2d3494d52319e09dec4a6f2fdf1ca39905d4e8d02beb0.mp3",
+      "bytes": 71514,
+      "sha256": "1b7783ad9e0f3e623d37f46e391e2d6047e7505e6c5cd06bc890a18a5f06de73",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Which associate has worked more hours at the current station?": {
+      "file": "audio/c1740710cf417b121984b891b216772129cb1dd8b0d99699299e720c7b33b324.mp3",
+      "bytes": 44764,
+      "sha256": "3820ee269cf994a9a4c72e5a2aa2c9cd69c851b8dc780e6c68462c221a5629c4",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "One training record hasn’t synced. Can Learning verify both destination qualifications against the source record?": {
+      "file": "audio/90a05df16c5ba6e18a6ba94f9a1b4b3e22c357adb23986ea6d3be458a4e58506.mp3",
+      "bytes": 96173,
+      "sha256": "e5e647b753ce473f4e6d8358fb46bc062e3b55fa56df9893143119467dc53ea3",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Two roles need qualifications and only one record is visible. Which action can you confirm?": {
+      "file": "audio/e8a6849d12a75280770fede5fc744ab7a3742f4136c5f94460685276775c9a19.mp3",
+      "bytes": 76947,
+      "sha256": "b7cf0b5b14822fa478b1be4efa7612dcd4445932c133f24c5af552ba4a06cae1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Only one of the two qualifications is visible. The swap is on hold.": {
+      "file": "audio/e276e63a54d3e804c03e7897ab01354c5196b2e3c4136c0d79bb88c4dc4471f1.mp3",
+      "bytes": 58975,
+      "sha256": "cc631c9a6e6c25951db680832b5071d55f65b1f080dd0629fa83585b7d5309cf",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can we switch them anyway?": {
+      "file": "audio/feffa53fc8e6c96c0833415e7233c28566cd3deab6a61005529b0317895edf38.mp3",
+      "bytes": 20523,
+      "sha256": "52abda2b41b2ebadf241f84b74e5f43b42437afe0ea2192c7093c1e59794358f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
