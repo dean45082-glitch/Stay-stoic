@@ -25799,6 +25799,216 @@
       "sha256": "2e494c12e1ae9b0cc1306326d767def68951280e7dccbf35be9e1752f7ea6e6a",
       "voiceId": "J4bIp70tzyazNCFxUfjl",
       "voiceLabel": "LA guy"
+    },
+    "Trays are getting stuck before the scan zone. Is that the metal tab mentioned in the ticket? Somebody on the floor called it a tab. I’d be inclined to keep that in quotation marks until the tech tells us what they actually call the thing.": {
+      "file": "audio/8904a00eec204f9539500361638337b48b7e9620fabbc54fcb344e19341af50d.mp3",
+      "bytes": 188124,
+      "sha256": "56ba16caec19c5787e6677d39152377bb3cbb9ac8a27a1875093b9618ced351d",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The floor description can be retained with its status made explicit.": {
+      "file": "audio/a9c08c77430d8450eb5a1fce7af6fee2a45cefda75fac3b6fe77336ff360c7f7.mp3",
+      "bytes": 55213,
+      "sha256": "8da0349342a051c8e1f23012c60a96961d696bb4086a3d03cd605977cb299b30",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The term in the ticket should be treated as the technician’s identification.": {
+      "file": "audio/f98720a8813ffe43ba07308fdf248bc85d7757ec7df7c303efb57d8d36ce4c34.mp3",
+      "bytes": 61065,
+      "sha256": "76872d98ac82e6e1b6974c45d1305de5852b9d13edfaa26dfb616eba154f95fb",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The component should be omitted until the exact technical term is available.": {
+      "file": "audio/2244f2c25d47265ab3f1f7ca01e2a5ee67198ae6e4f25a113407d894a6d4b124.mp3",
+      "bytes": 63572,
+      "sha256": "6ff2c5cc589f77d161787d1e89594c9aa208e8707d6dabab965a265a9e1915eb",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "“In quotation marks” distances the speaker from the label while preserving a useful observation.": {
+      "file": "audio/7112d2c8c60f3ed67bd5edd4297554879deff32218c050a53f6c8f46bdaf84fe.mp3",
+      "bytes": 87814,
+      "sha256": "7452cbb9a13f2d3474ebecde4c3561324fb45691aaa208cdd0674ddc92868e7f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The ticket mentions a metal part. I’ll verify the component name.": {
+      "file": "audio/3a6fb23b8ef70e0e3a91b201f6fce0ed5984b4eaf5a2b2c8f441e45c411084f3.mp3",
+      "bytes": 53123,
+      "sha256": "914b7b8f71ce68637f562459d382df9278b3e77b18b993de04e4d3e383d5fcd0",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We’re verifying the component involved in the obstruction upstream of scanning.": {
+      "file": "audio/a6f22b5fa9e6b2f7aab84eedac335e41666a9f652d6498fe40c0ac83f2bed7c0.mp3",
+      "bytes": 63572,
+      "sha256": "92680659e947991eb23cc52d2f4aceda4a5df1615f30174dec6241c384f722e2",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The trays blank against the guide and never reach the scan zone.": {
+      "file": "audio/ffa1df1e61f51538df31ea1c38b1c1d80fce508a796a1e1c7cc06833f1b1e745.mp3",
+      "bytes": 49362,
+      "sha256": "df5941ef330f2b378110b35173798844e73cc546878ee429e0d78acd8cc72bfe",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "get stuck": {
+      "file": "audio/ddc1ee200b443140f7514d987249d97800a57aedc45662fc96fbbcc81a1cdc86.mp3",
+      "bytes": 12163,
+      "sha256": "0fb14604976760b5a693d8d7349090d3bbd98bdb5842c96c62f1acb65c0cc63a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "feed through": {
+      "file": "audio/b93bf46785a65fff7604fa3170239fc240a36ae297d2a014e0dca46bbe98ec78.mp3",
+      "bytes": 14253,
+      "sha256": "052312a3479c7708c9cf971b59d648e86d4c2114ae976dd6f5025205aa404116",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "clear the gap": {
+      "file": "audio/86b0f993d4c5fd4945bb0f3dddf11a9063725d1904cc36a70a78db7f22db7f46.mp3",
+      "bytes": 15089,
+      "sha256": "2cd9ca625f258852a6f1ed889594d1866cdd9b852f1794920e226d30032cd7c1",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The trays get stuck against the guide and never reach the scan zone.": {
+      "file": "audio/4562f27677849084c1241773992e8405b75f0e2ed017b140e59c4ab108536650.mp3",
+      "bytes": 55213,
+      "sha256": "b5b30b7b97c097deb260b94abdf8139a3ee49efd45d22bceae9c6c90c2c26203",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Checking the part name near the scanner.": {
+      "file": "audio/188f813a1b80abf9c968bb837f4bb5238511fba64b2e3d4ec382e82b3954fd4d.mp3",
+      "bytes": 31390,
+      "sha256": "44eafc0f971b932c6131543da56746e6b8b36a42246cdec5824017e45e794fa4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Trays are stopping before the scan zone. The ticket refers to a metal component, and I’ve requested confirmation of its technical name before updating the description.": {
+      "file": "audio/138de3061e5dbc552ad370ea8f3da8d0c8f49e756ea3bfa3998a2df313d2fecd.mp3",
+      "bytes": 131282,
+      "sha256": "8337ad01ef85105a213ace3d6282cd656bb6420d09b74f5b701d4a492936db39",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The tray catches near the guide before reaching the scanner.": {
+      "file": "audio/09406bf61351904e07424c1e33473521933f66f15c90b25d6ee1c96f02cfffa4.mp3",
+      "bytes": 46436,
+      "sha256": "1abcea06f416d426b5056a189750a5476dbd93e9b633f0a5fb7397eb51f8af87",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Where does the first tray catch relative to the scanner entrance?": {
+      "file": "audio/9e1967761e3fbe43948b2d29781a58858c5be797038ba309cbb655b3973f5909.mp3",
+      "bytes": 48526,
+      "sha256": "3229014377a0fd16bcfd02637a8db2f5b911a414993cdaaed1a9f8efd51ef3c1",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "What was the read success rate after the last batch passed the scanner?": {
+      "file": "audio/61626e71fe2d2ef21b1e902ef41683f8265d98033aac7c9a805a81aef02aba2b.mp3",
+      "bytes": 55213,
+      "sha256": "887ab61db8c4eda71d32862250d97945ebc5664287e98c00199dcf74ae606717",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The tray catches near the guide before reaching the scanner. Where does the first tray catch relative to the scanner entrance?": {
+      "file": "audio/dd9ccd05bfd4f4d143695d5dc5e23bc8c162e7f2ee3e9ec5587c88b67e97be80.mp3",
+      "bytes": 97845,
+      "sha256": "582af8a42d388977d2a83f75241fd35947717ab1ae800464ee44e891cfa1b53f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Five trays stopped before scanning, with no obstruction in the scan zone. Locate the symptom and suggest a verification.": {
+      "file": "audio/5f30fc6577159aaad32b66565bcd106872cc61bf45ad399fcf3895c318e72124.mp3",
+      "bytes": 103696,
+      "sha256": "ca1bcd45ee41acc7cc8422653d1c09eae3c7799e1d1296d70c41f1138b7cc293",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Five trays stopped before scanning. The scan zone itself was clear.": {
+      "file": "audio/05e76c76f2473c4fd6d7ed92a1fe797fdd05b90f8c6f9961383ec65fc5b4b79d.mp3",
+      "bytes": 60647,
+      "sha256": "1e10d74a479cf83284a34eb424c29db24d3bd438821fb2f29c602af86d1b286e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Should we call this a scanner failure?": {
+      "file": "audio/c024e853ec8f3da66e799422486735144e9fa1413b791891d0036f0962f3f335.mp3",
+      "bytes": 32225,
+      "sha256": "418a95b03ba9b5adca0634063436d66d7a5d14b25fd90946763e9d18cae08888",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Describe the obstruction and ask the tech to identify the part.": {
+      "file": "audio/1e7abb29168ce654d889cbe13bdfd90e0c034006bf7e9c650684707d8caf1e81.mp3",
+      "bytes": 51452,
+      "sha256": "3645cbdfb6ed8f22f61316fc37ec967c51e9e4414071ee0c626b986f92dac715",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Call it a possible read error and ask RME to check the scanner first.": {
+      "file": "audio/a296b3044e0d9dd4af4c024e22ee4dbadacc74f6ea1cafed440e3f956d180168.mp3",
+      "bytes": 55213,
+      "sha256": "010e84efcfc94a55f8d27aee1bf993acc37c3a81400a11225ec0c9caa8c91631",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "How can you justify an obstruction report if nobody agrees on the part name yet?": {
+      "file": "audio/8aeec976a5f357b89d9781d91b9cce53460f461abc142d8eea105166589014b8.mp3",
+      "bytes": 71096,
+      "sha256": "1968c092bbf8ee14711fb5ff10132c110b63944408a43df284435ce1dd024e0c",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We can locate all five stops upstream of a clear scan zone. That makes an obstruction report defensible even while the component name is provisional. I’d quote the floor term and ask RME to identify the part.": {
+      "file": "audio/6f54d0414be6cfb7c253905cf272a95d0a7a84b5e79eb6c72fee4e7b8787bdc1.mp3",
+      "bytes": 187706,
+      "sha256": "0a74bc02ee5e34440e0c05f9a4cf9e450cb7755452e1e44ac1992ae57487ba4f",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Trays are getting stuck before the scan zone. Is that the metal tab mentioned in the ticket?": {
+      "file": "audio/eb7acb60a5b2acc30664b17a29b4479cfef0912342b4b8794ec3ca6cb44113ff.mp3",
+      "bytes": 71096,
+      "sha256": "5435277ec466e38a79442ab4538371cb94ddcf9a868f8c2ed936fd38fd7f4e09",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "RME calls it a tray guard.": {
+      "file": "audio/12bcdac9f6c1f89076fc4e9ebcac9ce38e2517e46853acb9c127a9da4556f693.mp3",
+      "bytes": 26374,
+      "sha256": "0ab3129a93799abc3639374cc88edf73f762351efaea7c1a2d23f3b611be4807",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Use the confirmed term and retain the original description for reference.": {
+      "file": "audio/5a88b4ca1e826c76b3765683ba85db842328ca23ebc928ce1c3f369719559148.mp3",
+      "bytes": 61065,
+      "sha256": "eb88967ff45aea49d49799d89e9aebb28f9d3ed5fc38a2a4c3cd665d93179bb8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Change all prior observations to “tray guard” as if that name had been confirmed from the outset.": {
+      "file": "audio/e30fa5a102bd9d56b5563848090ea2a03636f8d505251159f3fd1333bdf1c61a.mp3",
+      "bytes": 81963,
+      "sha256": "ee6acfe3a63c73d40e57dd9d3eaf2e5f4a9a272b84eeeef4344fcd43eae2eba6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The package takeaway tripped again. Did the motor fault come back after lunch? The restart bought us a little time. I’m trying to work out whether the second call came in after lunch or whether we’re looking at a late entry for the first one.": {
+      "file": "audio/a8bba16508dd269ed7ce8d7b7cf257c4e044b1edde8e14cad509c2152659c187.mp3",
+      "bytes": 203171,
+      "sha256": "2a86f5cd19919322a136177e41dcec4dd1fd4dfc23bb90bfcf3a8af0a095ffa4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
