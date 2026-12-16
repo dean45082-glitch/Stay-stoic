@@ -19275,6 +19275,216 @@
       "sha256": "4f25921e889957e14c443fc33fcb6a5c9e9f7c2be12d36a22430d9d9e8618c47",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "The chart is definitely wrong.": {
+      "file": "audio/d49f199bb4e95241dc777396b618f83ea06f67d0ec8a06548da7d894158d5284.mp3",
+      "bytes": 23448,
+      "sha256": "39d963b75543c9cbe244ac6dbd62603eaa2de7e364e17b63476247a7e8eb4432",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The AA reported that the item would not fit.": {
+      "file": "audio/e7239c3f063ae0c192a0eb197af9aa004d95cce004f998ff3cfd9379e7f4492f.mp3",
+      "bytes": 38077,
+      "sha256": "5aff0fdedcced129b1cc18e1183deec5879713cbeb99d4b685d0a51602c88b4b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The AA deliberately ignored guidance.": {
+      "file": "audio/eb34a18f5df57e0f5d983b269df316389d52d97ca6acaa1b9ad11e1a64c3fb01.mp3",
+      "bytes": 34315,
+      "sha256": "c48ce5c25675c3798cddc0b38738339c1b15d29359595e511c4a0f569127815c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The account supports the reported fit concern, not the other conclusions.": {
+      "file": "audio/81b1adcab67c08a8b013c9f88ad7e09d54bfb0c43376271d35f07fd2125a4c9a.mp3",
+      "bytes": 69424,
+      "sha256": "d705eaa694a879ce8e0c3d64fd9d3a728793fb8c60f563d2d9a1252d1df77710",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "A rejection recurs despite reported chart use. Choose the strongest next question.": {
+      "file": "audio/04339dc16f5a5b7694a44f8aa0075c34ee7827d9e60151342193482729774b28.mp3",
+      "bytes": 71514,
+      "sha256": "f651abde93ea5a9791c3eef1cec64e2100a31e5d141984e389a490e0d5927716",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "What rejection information is available for that package?": {
+      "file": "audio/44d565533d9c6b4e8c7e2acbad92d0a87efe9ca50fb5b2f3d44957cee0a9cc8b.mp3",
+      "bytes": 47272,
+      "sha256": "d7e072f1ff7ade8cfeb7a1a104db477209b56e269117807e0f71e26a3e5f0ecf",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Can we ignore this rejection?": {
+      "file": "audio/aaba05effbbd2a67c6dd644e1c0ac63865c7dd1df6113012a108b326c0726b6f.mp3",
+      "bytes": 27210,
+      "sha256": "4e84dfb4cf66dbb785d0847c1bd935207e548a64929f7893b71958389f835108",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Why did you choose the wrong box again?": {
+      "file": "audio/25d2341d864829eedf373244b4ac9687a18755d7bb39240433e217e74645c5d2.mp3",
+      "bytes": 33061,
+      "sha256": "00cbdbacd86ee820122bdad2b6c8c430c42eb18f26d1aa1c186c71e07c250c41",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Available rejection details can clarify the problem without presuming its cause.": {
+      "file": "audio/f3fed0bb5e053542208e0a437f1e5dcb14c44c961f1ee5f5e797bd26d262a9d8.mp3",
+      "bytes": 71514,
+      "sha256": "35bd4609d0e57e83685bc049a5f90c462cb1284be31183339596aa601c8b3b0b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of order in warehouse English.": {
+      "file": "audio/e648a9aaa15c14c68bbb745524cf76215a8ece59562ee4aab7245831ae0b789c.mp3",
+      "bytes": 40585,
+      "sha256": "5e03a005fb4381695cf59abd088256ccc88f9e23fd16524d833ee1268c40e47f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A request for goods": {
+      "file": "audio/b00e8150e31a7f840ca66ca6f4a2ea8a7600d948edc38c89f970b48a888b5db8.mp3",
+      "bytes": 18851,
+      "sha256": "f67dc9269305eb2e85635759552102b8c96dbc68c7851ebcab426060fe5d8664",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The associate says: I don’t remember why I selected that box. What is the best reply?": {
+      "file": "audio/a475fe8348de1597d26567c95ded439008fd91fb5c330415b53a3512cdbe60c8.mp3",
+      "bytes": 71514,
+      "sha256": "ca5830804b7a8bb072d4a1fcc38b6b411b3820cb2b5ad6bfd717d744dde2f224",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Compare accounts without inferring blame.": {
+      "file": "audio/28d56f15ea1c778459424761bf4e7197089916a1116c2162fb47daa955014823.mp3",
+      "bytes": 33061,
+      "sha256": "002082732eadbef20fbd6c5106b72d201ce42a8aa3c7683c69715ff21703798a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Use reported, discrepancy and follow up. Maximum three sentences/55 words or 30 seconds. Do not attribute missing items to the fault without evidence.": {
+      "file": "audio/634294df04902fa640975a1189617c718d6c27fc768e7643895bafd022e43ad0.mp3",
+      "bytes": 162211,
+      "sha256": "0fca893a20c8cf2f65afed42aa487d536d20e6a0c9621377c1f8281c8e6f507b",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The associate reported a station issue, but its connection to the missing items remains unclear. I’ll follow up to clarify the discrepancy.": {
+      "file": "audio/d7019b45cef8ed9263d99e45181211ed2f16ff8d116b39f45130dc6b2f5cba55.mp3",
+      "bytes": 117071,
+      "sha256": "04967a46bef135ee686806da9a59e21f606bcb4bff52844c2fa3bb68a482b9d2",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Accounts disagree about contact. Which conclusion is appropriate?": {
+      "file": "audio/be002f1939d7b9206e4757b7f398927d2c3f48f1d37b3c06cb2a772f45c6de5f.mp3",
+      "bytes": 61065,
+      "sha256": "c21872f211c9ffbb4cc33221acefa40d4a5b19044d069dc50b3d7f3d7e4c609a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The equipment caused the discrepancy.": {
+      "file": "audio/e6cbf8c3c2da9a0f76d0b7a2ccd8dfbeb50ac053e18df3cd2ebf4174d6a6cbb1.mp3",
+      "bytes": 33061,
+      "sha256": "475ffd138a8dcd5443cf4b73b84f87dde251a2cfcef492ae9d0fdbc21756baf6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The accounts differ and require clarification.": {
+      "file": "audio/e8e738da7033d3d27d210352602e05465afcfab0d007332fc426ba00374834ff.mp3",
+      "bytes": 36823,
+      "sha256": "15a2311f360afca01ae70950ea056fb09cd3e5a6f3fff355ca26c14bd6e8a41b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "One associate is definitely lying.": {
+      "file": "audio/a5adbece0bfa038db1c08ea6335f5ac885b34fca9108908292858e3a35a404c6.mp3",
+      "bytes": 32225,
+      "sha256": "f2f6cd035f3f95f1d2182a163719c8cd57654ef233d0e439e28a719d673a98f0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "A discrepancy alone does not establish dishonesty or a mechanical cause.": {
+      "file": "audio/8076560f761d81a6e6f1ceab93480e56b6fa538e3965166a74c9c9937542d6c0.mp3",
+      "bytes": 72350,
+      "sha256": "4af46b5ee439edba2e0ff254ad48aec6edcc5249882451218d2db7324e2bb57f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A station fault is reported. Select the accurate note.": {
+      "file": "audio/d5f34fcbb6ebb7aab3b2221388cece9917c2c23d9d8caa7d61a766f8acae2a46.mp3",
+      "bytes": 46436,
+      "sha256": "db481eec76f4b6e5508b0b8de25831fce1c4be216b527afb94900ff187a40e94",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "There was no relevant equipment concern.": {
+      "file": "audio/6ace8b6aaf87d0926b6319f64e3bf980d4805e22a1ed9e94a224141972bbcd1d.mp3",
+      "bytes": 33897,
+      "sha256": "82aafbb4880f99bfed349e69e2cb608dded1a0b658fe1a99d7315f66b47d8539",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A station issue was reported; its relationship to the missing items is unconfirmed.": {
+      "file": "audio/5edcf57e93ad6496165474930b67cb5afd35ba2102e65db39a89c0a83e7ad635.mp3",
+      "bytes": 72350,
+      "sha256": "6180b524ef9321e8cb227928ce4b699d5cbcc1b5cf2af0b3fb75f9ad7e0fddb4",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The reported station issue caused all missing items.": {
+      "file": "audio/2c799f026e882c8c521691ff45d757577c53658a3457c94763cfeca5d59c4364.mp3",
+      "bytes": 44764,
+      "sha256": "bfc859db83c5cb229309a905480f8e345a9a30519922db7c662715f03f37a2b2",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The note preserves both the report and the uncertainty about causation.": {
+      "file": "audio/ef3e97a8ab369f86ddbe6bc6687aee38c5b0122535e083de9afb25eab6f24785.mp3",
+      "bytes": 62736,
+      "sha256": "5e49ee60f3a3e4f3c5db669d2db1cfcdc176255ae4ff2b60acffc37ab74e8b19",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Choose the meaning of consignment in warehouse English.": {
+      "file": "audio/69b45816bfe17f692fe69896f1e370423fff94d63447fde61e8a7ed492a6c50a.mp3",
+      "bytes": 41838,
+      "sha256": "52b849db429629753dbcbc03d14fd4fcc0f2bc2f8adb16f2387207388b0977ab",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Goods sent as one shipment or entrusted for delivery": {
+      "file": "audio/adea1350e73e869e7c8a4b4e6f8520d350828e5f014e7325aa919c3f8704c3bb.mp3",
+      "bytes": 45600,
+      "sha256": "9efc3826ae2d310c2c93693d52ccc32a0cb1f9f5fcb558a8d2966c5d2cf93bf6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The associate says: No one approached me about those items, as far as I remember. What is the best reply?": {
+      "file": "audio/eddca7675dcaf9e6a0d04559db4ef6218ad184c61b3f342e7d57ee9c9942038c.mp3",
+      "bytes": 87814,
+      "sha256": "a63a281c63611ac3caa5be9d75a6b077f76271e4838c98eab947d3d0a0ae22aa",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Use might have to report uncertain past events.": {
+      "file": "audio/8e29e39db240e2a3da5345244d24744bba22e4a2175a40920ec83ece4c96a23e.mp3",
+      "bytes": 44346,
+      "sha256": "567c9c0202180a747fae8d5533dc517c3556ec46cdba7f5fc34ee2f5afb9ca6d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Use might have, confirmed and reviewed. Maximum three sentences/55 words or 30 seconds. Preserve uncertainty about the possible dropped item.": {
+      "file": "audio/5845ebf417dcf89933c4529ab144a046ee8cd773f452d62d6f2daefc4d7b27bb.mp3",
+      "bytes": 145910,
+      "sha256": "703deb7b6a3e05695b418b1b9bdfb2e864e3b211a4432389ef979067216bb51b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
