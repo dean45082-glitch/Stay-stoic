@@ -29999,6 +29999,132 @@
       "sha256": "bc6c60b2818a59f3435ecdf93b4b4d2b96b6c9d1b7a6b7464527ea4f0dac6a1a",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "How much extra output would it take to make up for the earlier loss and bring the cumulative total back to plan?": {
+      "file": "audio/501263d416907081a893eb9dfabc02ae6d356ac5a085bef42a15f8acebabe58f.mp3",
+      "bytes": 99099,
+      "sha256": "ba02b8caa00d0e9176245ad41a37da9aa72a2fef975da08d64d3f4562cac2cd4",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Six hundred an hour short.": {
+      "file": "audio/bf04c3aaabb0c29cd5098a853f4f834d40ed958b0e1ae3f69b775a9fba97ed9d.mp3",
+      "bytes": 24702,
+      "sha256": "ab63c628e2fca9a6d26d14a5c4eb0793308ab867a24e852deed83827772c2e9d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Current output is six hundred units per hour below target. At a constant pace, that would leave a gap of three hundred units in thirty minutes. I’ll reassess when the next actual count arrives.": {
+      "file": "audio/4ee1a423fb41ad77a11763521833aeec8b396b538718ce7ad2bfdfa64d097040.mp3",
+      "bytes": 148836,
+      "sha256": "d40793994a425e0d2253770ff9b1df87706918205393a1beba8bfbb4bebc53c3",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The throughput chart mixes hourly totals with a projected rate.": {
+      "file": "audio/edec684c9c7f67d6b589ce82c312d7e6720ec73b392498912c368b73def31e34.mp3",
+      "bytes": 53959,
+      "sha256": "90c28e9c3ecb263544fe43e6d808dd1be4d6143965e7aa96f48f61fa1b4da56e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Which series is measured output, and what time horizon does the projection assume?": {
+      "file": "audio/f0b5f89ad687efc6bcb8fd6b8dab5bb682bc4be31d88c7704f3452f03eafa980.mp3",
+      "bytes": 70260,
+      "sha256": "4ec8f7052117dad0ec85dcdfa01e3b1c7e4c26258e212c9dcbf66314fa1b9754",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "How far above the last forecast is the new projected rate?": {
+      "file": "audio/5ebcb1d3daafa24bc2fa30b0783a6ff2aaf7674a793690490eedb6d1dc0169c1.mp3",
+      "bytes": 50198,
+      "sha256": "2e9f2e350519bdf16d4ebc4d8c3c6237efefa40f501ad77af14e162e1add8499",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The throughput chart mixes hourly totals with a projected rate. Which series is measured output, and what time horizon does the projection assume?": {
+      "file": "audio/bb0abdadaf475157093dc92be3e3df7fb5154666711e9d5caa2282fb6482d8e3.mp3",
+      "bytes": 117907,
+      "sha256": "741a9536c3ae9172f10ab1705ca5b68b7645d5f3202e68b947188caf83d7e326",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "19,500 target versus 18,900 per hour. Project the difference over 30 minutes at the same pace.": {
+      "file": "audio/482798bbd95f97151b291768d69da00e1b480c5525af02c912b4f938b8697878.mp3",
+      "bytes": 103696,
+      "sha256": "6014fff5f4e7f8fc62818540927b4098833eb901f06638ba8d94e41a216d82ec",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "At the current pace, the gap is six hundred units per hour, or three hundred in half an hour.": {
+      "file": "audio/d1da3977493da9783c52652fd8092b130cb0e5fd2fa3a28d1996c780ba33c508.mp3",
+      "bytes": 77783,
+      "sha256": "addd26d4489a4d14fd3a1ee39a2136b4eaac7e9cc95607d2dad156821fcb4624",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Can we guarantee recovery by lunch?": {
+      "file": "audio/bfd4132e97f7b63053aa785c277ec3eefcbcce78216cff64741d35548437e223.mp3",
+      "bytes": 32225,
+      "sha256": "c75eea8043c42e494d93159d07607ba30f350564e0c136ba0c46deaeeb635d55",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "That depends on the remaining time and sustainable rate.": {
+      "file": "audio/6c84cfc3dc0cf135ace2a6d4be36f3fdd4298e22d29ff0b268d64fa9bdc87e92.mp3",
+      "bytes": 47690,
+      "sha256": "75c3132db4be28739d87b76fc50406a8f653ba15f33433afd82ff780702af12b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We can guarantee recovery if we use the improved ten-minute projection for the rest of the shift.": {
+      "file": "audio/d2988432cc2612e5bb9aa13bbb96a38e060979e14cf76d25c81c943c04d36bdb.mp3",
+      "bytes": 85724,
+      "sha256": "510da891e7946bcf8411476181d7cf0bb8cf1a68cec2c8cf9543e9e5a5fa5992",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Why report a three-hundred-unit risk over half an hour if the chart says six hundred short?": {
+      "file": "audio/600391a534077a6fd648aab01df13d5d311a84decf8b31288f77ebd3f70fa590.mp3",
+      "bytes": 73185,
+      "sha256": "18d4b9e58151aa5ef48b33aa85da7ce46e2032c93529666fc06ed6f22613fbf0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The hourly rate is six hundred below target. Over half an hour that implies a three-hundred-unit gap if the pace holds. I’d label it as a projection and report measured output separately.": {
+      "file": "audio/33e8631fa52e2eb6ce78a09aaeb6f5c4b5f28b430418b3be44633c8112500b72.mp3",
+      "bytes": 156359,
+      "sha256": "a036c97bf6c44b5843eef84d9f0fd91bef61c901cbf09e907ff6c6d862d722c6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We’re at eighteen thousand nine hundred units an hour. How far are we from the exercise target of nineteen thousand five hundred?": {
+      "file": "audio/c04c713af258ef2da7693f32b7c0c7df24d580744dd5d55ea88da625b6defa41.mp3",
+      "bytes": 102861,
+      "sha256": "64250b2745e48bc505f9a2bcdc6d6117856f49e1b04ff642e0d0d159357970ad",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The projection rises but actual output stays flat.": {
+      "file": "audio/cda8a7e4e9bdd10afa3cbea16aef9c0f653890400a256e41dc178660a5a6d9f2.mp3",
+      "bytes": 47690,
+      "sha256": "3a717fc3ba581f9736257464eb5e6a6e0841f625a3ffb1c61ebbe841ce67bf67",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Report the actual result first and label the projection.": {
+      "file": "audio/d09994adf99ed5f48e9d67dee052571b5cbbd4b860720eca0286ca2f750fc90a.mp3",
+      "bytes": 51034,
+      "sha256": "6f0be52ae6aac5ccaa11e139dc08cde0e000dd9f947c8f2a80b42d57e29f5fe4",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Raise the reported actual output to reflect the revised projection, subject to a later count.": {
+      "file": "audio/c2ae7281b32713a1061a2ff105aa82b1690e5e992973e5b32ba00fc3c2028e1d.mp3",
+      "bytes": 77783,
+      "sha256": "37a383a98d6fac01c5578ba207be90dd0e161f1470a7062c678f3a246cbc6f98",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
