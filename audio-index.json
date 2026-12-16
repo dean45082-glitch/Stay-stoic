@@ -24959,6 +24959,216 @@
       "sha256": "accadda6edb5d87ffee5efc841ca8ead9b624c69ace447fbf308c0c6e177da10",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "Four tray DJs for eighteen walls looks adequate on paper. Why ask for another set of eyes?": {
+      "file": "audio/dcd5c1a069f7036c94c32d0ab602dcd6fd49acb2899357aaca2f245b9a5afce2.mp3",
+      "bytes": 79873,
+      "sha256": "4ef34b14688d766bdff0b3f341af2f150cb971034c9001baecde197e9a050315",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Four people may cover eighteen walls under normal conditions. A frozen display removes visibility on one side, so I’d assign a live observer and check that the tray DJs can act on the reports.": {
+      "file": "audio/55ea1f764e287ce47973157a62390e8bfcfd4be18d2b9bd7880ae28a2f9f6ad5.mp3",
+      "bytes": 167644,
+      "sha256": "493f1a65701e44dd9b213f2da21b9d13c158fb51b96469ac2d0c83d38bdc6db8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "With eighteen walls and four tray DJs, who’s calling out spikes from the catwalk?": {
+      "file": "audio/bcb3ddf97c24d887bb64f0a5a589800656d0d425f47a579c5ca0f6a715234ee4.mp3",
+      "bytes": 71514,
+      "sha256": "0e76e2785fe71d9fb03280eec836a3f4959317de0ba13b847cd26feef1d0aa76",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A floater is free and wall seven is climbing.": {
+      "file": "audio/1eab9efac79744fb7dbf870533c49eb41b80d380f71980eff5b793a7ff3c2717.mp3",
+      "bytes": 38913,
+      "sha256": "0bdcf3064a6361d43529a7f0700e59eb8007030333899194dee0df5650db3b73",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Send the floater to the middle finger and request a live count.": {
+      "file": "audio/5d7a25adc35e766e4e95efe46f2cfc96760d77ea60f72574046af6be0a5a8726.mp3",
+      "bytes": 50198,
+      "sha256": "2343db83ab4335255f4be377f7b087e870a03a858b342574b56c877a0b6c2496",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Use the last visible odd-side reading to place the floater for the rest of the hour.": {
+      "file": "audio/c9d26315a531b865387a45dadf9c20d6caba24c23af300ac05f40afa68c5964d.mp3",
+      "bytes": 73185,
+      "sha256": "201923e316825048d0a43febdc4c92a101ef5e30a298ab7f9567010deaed65c8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can you tell the tech which rail came loose and where it’s mounted? The last note makes it sound as though we’re short a yellow cap. I only mentioned the color because there are two guides within arm’s reach of that display.": {
+      "file": "audio/b7696ff24e6a4d91805bc70624165b2f60cf8afc444022314c00bee4206acc09.mp3",
+      "bytes": 163047,
+      "sha256": "b7be03907c25bea149cc5e1a1a1b2107aa30e9822a73b57057bee5eb785f839a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The color distinguishes the affected guide from a neighboring one.": {
+      "file": "audio/3499ad59f5a5a6cf45f185db3fb5dec85f0ec35e7954772c67b1030f38db6d3d.mp3",
+      "bytes": 53123,
+      "sha256": "ce78d914c990f4bc1cfb42d4f115d5ada26e642576bcd3384fdfc5026dee4733",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The cap should be logged as the failed component on the guide.": {
+      "file": "audio/52757f6de32a6f85b20061764bd28099cb49b61cfb037eea90f3e5f507936a66.mp3",
+      "bytes": 45600,
+      "sha256": "c3dbe55eb7cbe7927519a77a9c6a30d29a78ff5dc6bb8e117721d7bc58830b9a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Both guides need to be listed as detached until the location is confirmed.": {
+      "file": "audio/cc628a7448e9cb69ede7404abecca70df3e32e26fcc7de9c37f833c958f13020.mp3",
+      "bytes": 60647,
+      "sha256": "27f2324e34f274ee0702d9b0fcbb9fec618cf9d27eb9aaa68e7ce69b1a28c6a1",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "“Only mentioned” narrows the function of the color detail to identification.": {
+      "file": "audio/2cc5333e3dd3863529b2ff26c964ba31086a6202e5aa5d74b527fd641354959a.mp3",
+      "bytes": 68588,
+      "sha256": "f3aea61b68fbe465d3215bde4ea85018d86568de13b2cce1c9ddb9e87ba211f5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "It’s the side guide rail beside the pick-to-light display.": {
+      "file": "audio/9132af8857c01ead24da1075da95b04f3fe1619dbe9159dca3b6aa5ef412e0c0.mp3",
+      "bytes": 51034,
+      "sha256": "09ef867f81e6e2334ba514a83abf23dd60b227af116d3972c3a5c77bfdda041a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The affected guide is identifiable by its yellow end cap beside the display.": {
+      "file": "audio/42116fef750e4e5f65df4532a20d53a8dd652d0c8f2a7ca396b50bcd9427396c.mp3",
+      "bytes": 71514,
+      "sha256": "c621e9fdb785452c461e53c6d42356e6c05b21d655559e9448e9a74cc6a92999",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The guide has blank from its bracket, although the yellow cap is still attached.": {
+      "file": "audio/9d35899dbc9a84514cb1473f8aa015dbc78a68f6a5e58043f28a483fd6fa784c.mp3",
+      "bytes": 67752,
+      "sha256": "84ee83ab100beaef3e6339a835c12f696bee62ae586decb3fb1337daf4dc9a84",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "come loose": {
+      "file": "audio/ebe41f2a925510cae8e284ae6eb0c1656c5072f2ea9a9f0a5be14ff0ef34b82a.mp3",
+      "bytes": 13835,
+      "sha256": "12ed7ea165017b1d1e787367ab8dcb483675b4ec92d2255120cfb05569474aa7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "worn through": {
+      "file": "audio/c16bf882debd1a7f427e1a371b4309241b85ca204972f01fe98196ff484169b8.mp3",
+      "bytes": 12999,
+      "sha256": "a5bccb2487f68a2909f01aa708c6f9cf42845d52e4c8386150b08d04f56d8ab7",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "been removed": {
+      "file": "audio/a13a0d43279236de3b92e96de6661f24c75921fc67954428dd48ea679b77510b.mp3",
+      "bytes": 14253,
+      "sha256": "3bdc4e696866708f84ef83afdc6e87feabfc180aeb5a1444e1f82c815fab774a",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The guide has come loose from its bracket, although the yellow cap is still attached.": {
+      "file": "audio/f203e0a715c1071e91fcd54710d1bd5153587de0d4ac98c91b4fb1e8ded22513.mp3",
+      "bytes": 65662,
+      "sha256": "c3c3a71812dd1be5bc1e0aca97adead8bb09d620d6f6620083ca5e9024ecf719",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Loose rail by the display.": {
+      "file": "audio/c5441d7b06e163c02f694850311c14a1d393a857710b299cdd7f6d13e803b56e.mp3",
+      "bytes": 27210,
+      "sha256": "eaaf6ad42ca103295f819f00a76dea91272b3ea37281fe6048959d13afadcb63",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The reported component is the side guide rail adjacent to the pick-to-light display. I’ll confirm its precise mounting location with the technician so the correct guide can be identified.": {
+      "file": "audio/3f267fd8fb9cdf022d29afdb2b99fb3786fd0882991fee5f840ec53f1b72b8e7.mp3",
+      "bytes": 158449,
+      "sha256": "693db88762f985ac1c8b7e5e5768b7d097669847a409f6bf36f8a437be0f6059",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The rail with the yellow safety end cap is detached from its mounting bracket on the roller conveyor.": {
+      "file": "audio/88797eea625ba48a7a76a6ff192619ef9c8beaea5d00ff9e0dd647e4c87a2621.mp3",
+      "bytes": 80709,
+      "sha256": "48111cbb62c1556de1d45636cf0903baad1db0fbe8a730d642d8a62dc600b241",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Can you confirm where the rail has separated from the bracket and read back the station label?": {
+      "file": "audio/3ae81629ead6037f76deffc977913874ff9174bfda83cbb787a827472548a32a.mp3",
+      "bytes": 67752,
+      "sha256": "fca102b8b712e14e46a93cece1d50424bc08d71eb03f2ddc91eaf741d2c64b1d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Can you confirm whether both rails use the same color cap?": {
+      "file": "audio/a7b81f9bb7757a6a94f2f9011db3320f476bb4dcc2747e898156592da625bf6a.mp3",
+      "bytes": 48526,
+      "sha256": "10db028d47737f836ca573aa700297ec38edc4fac45119512614a75421143d84",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The rail with the yellow safety end cap is detached from its mounting bracket on the roller conveyor. Can you confirm where the rail has separated from the bracket and read back the station label?": {
+      "file": "audio/f18b2a6e8fda1b7878c2353e95a9f4b26ab1d9b52bd692fc9ec596f965877352.mp3",
+      "bytes": 140895,
+      "sha256": "855a1b1a126d4d29816d17874594d978ee414588cb082ad90a90ad6d2fdfa27f",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "One guide rail is loose. Cause and repair time are unknown. Give a precise report and one question for RME.": {
+      "file": "audio/3e41cf2b5f234cd360726cf2d67ba34e205b8abb9d8cf3095ed30d13a9eeaff5.mp3",
+      "bytes": 112474,
+      "sha256": "27c60a974b0943cf9392358d74d9688da3c11010680d2e567ae82b7186564d38",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "One loose rail was reported. The cause and repair time are unknown.": {
+      "file": "audio/f8de202cc9abe417972620a1db46f9067847070ba87a6d6720308375194aab9f.mp3",
+      "bytes": 55213,
+      "sha256": "24f949c57c08de24c1c978e7948d12e6785cdbeecdfa96a94b82bb717b9e7cc3",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Is the yellow cap itself missing?": {
+      "file": "audio/570f5f04fadb4427480fb1d7c6804405dedb224b793a4b58070add1c9eb2998d.mp3",
+      "bytes": 26374,
+      "sha256": "13d18ef496434e70db0089adafa02c2c1ba8d65862bb80a5bc976e3752457a91",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The cap identifies the rail. The bracket connection is the issue.": {
+      "file": "audio/574103d2f209fa875c6636425f08c18502ef46e84dc5e74cecff0414dc288439.mp3",
+      "bytes": 53123,
+      "sha256": "bd6a99fdde9c87d69c3d2b304c9bf290dc09ed10143c8b23902b851846209c6c",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Yes, the missing cap is the easiest way to identify the guide that came loose.": {
+      "file": "audio/a4b134aa84ea643c03941986f4351c87b0f043a3d3932d50023829eeb44e704f.mp3",
+      "bytes": 64826,
+      "sha256": "eed37d5a8cb79f26ef9343044fc2fa5748bf2b5d7a21ee59ae2eddbcadef0995",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "If we know which part is loose, why can’t we include a repair estimate in the same update?": {
+      "file": "audio/948a02c3f91c1ba23fedcfe0d1c4df27a4408a3b4a030de0d8c16a03c4dc6bbd.mp3",
+      "bytes": 68588,
+      "sha256": "ce67237e9262f62f3ba93b8bd59f63a0d5158321e521f7423e4e4431e3180b41",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
