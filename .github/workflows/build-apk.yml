@@ -30,7 +30,7 @@ jobs:
           git -C audio-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
           node scripts/flash-run.cjs audio-store
-      - name: Fill Amazon then Peak Season under the Starter balance
+      - name: Extend Peak Season with verified remaining credits
         env:
           XI_KEY: ${{ secrets.ELEVENLABS_API_KEY_SECONDARY }}
         run: node scripts/flash-run.cjs audio-store --live
@@ -38,7 +38,7 @@ jobs:
         if: always()
         run: |
           node - <<'NODE'
-          const fs=require('node:fs'),base='audio-store/',out='delta/',ledger=JSON.parse(fs.readFileSync(base+'ledger.json')),batch='amazon-peak-flash-20261216';
+          const fs=require('node:fs'),base='audio-store/',out='delta/',ledger=JSON.parse(fs.readFileSync(base+'ledger.json')),batch='peak-8-46-flash-20261216';
           if(!ledger.batches[batch]) process.exit(0);
           fs.mkdirSync(out+'audio',{recursive:true});
           for(const [id,r] of Object.entries(ledger.entries)) if(r.batch===batch&&r.status==='complete')fs.copyFileSync(base+'audio/'+id+'.mp3',out+'audio/'+id+'.mp3');
@@ -48,6 +48,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Stay-Stoic-Flash-dec16
+          name: Stay-Stoic-Flash-peak-extra
           path: delta
           if-no-files-found: warn

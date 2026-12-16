@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
-const model='eleven_flash_v2_5', batch='amazon-peak-flash-20261216', limit=30160;
+const model='eleven_flash_v2_5', batch='peak-8-46-flash-20261216', limit=18109;
 const labels=['Eminem style','New Yorker Sifrino','New Yorker super slam','Maine Guy','Atlanta real','LA guy'];
 const fixed=['Give a short handover.','Say what is confirmed and what still needs a check.','Give a brief update for the changed situation.','Include the next check if it is relevant.','What does this original message communicate?','Choose the most accurate update.'];
 function parts(t){
@@ -37,7 +37,7 @@ function buttons(root){
   }
   for(const k of l.vocabulary_ids)A(voc.get(k));
  }
- for(const l of p.filter(l=>l.day>=1&&l.day<=7)){
+ for(const l of p.filter(l=>l.day>=1&&l.day<=46)){
   const P=t=>add(4,l.day,t);
   w.StoicPeakExercises(l).forEach((x,i)=>{
    for(const t of i===8?['01','03','07'].map(k=>l.clips[k].text):x.source.map(s=>s[1]))P(t);
@@ -77,7 +77,7 @@ function plan(root,index){
  const balance=voices.map((voice,i)=>({voice,i,count:0,cost:0}));
  const ordered=[...groups.values()].sort((a,b)=>b.items.length-a.items.length||b.cost-a.cost);
  for(const g of ordered){
-   const options=balance.filter(b=>b.count+g.items.length<=124+(b.i<4?1:0));
+   const options=balance.filter(b=>b.count+g.items.length<=183+(b.i>=4?1:0));
    options.sort((a,b)=>a.cost-b.cost||a.count-b.count||a.i-b.i);
    const b=options[0];b.count+=g.items.length;b.cost+=g.cost;
    for(const it of g.items){

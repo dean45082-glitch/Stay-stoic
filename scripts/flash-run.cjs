@@ -7,7 +7,7 @@ const live=process.argv.includes('--live');
 const read=f=>JSON.parse(fs.readFileSync(path.join(store,f),'utf8'));
 const write=(f,d)=>fs.writeFileSync(path.join(store,f),d);
 const ledger=read('ledger.json'),idx=read('audio-index.json'),entries=idx.entries;
-const base='22a2576e8f6481c5bc979568bb7cdbf1450c5214';
+const base='1dde082d34c85be3be6bfcb092b808c2db0a2b9e';
 const key=process.env.XI_KEY;
 const git=(...args)=>exec('git',args,{cwd:store,stdio:'pipe',timeout:120000}).toString().trim();
 const clips='fragments/'+batch;
@@ -57,12 +57,16 @@ function save(message){
 async function run(){
  const {tasks,items,summary,rows,voices}=plan(root,idx);
  console.log(JSON.stringify(summary));
- assert.equal(summary.fingerprint,'d2edc2c3b891ede3a88e4bdcc2846438645d2a6df355db3e066af1d26f5510f7');
- assert.equal(summary.estimate,30044);assert.equal(summary.aliases,0);
- assert.equal(Object.keys(old).length,2453);
+ assert.equal(summary.fingerprint,'128e3eb7d7401fe888bc9666ab7bb584cd02c7bbb809727e84249d34d2dbd081');
+ assert.equal(summary.estimate,44764);
+ const first=ledger.batches['amazon-peak-flash-20261216'];
+ assert(first.status==='complete'&&first.completed===748&&first.reported===11935&&first.measured===754);
+ assert(first.reported+limit===30044);
+ assert(items.length===1099&&items.every(x=>x.m===4&&x.d>=8&&x.d<=46&&x.parts.length===1));assert.equal(summary.aliases,0);
+ assert.equal(Object.keys(old).length,3201);
  assert(!ledger.batches[batch]);
  const files=new Map(Object.values(old).map(r=>[r.file,r]));
- assert.equal(files.size,1966);
+ assert.equal(files.size,2714);
  for(const [f,r] of files){
   assert(/^audio\/[a-f0-9]{64}\.mp3$/.test(f));assert.equal(hash(fs.readFileSync(path.join(store,f))),r.sha256);
   assert.equal(ledger.entries[f.slice(6,-4)].sha256,r.sha256);
@@ -82,7 +86,7 @@ async function run(){
  assert.equal(git('ls-remote','origin','refs/heads/audio-assets').split(/\s/)[0],base);
  const sub=await api('/v1/user/subscription');
  if(sub){
-  assert.equal(sub.tier,'starter');assert(sub.character_limit-sub.character_count>=summary.estimate,'Credits insufficient');
+  assert.equal(sub.tier,'starter');assert(sub.character_limit-sub.character_count>=limit,'Credits insufficient');
  }
  for(const v of voices){
   const data=await api('/v2/voices?search='+encodeURIComponent(v.label));
@@ -92,7 +96,7 @@ async function run(){
  const samples=[...files.keys()].slice(0,2).map(f=>fs.readFileSync(path.join(store,f)));
  join(samples);
  const report=ledger.batches[batch]={...summary,status:'running',cap:limit,completed:0,calls:0,accounted:0,measured:0,reported:0,fragments:{}};
- save('Reserve single Flash batch for Amazon and Peak Season');
+ save('Reserve additional Peak Season under observed remaining credits');
  fs.mkdirSync(path.join(store,clips),{recursive:true});
  const done=new Set();
  const audio=q=>fs.readFileSync(path.join(store,q.file));
@@ -102,6 +106,7 @@ async function run(){
   fs.writeFileSync(path.join(store,q.file),data,{flag:'wx'});
   if(Number.isFinite(actual)&&actual>=0){report.measured++;report.reported+=actual;}
   report.calls++;
+  if(Number.isFinite(actual)&&actual>0&&actual<=q.cost)report.accounted-=q.cost-actual;
   q.meta={bytes:data.length,sha256:hash(data),voiceId:q.voice.id,voiceLabel:q.voice.label,modelId:model,estimatedCredits:q.cost,reported:actual};
   if(q.split)report.fragments[q.id]=q.meta;
   assert(data.length>1000);pcm(data);
@@ -127,7 +132,13 @@ async function run(){
    const n=next===0?1:2;
    const step=tasks.slice(next,next+n);
    const reserve=step.reduce((s,t)=>s+t.cost,0);
-   assert(report.accounted+reserve<=limit);
+   if(report.accounted+reserve>limit)break;
+   if(step.some(q=>q.d>7&&q.d!==tasks[next-1]?.d)){
+    const d=step.at(-1).d;
+    const dayCost=tasks.filter(q=>q.d===d).reduce((s,q)=>s+[...q.t].length,0);
+    const forecast=report.measured===report.calls&&report.calls>50&&report.reported<=0.42*tasks.slice(0,next).reduce((s,q)=>s+q.cost,0)?0.203:0.51;
+    if(report.accounted+Math.ceil(forecast*dayCost)>limit)break;
+   }
    report.accounted+=reserve;
    const results=await Promise.allSettled(step.map(issue));
    next+=step.length;
@@ -139,17 +150,17 @@ async function run(){
     if(next!==tasks.length)save('Save Flash checkpoint '+next+' of '+tasks.length);
    }
   }
-  assert.equal(report.completed,748);
+  assert.equal(report.completed,next);
   for(const [t,e] of Object.entries(old))assert.deepEqual(entries[t],e);
-  for(const r of rows)assert((r.key&&entries[r.key])||entries[r.t]);
-  for(const i of items)assert.equal(hash(fs.readFileSync(path.join(store,entries[i.t].file))),entries[i.t].sha256);
-  report.status='complete';
+  for(const r of rows.filter(r=>r.m===3||r.d<report.lastDay||next===tasks.length))assert((r.key&&entries[r.key])||entries[r.t]);
+  for(const i of items.slice(0,next))assert.equal(hash(fs.readFileSync(path.join(store,entries[i.t].file))),entries[i.t].sha256);
+  report.status=next===tasks.length?'complete':'budget-stop';
  }catch(e){
   report.status='stopped';
   save('Preserve completed Flash files after interruption');
   throw e;
  }
- save('Complete Amazon daily lessons and Peak Season days 1 to 7 with Flash');
+ save('Preserve verified additional Peak Season Flash audio under total cap');
  console.log(JSON.stringify({...report,fragments:Object.keys(report.fragments).length}));
 }
 run().catch(e=>{console.error(e.message.slice(0,250));process.exitCode=1;});
