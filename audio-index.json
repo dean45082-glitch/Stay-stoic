@@ -28319,6 +28319,216 @@
       "sha256": "80cc0ebb2fb2c013cefdcf5556060fc184e418b9554b9943a0b6d7d858387928",
       "voiceId": "J4bIp70tzyazNCFxUfjl",
       "voiceLabel": "LA guy"
+    },
+    "The chute looks full, but Pack says one unit is missing. Can you walk me through the handoff?": {
+      "file": "audio/5b78df6ea318f8bdb5887ef64d781e2b1406d2064d66ad21faa4c582cc72c0da.mp3",
+      "bytes": 71514,
+      "sha256": "8842bf7f2c3cc9212ef74cd54dbe5f4404bbe1f86020a4f8d7e1c27f61976277",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The order was reassigned during the interval.": {
+      "file": "audio/f1c9b6ab7d43288c8ed77425db41c82cf7b977022a32d1a0144dcbe68b21f16b.mp3",
+      "bytes": 38913,
+      "sha256": "dfced921d25a57babb58aacd318179f4d2cbdf19cba1cbeec7e3fd02361d06b3",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Rebuild the timeline across both assignments.": {
+      "file": "audio/e800e4ea39572b72140b19090ee22ef4d4891a8aa7d62ab8cfd106c5325e11ee.mp3",
+      "bytes": 35987,
+      "sha256": "965ea69c844ad83e29815d78603cc9190892be389572753a7cad6dd23b6d2da2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Replace the original chute with the new one throughout the timeline so the record is consistent.": {
+      "file": "audio/87bf797e09ac21e49b331b39cdf77075447811b3efbab3734349ea28f0707de4.mp3",
+      "bytes": 79037,
+      "sha256": "3a13f15857f34d1361cd24e23c191a21a4237dff0a95748e41df3a3225c3dd18",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Three defects showed up in fifteen minutes. Is that one wall or one packer? I’d be slow to single anyone out from that chart. Three in fifteen minutes catches the eye, but it matters how much work went through each side in the first place.": {
+      "file": "audio/ad618ff720b7ee0c4c617d1499b0232cc4594acfdbb6e8d86fe29819daee7723.mp3",
+      "bytes": 190632,
+      "sha256": "9f1940dc1677306c7ea98d8468b65633aa49986fa115e1386785a43d7b0a44b8",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The lead wants comparable exposure before interpreting counts as individual performance.": {
+      "file": "audio/716224172cdb3239650fc3961c8db7edf1a2afe8fc0062d085319f698383e420.mp3",
+      "bytes": 80709,
+      "sha256": "a96184f08f0877ef08ee59cb360969599113b64584730bbbd8dfa08537f8acb3",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The station with the highest number of defects should be treated as the rate outlier.": {
+      "file": "audio/7c561fbbbfae7cf10f9eee9dfc237d182659b55acf1ef44c257820e3993f30d3.mp3",
+      "bytes": 71514,
+      "sha256": "d134dd1f88d6f4575dcd84e943bb83680f88e691bbc5bf13215c75467958eadb",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The short window makes all three observed defects unsuitable for reporting.": {
+      "file": "audio/bae37b8d8e8e0681e45cf0cd3ddbf9563adf1a8abedf4a434691f810160828ab.mp3",
+      "bytes": 65662,
+      "sha256": "49e2bac150434da6342e2b1a074571da3f8e946261176c9a84a14cc4f8f588fb",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The speaker questions attribution, not whether the reported events occurred.": {
+      "file": "audio/9578bed80ab31de7bc1c1c7c53d63e597d8326410451c5343f4f566bb1a44320.mp3",
+      "bytes": 68588,
+      "sha256": "04875434f31388c9fd19367918cb7892167e1a7197aeea74f80298e8443cd43a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The chart groups by wall. I’ll check the individual breakdown.": {
+      "file": "audio/33651530ef9dac250cad863dfcb5955aa315db2861f4197cc9ad93a1a54e6ad9.mp3",
+      "bytes": 51034,
+      "sha256": "64ac4ec8c75790a9786bf93e34c58fe5016061973adb741d578aa84743ba7a75",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "I’ll review the station breakdown before attributing the defects to an individual.": {
+      "file": "audio/57456bd4a0d70d055c9e836cb9124ef47c3653580920dfb35c1f09a61f5fa0e7.mp3",
+      "bytes": 67334,
+      "sha256": "d0c242e986c535bd79ecbc25b0d7a9adac78598eddc9ada84a2f82a4f301c5d3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Could you blank the total by shift and station so we can compare like with like?": {
+      "file": "audio/be357fe700b38570c791fd55b36841a6c83627c3e965b7ad13749f60da027664.mp3",
+      "bytes": 67752,
+      "sha256": "26636bba5f9e2a45bdbf5162e12ddad2ba66873e69a8078192ba06deaafc7e0a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "break down": {
+      "file": "audio/781ec7f4cb2ff25c02c037b256e06b7c0cf2ed9542b604df5681b6be9117fbfc.mp3",
+      "bytes": 13835,
+      "sha256": "d1dc9b5a2b0a4b65c7ee0b9befa5427a85e206c9fc6332f0ddee0926bb2d0920",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "roll up": {
+      "file": "audio/fe3dd1c45a5fc54ba12794fbf78979b7955394e1989dd9fd1f3c4c87757310b6.mp3",
+      "bytes": 12163,
+      "sha256": "af00f1ce3b94d18ea808605f3eaee9095e2bac8b336237be7fa136b962b7b2d2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "round off": {
+      "file": "audio/866444d407d7781f90770272f43b79023265b9abc6adfa253d1db6e62e61c1b1.mp3",
+      "bytes": 14253,
+      "sha256": "476339644360b73e7f565f65f9e3c6ea6713051e7fa0cd0b690f342ad039c592",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Could you break down the total by shift and station so we can compare like with like?": {
+      "file": "audio/efcd6051aeca404e25e6f4a365bba05f130e9a54b1db8821ed79fa1c28aa4247.mp3",
+      "bytes": 67334,
+      "sha256": "1f4417374ef8f8c7de3d921b6fb9601c5ff67b5072ea97754639a58be5b0a6d2",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Wall total only. Checking stations.": {
+      "file": "audio/0da3d21a553ca21e06ae18d33ad03591f63bcff32bcd7216b10080b8589aeec2.mp3",
+      "bytes": 38077,
+      "sha256": "fa1cda6646ecd962cce1fc3442d945f57cbd0937845829ac20c3947889e9f561",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Three defects were reported within fifteen minutes. The chart groups events by wall, so I’ll compare station-level counts and processed volume before assessing whether the issue is concentrated.": {
+      "file": "audio/75ae5cbefd64a16bd0998ce9e3987605bc34eeca05bb33658be79157b92ff905.mp3",
+      "bytes": 160121,
+      "sha256": "e766c3f45d1e245d410662c4bb7781c77f0370fad2143147ef1b98645ce9af1d",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The chart combines two shifts under the same wall label.": {
+      "file": "audio/1024104f8e149cfd16dc53144987234138e121103ba35f51f4d15f999603e152.mp3",
+      "bytes": 51034,
+      "sha256": "1ae7a1ca43e20e79a30840d34f240582cb889cc8f3edb8560145e52317ca05a3",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "What were the units processed and defect counts per station in that same window?": {
+      "file": "audio/97b754e097b2f645abba1ccd092d79c89960cf0853a71c7bfdef6da43742fbf7.mp3",
+      "bytes": 73185,
+      "sha256": "a18c8e2e26e39934f3ce47a611521546aed2d116dfefc73e1e75b3762596180a",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Which wall has the highest cumulative count across both shifts?": {
+      "file": "audio/eaa040e9b80180abbb5e4d90c81fba8cedd838a383902adfa5d084896e133b0c.mp3",
+      "bytes": 51452,
+      "sha256": "15b32aa9e9546bc5c0c5aba4653746c4ba157f49766f3865f23d2c4642879e41",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The chart combines two shifts under the same wall label. What were the units processed and defect counts per station in that same window?": {
+      "file": "audio/fffb7590f956c233a6eba1d20d82b4fe914db0121bb8e298f14ccb35ba9c1de8.mp3",
+      "bytes": 107458,
+      "sha256": "6ac0f6437a83846d82729bad978de211103468d86f22547f68a51fb30a4abe66",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Three defects across two stations in fifteen minutes. What denominator would you need to compare defect rates?": {
+      "file": "audio/aaf00c6dafca738b42b63215a4da09d0e56c79af557e2773398bcc206fdb98b5.mp3",
+      "bytes": 98263,
+      "sha256": "7d07ba1e11c64e56c2a3dc52115356c36ee2815ea193bfb5434a9ffbad25d3b2",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Three defects came from two stations, so the wall total needs context.": {
+      "file": "audio/3a7f88d37a31ba58530a5d0e83dbd38e75685811fa48990c766868f1152031cd.mp3",
+      "bytes": 65662,
+      "sha256": "f9c8d02b41ca018f3f33d2cbe0203accef320862d1d47005124eefd5f4e27a23",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Can we identify a single outlier?": {
+      "file": "audio/6c08d8be0e15f3f6aae31e731bcf1d1cf41678537b1b59bef49734af4611d347.mp3",
+      "bytes": 33897,
+      "sha256": "931ea6e8a03ecfc8595239a658a49f27cb6bd0ef42b437967ac984457ecfcd92",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’d compare station counts and volume before naming one.": {
+      "file": "audio/940591bd8b9dc2b3088fb12457837e1cf63f41f56c32891a4ffafdd7516a93a8.mp3",
+      "bytes": 44346,
+      "sha256": "3f0612e5072d115261d9c0c226940be286ad0540401c702e580b8257cbf4d64f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Use the higher raw count to identify the outlier until the volume file arrives.": {
+      "file": "audio/4837b13004e8962c7f9657c55298551b137d7f809c25c5e1886329107c62ca45.mp3",
+      "bytes": 77783,
+      "sha256": "279bc070662e4183be4301ab2b8184677a44e34d75bd62a9b2eb4450c72bdf99",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Three across two stations in fifteen minutes sounds decisive. Why ask for the underlying volume?": {
+      "file": "audio/fbf1c8ff25b5dcc8382e192e9f94cc9e03030ccf96ea00e1154582a9cb5e52f4.mp3",
+      "bytes": 85724,
+      "sha256": "acfde895404867502578070c4524bc3488f56e2387b418e4a36341552e544817",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Counts flag a possible problem, but a fair comparison depends on the number of units processed. I’d compare each station’s defects per unit in the same fifteen minutes before identifying an outlier.": {
+      "file": "audio/e62121de98dbcf87ebde1c61106af4e31f4132ad7a5b89fbd33eba63bbbead93.mp3",
+      "bytes": 171824,
+      "sha256": "fc1406ab83a58a103cca066ee0ba4382df433cc62886278eeb6383d182225df5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Three defects showed up in fifteen minutes. Is that one wall or one packer?": {
+      "file": "audio/125503362c1ee1eed796c81243a5f18fc7217313c9531c06feca8608e4af784f.mp3",
+      "bytes": 63572,
+      "sha256": "1669416064735f8c79f933154b350c68111da4ac0d7ae27bb71c747a6af74f34",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
