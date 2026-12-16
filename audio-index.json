@@ -29159,6 +29159,216 @@
       "sha256": "ffc0a05a5928a26c2b56d8aaeaa2a98e87fd53396c0231ef961f37ae5a1843ff",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "The red flag controls inclusion unless the count falls below fifty.": {
+      "file": "audio/cb1e303630a014614c6d1f76488c7e7c7d846e66bf211cd03b7f10bd8671a74c.mp3",
+      "bytes": 61065,
+      "sha256": "ebc355a281f4a3f063313a6d6434644f75be3a7e2fa66b8d8c08b1b41ab19da7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The caller wants all flagged walls discussed, with equality mentioned as a caveat.": {
+      "file": "audio/b5ce28cf93fe07c0902a2424d8c51b56854afdd93b550037b776cf6ffc4e37c8.mp3",
+      "bytes": 65662,
+      "sha256": "297ce72cf324bdb7e14eab1916c9a84ac39f2c02755c838ea5d4b917891fc671",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "“Deliberate” signals that the threshold language was chosen to settle borderline cases.": {
+      "file": "audio/045745d1a9bd03beebf05d590790ec54dd9380a9550bf300c5108072cdd3612e.mp3",
+      "bytes": 76947,
+      "sha256": "4876a57c84315b95f3509d206f88d0a27a08607ed8b6fad570d5264c4e83273c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’ll include fifty-one and above for this report.": {
+      "file": "audio/50d778ee458b3c476e08174694d65034e89a93d697344e3c01a104d234783ad0.mp3",
+      "bytes": 38077,
+      "sha256": "709126499ca521b7792b5ac67017d9291eef3073ddbbbdabfbafacd18a801715",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The report excludes walls that landed exactly on the threshold.": {
+      "file": "audio/71969a1f65a0751605e319de72b303bb73ce05524a8d8733b940dfac42c178a3.mp3",
+      "bytes": 56049,
+      "sha256": "abd8b50cacb0f54d005bf13a16dcd240309fbab5cf7267a5f7b98ef2bab14efb",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "exceed": {
+      "file": "audio/ed244e21dac4062b24a954ae7b6474cb167eb690da48cbed4fd50688d7201875.mp3",
+      "bytes": 11327,
+      "sha256": "c2e42e67e10f52b48e3869035355484b12e0dc1b4a0f0de40d5e639cd7aae10e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A count of fifty-one would exceed the limit of fifty by exactly one.": {
+      "file": "audio/9fda635279266dfd1f33cfba1b4939c0c641ccc5a3cbbc907f3addb6ee7a71a4.mp3",
+      "bytes": 53959,
+      "sha256": "b987a39da6ab136cd74040027c42c2bb282565f614efca19bbaf2f4a0a0de121",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Only counts above fifty qualify.": {
+      "file": "audio/5804bd46878a034c71c648c938f5dbde2c9eb00070ad96cc1fdcbf113af3dcda.mp3",
+      "bytes": 32225,
+      "sha256": "f50ea7d3ca650188f40d6d3950d8acbb8f6454d2c588dc5cfaf0482789a2cc74",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The agreed reporting rule includes only walls with more than fifty missed diverts. I’ll check the source counts against that wording before sharing the list with leadership.": {
+      "file": "audio/b1c6de61f6bd54572b7a3fb37b2d9aaf4ea66a4344f203d8921816a029464583.mp3",
+      "bytes": 160121,
+      "sha256": "5cb130f3082d730aaa39dda547d80acc88768dd618dc15015f845dbc45f4f895",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The chart highlights values greater than or equal to fifty.": {
+      "file": "audio/4dd3287f813da02b73dd5bb91a60d24a06ba134592011831a2f1ee319a5d61ad.mp3",
+      "bytes": 54377,
+      "sha256": "3b2c7690753ae71cf85993b570fa4f9547c98f31a2f460a6eb84b7d7ccf10494",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Does the dashboard flag equality while the written request excludes it?": {
+      "file": "audio/f430e895e4fb009823cca89b9c18621456a88e495d3ca013a6bbb0c3174a2752.mp3",
+      "bytes": 61065,
+      "sha256": "a211943f8fcf13225471f626d2b31af9fac8398325ff3d4c0160c42a91abcb56",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "How many rows have already been colored red in the chart?": {
+      "file": "audio/8581575b80043f4f04638908c766602a69256ce012fc60493e2e01c73e31fd83.mp3",
+      "bytes": 43510,
+      "sha256": "b03cbf47df5d5ae64ce898a62a53bf73bc0cca5e0a12e785574c79193b40947f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The chart highlights values greater than or equal to fifty. Does the dashboard flag equality while the written request excludes it?": {
+      "file": "audio/5cae58655990eb5af51d09328bbeafc8d2f641f4068ead45485c55425022d6e2.mp3",
+      "bytes": 112474,
+      "sha256": "13ecd16b770fe885e65cb817168aa7cf983fe11d1451e502f98b7cf5c8e04be4",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Counts are 49, 50 and 54. Which qualifies under a strict greater-than-50 rule?": {
+      "file": "audio/3dc69fd3354388b0ad8be3d503a6966aed36350be8ff53b2410b6ee35d497b45.mp3",
+      "bytes": 78201,
+      "sha256": "71028db95597fcbf5c668b63da31cb4347ad0be76c90a530a2cbc18dbe55258c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Of three counts, forty-nine, fifty and fifty-four, only fifty-four exceeded the threshold.": {
+      "file": "audio/ca99219be8fdf8384017061ae747f6e31ed9039659ef9a1e5d6b9f11df86d9ba.mp3",
+      "bytes": 71096,
+      "sha256": "75aa9e94fe44feb13256b15543056d355169f0df8408d7984eb5d401cecb24e6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Why did the chart flag two walls?": {
+      "file": "audio/9fa5367c31e66b4ddf4b83fe8dc438d2d7f9651076e003c089591fe0618b7bff.mp3",
+      "bytes": 32225,
+      "sha256": "7256cf4f4fc33cd98153e5e8f27c533dc1f35845d8a3465e7165ece754279c8f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Its filter includes equality. The written request says over fifty.": {
+      "file": "audio/85f0e9222fc0129315c1ed6310a8b6c1f429e1129e9a41569a13ab129093ae14.mp3",
+      "bytes": 61901,
+      "sha256": "ccdddb434dfdfef572920282bd7dc2bf3dc051fd743d7c298d2733fe85893586",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The chart probably included a late event. Report both flagged walls for now.": {
+      "file": "audio/5fa66081cd39076dc86ba0464ff6a1a087ed6c3558a94d877042e65dfcbcec54.mp3",
+      "bytes": 61065,
+      "sha256": "d8970cc1b59d4fe5e3af703fd5107e20ab4da69bd72800d4c8928fc4873ac5ae",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Why are you leaving a red wall out of a report that is supposed to cover missed diverts?": {
+      "file": "audio/b920e3da54c743520c7cbc15a2ddc911c7c55bc9f540ac8b532492abf14a73af.mp3",
+      "bytes": 74021,
+      "sha256": "5e2b72772e6e862129e24f1550c24e3fbdd41f71c67d7531f6212fbb21d8bcbf",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The chart flags equality while the agreed wording excludes it. Of forty-nine, fifty and fifty-four, only fifty-four qualifies. If a late event changes a count, I’ll issue a timestamped revision.": {
+      "file": "audio/44d1178152df2513c35a12a27c4a8af9d59cb90545908735652a15ea0b9c2127.mp3",
+      "bytes": 175585,
+      "sha256": "af75e5f843852b948f964f4890bd24c2d988554cbb57438b1bfcadab20240321",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Which walls exceeded fifty missed diverts? Leave out anything right at fifty.": {
+      "file": "audio/d491667038c39285a70f99c8d44d4d3cc111c03a82a334a59608d06aee5723a5.mp3",
+      "bytes": 69424,
+      "sha256": "7d30d2124beb7adf13e89488d60a9b5d11d6aa4870e1995b9d43f16209932dfc",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A late event raises fifty to fifty-one.": {
+      "file": "audio/a6872fdc64a3a6deff300822c1f1ac6c6277e07fc162e022e0e44b31a7a63b14.mp3",
+      "bytes": 35151,
+      "sha256": "51c20747201d66deb639be67fb67e55653a59bf9d1e90b1b75173b4173098816",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Revise the count to two and note when the data changed.": {
+      "file": "audio/34173907646d2bdbb9c6545f3d85539e40bf8e7d5e1fa1db206874aec115a38f.mp3",
+      "bytes": 47272,
+      "sha256": "49130fb90700937f974909e255f423ab9504c1cd0951591c8a0a2602a2f24116",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Retain the original count of one because the list was already circulated before the correction.": {
+      "file": "audio/8193b86c5fa22561b7e1f01498d6fc5f5819bddf0b66fc3bb7cfe1dd91084f2a.mp3",
+      "bytes": 75275,
+      "sha256": "94122ff1eb4872d0ba10f4d61d2dd3ebd1019becc2fe5b8606fb315a00adc6bd",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Pack fell just short of thirteen thousand. Was low PPW related to excess staffing? I can see how that story would hang together. What I’d like to know before I repeat it upstairs is whether we had the extra people when the work actually ran thin.": {
+      "file": "audio/228b8d1ccb844043f072aca49fa398ca6e7e90c090c3e768eee843710cc33d23.mp3",
+      "bytes": 207768,
+      "sha256": "7598988e9bc68f0299ec0a334800c74f1771fce4201f4c8e888bd8d9225caeec",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "An apparent staffing surplus must coincide with low work availability to support the proposed explanation.": {
+      "file": "audio/0331a1bdc7c9e964c359e5473b14aadd9c162a10b99ffc4a2cee8697347c4774.mp3",
+      "bytes": 88650,
+      "sha256": "137989676c75b63531aa8513a1b0f7810cc0e489d2baf9c5993e68ab33e4c2c0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A shortfall plus low PPW is sufficient to attribute the miss to excess labor.": {
+      "file": "audio/d846d74c61d8b467dd99c0c3ed23f4180313ce9dced8a0134d0409b6e26a357e.mp3",
+      "bytes": 79037,
+      "sha256": "efec516b68ae22f96c54e388fc1e111b612c15fc33d685d0f16f4c939936ba19",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The speaker has dismissed staffing as a factor pending a better explanation.": {
+      "file": "audio/b1eee32bc23c563cc175ea8316d41f8c524382ac4a56c52ec9aa6d294fae99de.mp3",
+      "bytes": 62736,
+      "sha256": "d1034bf8bd82209678d09b9899ffe3dbee4be495cb981625125765c692669511",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "“Would hang together” grants that a story is coherent. The time overlap still needs evidence.": {
+      "file": "audio/39da78751eeb7703ad92ac30dee6e55a0189cdfaa0f51c3491cb9167b33f0ea4.mp3",
+      "bytes": 79873,
+      "sha256": "82d1ca6ce1b87f39e169fef8251452d2fdf2e02701fc8dbb45b644f6d7e8551a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "It may have contributed. I’ll compare staffing with available work.": {
+      "file": "audio/7ae71d78c1db0f28a6f299a43d92dac18ece962adab4c8dc29991758a98975a8.mp3",
+      "bytes": 47690,
+      "sha256": "3b71e50feb777eb04f5d9da36830bbaf26038b58d61b98a6bbdb8f74159bbee5",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
