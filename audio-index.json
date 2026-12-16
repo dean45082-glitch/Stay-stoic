@@ -20101,6 +20101,216 @@
       "sha256": "3b7f7549ec82cacb03e673e607986ca5ae35d5f6bc2ff1f4be1837bb4479d028",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "Use “Spare” to request a spare and verify the result.": {
+      "file": "audio/6a3d58b2dc40bf82909387fb5ed886994ed6d341b3b8bbd607a959a994fb4701.mp3",
+      "bytes": 51452,
+      "sha256": "09f05d5dae17d4df2616677abdd04f7bb85e30b90fb4101f68219f14cc824567",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Give a short handover. Use “Spare” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/fda9b38ab4b13422823aeef4a44287c702769624a01e8f6dabfa895f1daca0a6.mp3",
+      "bytes": 117072,
+      "sha256": "51b9237022a1090f5d1d7043c22b4625a392edccbfe14bec64901d87d69197e0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Is there a spare connector available if RME needs it? The replacement is connected. Its output still needs to be verified. I will keep the handover marked pending until we confirm the test result.": {
+      "file": "audio/2f5a194c6c6855c936d021d102b6e97e4f599f118e13eb8ac9c934ac1749b5d2.mp3",
+      "bytes": 175585,
+      "sha256": "07c78c1b9667fe27352875b19b78e8df5edf2bf989c9a450f1c3aa7320b3909d",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The station is fixed because a replacement has been connected.": {
+      "file": "audio/7884f479336a87ea7b137ffe01a46fe472ae46becf5784a28233b43781b02a55.mp3",
+      "bytes": 53123,
+      "sha256": "a242254e51dc933045d4e4e258b6f1b043be4a0e3a8fa902d47b10b9eb0f009f",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The supported update is: The replacement is connected. Its output still needs to be verified.": {
+      "file": "audio/2d54b03a57367a0a7fc433a41b2a770d3e18314e800209267808d1777b44f3a9.mp3",
+      "bytes": 83634,
+      "sha256": "22d25e9134e1dcfd0362361ecdb9bd94200ee1610d71d6a421b52a56fdbec8a0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Spare": {
+      "file": "audio/edeb248e12e8957c15dbf7b2a83407898d29a75b5c73cb05b3338b0ee1b1d155.mp3",
+      "bytes": 11327,
+      "sha256": "1212daa05be5932d4afbbe4c245ebfacd30a5a41f723392e1b4ade5e0952b020",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "taper": {
+      "file": "audio/eec7e5c48861ee2f3d6d9a45b9d1e9d78c6159b652228ade5c0a1ee3a015b313.mp3",
+      "bytes": 11327,
+      "sha256": "e9e12bc1c9bcc9d667fc1c2b81fe4d1bfba1b1609c1375ce0a29b5fff8dd8eaa",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "device list": {
+      "file": "audio/0e33ddd84781795b0132f2a3c32fce72583806de15529d540ecf6b09284ccc17.mp3",
+      "bytes": 15089,
+      "sha256": "e7db3443d2f40fbf06f6dafdd8981f8659f4a9aae4af820cfeb7b69a22e49c4e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "active": {
+      "file": "audio/54eb6b086dd6651ea596cca795e0730505f56cf0936966f66ce1a3fdc95ce922.mp3",
+      "bytes": 10910,
+      "sha256": "e6435ae65f0c24ae44e3085bd63eaa54da92aa2ab5f8a4995d613844d002b5e1",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "damaged cable": {
+      "file": "audio/b966cd3fc3bf8dc020085df2e168ce3b458cb8d91c15cbfae02d62c5d34c64bf.mp3",
+      "bytes": 17597,
+      "sha256": "748c630d5d9cc263d77577cb21a574e5f2c306ff66ba6ed2dc706987e4e15edd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier pin pad, maask login or badge reader not working report when a new condition changes what can be stated.": {
+      "file": "audio/eb3f51a7b17b35093d157f23fcb05bdf78ed2adae4c3e050cf40237aaa7d53c1.mp3",
+      "bytes": 107458,
+      "sha256": "e1997077aed42eaea0cd00485630419fac552a778acc537debf24181c7de0dd5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A tray left early, but no one has confirmed whether a destination button was pressed. Maintenance case — Rebin 6 — intermittent middle finger feed jams The rubber belt had trouble moving trays up to the middle finger, causing intermittent jams. The available ticket synopsis is out of date and references a newer comment. Belt wear, slippage and tension are possibilities mentioned in the synopsis. The cause and repair remain pending. Practice response I'd report where the trays stop and how often it happens. If the feed interruption creates accumulation, I'd coordinate downstacking and wait for RME to release the affected section before recovery.": {
+      "file": "audio/9b5f3535643df5628c7e422801794c65ea18c16b3fc89ea2e4e89414d7a0e1ba.mp3",
+      "bytes": 530015,
+      "sha256": "bcbeb825b31b0a9f764b92dee62fcb1b3bc7b664ed1d20acbf752e28d7c93cf5",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Update the earlier premature tray release with an item still on it report when a new condition changes what can be stated.": {
+      "file": "audio/e18e7fea62837e64d25f62de29df6161e59beb3e0e65d65261c1e562cf288859.mp3",
+      "bytes": 102861,
+      "sha256": "a60b22044b23a603b5f72056fd685156c62a458fd83a8e08144b053eae872b13",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Give a brief update for the changed situation. Use “whether” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/80457da515d01483ff3bbb083642ba0816903577f61763d67961c9783ae643bd.mp3",
+      "bytes": 118326,
+      "sha256": "9323947d66ef67fc9fb0b03bc7ebe9b6d8444faf2e8e782a36f2c0a9ca32f50e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of queue in warehouse English.": {
+      "file": "audio/039746d04357cc3ec7812090a254732c02a7532032bd639fc0079affb904de4e.mp3",
+      "bytes": 33897,
+      "sha256": "09914482eeafc7188c868bd283a7dfb0b447cbc9630b479eb43db650598b100d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "RME confirmed insufficient belt tension and completed the repair.": {
+      "file": "audio/91af4f49db030acc912ad34ae54bc94f76cbf075eb5b3104407d6759c1184943.mp3",
+      "bytes": 51452,
+      "sha256": "46b632af233092091262fc69290d40cdd5436cba85589c4e77fe10c09278a89a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "belt slippage": {
+      "file": "audio/55bf5b0e5d0092ed5dbe56fa89a49c352231aec80c89a7c343fdb3ba4964eae2.mp3",
+      "bytes": 16761,
+      "sha256": "d7cafdf30992eb0534d4f7f85bbaf4b5a86b9b59f0c6d402cbefe59ebcf85732",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "belt tension": {
+      "file": "audio/959b471dca7f41b7890b4d7096c3b92d6c4fa468584945f62b3169a22f7cfd0d.mp3",
+      "bytes": 13835,
+      "sha256": "5ef76fb5e3482c04f2d3a4da851bf95b87a1632e8a6a279cca7737da7d2f00f1",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "intermittent jam": {
+      "file": "audio/8e7907fcac95dc415baea72cec44ebabc218b1b9a7596aa0b8075e8541c49324.mp3",
+      "bytes": 18015,
+      "sha256": "027d9f7418bed7ab1d9d4c76d8619043ed4f91fe4f7677e15d45ccc959fb869b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "feed the middle finger": {
+      "file": "audio/faed4058a98cf05c2b0acc7eae89209fa2194ff740bb5e2a53f2f924a4c4b94a.mp3",
+      "bytes": 20523,
+      "sha256": "2214d8ed59747ad1e948b86181c9fe59b2304f8d05d497a0393f72947aef3ef0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update the earlier automatic tray release not working report when a new condition changes what can be stated.": {
+      "file": "audio/a831b522ee88b8dbc817e36fa7eb36ba873fb75fbdb135ba121c121c5c0feda0.mp3",
+      "bytes": 94083,
+      "sha256": "ab2b1302e14d2e8e3bcc8d1369a71d4e263a462f49d2f03258edc5b3a5bf9252",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Give a brief update for the changed situation. Use “however” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/0ceab056f3b8b6ae4a46fadd7370f708539b73e95566c191414d370ad0769fa8.mp3",
+      "bytes": 119162,
+      "sha256": "55cb9fd1c0167dfc6b6a32dbe4ce9a2444567927b5a95256deadc43ec549551b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of hold in warehouse English.": {
+      "file": "audio/d0aa70a187dff499c9a39945a3043f0d7e831459daa1afbf843cf1ce1308aa0e.mp3",
+      "bytes": 38913,
+      "sha256": "6d053d89fe0cc1eb231d0c2ce33baf92bd6b2da21e68a5ff5f363f86c013a40d",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Update the earlier dead roller at rebin report when a new condition changes what can be stated.": {
+      "file": "audio/c69a0569245e4304a03146eb6758f8a115786449d78056cede55c98064606f16.mp3",
+      "bytes": 78201,
+      "sha256": "045c72e5c4df4fac873c75afbf983351c13ab208b0213b650f3d8124a7dbdc10",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Give a brief update for the changed situation. Use “but” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/272a0fe12d0962e9d0f3a58be0497e7dcecfb578ca2a300bd7b2b49e2cf5f0d1.mp3",
+      "bytes": 118326,
+      "sha256": "bd3fc916cfa5f1c666579273c6102384c1cabd69569ca840eeff55c662652381",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of shipment in warehouse English.": {
+      "file": "audio/8d685334e7e8fe8e2b3f5a42858438393a1e90591f855a440e58fa13d60d1f0e.mp3",
+      "bytes": 42674,
+      "sha256": "6713c7fe1550db422b4e0bacf80aedbdf03630173413aabdeec11edf177e6911",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We have started to catch up, but the queue is building again.": {
+      "file": "audio/a811416805380db0fd2ea1657701ff58d9b6f370e4d1f2774c618ac2fb9165a6.mp3",
+      "bytes": 47272,
+      "sha256": "e9cde21392131ffe4d402597b6269a7c77c2114b8174c5397d3cda532f2317a6",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The restart moved one batch. The line is still accumulating trays upstream.": {
+      "file": "audio/7efd9e575ab1b956faf7969a8eda5511d681a9a96e7555b993a0d5e653a8569d.mp3",
+      "bytes": 72350,
+      "sha256": "ae43d8a84890fe1455f88a4d7e30818800e6e1d1278b305620b1c051daa6de76",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "I will report the remaining queue and ask Flow for the next check-in.": {
+      "file": "audio/4c62c6b8e81b27d6fcb06a88bd2d739086579ffd7399beba1f3a30067b3a2204.mp3",
+      "bytes": 51452,
+      "sha256": "3f56e724b3e7766da092fe14a05207e993ccec042632f4cfe3f3ecb5e9ddcbfd",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The merge restarts and moves a small batch, then trays start building up again. The next team needs to know how much work is left and what has been verified.": {
+      "file": "audio/be92dd2a75a85e80705613bb0bedd6158a65c24d13a440703b0bfc75ab2fbb1b.mp3",
+      "bytes": 148000,
+      "sha256": "0e55f950bfa8ae6b8f514c56d0d88c2b912defb45b6fda870b9d1a95b41b942e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
