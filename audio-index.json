@@ -29789,6 +29789,216 @@
       "sha256": "0e1a436b31f71be5069c90ce10d5832a8bab5ad371b6a81fba97473d8e6de372",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "staff to plan": {
+      "file": "audio/83efb34efef66abe4b6340d9d2a21c0464228b1bb058527d0499681a8a0468a2.mp3",
+      "bytes": 18015,
+      "sha256": "a9d0e9890dab54d34baf9517e12dd2950c0b936c6da9b76b17e3aa7c31148d77",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "run below plan": {
+      "file": "audio/7c2dc0019650e2805205e717a90b1385e493cdd64300de76a860ac729c850e30.mp3",
+      "bytes": 15925,
+      "sha256": "b496d5dbfb5421c8e2c4211568a87ce95ad1f9a11c6da96aa2247a1778272650",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "exceed plan": {
+      "file": "audio/6a607d3fd2de026113f81b5f3ebd33cc319f177ee0422697ca2f0a12beb4f5ec.mp3",
+      "bytes": 15089,
+      "sha256": "e2633076c3849fe7cf66231ff799d48158de8a5dcdd46ce9e03bbf3e6917ee57",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We can staff to plan across the building and still have too few people in one pool.": {
+      "file": "audio/d010fd8729f6f0bff46fb4ce5c4ac359944b715a78bb501de418d98af02902ab.mp3",
+      "bytes": 71514,
+      "sha256": "f111393cc4e49ed61a6da0aa2fa31c9782f52910f2c7726cd1c8e12d1f2f62bf",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Checking each zone against plan.": {
+      "file": "audio/582efd7c71fb6033beef94f5e41987e5a6f12efbb7d5a2c219dcf697846f72d5.mp3",
+      "bytes": 30136,
+      "sha256": "805c28aaf49352aab8dcd3e0b7eed52190bceec9ad400d71dbcdb8c347f2662e",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Pick’s total staffing matches plan while two zones are below rate. I’ll compare labor distribution and pace within each pool over the same fifteen-minute period before recommending a transfer.": {
+      "file": "audio/759319a6848ddc1162f992528da32e03947b02664717615ca623a5a1040f3b7a.mp3",
+      "bytes": 161375,
+      "sha256": "ac4eb7837c1c68755e50b010a0aa47aca9677b30ab09fe61afdfe4446d4264bf",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The zone view aggregates two separate work pools.": {
+      "file": "audio/eb2c36a53b4fa3dda057973ace1e9910d5f232247a217f20a28fff74548f7ab6.mp3",
+      "bytes": 44764,
+      "sha256": "87e136ac55a45c669162d4d59950e85bd0679029ce4165b039340ef8d516f852",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Can we separate each pool’s actual headcount and pace for the same fifteen minutes?": {
+      "file": "audio/736f76c29ff52e9b75cc48ff761456b23e68b0adfb01874cf8dee78cd159f4c0.mp3",
+      "bytes": 68588,
+      "sha256": "60a7df359697d1526d9f6a356cae88d89382ca8e233aa68dd77f38023fb20fd6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "What is the combined headcount for the two pools at the end of the hour?": {
+      "file": "audio/e50e13191e4d8f877a3fd9b99a7d8e1befd93ca41fe80c542e8a787176b86436.mp3",
+      "bytes": 56049,
+      "sha256": "af04fe84a378e910bfbdba3074321a3a3399acc3896dd2bc0b142e1b2a87db58",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The zone view aggregates two separate work pools. Can we separate each pool’s actual headcount and pace for the same fifteen minutes?": {
+      "file": "audio/239a6c8d927423937f8b3931774d09bb40630187a87d6d515dc92aa5feca9b56.mp3",
+      "bytes": 111638,
+      "sha256": "586f7ddbfcd6bce557ae36230cea204f79af08d5a754e4e67bf8c38868659cf6",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "One zone is short three and another is over by three. Explain why the net zero conceals a problem.": {
+      "file": "audio/2bbdf89db4274afae61891818d28180f37bca00512971855f5e1baabe93b7ede.mp3",
+      "bytes": 100771,
+      "sha256": "ca741997c603a812dc6ecf01c8c1856b4d996b84cb9511fafd22fe1dd96e6ea8",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Total headcount matched plan, but one zone was short three and another was over by three.": {
+      "file": "audio/e74daf4af50f6d5e85a9888d569b0854dffbb9b561cc57a3c4ef102aef68f435.mp3",
+      "bytes": 80709,
+      "sha256": "0ea61ce859c905174ba7bcd514b2f0de80b9de4a5a51493f75db155216d84c3b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Would more headcount solve it?": {
+      "file": "audio/d19d3abe7dbb5a690834298ce8edf6fd9f949445cd0565fbc8d1d60cb62840e5.mp3",
+      "bytes": 24702,
+      "sha256": "9bdb4f5b7159252426594f3052008177bcdc542111904ae5f5e096a7809cc228",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I’d review distribution first since the total already matches.": {
+      "file": "audio/2c87f38b6aacfcb99d83664827f8db96c1701d7c5705efc35914f487ff00644a.mp3",
+      "bytes": 51034,
+      "sha256": "c90fa0005425afe676b83e443dd425aa743cd89ec3d5809abadc03aad1a918f2",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Request three additional people now and leave the overstaffed zone at its current level.": {
+      "file": "audio/df1030b25c3547d0499c69e21f0a751d20ceee5c425e930eb6bb40a0aa279219.mp3",
+      "bytes": 71096,
+      "sha256": "7709f166b932184d63e1798827fa4799b42f471af7ef6a3a3c61ac337c575c6f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "If one zone is three over and the other three under, why can’t they simply trade three people?": {
+      "file": "audio/01277fb6100b11edff32538e81ec147bc345c0b745f503994db35996768d9923.mp3",
+      "bytes": 76111,
+      "sha256": "606c0b7af121acc32baa223750d568f2ed840ab97fd348936a0d3193422bd68e",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The opposite gaps cancel in the building total. Before moving people I’d verify that their skills transfer and that both pools were measured over the same interval. Otherwise we could simply relocate the constraint.": {
+      "file": "audio/72c5c6fe3125efbd1d27a38b450eac2ebcbcbe115c0ad9fb12a1df04052c2cc2.mp3",
+      "bytes": 198155,
+      "sha256": "ce0204f1f619d85b1b48fcfeec0c9c1599a6caa5945f75c2c53503c475832df0",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Pick is staffed to plan overall. Why are two zones still missing rate?": {
+      "file": "audio/0c66b846fd4c52056850a745e63746c260d37e039f606d1e4b5b20593949b972.mp3",
+      "bytes": 59811,
+      "sha256": "28ae1c5aad95e150d8bb88614de829268828dbb88eaaebebce80b9a29df2fdd7",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The next audit shows the same imbalance.": {
+      "file": "audio/fe37e845e422457140edc2e2ace634e183cdfc8dc2b17a3f0ce52eca431e18e9.mp3",
+      "bytes": 32225,
+      "sha256": "b4f07e4bc3a258e530b5ac22b3ab0307dcd5a9c890e3bd40cfba0ea83daec0ca",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Bring the repeated gap to Flow and request a plan review.": {
+      "file": "audio/92355e8532adc62343d39041f6021a9daac242518d20a69685c0e109a133eec6.mp3",
+      "bytes": 51452,
+      "sha256": "269d8b3bce43933dc2884b9a9676a5fd8428132c4d6dfacd4bd9a1456804a55f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Move three people immediately on the second audit without confirming that the pools can exchange staff.": {
+      "file": "audio/8f15d2fdc11dcca5a3917845436c41b28fca9dc2dc1a1bf42631a33e63dea7ce.mp3",
+      "bytes": 78201,
+      "sha256": "b2cc18c3eb5f7736d16a55091323edd4f69d03d88c2986c09bb7fc8fd9cc3dab",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "We’re at eighteen thousand nine hundred units an hour. How far are we from the exercise target of nineteen thousand five hundred? If the last ten minutes are anything to go by, we could pull some of that back. I’d hold off putting a recovery time on it until we know how long we can keep that up.": {
+      "file": "audio/bfeb3e5c746c5e94831fc7672e00c1cd9b4595419ea646456ef6f512d2fc9c28.mp3",
+      "bytes": 221561,
+      "sha256": "7d77603c40773de90f53e4808e6840b04791d6d53c32dbe2df5b354bb9cb2f0c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A recent improvement may inform a forecast if its duration can be justified.": {
+      "file": "audio/8e125c215e9dea37dc09f2ecfa4e5eea9e938fb369adc12d8130312a54f8f2d3.mp3",
+      "bytes": 64826,
+      "sha256": "e6da71fa23bd349057b86ecbc2b42507a5bf6e9d16fa0661c9f9e5fb7944dbfe",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The last ten minutes establish the recovery rate for the rest of the shift.": {
+      "file": "audio/b0bbb07ce72c5f37d1813816392bdb4be204e0834c9e0926b195e47942866a02.mp3",
+      "bytes": 62736,
+      "sha256": "4dcbfab521a1dc44a0aa69fa183922828bc53d8539173a864d375451f14fdf1d",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A recovery projection is impossible until the entire shift has finished.": {
+      "file": "audio/60b32c1e2485e623e4c75449388822091dd56079798a45c694019adc9c15bd26.mp3",
+      "bytes": 61065,
+      "sha256": "98882582e8a395d89bd1393a2b5515af4ef0699901d5c68d85eddd1a650889c0",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "“If ... anything to go by” marks the sample as provisional. A short burst is not a sustained rate.": {
+      "file": "audio/fc944d8513b52e0338e748a617b084f2f74f6b43800e127208b25665e34f6530.mp3",
+      "bytes": 87396,
+      "sha256": "449c82b38df341ef15b7f29266f427dcae8f0c65edd393a03f6bd833d941e60d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We’re six hundred units an hour short. I’ll check available capacity.": {
+      "file": "audio/6e026724dd2622a9e2fa85c6f71ca8ae6d4ce9122464dd16c829752c7a81a24e.mp3",
+      "bytes": 57721,
+      "sha256": "97016eee71c58390b31bc9ae75d879b12679da4af0d60969326aa80b3952bcb3",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The current pace leaves a projected half-hour deficit of three hundred units.": {
+      "file": "audio/e37d87c659a71d23b7e6e22ecc847990c102b78f028550a51f66ab921d79ad89.mp3",
+      "bytes": 67752,
+      "sha256": "c97e061fd78e805fc125547f14033ab3327e5085afdfb3f9561c15c276b832f8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "How much extra output would it take to blank the earlier loss and bring the cumulative total back to plan?": {
+      "file": "audio/6869708c51ede06623a7b091ad5fc7213ceffe5afebb6c54136770fc0fa38020.mp3",
+      "bytes": 90322,
+      "sha256": "235d326d2ae21a9c150fe60f20232aa14091a31b8c2f56af5b76f3e4913dc5f9",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "allow for": {
+      "file": "audio/8e0ca85058ae924db945b4369c15a39689e7c70af3c84c85229d8f99a609dada.mp3",
+      "bytes": 12999,
+      "sha256": "bc6c60b2818a59f3435ecdf93b4b4d2b96b6c9d1b7a6b7464527ea4f0dac6a1a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
