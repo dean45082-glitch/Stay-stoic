@@ -20941,6 +20941,216 @@
       "sha256": "c69f59cee317a373e63ecdd3af52ba519786f696473d18a39f5a8d544ad20eee",
       "voiceId": "J4bIp70tzyazNCFxUfjl",
       "voiceLabel": "LA guy"
+    },
+    "Choose the meaning of overtime in warehouse English.": {
+      "file": "audio/3a280fad82836aaac0f21a2fdc8a1b25caf074a923c8c519b31d94a15ef58d88.mp3",
+      "bytes": 47272,
+      "sha256": "6da6b07d2958d976279d10b698c841608da728e61dc2d32fec002ceee3e38a75",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We can claw back some of the lost volume if the receiving area confirms it can take another batch.": {
+      "file": "audio/4251dba2fe8f17187e862c4622a494215e1365bec11bb3c76af96be97e7f5d66.mp3",
+      "bytes": 79037,
+      "sha256": "7e718ede9a689c62c3771766356527507fb479e27189375956dc389c53acf2d7",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "We have cleared the first batch. The rest of the backlog still needs a capacity check.": {
+      "file": "audio/2ed8c1c3a6219903f66d4cc2f468a6c3e8352689fa0d485100852cd3eeffd03e.mp3",
+      "bytes": 69424,
+      "sha256": "a909847333743921b669098ef8db8f792d156feae6b11e7e7bcd497ef089e515",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I will give Flow the confirmed volume and state what remains open.": {
+      "file": "audio/73eec04e496c8a531fb80b9d55e8877ea51eed6fd465573b95b0cf1266ed8721.mp3",
+      "bytes": 56049,
+      "sha256": "35fba84f3b9bc90975bb19e7986a0dd6e8b9bdf91c2d36a21c3e85dbf1581837",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "After a gridlock, the receiving area can take a small batch. Some work has been recovered, but the remaining queue and full receiving capacity have not been confirmed.": {
+      "file": "audio/5790871ed25098682ca0d337960365328ea45664e2f878d16fa17398ede47b57.mp3",
+      "bytes": 133372,
+      "sha256": "86589cfa87269d4fa11b503615fa9addf8e21e14c215175df420a23ab94077bd",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Use “claw back” to recover part of the lost volume.": {
+      "file": "audio/18db999da6520a8dc7d1be0adf351da29fbc58f9e80e66b7b2ff81a539c3ba4f.mp3",
+      "bytes": 47272,
+      "sha256": "a9257625f5c6e7d70c3e25419cf587781fd046f81b121afee7c48a122712b537",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Give a short handover. Use “claw back” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/03e909be99ef94e200470dd679316d58728a0e019bb1792802f9bca58df71714.mp3",
+      "bytes": 117908,
+      "sha256": "0b1fe2c915fec0d9a41935f630917b1734214f7d8b6b25a63058572b1f14b987",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We can claw back some of the lost volume if the receiving area confirms it can take another batch. We have cleared the first batch. The rest of the backlog still needs a capacity check. I will give Flow the confirmed volume and state what remains open.": {
+      "file": "audio/d6a473e4e1ca7239e8aa2f0b9506fd201e5e170823041cc29ada957c3fd0f044.mp3",
+      "bytes": 195647,
+      "sha256": "5050aed72bfa697dab27cda20395ff1231b9697d2cc931b97b540c06dfdcbb68",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The backlog is cleared because the receiving area accepted the first batch.": {
+      "file": "audio/1444374cd1f036ca27707cb5d99b8e868a8faa1c1314a1db9ca1b0bf43fa07f5.mp3",
+      "bytes": 58139,
+      "sha256": "ca5990334704143b4be8cfe8af3608dc79258ff8345038148e97c37a0b084bab",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The supported update is: We have cleared the first batch. The rest of the backlog still needs a capacity check.": {
+      "file": "audio/d8d88d40f8462633a81800d6d92eb14c1697cc0d73185ff867154e6a6977b190.mp3",
+      "bytes": 96173,
+      "sha256": "eb37420b6f0d98bd33d14a6f626edb2e3920e632227704f7a70b8288b372dc63",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Claw back a bid": {
+      "file": "audio/eacb57623408aaa0f913f571b13424b589145db84172cb21228b6576146d55ee.mp3",
+      "bytes": 16761,
+      "sha256": "a0fad196126c5238d15900c3cfbeb18de5ee8ab47b2cce6e937a5c91157e9fcc",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Update the earlier reassigning associates at flow’s request report when a new condition changes what can be stated.": {
+      "file": "audio/af339bece30bb712d0728509096d86f4293d349676296e3a2f325df86be99572.mp3",
+      "bytes": 98263,
+      "sha256": "b8769709e3919cd7cb2c1b241806b707e73d2e04c7e9ae96fd373ce2b978fcdb",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Choose the meaning of supplier in warehouse English.": {
+      "file": "audio/0309b9345331bc3dd6539cc0feaa910aec94d7025ee6e08afa83f9fbaf36e5cf.mp3",
+      "bytes": 42674,
+      "sha256": "0a03b4fba49627e4f406d6466e82309c4cf165e55e3bb74e03dbbe0bf9373884",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Update the earlier working huddle during low work availability report when a new condition changes what can be stated.": {
+      "file": "audio/755e345534a837c54bc4cbb5c9c4ad6becb367e0dd846f6624c8a78bccc5af6d.mp3",
+      "bytes": 92412,
+      "sha256": "c88dcdd8b4d1df3c154ee72ee672eede0f346d44dc2bcaaf5e66d85cfdbbb938",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of release in warehouse English.": {
+      "file": "audio/236c0c062443cf6b0efbc14fdca567ddb2f9e912ddf771a39d8b3cf1f7a682c3.mp3",
+      "bytes": 42674,
+      "sha256": "4d8a496c4bfe72c184385670ca254108485abfce718b96e1523f5f9dcd811487",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Can you spare seven for Ship Dock? Four now would help. If four are all you can shake loose, I can live with that for the first pull. I’d rather you came back to me about the balance than left your own side thin.": {
+      "file": "audio/61aa832c43e61b78814fc5f38c8ceb9567ca8407cd003a1ff3f78a41fe437bd1.mp3",
+      "bytes": 153434,
+      "sha256": "dfca728a488c7195316f285f36319c561862de1db3e3b77c7678c46ddb392fbe",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The first pull can proceed with four while the balance remains negotiable.": {
+      "file": "audio/113d20a25c3c46d29389097096eba3e27affa1ca02aae7504bbc7e7f4193c55f.mp3",
+      "bytes": 57721,
+      "sha256": "b56f3837f39c455d148f2b6abf9f83a1fa51e0a70e4a615e9614b6394f3f66be",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Four are enough for the entire shift, so the rest of the request can be released.": {
+      "file": "audio/f8ea5f277ead16889ca5d8c2422166e305e5401835261a8110028abb30f04cd6.mp3",
+      "bytes": 64826,
+      "sha256": "b62da5c55be906744d124de7241c834bf13c5ce33d4a7a45c7742e1f0dd9da79",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The dock is expecting a second transfer once the first four arrive.": {
+      "file": "audio/84eccb8a207a99bf91f164b6392574bbb5b7822b3e283685d40f69399aa64a3c.mp3",
+      "bytes": 51452,
+      "sha256": "3cbec4c91152aca42de6fd685dd62ba845a6b8a5e400dbdce1539d6e0b20769f",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "“For the first pull” limits the concession. “Came back to me” invites a further conversation without booking three more people.": {
+      "file": "audio/fd5a64f13b15bcb867f8e575f77cff27b68299769117d743cfa3c4f1b0673a00.mp3",
+      "bytes": 111638,
+      "sha256": "56da70ed9b2bce42cb972c96c5dd59a2bea619fb25451fb35d6709db450fb8de",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I can send four now and keep three here.": {
+      "file": "audio/97a4b3164f188b63e998006f2fcf4791da9dbbc4c070e9667908f814ed24cab2.mp3",
+      "bytes": 33897,
+      "sha256": "5610836b315c754e7894ceb2d5674149c7880cb5b2a4087b2d27ff2430094cac",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Ship Dock can receive four associates immediately.": {
+      "file": "audio/9049923554b13163149f0bbf5db1c98b847578f8d416fab307f7d92d3210e818.mp3",
+      "bytes": 44346,
+      "sha256": "89d3c4c0e7a6f02b8246270305a7a36cc090e251a9701ed114427a16b52dbd23",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We can blank four people for an hour without compromising our own coverage.": {
+      "file": "audio/b0e52db91c40049a0050e0901177b6cd2adc988551635ccc60d330816fa7bb53.mp3",
+      "bytes": 64826,
+      "sha256": "35d997ecd986c116187f41b44682f9c85252963c36010ae5b43d7d91fdecf240",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "spare": {
+      "file": "audio/25e057b5153cd656c9eab4cf3fc94103615b1e120f49f53fe5d8546fc2ab8366.mp3",
+      "bytes": 11327,
+      "sha256": "86d200db0722ecaa85b9a624f56c93016b86598cb515802257bcc56949b9b4cf",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "stand down": {
+      "file": "audio/00ed753ac80adcb5cae56fa503fbe2840e10371fc2fc94e5ae83fb14de3287e4.mp3",
+      "bytes": 15089,
+      "sha256": "bfe95547497748864520b0466c0bec24fe73e2ff2d8e491b6dc277563de03cfb",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "rule out": {
+      "file": "audio/5545a49a1ed42b4992632de97324d94ef9c0d18f89fdacabe512f1f7076f8981.mp3",
+      "bytes": 13835,
+      "sha256": "bbf0e85dd8f2c50b4fee422cbd4b5158edd08cf3995c63a37accf11c550f0be3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We can spare four people for an hour without compromising our own coverage.": {
+      "file": "audio/cd17944b4891cd6c42c710a43f84bbe69e8260009d2abb9002efb0ba92a8292c.mp3",
+      "bytes": 64826,
+      "sha256": "5cb1c4d518b239272fee464f4c4708aeda9feb116bf388aa17724bc2437e8265",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Four available. Three staying put.": {
+      "file": "audio/5c09acb0dc0f319f40e9ea14a4bac53203e677ba479d0fec385a1d08a4ad1db0.mp3",
+      "bytes": 29300,
+      "sha256": "39c920bd506025e7cabc98d0d186b04acb998ef6dadb1ae0696b5226a19e6e2b",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Ship Dock requested seven associates but indicated that four would cover the first pull. We can release four immediately while retaining three locally. I’ll confirm whether further support is required after the first transfer.": {
+      "file": "audio/4ef86e4d73ad35ef5e321a161588dd560fce347899ff79f659103bd30ceb9887.mp3",
+      "bytes": 188960,
+      "sha256": "63362abc49b59f0a1d3b4819d4ac1b1f4814e13cf153f66c517855fa2413bdbe",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Two names appear twice on the roster.": {
+      "file": "audio/669f4cfe1eab2f1dbb0af3318a76d9620abc649f142b1ad6b7b350420efceab7.mp3",
+      "bytes": 32225,
+      "sha256": "dfa7dc56b5d485010ea0927050e8d1baa260a82b4f1d957509c1a301811bfdda",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
