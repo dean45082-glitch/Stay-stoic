@@ -22649,6 +22649,216 @@
       "sha256": "a7322f75d73bef09f6e01250421fb8ebee7d0332354bf422fe5f07c8b69bdee6",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "Split the time evenly between the desk and the station.": {
+      "file": "audio/c15ff7fdbb33c14558886d837ebf5d6acf90a34f92f249c611113480b2c5987c.mp3",
+      "bytes": 48526,
+      "sha256": "025368bb4597f8098cd95e134afd7da00aaff4cf57ff7e5f670f2b2cd64506dd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Move nearer the desk whenever the radio is quiet.": {
+      "file": "audio/c0a27265130852e6e5779437506a7a954aba19da4fe3875c5b1d2a26bedb1d67.mp3",
+      "bytes": 39749,
+      "sha256": "3235a56006751f08eb4c4fb69d0606be1719cce4f62d2e082f41a37c5c7261dd",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "“Heads-up” delegates notification. Responsibility for the assigned station stays with the listener.": {
+      "file": "audio/aeb92c25f31ad7cb440c53f4d9a9dd05071c38b84479ab730e4ac274998ca05c.mp3",
+      "bytes": 79873,
+      "sha256": "317ec947b550ebce63292b8e4f44f5cf35c1fadc06f2ef8b9fc67a7ed7096bf4",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I’m at sixty-eight. I’ll ask Problem Solve to radio me.": {
+      "file": "audio/89f6e6f71bb160bcd113a818fe5280f2af17467e1c36ee6404163ba621c2ad1c.mp3",
+      "bytes": 48526,
+      "sha256": "a39c3f70a117bdd65c4e37cef89cacd4700f47b1f364972ac189403532f2b9b3",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A desk contact will need to relay requests while I cover the station.": {
+      "file": "audio/b9918af4382b83f694c14a989f0ecd43359ee804490c889abda1ca79bf1d59f8.mp3",
+      "bytes": 59811,
+      "sha256": "a878dabb2c20ba7a3a4e3a4a19b5c9c7f722f891cfb3df6580f0c3a1c96f2184",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Can someone blank the entrance and flag anyone who walks up?": {
+      "file": "audio/2124de6f80105e630667ed49861577ee56e55ddb06ad645203c356bd9d3f9d45.mp3",
+      "bytes": 46436,
+      "sha256": "c3d7fd1779afffd55258d6535d9521491b7794ee309164dd930174605490e6ed",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "keep an eye on": {
+      "file": "audio/47646581a917b05edee5ac115e2d932c4fceb9d6139a8f32daa34de7f8b40bc1.mp3",
+      "bytes": 16761,
+      "sha256": "da21eea83df91e07e578132e8b713ea18d86f07458327eeb89ab8997b3ebf55e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "take over from": {
+      "file": "audio/b7d2cc600a5a941c4d8386611aff539220625938ebc8b185a0b92d0c51eb2831.mp3",
+      "bytes": 16761,
+      "sha256": "64b7f59c56bdaf4f8a507dc281cf8fbc88bf9482af8face312081818b9d6f022",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "catch up with": {
+      "file": "audio/72e98d8c78fe8c158447c1659e3d884d755a5029f8f363a0c130e10f6dd9c964.mp3",
+      "bytes": 13835,
+      "sha256": "f7574a44990cc466a7662396c7aa378a0ca5c87f7ce2e7d41da80bcf6d724f42",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can someone keep an eye on the entrance and flag anyone who walks up?": {
+      "file": "audio/5f5674e871b642efb2bae62b9a6e2d3ba0c9d6b5f50db5980fcf51052470f3ca.mp3",
+      "bytes": 53959,
+      "sha256": "e113bfafee276807e6113d9aa7cf61e0142f2d39d2493e7d480db26a712ba896",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "On sixty-eight. Radio me for the desk.": {
+      "file": "audio/c2fdeca80021e2b87c4d1a00d74fe4e1a934e85e878bdb4c353736766e06923a.mp3",
+      "bytes": 35151,
+      "sha256": "138b5e439fc091def69aaf1c842dc7892931b1ff0762f4e7b99a86f44944ede4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Station 68 remains my primary assignment. I’ve asked Problem Solve to arrange a contact with a clear view of the desk so that arrivals can be reported without interrupting station coverage.": {
+      "file": "audio/58ed9424e9a26249f4893cd3e73ac5d8761060610e13149d8f2083be90ddb209.mp3",
+      "bytes": 178093,
+      "sha256": "4aeaf80268882dac8ce0f18033a2d5d49f141a7d74861eace85312b0a3b57999",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The desk radio isn’t receiving calls.": {
+      "file": "audio/e29b62aa6e9e48fb4f6d870720125aa5ff60f1030a044ed0cc0e82f89d94f40e.mp3",
+      "bytes": 32225,
+      "sha256": "b60ea9358b9c89d99ed49e125d67f4d2d228d565f62c8588eb9dece85ef45d88",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Who has a direct view of the desk and a working channel to 68?": {
+      "file": "audio/a2111b36fb5aa8ec5a3a831b98fb5a8c4c3c1c94355d7e5fce38afac84282e67.mp3",
+      "bytes": 48526,
+      "sha256": "15576ba1069b21bdf8e728458a786ffcd54e895a0bab39f02d28cccb942a324e",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Which of the two locations had the higher footfall last hour?": {
+      "file": "audio/3f0e7e7f686cb7869d2da1a7b188b17555d967fd8f79685a6054cee96e99091a.mp3",
+      "bytes": 53123,
+      "sha256": "e180b1f5168b1638a26c2bc99c9c029bee972aa359d26f309f0f50b0b3be4d97",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The desk radio isn’t receiving calls. Who has a direct view of the desk and a working channel to 68?": {
+      "file": "audio/a87b5375803d5547fa808759a2267fec372f54b2688935557b02cc333f368d08.mp3",
+      "bytes": 97009,
+      "sha256": "0f2577e7c990356354ac80a36e6fdb139dd7c29d14e2b59f60d01c1a45de2c27",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "One person covers two locations and the radio is unreliable. What will be delayed, and what needs a backup?": {
+      "file": "audio/10fb08f3c51e1114e0072d1abb193a894fe0f1a604cab51a20742a700a96f27d.mp3",
+      "bytes": 87396,
+      "sha256": "4647d94d44dd31f7969d920aca97892e29915ae125d912175ecef5425fbb43f2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "One person is covering two locations, so desk notifications are delayed.": {
+      "file": "audio/cc5f22d5657d30f8b3d259907ce05f42730556b3f2df6855c33fb95c4f2a7b24.mp3",
+      "bytes": 67752,
+      "sha256": "5ab71263e0779d040b0d25c7f4cbc29b83494d78155e8c85fd891954c495f657",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Can you see the desk from there?": {
+      "file": "audio/23210f9dafdc2cc536b811b379310018bf54021fd06e992114f9b76659e2a587.mp3",
+      "bytes": 23448,
+      "sha256": "779f3f2776c6998d1c2c87010ba854371d09bca0f4dafea7c7884a9b9efe9d56",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I need someone with a clear view to flag arrivals.": {
+      "file": "audio/b63a6481fa67b7d87a7a122454aecf2a692f32b87cfe663aca1c691ac466ea92.mp3",
+      "bytes": 37659,
+      "sha256": "36c0ab481ce02d43a79d5b8b44d09f4e3952ee993dc654bb1a358b4c4ca4c290",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "I can check the desk between tasks at sixty-eight if the queue stays short.": {
+      "file": "audio/dc2ebb06ce16c1bf4d07fd0d39f4e7549575a140bc7f07d5b69e5799820a5e89.mp3",
+      "bytes": 59811,
+      "sha256": "9731c49a606650ada408ba0800ce67ed21ee1e1d8db47d0849d1c647b91bad30",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Can we describe both locations as covered if one person has technically been assigned to both?": {
+      "file": "audio/1ba02d8c606b85397456a8da359919bd90943557ad1dc650fed9472f4fcffb4f.mp3",
+      "bytes": 76947,
+      "sha256": "68d551cf85a8ab7cd1b4a4f53e1770ee94f3cdfef57e69315b6c9393ce90c507",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "We can say one person has been assigned both duties. With the radio unreliable, that gives us little assurance of timely notification at the desk. I’d arrange a visible relay before reporting both points covered.": {
+      "file": "audio/c3e00b14ea555c044e03df7beae7c0f11c7156850bd67d43814e5e502ef4a1d6.mp3",
+      "bytes": 188124,
+      "sha256": "85ca53835bae1b698f1ec3dc1d860df92db3a22e6e4931825f3cb8a387be2310",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Cover sixty-eight and keep an eye on the desk. Call if somebody walks up.": {
+      "file": "audio/17f61e2bad49cbacec6d614f6cc1d5d547ccf0fff35edf6d559b42798723a337.mp3",
+      "bytes": 65662,
+      "sha256": "3b77685b3dabf14a447dbb190bc00339a307e35ed2a8d6085aa5619905fa2e91",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "An associate is waiting at the desk.": {
+      "file": "audio/693da4a2e7067bf061184352b9184aa2232d70d866f54320abc9b0adf976eb8a.mp3",
+      "bytes": 33061,
+      "sha256": "e5695047d372cb934d995ece28e538e370e6c141a602c1730dabea48898d5c74",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Acknowledge the wait and arrange relief before leaving the station.": {
+      "file": "audio/a325eae585f7b296389a2c2b392c98ce420253d5c1bcfcdce42ccd804b018ca1.mp3",
+      "bytes": 56885,
+      "sha256": "d21f4d4181a783577262c8ae6a72ebaa4766e36ebb91a291bc8a5c4ea8a5afc2",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Step away to acknowledge the visitor and ask for station relief from the desk.": {
+      "file": "audio/8ed72eabfc9ddd93e7bfeae123258848e6d50b9d0b033576f30b023d245f85cd.mp3",
+      "bytes": 69424,
+      "sha256": "f36b55ec36a38827b51dd26eb01f8070730d627c1be66245769d919bb1466696",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Scratch that. You’re on the low side with Sort, and Max is covering Pack. That note I sent earlier is doing the rounds again. It was accurate when I wrote it, but if you go by that now we’ll have two people in Pack and nobody where I need you.": {
+      "file": "audio/259c505d7a234fda37e0e444558f7905188dfbd33e8b676974401e973b7f8555.mp3",
+      "bytes": 188960,
+      "sha256": "7f0f6140cb39e7857b4e252538634e5f586e4bb5bc184fb56fdbb3d1e35a6ef2",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The spoken correction supersedes a previously valid posting.": {
+      "file": "audio/2b11097a1b52b85d88678afd39e78bf7d50330d78b75e878bec0d0100673f94e.mp3",
+      "bytes": 53959,
+      "sha256": "4d99a7a8587db2363f5b37c1f5cae35a66ecb76669fd4cfa1e9ac1911a6a6442",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The previous written plan remains binding until a new note circulates.": {
+      "file": "audio/79fa8d95e35382aff60161320150ca7949eecb8f8762b9dc01265135a659d1ca.mp3",
+      "bytes": 59811,
+      "sha256": "26164aadd102b9e1535a607488fb22449e61de840b7bae8504460223cf8bcada",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
