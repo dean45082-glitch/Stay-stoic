@@ -28529,6 +28529,216 @@
       "sha256": "1669416064735f8c79f933154b350c68111da4ac0d7ae27bb71c747a6af74f34",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "A low-volume station has the highest rate.": {
+      "file": "audio/b713efde51b71c700a5f75dc5ff4f77819bcc2bd698192d732b431138584b639.mp3",
+      "bytes": 38077,
+      "sha256": "067b4f981f53199e3830cc5ce610859c82d804382b397312e2b363e80b5af924",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Report both the count and the denominator.": {
+      "file": "audio/2aa01d11d3a7d420e5c6b3dda1da2d67df7af952c7ee9d71cf02de6b72d23ae8.mp3",
+      "bytes": 36823,
+      "sha256": "5694934aa26946fdf67714eaa182002cc6a6f618b7f75291ca21ec78b27fd15c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Lead with the highest percentage and omit the unusually small sample from the update.": {
+      "file": "audio/cdb1101e2160a57754b3c3ec8783d4ddb512cff4f8af19a079efc28a38cc2cea.mp3",
+      "bytes": 71514,
+      "sha256": "1b1f08f80fcbd38b30e847e6fa143e137514a44a061af5a386854f249c74fe0a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Two associates took VTO, but the time entries won’t save. Can you check what’s missing? They’ve both had their VTO approved. It’s the coding I’m chasing. If the first save went through after the error popped up, we could be giving ourselves a second problem.": {
+      "file": "audio/1e10b03910d2d05c6c1d4efa5cfaa764d9e4fe68e14791d2d1d84ffac67e89a1.mp3",
+      "bytes": 229920,
+      "sha256": "d309346e0170b5ba54df3cb46e25f8ac40a47682d0809946cb2128a306132142",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Check whether the failed save persisted before attempting a second entry.": {
+      "file": "audio/f9454d9ec0e9a85d6074a89a5880c390d0f38ca1ce12c0b4ecc8b844ba56d2ff.mp3",
+      "bytes": 63572,
+      "sha256": "d6d67eb8f296018c6aa9da4f73b098fc4e76a164026dce936d543818159b7c27",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Repeat both approval requests because a save error cancels the original VTO.": {
+      "file": "audio/fccbbe261c27c541e301aabacc276c75d5eb732e079851c5100855b01eef032d.mp3",
+      "bytes": 65662,
+      "sha256": "0976e789290e8271178023d7bc86da348c47aeb523a18283b35b8051eeadccab",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The error establishes that both coding records are absent.": {
+      "file": "audio/416d4bd93d243e56158224785aa060a9400380d9eccdfbfa235da24c92320539.mp3",
+      "bytes": 53123,
+      "sha256": "95bf50085545d9598149c2e1a8091a782c0342eca8d8ef3d3c3a730018b20e6f",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "“If the first save went through” raises a duplicate-entry risk separate from approval.": {
+      "file": "audio/8174b65de0e99b583c8be7438d88b61b2f5cc2504ca4accbb2ad423c26e78c62.mp3",
+      "bytes": 70260,
+      "sha256": "c182bddd6867de03510652e9109f2f3355e6d1ecfd87069f12bafb52e6bae0a1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I’ll verify the time windows and flag the failed entries.": {
+      "file": "audio/03df288b5339a5e932b1eff31559c0a3dd509338061f5ec9d3496ef07c39a614.mp3",
+      "bytes": 50198,
+      "sha256": "0e13387b6480469322f9d99bd69f1c4e65a4ece619b9a9783688d3e07962491b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The time entries require reconciliation following a save error.": {
+      "file": "audio/25ee524038b1e5f22143b9495e80885b3698a8a86cc0bbcf76bc290b285e1ddd.mp3",
+      "bytes": 58975,
+      "sha256": "69fb59a998dffe7808c346b3e2add1c08b80266d16e6dff980dfbf1a55c5ff3b",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "We still need to blank under the correct category for the two approved windows.": {
+      "file": "audio/f81c0c7e780691a4ea56b45d1ec35afb179e0ebae777f618f2f32ad1864336b7.mp3",
+      "bytes": 64826,
+      "sha256": "b4ac8336881efb8980f592ce73b3db4ae9d7e99f2384d70e8a6f29b0c83dbde8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "code time": {
+      "file": "audio/89c70261549a569c6098163851d88b654e153d1214b12654526b531f368ba8d8.mp3",
+      "bytes": 12999,
+      "sha256": "b0498feeaaff69908e16c905c587c2b714e75f5bdb16a7b23ea56ef4fd86c189",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "log out": {
+      "file": "audio/f7a00a37e14977c50a05a159a308c8d5b638721024691712987c5e631242b00e.mp3",
+      "bytes": 11327,
+      "sha256": "32b060f4ae2cdfd762837f4605590d2320536389b6e7a071be19ac3ea0769cd0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "assign shifts": {
+      "file": "audio/a6a28fa39e8668fa25bb6b7d81cd0d2cfec8731bdd64bda9ee386742db016fe4.mp3",
+      "bytes": 15089,
+      "sha256": "ac5e884cf074bcb83621cae17e12452ca34ab8c72dd06d37be53cba93016becf",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "We still need to code time under the correct category for the two approved windows.": {
+      "file": "audio/e6f01696de97348e04f158061d5be2b275074684f816575115eabc14a15ca7cc.mp3",
+      "bytes": 71514,
+      "sha256": "40682a5a2a0d5d7dc712f29755b92de245b5680019d7d1d1882ead9395585259",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "VTO recorded. Time coding pending.": {
+      "file": "audio/6e537a20fbce9bdb18b05bcd6c74c9b680f33803ae48c86a11a08ffaa86a1393.mp3",
+      "bytes": 35151,
+      "sha256": "98b16f0991bee73fd04f27eb85a2aa1b04f64964ee381c96f3adf38135100e2d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Both VTO decisions have been recorded. I’ll verify the affected time windows and check which entries were saved before requesting any correction to the coding records.": {
+      "file": "audio/752b326f68657d12daf32048152b45e935bc01e9eab6c10853b83368724b767d.mp3",
+      "bytes": 144656,
+      "sha256": "9f54835af4adfa4aa9c1a802e485bf7f12edcbf489984f9c44c035f405ab3e2c",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The form rejects overlapping time intervals.": {
+      "file": "audio/872e8418d992ee54e11ce28256dfc5935b2be704396df730c020979e3c594050.mp3",
+      "bytes": 39749,
+      "sha256": "a74df9ec20fe1fcb8bf519f48be6824b80ab11a820ed65707e7f9c3eb828e587",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Which intervals are already stored, and where exactly do the times overlap?": {
+      "file": "audio/491395b8200050289dba70676dc35669b3bc33e8b870e5700c93b6015a804b57.mp3",
+      "bytes": 73185,
+      "sha256": "df14465f1edc37f8c075386dbcf5788814eb657fdb27d0c21b824dfb19f5f9b2",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Who originally approved VTO for the two associates?": {
+      "file": "audio/000d3fb7d70210a27bbaad76bb0f2b308325da920b743c37a2ddf0d68d3b3ee9.mp3",
+      "bytes": 44764,
+      "sha256": "3d7b91cc934e1bb8afa572cc18d222e34dbcccb958411d5f2a79bb32253b4928",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The form rejects overlapping time intervals. Which intervals are already stored, and where exactly do the times overlap?": {
+      "file": "audio/8db0afb955f9682c479863e744c785fe35f942b94dac8fb2631882ca7c4c3b8e.mp3",
+      "bytes": 98263,
+      "sha256": "35d84273d33950def8a243fdb60b31b358ac81a45bdfb29fa49506548ab5c6ad",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Two save attempts failed and the VTO decisions are recorded. Report the distinction and say what to check before retrying.": {
+      "file": "audio/af689e1b4e32071994673c56bc2f03d9595c1b58011a400b807b0d5a34d8e5c3.mp3",
+      "bytes": 102861,
+      "sha256": "4c680ea777b8032134e5366555404911a7e32818ed40311b30cd38d34003ca43",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Two entries failed to save. The VTO decisions were already recorded.": {
+      "file": "audio/9db0bbcd97559d7e1bd73b4870876fae6e89f8e3e6cd77ca30ab99bccf06ab38.mp3",
+      "bytes": 56885,
+      "sha256": "840692f958eadeb1d71a7afe5657a0eae683e36e02a15480e25b70dd4fef5f84",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Should I submit both again?": {
+      "file": "audio/511400af5db0d501705d1d81dadb82a5b575743775b833d8ab4a2479d463d7fa.mp3",
+      "bytes": 24702,
+      "sha256": "e706033b007132a3eb9f89907372b15ababfa5c152f8c0f83239d475b117440f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Check for saved entries first so we don’t duplicate them.": {
+      "file": "audio/b4546f4ff46b0eab0e4df429848b151d5894212ee6c9b029c11f91fb6a73e8c4.mp3",
+      "bytes": 44764,
+      "sha256": "dd9b94250d4b86505cbba498bcaf0803824d53097ddc6097f1c5c90b6372d78b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Resubmit both using the approved windows and ask Payroll to remove any duplicates.": {
+      "file": "audio/4c51f3848dce251200b78bba995ba8116037003d2d660f2acc430def88426aa6.mp3",
+      "bytes": 74439,
+      "sha256": "8c007d4354027744d570686cc93143cd53b39e049b8882bb6c9b1639ca7114a8",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Why distinguish approval from coding if the same two people appear in both reports?": {
+      "file": "audio/cfcf3b3ce0956934db6b1db7750772516eb6b4febe1fb134330e9cd3d67167f8.mp3",
+      "bytes": 68588,
+      "sha256": "f7b6758eae6dd9a5e4b153c3587d5cb2aded0c157c319fbd334bc0b72b848c41",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The approval and the time entry record different events. Repeating an approved transaction could duplicate it. I’d verify stored intervals after a refresh and escalate only the unresolved entry.": {
+      "file": "audio/7e9fb9c59243e1bcd335667396fec67de5d7f5e8452172de58ff59d22adfc12f.mp3",
+      "bytes": 158031,
+      "sha256": "000c760db5e7c88e3e7455f4df4eea1e9e15d80bf9564f7cb613b27d8c2c94f9",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Two associates took VTO, but the time entries won’t save. Can you check what’s missing?": {
+      "file": "audio/dad42571db8faf4132667005fd367a546351bf20d32a662d002561246869a544.mp3",
+      "bytes": 69424,
+      "sha256": "b4a168dcb9c87bfa3c39f9ccb12ad43bf6cf4a540e52c0540ee0e873c7acbd36",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "One entry appears after a refresh.": {
+      "file": "audio/9a674b318b4d1213ca38354386e2ffdfad05114dc169dc71166988c96dd0a49b.mp3",
+      "bytes": 31390,
+      "sha256": "cbed97d98bf75fffa4da00e529c1b29e0840aa2c52aa07b986cb5c2f15c20425",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
