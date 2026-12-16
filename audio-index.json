@@ -19695,6 +19695,202 @@
       "sha256": "ddd21c315a1d54196352b4b83d4c47c1988e6a181653f1d64e6518f789846204",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "Everything is clear now.": {
+      "file": "audio/9f2730e91d34c3de21b8eb2ca58914e39e2dbf9d36dc67eb9519ad8b000b8c4b.mp3",
+      "bytes": 21776,
+      "sha256": "3b0c6f53aaafb083d6818756127433129aa955547b944b2dfc8cfdbface38641",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Explanation alone does not demonstrate understanding.": {
+      "file": "audio/7c2cf7f3f5ed8b3765ca1b2edf448f0aeb989f1289ec3efee438404c1a94e505.mp3",
+      "bytes": 47272,
+      "sha256": "ecd8d6c069a2e536f8549ad7910adf5f6cfff78d01f77b5c55f6d27f9e6cce66",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Which request checks understanding without inventing mode rules?": {
+      "file": "audio/269fd7ac95c5aacea9759804bb615e8c7a6aa36bc43542bcbb48b4f593b71fa3.mp3",
+      "bytes": 56049,
+      "sha256": "96cbd69d7c77d1b048ca7340d41732ed9eae8a0298875a6b65ee0fd595f3a166",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Use floor mode for every item.": {
+      "file": "audio/094c6692a55d2c74eef714193a74c767b18828e6a33e09c9e1d17e0067f4270d.mp3",
+      "bytes": 28464,
+      "sha256": "6c19a94c2ab5a0cdb8a3f00faaa33663257f6164523b1db84d2893ea257e85f1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Use station mode regardless of where the item was found.": {
+      "file": "audio/a8dac0085ea06e2483deb46c4a0684a68aa6d102cab4c8a97da45a37e0576cc8.mp3",
+      "bytes": 47272,
+      "sha256": "f32b1f0aa0ce0885915cc66546290437af8e0659b466407333ed1cbe499f6048",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Explain which mode you would use in the reviewed example and why.": {
+      "file": "audio/b337ba1c3586fc94a6ff83c5679cece1f706257446add6232bba176be9331b2f.mp3",
+      "bytes": 53123,
+      "sha256": "8780e9488dc728f62fbedd8d497ad253ea04511bd7bcde2ed4690a45e76c1686",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The first checks understanding against reviewed guidance; the others invent rules.": {
+      "file": "audio/feb60559672c6e75d4c35405c1cdbab426b3a0da62b46c9448070bc27265bda7.mp3",
+      "bytes": 67752,
+      "sha256": "2f38ade27ccac581eb6fbc916f9bb0f7ba0857fdfde1ab4647090191fc2ce307",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Choose the meaning of fulfillment in warehouse English.": {
+      "file": "audio/a7278a007093c9b3b055a0192b4fb25d6a299d4f77e15b708038ad0a1cb3a3a9.mp3",
+      "bytes": 41838,
+      "sha256": "37331580b4a371561fbe5c08f70763d404108c9cd2a81160cc75c2fad89b79bf",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The process of completing customer orders": {
+      "file": "audio/540f1ac6852864d869d5fd0ba4d6663460cf83aac5b9ca430bdc277eefd5b39d.mp3",
+      "bytes": 33897,
+      "sha256": "0e8e1d772f120374e5f6f27d84823150af12a4dda78e6c8ab6c9aa04b834fee7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The associate says: I think those modes are interchangeable. What is the best reply?": {
+      "file": "audio/ea1f54b79e79c80eb28f8070c145aaccc108fea7fa2e0b25bcccf1ef9975429f.mp3",
+      "bytes": 76947,
+      "sha256": "028ffbef54867363342321105e53afcdb3268bd65a5c51a6ca54325645dd004b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Flow requests one associate for Ship Dock during recovery. Training is confirmed, but backfill is not. Maintenance case — Wall 4 — recurring package takeaway fault The package takeaway repeatedly registered a motor fault. RME found plastic shreds in the guards and loose hardware underneath the belt. The technician cleared the debris and addressed the loose hardware before returning the takeaway to operation. Practice response I'd report that the fault keeps returning and tell Flow how it affects finished package movement. I'd coordinate wall coverage and monitor for recurrence after the release.": {
+      "file": "audio/6ec6c9aea832795b319ed62a9ba58798c4ae10c4abed019f3cc0dd3e5f4235e7.mp3",
+      "bytes": 507863,
+      "sha256": "e5b4d4342941710e40880d4702abf617f063808322efd9f0f2eabd7b959126d8",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Update the earlier photo eye misalignment on line 3 report when a new condition changes what can be stated.": {
+      "file": "audio/2b787e5d7b8bce1be4a304189d893e8af01c5d36a14b3fa7ee2d5eb823afe7fc.mp3",
+      "bytes": 99935,
+      "sha256": "6cd92856de8d71391a8187be71d7820806aedffea65182d6081a437992e0e974",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Give a brief update for the changed situation. Use “provided” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/8158cf9fd0fda68474745543c996d79cfb8afe467e58f79f132111ed2cde0b45.mp3",
+      "bytes": 121670,
+      "sha256": "79410a00c9f34cae6ae6ceec772cfbf1503fe9d58ebff439d81bccdcb71b8b1d",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of ergonomics in warehouse English.": {
+      "file": "audio/61b2c50bc760b0a6a569afb0b24b7790b15d391fe5a12b8c68b6bab6e09cf478.mp3",
+      "bytes": 48526,
+      "sha256": "06db2759f1f3c71ecc4119e5eb3ff6da9a39f12049c9cfaca133625b77ceb031",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Designing work to fit human capabilities": {
+      "file": "audio/89b8ad665c5e5e1ee0c952f2c11e3dfd5637e662d25b4c46f7541ca324d25ea7.mp3",
+      "bytes": 34315,
+      "sha256": "bd650f66b4179b2822e4e88195cca31caa87b4a50e0b53ccc98aa8a9891d38df",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Identify the newly reported condition": {
+      "file": "audio/dee19a9051f17d27cf8ca60a8eba260c5f73b790daf279c04ff6add45f1e39f9.mp3",
+      "bytes": 34315,
+      "sha256": "73a59f665a60bd22b6a421a79e963df4a5cd15124a05e7d3c15211f1c71b7960",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Review the earlier status": {
+      "file": "audio/92ece480cd649d2f186116fb6bf17a8d7647b16a6926937f05619c855f5c4da0.mp3",
+      "bytes": 22612,
+      "sha256": "093b79d93eed95fdb895a0272f45babc9065a9bc90398633bcdc1425065824e8",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Follow up on the remaining question": {
+      "file": "audio/9d8944d836c09cf212e2f44925101965911ebe833d731379f7927f4bc14c58db.mp3",
+      "bytes": 31390,
+      "sha256": "05eb09c81348a17a40ac25649660b5a4616170a6c9a153a66b6215992e976769",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Update what is confirmed": {
+      "file": "audio/ab062f0410b535b7009f12ef7323327807157c7451ec11d884c8f672122c5deb.mp3",
+      "bytes": 24702,
+      "sha256": "fd44946c8af51497c895a151b6f4854b4e739307e4114ea208ecdd3ac83a5ec4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Review the earlier status. Identify the newly reported condition. Update what is confirmed. Follow up on the remaining question": {
+      "file": "audio/5595c7370c52e831c18fd8caad4505a578196681cba6154e4a5f532d87010bb7.mp3",
+      "bytes": 117907,
+      "sha256": "d2bb975f819538e629d72994d06574a05d58bb6c660308217803001ddf498c4c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "RME confirmed that the tote takeaway motor needed replacement.": {
+      "file": "audio/ba5e4d0bf2d99777671a033c75a645a963b8fc145716899b4cfa0e8e1f6df5d3.mp3",
+      "bytes": 52287,
+      "sha256": "190d86a937c0dca63b5a26ea2303b583e4beeb029a7c8bc5d94dddd61796f32a",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "package takeaway": {
+      "file": "audio/b4aa78576fad767c13e3fd6149d3eb2ea9bc6237f5db6b5061bb1552c9976f93.mp3",
+      "bytes": 16761,
+      "sha256": "70c740479858163427717486fca3f62fbc811cfc90b2e4cab7c04a9146cefa4a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "plastic shreds": {
+      "file": "audio/b52b464b5b7ef7276026a96d1c323aaf06e0a483aafccb9d867e337da460100e.mp3",
+      "bytes": 16761,
+      "sha256": "a4ed6927ca51b97a0da136c6eb6983501415d9877c842e5a6cf8f6c1627d3263",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "loose hardware": {
+      "file": "audio/aef8f366e6d449a3a27a3b619f82f606a7cbe0b1a710a49759d5e67fc47f8dd5.mp3",
+      "bytes": 14253,
+      "sha256": "aca82c3f0ca8da878e89c925aa0e6e395adb35c827e614c95acdcd93903d446a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "recurring motor fault": {
+      "file": "audio/09025d37087ab72ffdd2865204319f0989d7da75825682b7f5d18f91d527ef1c.mp3",
+      "bytes": 20523,
+      "sha256": "cfbc48ed065bebf61f798e8f90216605c81cb04283de6ec328b7fe289e482664",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Update the earlier a rebin finger stops working report when a new condition changes what can be stated.": {
+      "file": "audio/7ce5763b7ad1aaf2a8f80e314eb930640dc81999bb0116c90e8c20fe6116993b.mp3",
+      "bytes": 86560,
+      "sha256": "396e644b1250ae57dce8b5cb1ef3ed16466f5fa3ae5162b81a285e7b861fd74b",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Give a brief update for the changed situation. Use “before” to connect the status and the constraint. Include the next check if it is relevant.": {
+      "file": "audio/5c041c3f89eac1b37dc50f1a10b2991982af6eeb3e72b5ad42b50f2e812140bc.mp3",
+      "bytes": 118326,
+      "sha256": "f46605225b9642800e1c86a1d68ec28cdcd10fc39c27a5cc105f3e07108c738b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Choose the meaning of breakdown in warehouse English.": {
+      "file": "audio/c34e3474fb10edb509cb2b0497d7d12ef952f1730c6b4f07fcf84da789c9648a.mp3",
+      "bytes": 41838,
+      "sha256": "d81e7abf0cee3593a04677ffdeed64c8bfeebfe7f4121c14b662fe878d293d66",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
     }
   }
 }
