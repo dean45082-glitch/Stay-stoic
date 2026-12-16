@@ -17609,6 +17609,216 @@
       "sha256": "9b7e7188749cfc6cb0ad9a275e5e1aecc9a427d07dc5e4b7da6b344550113679",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "The message guarantees no follow-up could be needed.": {
+      "file": "audio/ff070fa4ca8c735da2a9d5bbb8167575ad5ed8d265abc88ce775d36056d6a828.mp3",
+      "bytes": 44346,
+      "sha256": "45152bc9ff93ce259e3c10db3bacb0584cd127b660b31162240a6b9f0501be7b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The information is being shared so it can be recorded or followed.": {
+      "file": "audio/6c1eaac61897a93e0bd57fcc425870eb20ae9ea380b5c2870404e3bba422a0e9.mp3",
+      "bytes": 51034,
+      "sha256": "e9d6ee1d69c8efc69e197ef31cb2dc0b8b9f9cef5ccad50f5560ff8e51a9db55",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The recipient is being assigned a repair.": {
+      "file": "audio/42a72b39bd26bc3689edf0a152a952ed0c7cc2b5a7db9cbf42f749f4cc665d13.mp3",
+      "bytes": 32225,
+      "sha256": "5ee22cc68e8a87fded5d2a277207d8630e31e474e0b43fbf5bdab176c4fba75b",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of driver in warehouse English.": {
+      "file": "audio/5b75f4aeb1ae4d8d46d5166fc887f5984910af80e21e765fa0a1ac523ca1a470.mp3",
+      "bytes": 39749,
+      "sha256": "2d8615435b197822b3898f04bebb23bb1fbc5ef03c8431fb987a961c68635624",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A facility used to store and handle goods": {
+      "file": "audio/a0e58d587f94a3025f8506858608727f042015d7fede7284c8e6188d476d0a15.mp3",
+      "bytes": 33897,
+      "sha256": "049e4328e4bd498151f914b263d4d0bed96746f8eb91f2cebd42431933f148ce",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A person operating a vehicle in this context": {
+      "file": "audio/161986a9cf9ee82f7921be7b7196b93ea7fb4b8a799c2499bf2bd51ce210f540.mp3",
+      "bytes": 39749,
+      "sha256": "42864591fe025df286a3c873ab83ab3c40609ba6685fe466017c87522d19cbb5",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Moving incoming goods toward outbound transport with little or no storage": {
+      "file": "audio/b8dd6c5eb9059b6a0abd5e21d038d0d3aebb5db0838fd3270fd724fb2adf4da1.mp3",
+      "bytes": 59811,
+      "sha256": "0b4961706f897a34ab281cb5c337700e7ad4f84fda3724c8499d2cfb9c00cf06",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of cross-docking in warehouse English.": {
+      "file": "audio/be4ac1e9eeed85b2cd7920442e90390cc2e501ab5b335dfc21a70989a5d8bb84.mp3",
+      "bytes": 45600,
+      "sha256": "ef36919c518d519b0017505c3c63b50680a986161451f54a884bf412425a2899",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A vehicle used to lift and move loads": {
+      "file": "audio/7ab50cbaee27a0a0a23cc9748dcf16d0455b34574716f727b8c5651f0c6da9b4.mp3",
+      "bytes": 33061,
+      "sha256": "82e9feb42726c53e4e36830e3fbcfeec6876d391ac5910142f90a8972171bdd5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Choose the meaning of warehouse in warehouse English.": {
+      "file": "audio/fca07c4f0030b3514001a3aa0b06020a3b5f32ab2a8b83c5080235a811e053d3.mp3",
+      "bytes": 44346,
+      "sha256": "ee1eed5d25216fdb96bb997436e5cf51b123a318f04c44ca47e5736f4616a721",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "A platform used to support and move loads": {
+      "file": "audio/35274ac5315b62fb9b1e074a75c9f1b13743814bec3463f97fa46819e4ac405a.mp3",
+      "bytes": 34315,
+      "sha256": "9557008248703b826063bf2e2c902e49c66034a712a757d6deab8ff73db0ada2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A new condition appears: A receiving station is available, but its scanner has not been checked. Choose the most accurate update.": {
+      "file": "audio/b475e543974e2375ac6234670436408f9c3fb7bc149df03198dc744f977165cf.mp3",
+      "bytes": 105369,
+      "sha256": "34040668a44de718d52007e1173a5449a057483f8016e60efc18f1a476dcf908",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Promise the move is complete before confirming the destination is usable.": {
+      "file": "audio/9908a77c7fe4f970d8e94203a39a9573f8efa663d4a22de2895c0aa028dadd27.mp3",
+      "bytes": 59811,
+      "sha256": "ba127ee0d4e35cd29f21068e8d6e7b0675469ab54278ba1c8a0a781290f87a8c",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "forklift": {
+      "file": "audio/c7824affb6f13626eb0c1ad4a8b1f038570bb212d7a8444db8df667c943da218.mp3",
+      "bytes": 12999,
+      "sha256": "942c44a2c760635de21c8b9c3d5a41385dfac0ed20dd4219d0b4d99019f4a9df",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "pallet": {
+      "file": "audio/310954608c5daf4d92689d753052f8a00746437133a3c7764957bdab296962bb.mp3",
+      "bytes": 9238,
+      "sha256": "9046a24ca8be97c46eda113c99e23cf5bfc5820215f256da40fb5ade5bad82a1",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "bay": {
+      "file": "audio/adae3ea65232100de9259f12caf7a8c4449720a0a35e597f47a0cb1e013e0389.mp3",
+      "bytes": 8402,
+      "sha256": "fa60f5923ef2e9aaf787de004ab387194affa784eee5eb4316efe54b9abefba9",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "driver": {
+      "file": "audio/181f9b534899d65dc5792da8b5df8a76996e650e43064855c3f868d2a088cb12.mp3",
+      "bytes": 10910,
+      "sha256": "c888867536d2ffb42595e9026693281b15eee8b3d532f1689da396502073db01",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "cross-docking": {
+      "file": "audio/8e279e5ebb76704f2b2f8f99903c211d23d842e05b134e1699a41e019296e42e.mp3",
+      "bytes": 16761,
+      "sha256": "5eb950ab7babbb55d51a0e6876635d83ac76de700ab1ff53b792d37d6cb9080d",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "warehouse": {
+      "file": "audio/f3b5cfa09c7e9fa591a8fa2d99015951dbd348eb7a43037a5726476868e77e5d.mp3",
+      "bytes": 12999,
+      "sha256": "fca70da49fd490ced3c5ed3f5a03e9e94c24143428cfacc9ce5fd2ec60257767",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Describe the scope of a label-printer fault and replacement.": {
+      "file": "audio/c80b19a0e11d7127c5f7baf99311f9259320d7d8ea27881b6015b65e27d351c2.mp3",
+      "bytes": 52287,
+      "sha256": "00aeed9a1131cdc155022a9ea5249f056e16eb3f145fcb1b0cc6cd13090e0d2e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The Pack label printer was not working. The recovered account describes checking connections and obstructions, restarting the printer, and arranging a replacement through the printer hub or Problem Solve resources if needed. A label-printing failure and a station-wide failure are different claims; only the observed failure should be reported.": {
+      "file": "audio/e2c5e0cf0d9f8459b63d8d08fb2393e8e641500159041bccdabb1ee40e97210b.mp3",
+      "bytes": 288016,
+      "sha256": "9446fb653058bfebfcfec5a78a3aa089b542d0cf055b2063d28ee917ee821731",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A printing problem proves that every package label is incorrect.": {
+      "file": "audio/f2cbded6bb3775bb6fc56cdc4eef5dc6cf1d1989a4bb67c8fad6153bfcad4142.mp3",
+      "bytes": 55213,
+      "sha256": "9969ecb0b27b41565ed10b340054fced08ea1b8b3068648e8881f25575e069f1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "What does this original message communicate? “Copy”": {
+      "file": "audio/d75eeed6112b84753e0b618a877db53559a1ce6598ae97294ada9344a79dcf1e.mp3",
+      "bytes": 47273,
+      "sha256": "1165776da2726277ad984b3b3aafb57d31fa2b398c62c6aed9cff3816bb53930",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The recipient confirms the job is already complete.": {
+      "file": "audio/25dab529264ecaf586a68139325a56edbadf0e47a5efafd76e97cdbc3f138dc1.mp3",
+      "bytes": 43510,
+      "sha256": "3a93e30aec18c19eb5cf7572038289377311680ce86e5d6998de5fee4f21b2fd",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The recipient acknowledges receiving the message.": {
+      "file": "audio/815544647e15ee432b07406ba1d1fb15767cf0f8716ea4085cc6348b67b555de.mp3",
+      "bytes": 39749,
+      "sha256": "0ff3a4ed8c38ef524118b552a75bf044069a5c65b24797e337084853479da1c5",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The recipient asks the speaker to start over.": {
+      "file": "audio/3ec71a07c424995b20d007d667b99a46fdd422fdfa3cfac106777779392ea945.mp3",
+      "bytes": 39749,
+      "sha256": "795d4fb85d0a2714162ca71dd94afe7ecb4ec7fc35425a1dbe3aadaf199c61e4",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Choose the meaning of volume in warehouse English.": {
+      "file": "audio/64aa8e6246ab8348ef6afcd73129e1ce5ec3b4e11515d26066f556e5c8b7199e.mp3",
+      "bytes": 45600,
+      "sha256": "cfc594ad2d49ed286fb890b654c66d6ee859660a705b451ee14d74445acabb9d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Retrieve selected items for an order": {
+      "file": "audio/6093013f84528665eac6d53c4f88213fa9e91ff7740935961abb89acf41effa2.mp3",
+      "bytes": 30972,
+      "sha256": "1d0dd02f9a6cc836aa04f86cae3acd1923b7935f4ff43acebf67b105e7aa997b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Quantity of work in flow discussions; physical space in packaging contexts": {
+      "file": "audio/d42911d285f53052c5c6693512e9b8c829fa2cab716425c26b1dea5ce7aad6c5.mp3",
+      "bytes": 67334,
+      "sha256": "f516b7181a573c66e974f7e5c1fa6c145f0c616a9c79552ef72efbee84d03ca6",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Choose the meaning of workflow in warehouse English.": {
+      "file": "audio/23a8b9d994cf3fac6f982834f5848f0f79302689257f6033a3beaf7a157d9446.mp3",
+      "bytes": 41838,
+      "sha256": "aaeda940d3c79d070b4f5f3a6d088444c8e171587aff9ae9d06243b88bf5b1ae",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
     }
   }
 }
