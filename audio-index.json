@@ -27899,6 +27899,216 @@
       "sha256": "96e4871a5d51041c3f1fcd4e4c1e97e969b2dec978b72c8b93fda4fdcd562ad4",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "One referral came in without enough context for a specific conversation.": {
+      "file": "audio/40f5fa71e4bb5ca1bd35d2f9569b87721b8cfeef505a2bcb56fea2c8336f90b3.mp3",
+      "bytes": 62736,
+      "sha256": "e19e326510d5041b17bec6a012d4ea2e8ef183a7b42a728751f1a82be3aeb079",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Can we assume it was a repeat issue?": {
+      "file": "audio/14af30158448584f52edc7a3f0c5f3e9753aa08cf9ebbe5d56b1d0654b5c9fa3.mp3",
+      "bytes": 31390,
+      "sha256": "758a41b5109ec479abf4781c96d7605847feec33b6c158669682d6ca7d550c6c",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I’d verify the earlier record before calling it a repeat.": {
+      "file": "audio/e71a68133c61b09d28529606078d26833127a53c8b42da1bdb9873adc3e40c3a.mp3",
+      "bytes": 48526,
+      "sha256": "425b6563cdeb23f2f4a0f866633e2c5411f6b634b359b6148e17a330e798eee7",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Describe it as a probable repeat based on the matching summary and confirm details later.": {
+      "file": "audio/63c2e98e0a11937d0cc0803171a16c2a3e5ac6f284e2bb057b12ef8fc1e79665.mp3",
+      "bytes": 74439,
+      "sha256": "c613671334fe04fe03a6968069f9bfe2903d76ab760adc2325a037faeffd8c8a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Can we call this a repeat if the previous note has the same wording but the new one lacks a timestamp?": {
+      "file": "audio/7e7296f27e316b1115a562c846e86142c178ad336c1d4ff2aa207e885b9299f9.mp3",
+      "bytes": 75275,
+      "sha256": "0f746425dd5e7d65a297567a72976eba3679ce5125a0564fee0a093918fd475b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Similar wording can describe unrelated incidents. I’d check the timestamps and station IDs before linking the records. Until then I’d limit the conversation to what we can establish about this event.": {
+      "file": "audio/e6880138f0198e816ee192041767cf8e041912b3c9fc555606ab320074a49b8e.mp3",
+      "bytes": 171824,
+      "sha256": "7003355cf0897da09bbe6d888f1a1b7df452f70793437aa5b7e67c76cf69ae6b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "If I send you the SPOOM, can you speak with the associate before the next period?": {
+      "file": "audio/ff25f38110af8e195df41f85f409d20dc142d9d385c056d09c2ed622193b8830.mp3",
+      "bytes": 63572,
+      "sha256": "b74ebd2e82710ad2a66eae23be31dde10dae9b7a5e874a2bb554a4e3dea34eee",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The earlier event belongs to another station.": {
+      "file": "audio/bb881588f349ed303c7345d2d3071b05d570d875b957f3f7bb00deb667779d19.mp3",
+      "bytes": 36823,
+      "sha256": "35698882b3db29c01b5dc6a9be6171bd5b21ab3f7f364d3973bf128e9ae84342",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Separate the records and discuss only the verified event.": {
+      "file": "audio/a803325c5a6a8b5163fa5ff302ee9e0e65fd713fe31234f4d37721669489df33.mp3",
+      "bytes": 45600,
+      "sha256": "2fb60547c47d79e1bb82a3ffc2fb3502dfe145096d06c10f1019329d6c833f13",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Keep the earlier event as a second example even though the station history differs.": {
+      "file": "audio/fa7251c510e777dacd9c1c5f372a1e75507da53116068aa8280f66ee45db1b68.mp3",
+      "bytes": 73185,
+      "sha256": "d5ae00e5414d36e58545542ca1ccd51200d9f1bcbc0826ec7bf392e74edbafe6",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A tote was marked empty, but an item was found inside. What would you ask first? I’m less interested in who happened to be standing there when it turned up than in what “empty” meant at the point somebody tapped it.": {
+      "file": "audio/00f8acfc70dd193037adfe2a70328c5975be9f698fa31ff770aa2179ab6f70ca.mp3",
+      "bytes": 169734,
+      "sha256": "dad46139a779c2418a2e9686fdd8d3f74794320d77593c9aa40f3f45dfbb75ed",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Reconstruct the check at the time of confirmation before assigning responsibility.": {
+      "file": "audio/1711758bd31b4bb5954f024c3a2f802a627a4d9fca27cd519b0f602a14858504.mp3",
+      "bytes": 69424,
+      "sha256": "874dd3b5e8194b585895012013077d8eb3925a244df09b958d3e74c25e2329c4",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Focus on the person who found the item as the most likely source of the discrepancy.": {
+      "file": "audio/3fe1edf97ff65c1306805565d0c4277b7977b6cd94e4f5deb1bd80fec10af98d.mp3",
+      "bytes": 69424,
+      "sha256": "172992e4a8e9e351a3498fb78e51aceeedc1efedbd5ac7fdae4b96c5650cbbf8",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Treat the system confirmation as decisive unless someone disputes the physical find.": {
+      "file": "audio/d7dcfb77c34a69edde038fe4b7d0243968f0c6bee4156d4413d9226e0424474c.mp3",
+      "bytes": 72350,
+      "sha256": "36f486396b8ae2a82522668032db144bc83c267eb15a874a5101fd4a98c3dc0b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The comparison shifts attention from the discovery to the conditions at the earlier decision.": {
+      "file": "audio/7aa5e8decd758a18de4c2a44c4efa8b76e1a2e0b4032bd3fe9db0810f62cf7f9.mp3",
+      "bytes": 77783,
+      "sha256": "9e9745348e229b43ddaf38587f495bc323b53c65f0623fab97fa3d16a09ad83f",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’d ask how the final tote check went.": {
+      "file": "audio/bf89e36995a280aaf4bc526fbf942f7183f45445affaa7c731e8881f922995d0.mp3",
+      "bytes": 33897,
+      "sha256": "49e965770fe63a3eb807302e4b2af8b3a67ac308c33651ccbe30fa6854655606",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’ll establish what was checked before the empty confirmation.": {
+      "file": "audio/7676e75a34d7d0c6f5c2e7e7dde830ee22b4438c91579eb210954ee34836a905.mp3",
+      "bytes": 44764,
+      "sha256": "0bc50cff9711f2659467172b3899b0b1c91b35e37bbcd1f9b5ce3f5816a47b9a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Could an operator blank an item tucked under the flap even after checking the tote?": {
+      "file": "audio/d7a08ef65d474ad3e6888f45503c3b0baae34bf3b7791cc088da84bb4801369f.mp3",
+      "bytes": 67752,
+      "sha256": "659ccbf35a3789c6b526b19ad9cd7fabce904635deb3e3fa0419f15ab5306351",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "overlook": {
+      "file": "audio/32a5bef9b017431e2620eed67e8d9dc0d4b06c4d1d49d43bb40f25187b3b7681.mp3",
+      "bytes": 12163,
+      "sha256": "bb8e9b71e70c5567d7d72b4c42fffb882503d65b604ba6218afffd4577dfca12",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "watch for": {
+      "file": "audio/c225812997f6a9007f9b0de8fa3d3f4e7e18d4104e0d2d08ced4d0cb1e0e15ba.mp3",
+      "bytes": 12999,
+      "sha256": "d8b57c76658fc53f071af7d0487a3174d4e91b9be682ead5580abb6bb0e70394",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Could an operator overlook an item tucked under the flap even after checking the tote?": {
+      "file": "audio/689cb6dcc66b5acb8d0433276412d57e5c300f1641912da0026eab7d9305b315.mp3",
+      "bytes": 69424,
+      "sha256": "1ec2ca78345f7c98f8c7bd26a19c97aa3e6e0d1b7976ddfca08dda36da549ae2",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Checking the final tote review.": {
+      "file": "audio/bb86c25a541b08b7c0a546623af808524dc3711b1e9906243a24e075b7a21136.mp3",
+      "bytes": 24702,
+      "sha256": "08603065c14348f99d0f1c35a96fc3cd052bd5dff3736c6fa5fa3326d805e378",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "An item was found in a tote previously marked empty. I’ll review the final check with the associate and reconstruct the sequence before drawing conclusions about how the item was missed.": {
+      "file": "audio/0b5bc7574d7bdd508d1ab7517863072895a3eb0d23ad4d0178ff5d66a6a386b0.mp3",
+      "bytes": 154270,
+      "sha256": "ead4135c873c4280eea510fefb374d81106db3884a9262e7e6fda7532dd0c2f1",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The tote history and the physical contents disagree.": {
+      "file": "audio/7aae63e0ddca8b5023616a857fb80076ebccaaf5956ba419949324a6a21fb657.mp3",
+      "bytes": 47690,
+      "sha256": "a0ec880b2d3e1cbe5f772dbeaad83fb1156dd3d7f24d645f45d651067f6fec0a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "When was the item last scanned relative to the empty confirmation?": {
+      "file": "audio/9175bbb87ded053d1afb2792c4ae39d2b502e80782234648acda23d894d782f5.mp3",
+      "bytes": 50198,
+      "sha256": "d01805f39028458afa729dee204e0de8329caa7733387497aadbe1433fa7a597",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Which associate happened to be closest to the tote when it was found?": {
+      "file": "audio/cba1c1dbeae54881c0ad1051fd477cf88011a3bcb8ee32f83d175c8e7300dd1d.mp3",
+      "bytes": 51034,
+      "sha256": "6970b07aaa2e09c1ed493ceb5a455cd3386dfbff201ceefd538b802cc97662c8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The tote history and the physical contents disagree. When was the item last scanned relative to the empty confirmation?": {
+      "file": "audio/d23b7bd4646f438ecf9ece8b2ab5b60552cf76b2f7e2b4f9169f9152ba7a1071.mp3",
+      "bytes": 106622,
+      "sha256": "11bd71fad88358bdfdfc394fa947146c02c1261bd6d650af408a1ada5fb175e3",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "One item was found after the tote was marked empty. Separate the observation from the sequence you need to reconstruct.": {
+      "file": "audio/5f55cacd8cebc5e19c465e859515bb7568c3fc0d499b3031ddc1ea8fffaa9fb3.mp3",
+      "bytes": 98263,
+      "sha256": "611269dd0a42761f31ee794ed06154052211e367350ac56e57e014fe927a1303",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "One item remained after the empty confirmation. The sequence needs review.": {
+      "file": "audio/5270260baf2151e692512c00da32b2d6dbc4d533abb03e83d205cefddaed3721.mp3",
+      "bytes": 66498,
+      "sha256": "0003c00ba72de3d62ee87595f8480a56cbbedbe3058675ccceac0d7c8980dc9b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Are we sure the inductor overlooked it?": {
+      "file": "audio/55ad7101783f1be66f78b0958c45ed38a13510f9d87a0bf002660f45e55399b7.mp3",
+      "bytes": 31390,
+      "sha256": "2a4d08ea4ddbbc7bd3862801dc52e2f6cd6cbce145c7432bf5a07cbd949f3217",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
     }
   }
 }
