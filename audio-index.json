@@ -21361,6 +21361,216 @@
       "sha256": "13183d99b1b7ea1a68dd6f229bf51ed10dad08b2bd6380b25ba1dc9560f15420",
       "voiceId": "4RNt0zdgATxEX0rq2bVG",
       "voiceLabel": "New Yorker super slam"
+    },
+    "What time did the trainer start the session in Pack?": {
+      "file": "audio/d3262a6cb2a22539704c3328fa948cd55562ddf7bad6ae7c460c1efaa7263ad7.mp3",
+      "bytes": 38913,
+      "sha256": "ef719343bc82cefd0d85fbc50d5ab9a1d95f9fc0b1abd15da94f49dbb5985a13",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Pack shows training, but Sort still shows an active assignment. Which system still shows the active assignment, and when did it last sync?": {
+      "file": "audio/8df04721d719fd4474e09074adf44f91f41cc440820f167115d2449b7573f927.mp3",
+      "bytes": 122087,
+      "sha256": "39b1c367f11330e4b567906bc943740bbb93f2701292433f4ae731df1b3ed438",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Request at 11:19, closure at 11:31. Calculate elapsed time and distinguish request from completion.": {
+      "file": "audio/1e72167b5ac7b6c088b96098095979e024eb4f225fe17373469e68393aaf4c22.mp3",
+      "bytes": 99099,
+      "sha256": "aa00b7de5887e4637f48a9da1466353df7207e422d923a0d84dadd5b9c1d673d",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The change took twelve minutes because the assignment was still open.": {
+      "file": "audio/8a375859f661b3023934f00c852fd5b0d7a4e9eb72adbfd1fdde147388cb39b3.mp3",
+      "bytes": 49362,
+      "sha256": "01b465a1ce810185f9dbc2c26c07884dc8c89d766f25f6f6a61aeeded2a6401a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Can I mark this done yet?": {
+      "file": "audio/72697035de4c9269714ab07cdbf0de077ec14471c9e5d530f9eed2a743f982f4.mp3",
+      "bytes": 21776,
+      "sha256": "d9b1db1b735c042ee06642555d0829511de97dae8573d453ca388ff4f4d2fc87",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Wait until Support confirms the release.": {
+      "file": "audio/d21ada62fb9895733fa3064b5bf78574b7252a6b66f937ca43107e222bc66ea9.mp3",
+      "bytes": 35987,
+      "sha256": "7972eeaabb0eb8caa6ea68982ca5b34951bd2f73663df42b500c248d929f560e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Yes, provided the trainer has confirmed that the associate is in Pack.": {
+      "file": "audio/ff6653a7de4713aef50c8636a1f1dc46e5de6667ee05163258c932c80cb7dbed.mp3",
+      "bytes": 56049,
+      "sha256": "17de1ee44da133e42761943aa6b325b1c41628c337caf3788f4d6985dc9234f0",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The request took twelve minutes. Can I report twelve minutes of lost training time?": {
+      "file": "audio/8f572abfe1ca4ff48dd5d4d35a44598198069089341ef008d4bd88269f3eccfb.mp3",
+      "bytes": 67334,
+      "sha256": "17bec722e2b32008d3e4dd3a020f15c685c75ae479d22126d6cfd544cc85a243",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The two timestamps establish a twelve-minute administrative delay. Since the trainer was free to proceed, treating that entire interval as lost production would overstate the impact. I’d check the attendance log for an actual interruption.": {
+      "file": "audio/a7bec78f385408d8ea1ed07ebf02f24edf69c1823fe971381173bf510ff236a7.mp3",
+      "bytes": 199409,
+      "sha256": "140ad27bbd3b1feb5fc679ac739df97f5d15ed9eaf9113ed621726d44ed57da3",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Please unassign the associate on twelve. They’re training in Pack.": {
+      "file": "audio/8d1e61665e08dd4bab4fd5f54340d404513a76d0c95090bb5429e3484909ee12.mp3",
+      "bytes": 55213,
+      "sha256": "43fb999a3fc444639cd06f3a5071ab9822668ccdf213e6f645972b6a912bd6bd",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Support just replied, “Done.”": {
+      "file": "audio/2adcfb1752080fbc647ebbf1d6324b7f6da7d408ede168436bcade6e2a690a0a.mp3",
+      "bytes": 24702,
+      "sha256": "b45d191d52990728ed806961e346bfad34552365aaa0bce45cc599624714164b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Close the request and tell the trainer.": {
+      "file": "audio/818db85d38804a9386be135a72b33ecb43e37a702f2c3a22d347e70a6826304e.mp3",
+      "bytes": 34315,
+      "sha256": "90bf978fe2be99841db9e731654674cff6715326057b158f827c8ae77d4aa1a5",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Treat the reply as confirmation that the associate has finished training as well.": {
+      "file": "audio/ff8897f99576c396ecaffe2b8bbda47c139c9edaef021d2bd18e3fc587a77c82.mp3",
+      "bytes": 74021,
+      "sha256": "90d0ef3ef9028792caa1dc1608941d7c9e1c1424faa3e349aff25f6881e4563c",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "We’re running squads today, two inductors per line. Have the quads help Rebin when their line is clear. I know Rebin’s been asking since start-up. Just bear in mind that what looks like a gap between batches can disappear by the time someone walks across.": {
+      "file": "audio/885bf1af0f5bec1a0af6c49526416e1ab2c97f01db2b17561765388913902a7f.mp3",
+      "bytes": 193558,
+      "sha256": "71cc2f02b95d6d88a7920a9c2f0e8de26fac3c27fbdbe87420058526db213965",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Help is contingent on a real gap in incoming work.": {
+      "file": "audio/e555d76ab1026e5b512579ef035d31519f1594371d5665b320d267dfcf2ffb71.mp3",
+      "bytes": 42674,
+      "sha256": "94de39c95259e7baaaa0baac88209cea3ee4bd441ec9037642ce49c03e664630",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Rebin has priority at every batch boundary because its request came first.": {
+      "file": "audio/56ecd7864a91268bb005bfa5bcf9beab9474f58c685ce30cf4e66286db0015a2.mp3",
+      "bytes": 68588,
+      "sha256": "146887d79e17c129a944da5a6ba628da71845cb6f10f29578b7ae166489b45ef",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A clear display authorizes a transfer until the next batch is logged.": {
+      "file": "audio/919ec1294b3b6dd5064bb6cd830010a5b21a58745fe0e0348b8abada93f9202b.mp3",
+      "bytes": 61901,
+      "sha256": "1caedde7c3ebf2e9163670b82eefb84c4af9a3d1e0d5d5a67b344774da31fb93",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "“By the time” highlights the risk that apparent spare capacity will vanish during the move.": {
+      "file": "audio/1d4f4a1324b3642ae47c7e6ceb16bc172fb1a420e3be9294c2a83be2816bbc73.mp3",
+      "bytes": 70260,
+      "sha256": "451f64a99bdfd2b397e2376a4de82886078ddde0c9dc34d206643dc10d2f834a",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I’ll send the quads over once their line is empty.": {
+      "file": "audio/ff876b7c8ae7da23a10d6f37475bb5097730ebc34ce6bf5dce53d4255b1003da.mp3",
+      "bytes": 38913,
+      "sha256": "311a9af5e2addcd8cb18ae6209c635c7fbbd435841072d9b532c97b11e8ff78d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Under the Peak staffing model, available quads can help fill the wall between batches.": {
+      "file": "audio/0ffb3945b62b50bebbd1740c0b772f2265070d3d56e920e95ef2e243606dcae9.mp3",
+      "bytes": 71096,
+      "sha256": "7684fdc7bb1692bdacb235f0de3b85a43d311448e9f85fbbf4a6a41922a8e872",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Once the feed is clear, could the quads blank over at Rebin for a few minutes?": {
+      "file": "audio/fe6ceaa559161379e2a3d4dc36d070154355ee3b65394324ebe7ad6518ec7a8c.mp3",
+      "bytes": 71096,
+      "sha256": "14ffb407f5db297e419938c28026a4bbc6dd5fc797ee9bd444c11c2ef2270caa",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "help out": {
+      "file": "audio/3f4f0d00841e79d21756542cb5d684c2e8aaa8e1840d7f8d911bf4fe8f96f68e.mp3",
+      "bytes": 10910,
+      "sha256": "26f1e4a6cac8d08f4e701e1a2f9f410b362ee24d4f10eaa08df69db6f095e14a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "take over": {
+      "file": "audio/831e391f5e320901098ffd6f500dbe9d8ed269fcbc14e6bfaa94766fbad1b40c.mp3",
+      "bytes": 12163,
+      "sha256": "8381edb8f26015648f218b5970b8d59bd8f8c7d244f322b37a776504804cb506",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "phase out": {
+      "file": "audio/2ef6530f70d8416ac32b0843a3aa185c999caf1a6ba1767a38a0f898d295ee12.mp3",
+      "bytes": 11327,
+      "sha256": "0ed37bd408860462dcb4c49350672fd4c79f0e28977b1a07377b3210bf2da5c7",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Once the feed is clear, could the quads help out over at Rebin for a few minutes?": {
+      "file": "audio/063881e9a70e486cb2df937777f1faa7b93be23f9e4c34ec9d1b9f0c17fc182c.mp3",
+      "bytes": 61901,
+      "sha256": "7f4804be856dc63db203f8bfa91f8bfd9081b3b5f76956dfdf30c767b88ca1d4",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Quads to Rebin once clear.": {
+      "file": "audio/f97af3b7a2cbbf9174670cc20432d0415ebd797df6a9d5103a1bb8740cabcad6.mp3",
+      "bytes": 24702,
+      "sha256": "6dca57031754d41617561434d6c6ce0427018684080809a8b1c9a836fa90a8ca",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Rebin has requested assistance from the quads between batches. I’ll verify that the home line is clear of incoming work before redeploying anyone, as apparent gaps in feed can be short-lived.": {
+      "file": "audio/49a1bfe981f08a2293236b922ebcefb3a95c3d893734bebe9a9eff3bd48534f5.mp3",
+      "bytes": 145910,
+      "sha256": "74b11636347cdab9497df5b1d8fcd401998a0fc9b7248bdcd89fe4ef71a9c722",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The line looks empty, but the feed display is delayed.": {
+      "file": "audio/89c8bf7b110bd78af71bebc24e056219ff5cd1bb5763ec6d332e817379367658.mp3",
+      "bytes": 44764,
+      "sha256": "6e29014f6d079ba4da8c85f606a538690b2796e1f27e8d07cbac96ab8f62b743",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "How recent is the feed display relative to the next scheduled batch?": {
+      "file": "audio/a9c1d0bb2efe600b0b7a66da646c3e13005bf701528a81e3c1b4e96b0bf87b33.mp3",
+      "bytes": 54377,
+      "sha256": "80e4d20cde6861b619246b9bf39ffc1adce3c26436bac6e64f971b622a19fb1a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Which team has waited longer for additional labor?": {
+      "file": "audio/33796b316502a54dac95eb443862ab0f491253af4f5d305511f1728138ee2f4d.mp3",
+      "bytes": 38913,
+      "sha256": "7997db4038f5cf757d12e64a156b7de1dab2d5cb1bf87e2b925864ef66a6496c",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
