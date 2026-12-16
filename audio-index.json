@@ -24119,6 +24119,216 @@
       "sha256": "a01ac348e02b86ba115d3dd704cb46b55c124e7495c06e85cf683418011ede80",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "What was the tray count at shift start before setup began?": {
+      "file": "audio/407d8f16919706cbdc7aa8d968ee92f6ac1a43ded50ab03b4753b00ac217ac17.mp3",
+      "bytes": 51034,
+      "sha256": "ceec91da1e0ffcae9385ee168da3cfaa55ee710ba59ec0425e8bb9cde4415e59",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The scanner reads intermittently during setup. Were the failed reads observed during a period of steady tray supply?": {
+      "file": "audio/33bf4db2d5e9ce4d2fb6333099f6ab7b291c7419975d0858ee31f4b8bfa1e11c.mp3",
+      "bytes": 91576,
+      "sha256": "f8a673e474d86723754be539a42f95eb13178dee86b0d1b7c000c878e285b755",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Setup has lasted over an hour and tray supply has fluctuated. Report the impact and the evidence needed to confirm stability.": {
+      "file": "audio/3075fd10142e7c96d09e4e1b1bea0577dba703210552bf4d796a1162b5547a05.mp3",
+      "bytes": 99935,
+      "sha256": "71209562543620e1180a4a2a560ce57487de66668adea257ba801f0c62ca8744",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We lost over an hour of normal scanning while tray supply fluctuated.": {
+      "file": "audio/51647024fd3bc3cd50b6d50f245dd66d04c728877deb59ceffe9db8cf9973f2f.mp3",
+      "bytes": 64408,
+      "sha256": "87d6f59a1ca717e7e7c6fb450d1a6b30e90ad8002e5645910e32f2a4a81dd196",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Is the scanner back online?": {
+      "file": "audio/1dde5dd0f8c27bc45a8d2f865e4b7308c8f68058897582ad95eeaec989065c4a.mp3",
+      "bytes": 25538,
+      "sha256": "b70f19bc058bde1a9237d0f3e2ae16383f65a6d7637f83f30c657c3387be0dae",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "RME is checking it. I’ll confirm once normal reads resume.": {
+      "file": "audio/42551451f87861ed0276b7768c6c13c8c38c5d1742e2de5857ead3243212ff4c.mp3",
+      "bytes": 54377,
+      "sha256": "4a7287a39e4a97aa2efe19fe2ef1b034c9ac4cac3ef61a2f5dc132bb821d2ff7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The first successful read means we can close the setup issue and monitor trays.": {
+      "file": "audio/6ad99d0c9e85392d09b8e29ceca120590988aefe9803bdf7705f3d3ba5356cc8.mp3",
+      "bytes": 73185,
+      "sha256": "a4523ed5cfc0643ab5f53c3c758855c456edaee3776f7bf5e1b016a895f78468",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Can we assign the entire hour of lost scanning to the setup if trays were intermittent too?": {
+      "file": "audio/b75cbbc5675c14ada8adeab90b13fc4523895feb7c267a74245268455dff7986.mp3",
+      "bytes": 73185,
+      "sha256": "53ba9ba3a8c2e1110fc038902eb12a13eaef5554337efee598f892e1eada3b69",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’d report an hour of disrupted scanning with two possible contributors. To isolate setup time, I’d compare failed reads with periods of steady tray supply and ask RME to confirm the sequence.": {
+      "file": "audio/ce203efe1e45312fad0bf665a92c7c75b8aa25c5fd151bc8109351cd6113b67d.mp3",
+      "bytes": 173496,
+      "sha256": "99555dd6f381939d8592d2887ecdce8e76642c65b2a457582baf3315c66631f1",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Induct seventy-one is slowing down. How long has RME been setting up Cognex?": {
+      "file": "audio/8a4478af46f2e01ce1b537959b9b5a6db95dbdaf7833ef82db0b4124d785dd93.mp3",
+      "bytes": 72350,
+      "sha256": "767af344702f68090433dd810e9e818d061cdbc7c00d185cb84c3103c9136cfd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The first scan passed, but the next two failed.": {
+      "file": "audio/5465997883991b10ebc7d75408616ecbcb3eae9d981a7f8d126ad1d2b8c9cd4c.mp3",
+      "bytes": 39749,
+      "sha256": "92ba9a3c083e0473a9dc79e0a00878fdefd9fd0d8a4cd333664ecf504cefb6a9",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Report intermittent reads and keep the escalation open.": {
+      "file": "audio/81d2a7ea3f2e7afe2ae3892a8b6b7f0437c2930bb50614bc09d91ce970122774.mp3",
+      "bytes": 50198,
+      "sha256": "7aa522b32623023ddaa5b27bfe8fa9c561c2bbe074b009be016291966cf4c13c",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Record the successful scan as restoration and open two separate incidents for the next failures.": {
+      "file": "audio/765cc42aab0595c2b206d8982cf224e2c4f1398b1773ea64e9104d62aa69b86b.mp3",
+      "bytes": 84888,
+      "sha256": "76ec7d3423a5ef7a74240b58e885860329a1d18c088c26b9e486b056cc6806df",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We inherited fifty-two trays per wall. Are we waiting on trays or totes now? I’ve already got the fifty-two in my opening notes. It’s the word “still” in the latest update I’m hesitating over. Is it even the same thing holding us up?": {
+      "file": "audio/5b581a92dc20d68a6f36e6d81e2ee3e9aff7eba670bf42b88a3765595386a27a.mp3",
+      "bytes": 221143,
+      "sha256": "0399a33328be100af97d3e2cc8e703bc8a330b197bfe3ceb667e20ebf2bc0bec",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The lead is questioning whether the original constraint persists.": {
+      "file": "audio/c7b8da4a0aad9a80c34ed1fc5ccb5609fe84cb769b0c503fe8ea65c1361a5ea2.mp3",
+      "bytes": 51034,
+      "sha256": "a8ce7f60565e6468a50b7cabbb2a3d8e5b5ffdc62698f35b104e1eaa38147597",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The opening tray figure needs a second count for the historical report.": {
+      "file": "audio/3c82487592768cd22773bd41a6c3468caebdef30f1dcfd1cd56c44e720182c64.mp3",
+      "bytes": 57721,
+      "sha256": "2ab09f1a455b500c8496d3986099f5771954422e772715361d3af6b6c0a36e78",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The lead thinks a new shortage has been added to an unchanged original one.": {
+      "file": "audio/089a8a13a9a70a6f1cbc8bffafe6619b0cb337ad6c0891f1f495ad26caaa7c68.mp3",
+      "bytes": 69424,
+      "sha256": "ffb7235f10b70e2201f47aa56e8def1fc044a42f4652eebf9778ad927b3d74ad",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Questioning “still” challenges continuity. Two shortages can occur in sequence without overlapping.": {
+      "file": "audio/7475243165ad7b90316733412bd5fa426e8e49f9c2ba2a37af92f7b033c109ca.mp3",
+      "bytes": 89486,
+      "sha256": "6ae3bbcc6f406e5f4c989ef2b64ab85599aafe43cf94757015dcb1c91bc4e942",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We started low on trays. Right now we’re waiting for totes.": {
+      "file": "audio/58fc06ad5f9a291ce40526caa320ff3ba980a28973f2fda32e89b50dc25e90ca.mp3",
+      "bytes": 47272,
+      "sha256": "5b018eef01e1a0d23253fe7ac41491cfbbe9ddb22251d14ef235696fd90dccf1",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The constraint has shifted from tray availability to tote supply.": {
+      "file": "audio/e6d3e0f916f711b7689ef7476bae5b8d5b6b0ed27e59a364a25e716b6db67255.mp3",
+      "bytes": 49362,
+      "sha256": "bc3c85ac7e1fccfe0e18343af7fb69bdf862bf44af8028dfcffff9731338be78",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We had to blank a fresh supply of totes before Induct could resume.": {
+      "file": "audio/3a0b8bbf25f042f37838cf65cfcbddd8393a94a3977b44f495a529a86200cf87.mp3",
+      "bytes": 53959,
+      "sha256": "7a57b6e343252be679aa6d88e558ee5e7b2b3d3e56c58abed5b6362f449744df",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "wait on": {
+      "file": "audio/5272dabc6e9d763d90746cd1a147b3e052b41c501e32ba3932d36b34deeb2827.mp3",
+      "bytes": 12163,
+      "sha256": "b2f6bb1297a4dab55e64d5c07c78aa0fe5567e9f3223726b6b8495aa4189d17e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "sort out": {
+      "file": "audio/39af2a438f21e3649e6a6fe0f7a6d29789caf78ed1b98e3b67ad8858784ec369.mp3",
+      "bytes": 11327,
+      "sha256": "d98cfe94039fb89d023ca3b30e15fabdce63f82dfb2bb5812a9bb66ada161dff",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "We had to wait on a fresh supply of totes before Induct could resume.": {
+      "file": "audio/394365baced8cfb51331591098a61f685d6174ec7d2049701dace49e056b118f.mp3",
+      "bytes": 58975,
+      "sha256": "c2548459d2420b5f795c7d3243aab5b629cebf40859621cd4dfdf9f2b53306cb",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Started short on trays. Waiting for totes now.": {
+      "file": "audio/34de89f57ea21458fdd7087c789128dc0d41131f445315ed5ad5ad3e31f9359c.mp3",
+      "bytes": 38913,
+      "sha256": "e18d6b61ef9fd81effa1cd7d3acf8a702deca24f2fc39ca087a93947cfb351c4",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The shift began at 52 trays per wall. The latest floor update identifies tote availability as the current constraint. I’ll verify the live supply before revising the recovery estimate.": {
+      "file": "audio/32936e57a21426484c976a98c7718a1c6a28af15219c8e97c3ac94c28d4e4dea.mp3",
+      "bytes": 153434,
+      "sha256": "b94a298f4d741865b3b557cfea1b9b4180d13f8999f58f4db2778c488c28cbd6",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The tote buffer indicator is frozen at zero.": {
+      "file": "audio/b87861ec91c1bab83de938c7848e724a40d3a2899e0cd454a9accb399d9c62d2.mp3",
+      "bytes": 34315,
+      "sha256": "47f52dee76329df61d4e92ac4560bb3b154a9a291dbd961de565fc2467692384",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Can someone physically verify tote availability against the frozen indicator?": {
+      "file": "audio/748f9705b0ad09e8c4dd0ddebb96a4ea67e6635260245fcc2a7c19401dfa99ea.mp3",
+      "bytes": 71096,
+      "sha256": "09353eba2b6699f74b34e35d0bcb6ad027f357b97db1687550c8344ff4f82ff8",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "How far below plan was the original tray count per wall?": {
+      "file": "audio/7b1cbef02a6c27c6c5f34203799937f061032bb3c5046aaa8836217e7d21c7f8.mp3",
+      "bytes": 52287,
+      "sha256": "63a2d7b09b1d3a8940a9de42391f22438bcf4712e9b422beacbff6988a0eb0e8",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The tote buffer indicator is frozen at zero. Can someone physically verify tote availability against the frozen indicator?": {
+      "file": "audio/2ba37303608ea6ecedb554310edcad4eaedd49a82de26c4aac43341a27d8cf3f.mp3",
+      "bytes": 111220,
+      "sha256": "c123157037b7c761a3beb9d6b8b6a5c9ae2b6c07a7d28c06fb5db4cb18b86e6d",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
     }
   }
 }
