@@ -17819,6 +17819,202 @@
       "sha256": "aaeda940d3c79d070b4f5f3a6d088444c8e171587aff9ae9d06243b88bf5b1ae",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "The activity of retrieving selected items": {
+      "file": "audio/d784687d501070bff4fe7ce4adbef5a209e0779b79908714ec39ff77896e8ca7.mp3",
+      "bytes": 37659,
+      "sha256": "abc160096390fbf6b98a9f3c6a8a4e0d015f1a563c0e603b65a1beeabe85a0ed",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Choose the meaning of pick in warehouse English.": {
+      "file": "audio/630be34244f9736e32829ed2e298f6496d42b0b523ff2ceaf161817510617277.mp3",
+      "bytes": 38913,
+      "sha256": "d5e9276e8258311d91b1ed1de5980f1fa8c5eda5949f2121c4cf378b744ec10f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A grouped release of orders or work": {
+      "file": "audio/2506cc8723be05d36d53e779cc6ba7ae0f5d9416e4be4851df8c3e0a278717fe.mp3",
+      "bytes": 30972,
+      "sha256": "2c64f6af08b27209dcbe412804820090fcaa1e406fec94e0d2ced31eb7ec2b5b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "A new condition appears: A replacement label printer is connected, but test output is unavailable. Choose the most accurate update.": {
+      "file": "audio/80b3b0488aca115ef40975d1a6f636555023376c21fbd8693f79f96ba466af69.mp3",
+      "bytes": 113310,
+      "sha256": "6a8268147a9ba16ebf8fe0d3745b0650771b94bf7899bc4306ed9932e30f6ee8",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Treat a connected replacement as verified printing output.": {
+      "file": "audio/7e67701c78589c042ee822589b72374870e8888e3afda198c18d80b71b1fbc72.mp3",
+      "bytes": 53123,
+      "sha256": "c5ec2a98d65174f9c37e392d34fa27fde27d714032cc878856c12fc2cc539021",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "pick": {
+      "file": "audio/9cc91fee5bbc8116731627de3648bbe59441ea5c24ede47bcd6079aec20087d3.mp3",
+      "bytes": 8402,
+      "sha256": "b5bac946439107b31de1e81773dda833f9d8bf5bd82e2ca6f5c6a7e9247b8bab",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "picking": {
+      "file": "audio/693c3dc266fb1bced4341b24dd4f401a435f5e3ff3fd9d57072a680721e2f6e9.mp3",
+      "bytes": 10074,
+      "sha256": "395fbb234d5a15825e34314f207ddbc74d8cd9edcdaf439376c6e4993caf5748",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "wave": {
+      "file": "audio/3749a76156a1766468f2dec592083a044085ba0180ab5296c8e1a79c13cd5781.mp3",
+      "bytes": 11327,
+      "sha256": "96e9a77b45397a8ca0a0aa643279250a89d028c72696afe8bdc8feb940ed39fc",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "fulfillment": {
+      "file": "audio/289362b29e636ae0113a8d2c1bb308fee6780b54b465fd8434e6d65ef84966bc.mp3",
+      "bytes": 15089,
+      "sha256": "a601cb9647d58ca2bfcf49a2a285015faf67d493d3f2b27499e56765cf322955",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "volume": {
+      "file": "audio/e52d7c84875734dbbc0d69752d1e9461829895a89a7f5c0b9afbf79cab4ab250.mp3",
+      "bytes": 12999,
+      "sha256": "5cb3ea9a5ee3b9202cf500742497b3c24446ee75fa0fe849233d16dce2d76aec",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We can switch over to the alternate printer once we confirm where the label comes out.": {
+      "file": "audio/15ea3f030da24e322db978c5806c3143317dd7c1223d4e32e49494ab077cca97.mp3",
+      "bytes": 64826,
+      "sha256": "5aabcccbea837052c46931372f56b7d9f8d1c62a2a79a3e1882c533e7409f209",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The print job was accepted, but we have not matched the output to this station.": {
+      "file": "audio/97c1fbd9efd80ca4e9641858501adebfa0da2e977ed2aa11e7ae1c645218c7bc.mp3",
+      "bytes": 66498,
+      "sha256": "2ba4c36f1eac619ad170ec5a6344de94edda27f1a599f3bec52e93965a56a22d",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "I will run one test label and confirm the destination before sending the batch.": {
+      "file": "audio/58883be2641558daff5f5f41700bd108a3de2eeac46f0b886877bf776cbd0bd7.mp3",
+      "bytes": 65662,
+      "sha256": "af38078df183c317da9a0b9b4d8a62e79ae97804a8bdaba2712b7fd23d175ee8",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The label printer stops responding at Pack. A test document appeared at a different printer earlier in the shift. The alternate device is available, and its output location still needs confirming.": {
+      "file": "audio/170b49cfcc578a17012b355494362b525ef6afab2c62d47c3f63e34746e3814d.mp3",
+      "bytes": 159285,
+      "sha256": "067691e6063cc04144c0c4405852e5bf33c68040ccb93b59a1a75a266786b602",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Use “Switch over to” to switch printers and verify the label.": {
+      "file": "audio/07c79465389d41bfac8fc38f0e45d6aa9eed4af8e64385416d6752490e69b024.mp3",
+      "bytes": 48526,
+      "sha256": "5a04004cf28e201dc2f36c3344073735b82323854f22dde8567d142daf6328cf",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Give a short handover. Use “Switch over to” and one term from Vocabulario del día. Say what is confirmed and what still needs a check.": {
+      "file": "audio/a9e0adc5722b4e35d5fa12ec7d96cc551f4e298aaddccc35edad141e69497d0c.mp3",
+      "bytes": 129611,
+      "sha256": "d8fa64bae1f77e030a2b304fc3d2039d1d688a4a2f813a8a679459702164e332",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "We can switch over to the alternate printer once we confirm where the label comes out. The print job was accepted, but we have not matched the output to this station. I will run one test label and confirm the destination before sending the batch.": {
+      "file": "audio/ae4b616737f7d6b72d80bc01164ba7bfdc9e6fd36f42edfcb9170c65ffacac38.mp3",
+      "bytes": 179347,
+      "sha256": "b68ef9773f6f9d7ef1528af60a41db5f9608c4a0f214f5ae4979ab0f1c546774",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The job was accepted, so all labels must be printing at the expected station.": {
+      "file": "audio/de3d860e1177d750ecf79c40646e261f0730681ecc5e45979f7e0fec8ec6254d.mp3",
+      "bytes": 69424,
+      "sha256": "9ae7244faf4c45f61bc827ff576f411b3bfb74185b794b5e2c887382e1dda18a",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The supported update is: The print job was accepted, but we have not matched the output to this station.": {
+      "file": "audio/ad58c83183e5248cc7c1babe7a6b4c55873a5212169053953339557726db5de6.mp3",
+      "bytes": 85724,
+      "sha256": "499fe9cadfd995ca34762f334ef36fac4875b104492ca17605768f2add4dcfcf",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Switch over to": {
+      "file": "audio/7419af2393be63449b14a5021cbb70f9b9336b7f918f747355127c1268af6119.mp3",
+      "bytes": 18015,
+      "sha256": "39ebe27cb868da33cfeb03514369b619df9304b9a6c29b69fe64098fc5894483",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "The P-slip printer was not working. Maintenance case — Pack — P-slip test print The P-slip printer was failing to produce a printout. IT rebooted the station and ran a successful test print in RSES. The ticket was resolved. Practice response I'd describe which printer is affected, check accessible connections and relocate the associate if the station stays unavailable. I'd confirm the result before putting the station back in use.": {
+      "file": "audio/55e8df6404837696e413c1930f3e2f8a7e2c02000f2277bbe521a50665ccbf46.mp3",
+      "bytes": 409643,
+      "sha256": "c44356ac900a8aa3019a9b9ef6ce4c7b778a4ad3eacb12b4ae0d90660972f759",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Distinguish printed output from correct printer assignment.": {
+      "file": "audio/5a80d8299225526bc6d710c58e605b83375f6a772dc4edb3a40416a6fea49fa4.mp3",
+      "bytes": 49362,
+      "sha256": "da49e4a5a0905ba1f4ecb6f20442368f8f4325af9bdeec2176eb4fdf87fa2d67",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The P-slip printer was not working. The recovered account describes checking connections and obstructions, restarting the unit and exchanging it at the printer hub when unresolved. Replacing a printer does not establish that every required station configuration has been verified.": {
+      "file": "audio/4f3ec4934f0ad0fe3f7408455e4ccf57217c98f5d47174b61370af73416afe7c.mp3",
+      "bytes": 250818,
+      "sha256": "621d0581b9245f24eb30c273a579d468dedc2a470ba4f7da5c0ebcc7c44f26d7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "A replacement unit automatically proves that all printer routing is correct.": {
+      "file": "audio/219d960a2dae66a0cd7774b38b1e72962a2193e24a4c878b3907fa9d8bfa14fb.mp3",
+      "bytes": 62736,
+      "sha256": "6dd4f71d28af44816e487181dc3eaa830f9aeeca488d5f9ce01e340fc4a4744c",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "What does this original message communicate? “AFE1s getting cooked rn”": {
+      "file": "audio/ce03be8b2983df96c605c20b0701b7b9cf25ddb34d618accc5e33fad244e7eba.mp3",
+      "bytes": 63573,
+      "sha256": "12ea82e42c95b685238f6be88d48be47e6ec6efdf821f3f71235d76b1376efa3",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "The sender informally describes AFE1 as under pressure right now.": {
+      "file": "audio/9fbeca5273c535fe4bd0dfcd3546e27191781b2fc80b8efad33dcaf9dfb8b713.mp3",
+      "bytes": 52287,
+      "sha256": "ec6d75640f23baa3cfd263a0f74a1ac92bf2e04b73e7a92862d070edd999fc44",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The message verifies a specific root cause and delay.": {
+      "file": "audio/8d7df0506f25f9bd9e63d30842dd5541996e8ef40f7bc5965cfb4f9f5f1a09ba.mp3",
+      "bytes": 46436,
+      "sha256": "64802c91d5779141414c3a4dba0f179fb5a431bb5ed8793e0eb650a23a38d4c7",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The sender announces a scheduled training break.": {
+      "file": "audio/f4294cd620eed44c2017620984587db44b8894af8f2ffa1d77d3e879e1b5fe9a.mp3",
+      "bytes": 36823,
+      "sha256": "ec51c1f28d2d4e9c56c3726d9c92760ecb7743b624811ef625c2529b73258fd5",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
     }
   }
 }
