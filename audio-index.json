@@ -17196,6 +17196,13 @@
       "sha256": "291566f09e617179dea9fe17e3e3b3b584319e3bf31ae189bef4048e68491da5",
       "voiceId": "VcxTwjcCv1kVfys2U7LT",
       "voiceLabel": "Eminem style"
+    },
+    "The induct scanner went down during the last batch. The handheld is available, but we have not verified it. The other station has completed a test scan. I will confirm capacity at the tested station before sending any totes.": {
+      "file": "audio/16bdb16732952ef9d3c24d873daf411e8021b0a116eeb4cb7e0b695ffb7d8185.mp3",
+      "bytes": 183109,
+      "sha256": "38edefe9ef7d99cf4046dbdb153966dedc97ae7cd7b9b2cad0c698232bcf6374",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
     }
   }
 }

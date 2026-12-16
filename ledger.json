@@ -22128,6 +22128,19 @@
       "voiceLabel": "Eminem style",
       "modelId": "eleven_multilingual_v2",
       "day": 15
+    },
+    "16bdb16732952ef9d3c24d873daf411e8021b0a116eeb4cb7e0b695ffb7d8185": {
+      "bytes": 183109,
+      "sha256": "38edefe9ef7d99cf4046dbdb153966dedc97ae7cd7b9b2cad0c698232bcf6374",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style",
+      "batch": "amazon-peak-flash-20261216",
+      "status": "complete",
+      "modelId": "eleven_flash_v2_5",
+      "module": 3,
+      "day": 15,
+      "estimatedCredits": 112,
+      "reported": 45
     }
   },
   "batches": {
@@ -22269,12 +22282,14 @@
       "fingerprint": "d2edc2c3b891ede3a88e4bdcc2846438645d2a6df355db3e066af1d26f5510f7",
       "status": "running",
       "cap": 30160,
-      "completed": 0,
-      "calls": 0,
-      "accounted": 0,
-      "measured": 0,
-      "reported": 0,
-      "fragments": {}
+      "completed": 1,
+      "calls": 1,
+      "accounted": 112,
+      "measured": 1,
+      "reported": 45,
+      "fragments": {},
+      "lastModule": 3,
+      "lastDay": 15
     }
   },
   "voices": {
