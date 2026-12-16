@@ -29369,6 +29369,216 @@
       "sha256": "3b71e50feb777eb04f5d9da36830bbaf26038b58d61b98a6bbdb8f74159bbee5",
       "voiceId": "YscMlI9nNgFEyG34UWMB",
       "voiceLabel": "Atlanta real"
+    },
+    "Staffing may have contributed, pending a review of available work.": {
+      "file": "audio/6c0f1f0124aa6a3ad5e5cdb06cdf169009c7671b85c8592a274bad584a63e09c.mp3",
+      "bytes": 47690,
+      "sha256": "69b0f605ebe27e69b869ea85c9b59ee8718ad0756e0c7420f16f0d2de87f4123",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "How far did Pack blank of its plan once duplicate entries were removed?": {
+      "file": "audio/dffbe2206e044778767436a0d57336539ce72d7dbea624b4c158b23eae645d28.mp3",
+      "bytes": 66498,
+      "sha256": "4b2f448a1514b35cd8f5032a866a5cbed42eac7d429d4153a604038d4a5677cd",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "fall short": {
+      "file": "audio/cbcfc80a4f1d856cc19e3ca73c86d45fcf6790a12f50b768b81911f0779d6982.mp3",
+      "bytes": 12999,
+      "sha256": "bf9d24302525139915dcf65b1974a07139e2b139b055831f85606a6f0545c850",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "pull ahead": {
+      "file": "audio/e6b5691c4a6e3b268a79c215d5bfc8f5a406cf50a22359543eadc1aeb5aa60fe.mp3",
+      "bytes": 12999,
+      "sha256": "256fe21998c205f85cfc1414472147a941edc381c04b5359f63ebadbcbfa51e4",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "come out on top": {
+      "file": "audio/f9c187f74eae3dfbe3b8347fdd0bc9168be594b14ca2fcc0f8af86e1adca98e6.mp3",
+      "bytes": 14253,
+      "sha256": "5d89caa26e3499a8b6341520012cda27522212f5b73ab53be2517c8e554dfd63",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "How far did Pack fall short of its plan once duplicate entries were removed?": {
+      "file": "audio/e9a82fac2dbc72218093884f6134a654c978d8df9d5cfffe00adc69cb6befd85.mp3",
+      "bytes": 59811,
+      "sha256": "7d378b2fc51a103c99b8e5acd59f0957352de473dc33a4cf869cd0cfba5a3a55",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Possible staffing mismatch. Checking PPW.": {
+      "file": "audio/f48c004a17d0a08e3760c43da1df1d7d7368ad4070e945d7a698a7a376009b58.mp3",
+      "bytes": 42674,
+      "sha256": "8f614fcc48231a397192066dda5f77c201733ce2e67200d879ee7027d903f4a7",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Pack closed two hundred units below plan. The apparent staffing surplus is one possible contributor. I’ll compare actual staffing with available work over the affected period before attributing the miss.": {
+      "file": "audio/627aef1faaf14807c5afbee5757813e7675af5e9fc8348e12e840a7ab632979a.mp3",
+      "bytes": 169734,
+      "sha256": "18e644311c0a184ffa09094e21abef3124b0dcee985a114f917260071c570bd8",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The volume report includes a duplicate staffing interval.": {
+      "file": "audio/2f930e29c388087763996c0d46dadd2c03f37484b396452ed211ccb600ac5786.mp3",
+      "bytes": 45600,
+      "sha256": "e056027f95c11570403df8e330c4aa5be6da845d10794b1f726ddb1bce32489a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Does removing the duplicate interval change the apparent staffing surplus during the miss?": {
+      "file": "audio/56ddf7c578f4f6776a46adb058f1ba66b5ff31c6d6035f0a53aab9d66e31694f.mp3",
+      "bytes": 74021,
+      "sha256": "84402dc24d7b5821ea311ff0dce478afa53f895541fdb90d7567f6c927e8d17e",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "How many packers were listed at the end of the shift?": {
+      "file": "audio/03f3db668217f70cae52fd46569afcff6bf6c32d6cc5752a4cb55da15dcb52ed.mp3",
+      "bytes": 40585,
+      "sha256": "6ab1e6b42f28102f211f52493ac1af755c38142eca6febd1b59d6fde5ab43d26",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The volume report includes a duplicate staffing interval. Does removing the duplicate interval change the apparent staffing surplus during the miss?": {
+      "file": "audio/449b2903e8957392f727b8e40a23e2004e55069f5e15bdbac00e0e94d1e307dd.mp3",
+      "bytes": 133372,
+      "sha256": "f6d4fd3eaf8b700a9b531eba6255c3ccc9789afff11869ec41c54ce17912b1a6",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Plan 13,000, actual 12,800. Calculate the miss and name a record to check before assigning cause.": {
+      "file": "audio/cf0f5cc7120107e3d19087a7128add9cee669b91f09c3e41fd2aea5fc3d9c3c1.mp3",
+      "bytes": 99099,
+      "sha256": "09a5bb72591853907323ca4d0a37a76b16e5bfc1e78d0d76b4b5f3adbcab5a6c",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Pack finished at twelve thousand eight hundred, two hundred below plan.": {
+      "file": "audio/26d7fad6462e09bcbb3aba875b86d4449bb9c925a68ecac48c36871eb5263a94.mp3",
+      "bytes": 57721,
+      "sha256": "9142ba5f1205ccf6f47082e213a2eb606d13b13f7f131fc511a37459ee9934e9",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Are we blaming the extra packers?": {
+      "file": "audio/deb04e87d5010722f2c7a3f87c797428251d9a9bac6e705d2012c5398a3a4dc4.mp3",
+      "bytes": 26374,
+      "sha256": "451f6d37c6fc57905848cf55a1f6fd057b4655fe1168ecf13715aa10f1d4fb3b",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "I’d describe the staffing mismatch and verify the work available per wall.": {
+      "file": "audio/f3cf63a69a9b2d034a4cc7745d11ba520ed38b697a9fa189d45ca7d0c6dc4ed6.mp3",
+      "bytes": 60647,
+      "sha256": "3fd5bb0de882c80c322ebfc2ab59166278de6c5a370137934eab35e2b2f99a95",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Extra packers are the strongest explanation, so I’d lead with that pending the roster check.": {
+      "file": "audio/8bda9cb89c35d62d77456b04f91b6629dab8fdc37ff279ae1d4efe4d1ce9a95e.mp3",
+      "bytes": 73185,
+      "sha256": "d88d18b9b796c088e9a7522314adab68d96196a0b497f8a4c12ecf6de014bc3b",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "If the gap is only two hundred units, is an unverified but plausible staffing explanation good enough for the call?": {
+      "file": "audio/b735f844fcffcfae83d43b17c8bd13c280fa58a4d623126cfc253df512008672.mp3",
+      "bytes": 100771,
+      "sha256": "05f88465ffaac6e81d3df60090b97e3c9d1a59a93f234dbb21e7164d6256e1a5",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "We can stand behind the two-hundred-unit gap. A duplicate staffing interval could be inflating apparent headcount. I’d reconcile that interval against available work before attributing the shortfall to labor.": {
+      "file": "audio/e441bec187ab44eaa26988672ee8c11a521d6fa0ae42ba81db5a6ceafaceb7d1.mp3",
+      "bytes": 165972,
+      "sha256": "9c2cf439de95bc07fae44643ec0af7df572b1aace7ce0b6ac126b89f659ad905",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Pack fell just short of thirteen thousand. Was low PPW related to excess staffing?": {
+      "file": "audio/3fa5479e8498d13dcddb7c350020bf096a14afc7dc73b53af4125716c825b46c.mp3",
+      "bytes": 79873,
+      "sha256": "2a6818434a7377326066e0c0683836d74b187dfc8d3d3b8ed8289e7aa2ef9787",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The corrected roster removes the apparent excess.": {
+      "file": "audio/ea9ba923ec5ddb1d267c34b923cc652b8c8d99dbc8031b43c68c6742fdb9eee6.mp3",
+      "bytes": 45600,
+      "sha256": "1de5f82a7992a5fac17c405f79191497233dd6ba2bd9f78866f19239902aad5f",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Withdraw the staffing explanation and reopen the volume review.": {
+      "file": "audio/4cadf7eb589c158b794cb6ae78ebad42b97785894c337cd64ae9589d0ddc4682.mp3",
+      "bytes": 50198,
+      "sha256": "7a869737a9cce670dd98b5d2a89a93e683b8bc584ea1ebcaa479eda4d11a3581",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Retain excess staffing as the leading cause and mention the correction as a reporting caveat.": {
+      "file": "audio/d2758de5b8e37e960e7ab25359f25ece9b7bdd4d605e6f345bc0c364e3eebf81.mp3",
+      "bytes": 74439,
+      "sha256": "78e94d6853f122d8671f70ee3881890b3a6ad61e669ef90c26cb2e9daa3b35e9",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Someone mentioned millions of units sitting in the yard. Can you verify that before the call? I could put a number against each trailer using yesterday’s mix. The minute that estimate lands on a slide, though, somebody’s going to quote it back to me as a count.": {
+      "file": "audio/139db1d3575637aecef219b5cc4707633db31806f5dfed97d156583fc5ea63a2.mp3",
+      "bytes": 203171,
+      "sha256": "3960651b4d339760b6b4a8d76ad8c4abc4b1ca52c587891983390ca79da1cb05",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A derived estimate risks being repeated as an observed quantity.": {
+      "file": "audio/797eb1ff6a60e35b5963a34311e1d005b5d422f334f7c1fc9f93776e4e380947.mp3",
+      "bytes": 55213,
+      "sha256": "251a2163f00a8812815faca40002226671a650a0f243002747f975317fbd08be",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The speaker wants yesterday’s average presented as a conservative confirmed count.": {
+      "file": "audio/d28633eef6bf63657b66135318cfe87eff58504f3ff07eff259059b49bb706f9.mp3",
+      "bytes": 63572,
+      "sha256": "19f83fbea2116c43aaf5a19c65eaf1639ab7e99c4a2cabb81245cc072bcbebff",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The speaker believes even the number of waiting trailers is unavailable.": {
+      "file": "audio/167744e2d1164f7e0f14b4a4396c1201c2fb8637bd6de76c0a4fc429ce750d5b.mp3",
+      "bytes": 56049,
+      "sha256": "16c82ce01ccc482d8a2ef59f3717df33543bdb456fc56a3fdb4d6977051ba1c7",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The concern is how a figure changes status as it travels from an estimate to a reported fact.": {
+      "file": "audio/93cbe8803a6bb8ae38b92274556958f6d9dc00b0d07e6bec9572377cbbcde947.mp3",
+      "bytes": 76947,
+      "sha256": "9cdf13c93bdff3af1c78b1e4e278ebd5ebea6d299e239b0fc32dcda1baedf8cd",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "I’ve heard the estimate, but I haven’t seen a confirmed count.": {
+      "file": "audio/fcb1228f4fc291f2ee2bca5398d89ef609cf68067f1899672628a4a18662d6c7.mp3",
+      "bytes": 48526,
+      "sha256": "c1d9cb4328cb04ce357bb68aa0a42fee3594c9fef073056877c7692ff504c384",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The volume estimate remains unconfirmed pending inventory data.": {
+      "file": "audio/250ad269442f6a06ee6d7482a9026c5fc699beb74d26cd21f6e903c4ed2fd308.mp3",
+      "bytes": 54377,
+      "sha256": "730fa1d7bd0f23a3b2e76a052997db89d820df4fd90928f86c982157ed8b3a7e",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
     }
   }
 }
