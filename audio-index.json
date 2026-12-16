@@ -23279,6 +23279,216 @@
       "sha256": "721626e42e7ae44bc514ee4343bc7a2e1c3b2568c168cfb34528a2f5f2bb9e93",
       "voiceId": "tMVTGjBHMRBk0HpbxEiG",
       "voiceLabel": "New Yorker Sifrino"
+    },
+    "absorb": {
+      "file": "audio/e7e1c4c48661fe68e4ab25ab977f3fbb721a5b0cfd070b42025c6613ec8df027.mp3",
+      "bytes": 11327,
+      "sha256": "4d456a4174fe1b0c981d6bf0346ab239ae546df85245979b80caf8ba2df5c37e",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "account for": {
+      "file": "audio/a68562999c84ebc91eca29227766e944a279d71a6c5753ee69d9c1efb44e8118.mp3",
+      "bytes": 14253,
+      "sha256": "4d3cc11f9794639d9b7ab0bbd5e3b1f572a32b9da12f230584945dddf2b81e37",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "clear out": {
+      "file": "audio/83fc6d37e6a7ebd2d6d3f696710b6609b792cc11e166fea81a70d8d67792526f.mp3",
+      "bytes": 10910,
+      "sha256": "0f9f7e0d6b59df6a3d460975ff79a46919917db1197373a6351daff33209c014",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Can the odd walls absorb the extra volume without pushing recirc higher?": {
+      "file": "audio/e4803e845e376b9f738ca9ed08fa6b544e70ca9ed44df5e6a01b265f1b7d02b2.mp3",
+      "bytes": 70260,
+      "sha256": "99020f15257d5ec989e282a183939b27bcc468bf7521687a7c9c36ac7375b408",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Six point two overall. Watching odd walls.": {
+      "file": "audio/db9b2f0f622d049865db83d35b1362ef75fd44d95ade83cdb5e0fa5c77e108e0.mp3",
+      "bytes": 33897,
+      "sha256": "56db14a5d274af08e26fb39f924eb0c9a77912de430bcbfa4996bbd13e31f41a",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "The area is currently absorbing the extra volume at 6.2 percent recirc. I’ll monitor the odd walls individually and review any local spike before committing further capacity.": {
+      "file": "audio/122cd231106226d90c54d4bd13b75cef83f30bc5ac3bf7fdeb1862efdac5dd50.mp3",
+      "bytes": 162211,
+      "sha256": "c1c47fde1cbf203bfc3cb8d9935f5c498d4ea6c5a9f85fc9625b071863398986",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The overall average hides a spike on seven.": {
+      "file": "audio/06a60c0c5de85ddaa5a54a5b221fd2861312736d73a3151e155863ab0abeb552.mp3",
+      "bytes": 38077,
+      "sha256": "c853700c30b2a32dbd07f994cea346aeb47a7da0760c58bb139f1d3daf0626d2",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Do the area figure and the spike on seven cover the same interval?": {
+      "file": "audio/5920417866fc4eb6873fa969a8b88a50e4abe2303aff4c33304b522eb630ca60.mp3",
+      "bytes": 51452,
+      "sha256": "02150990e11bfcc9ec059896245d900be9eafd986a33b69c53d7457adb484f38",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "How many odd walls were included in yesterday’s staffing plan?": {
+      "file": "audio/fbf08e8b64d0f67f0d5cefbad72e0b12f85a95b2d5ddea6b411c14cc92eca2b7.mp3",
+      "bytes": 51452,
+      "sha256": "522dd92f1bcf2bb72a889a6fb55d90e213e3d248e7e74648f844933674a74f75",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "The overall average hides a spike on seven. Do the area figure and the spike on seven cover the same interval?": {
+      "file": "audio/f5a5b58d8dc4debb4c9246273f873508c5dd4bd25b93eedcbc415e86bf413d55.mp3",
+      "bytes": 99935,
+      "sha256": "d2e9c9cd97cfe5e2aa139a9af1697b922e87dd8d63771ba26ba37e40edc27928",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
+    },
+    "Overall recirc is 6.2%, wall 7 is at 9%. Give the contrast and say what you would monitor next.": {
+      "file": "audio/3305a43db6116bda67febdff3c004f76656954962b4d0500b4f2025aa7d8b678.mp3",
+      "bytes": 99099,
+      "sha256": "f24865bdf2a73bf2a3b8402fba83e81d893e2f2e4c1835ab9b804821a2fb3dc0",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Wall seven was 2.8 percentage points above the overall figure.": {
+      "file": "audio/b13d206b63c4a41e2a966fa9555074aa90d1a4e9e93241e8d877f7f09a58e247.mp3",
+      "bytes": 60647,
+      "sha256": "e65971333bb20848cf0415823828968635c12fdce110cd21139686960d061540",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Should we move everyone to seven?": {
+      "file": "audio/4dd035b166d959f9ce968eb1fcffdc24ba3b2e2cb4088790bc538d5f2a7ce1c0.mp3",
+      "bytes": 24284,
+      "sha256": "0505151fb3fdcb8e6a4a35b4f4bbd7aa648a86b5aff889b06975af45a8be9511",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Start with one floater and check the next reading.": {
+      "file": "audio/ae9d0fbd2ea8c84f074722cf0eba8bf330263e5447e4520764c64941dc304211.mp3",
+      "bytes": 37659,
+      "sha256": "4fcbd1e8439e52137c9a6550d0dd2a231d5fdb42a181bba7a3b3fca79d1ae4e7",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "Move the whole group to seven for one interval, then compare the average.": {
+      "file": "audio/54d050ab4a8eee9da0d201fff5e78c15b6c8f94974da08943dd86c9ce40f8285.mp3",
+      "bytes": 61901,
+      "sha256": "27765e7ad551d73fa5bdc7c825eaf38b499cb72b4973bffb50745213344ea5fd",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The area is at 6.2 percent. Why would a wall at nine warrant a separate decision?": {
+      "file": "audio/b6422dd95f3705f46c21368bf02aaea75764e3c4805c8b2a4dc8540e7c75aebc.mp3",
+      "bytes": 84888,
+      "sha256": "23caafcfd324a53a9fa0338e2b220795105a70acf7cfacc91702e3126d2853a3",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "The area figure is useful for capacity planning, yet seven is 2.8 percentage points higher. I’d send one floater and check the next comparable reading before committing broader support.": {
+      "file": "audio/d8ddff3a2e1fc22ee3a41bd0d1ddaf40f766695cb9f7ef8d70040418a5506fd3.mp3",
+      "bytes": 164718,
+      "sha256": "92e44c5dd8fd45a38e842303196b6cae088c242961ea4359a6cd6db7103aa954",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "Recirc is at six point two percent. Can we absorb the extra volume on the odd walls?": {
+      "file": "audio/4f2e738f5f7ebba00d35d2955590480f818fcebf1debb4f7fa20c09118ed0c09.mp3",
+      "bytes": 71514,
+      "sha256": "94c19575d05e92ad560d10b3b67e072e0212ec49005c70e6a8fdc4c8fdb419b5",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "Nine just overtook seven.": {
+      "file": "audio/6ec44a5feebdb657eeafccee2b12bde48da03a5a168a8409e3f4fd1b49f58700.mp3",
+      "bytes": 23448,
+      "sha256": "b457e3ddede2cd194fe138475c460dea3326d31de2047ee919e004b9430dd340",
+      "voiceId": "YscMlI9nNgFEyG34UWMB",
+      "voiceLabel": "Atlanta real"
+    },
+    "Compare the latest counts and redirect support where needed.": {
+      "file": "audio/7bd4b6b791bacda2cf36141436cc6a3498d9442168badee281bfc5fdf5184789.mp3",
+      "bytes": 51034,
+      "sha256": "70bd7655d7b623edc670e24f5aaa8d11c406e4787f0dc8d72a482abed899f612",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "Keep support on seven until the hourly average confirms the ranking has changed.": {
+      "file": "audio/dfda8147463ab30aef7e5ef18f1096b23d2c2fad5992095df38d446b065365ba.mp3",
+      "bytes": 73185,
+      "sha256": "94a53f6b02623daa79ac30738da6d5e2496763f2a0eb3f1c93bfafce6b4b0a05",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "We’ve been out of totes most of the hour. How much time can we claw back? I can get away with a range on the call. What I don’t want to do is build a finish time around a truck that’s still described as being just round the corner.": {
+      "file": "audio/67b5c52fde4d4fcc88b5ce8d64f4a6cf68a3cc89fc8cc61f752dafa03605071a.mp3",
+      "bytes": 179347,
+      "sha256": "5b48d322ceb0bfabec9d4ef922a509b706bef715b51d7a9403c727593eb9127f",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A qualified estimate is acceptable once a delivery assumption is defensible.": {
+      "file": "audio/48edae6ffb1487332fc2480e7e6508f9e81c7d9f3d325edeab68dff30671d4ab.mp3",
+      "bytes": 67334,
+      "sha256": "477dc6d11505df7e6d55e5dd04ee4ff878bfe6363eaddedcc1412cbf46f597b1",
+      "voiceId": "nbaOefRJYbGbDU7PX7zP",
+      "voiceLabel": "Maine Guy"
+    },
+    "A firm arrival time is necessary before any range may be discussed.": {
+      "file": "audio/1d936ff0279fe12c2d815dc553675d331bf82d3096e94a87b24f0818ab8241ee.mp3",
+      "bytes": 61901,
+      "sha256": "26b4ddec9de266aecf5275d838ba926ffb8572d53ec2ceb0d07d6cd21e73bc50",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "The informal ETA is a reasonable baseline if the forecast is a range.": {
+      "file": "audio/0047c326dbcde091461520c21760b0ded41a5d0258925f3700258ce24031dddf.mp3",
+      "bytes": 66498,
+      "sha256": "21a7a72ff1dce13c565208fb670893d8790e9ea5b5320796d099182256a1b8d9",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "“Get away with a range” relaxes precision, while the truck remark rules out relying on vague reassurance.": {
+      "file": "audio/0a3cc9a87cfc17e84b494caa6472591b57e9b9a2563d433baf9aa3fb959635b5.mp3",
+      "bytes": 103696,
+      "sha256": "7672571d79ccbcb1028a9d022540c0d8bdfc607b435d8eac715354bdf8e43175",
+      "voiceId": "J4bIp70tzyazNCFxUfjl",
+      "voiceLabel": "LA guy"
+    },
+    "I’ll estimate recovery once we know when totes will arrive.": {
+      "file": "audio/dba78ef7f1ac35fbe07ab1cfdee251513cb206765b2e211d2c73e503571ace6b.mp3",
+      "bytes": 47272,
+      "sha256": "c05b01f3600cd39a936bc8d409fb1a86477964a362b2c9847981cfad7eeb6fe2",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "A reliable recovery estimate depends on the next tote delivery.": {
+      "file": "audio/356f0670b10e16da6a2a407813938dfa18beb1c7c7c622ff3dde4af7aaef4f37.mp3",
+      "bytes": 53123,
+      "sha256": "c7b8b3b6801df9d8dd2f2662c07e55c66dded3a4c79cdc7878f32bfc33a1f5cc",
+      "voiceId": "VcxTwjcCv1kVfys2U7LT",
+      "voiceLabel": "Eminem style"
+    },
+    "How much of the forty-minute delay could we blank once feed resumes?": {
+      "file": "audio/1a2d78c7f0cb265fe88da511916d00f48bcde47ec23938ac91be11a5023d30f1.mp3",
+      "bytes": 53959,
+      "sha256": "dd11e349facac82644a7eeb6597dc9f3da90781ac229e2ba389fc70b4141f34f",
+      "voiceId": "4RNt0zdgATxEX0rq2bVG",
+      "voiceLabel": "New Yorker super slam"
+    },
+    "claw back": {
+      "file": "audio/daf51f499390e3997d210c0f39da35b254c90de890e56bac0574eb081183633c.mp3",
+      "bytes": 13835,
+      "sha256": "b95b1d939eadaf0dd1ca3c6a996e086f7cfc2482848404ffeb42bb362336b88a",
+      "voiceId": "tMVTGjBHMRBk0HpbxEiG",
+      "voiceLabel": "New Yorker Sifrino"
     }
   }
 }
