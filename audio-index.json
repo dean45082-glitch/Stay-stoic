@@ -30125,6 +30125,13 @@
       "sha256": "37a383a98d6fac01c5578ba207be90dd0e161f1470a7062c678f3a246cbc6f98",
       "voiceId": "nbaOefRJYbGbDU7PX7zP",
       "voiceLabel": "Maine Guy"
+    },
+    "He claims to know a shortcut to the beach.": {
+      "file": "audio/c6dfd2eda19daa4214430bf02e659c588e15fb503e0820391187353639efcc48.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 31390,
+      "sha256": "d4319f58b5440259f73d17ae8b461801532d2697e52e781435b719106c100311"
     }
   }
 }

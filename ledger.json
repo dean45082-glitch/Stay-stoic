@@ -46302,6 +46302,21 @@
       "day": 46,
       "estimatedCredits": 47,
       "reported": 19
+    },
+    "c6dfd2eda19daa4214430bf02e659c588e15fb503e0820391187353639efcc48": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 31390,
+      "sha256": "d4319f58b5440259f73d17ae8b461801532d2697e52e781435b719106c100311",
+      "status": "complete",
+      "batch": "marco-c1-daily-49-69-20261216",
+      "estimatedCredits": 21,
+      "reported": 21,
+      "day": 49,
+      "module": 2,
+      "modelId": "eleven_flash_v2_5",
+      "type": "model",
+      "spokenSha256": "c6dfd2eda19daa4214430bf02e659c588e15fb503e0820391187353639efcc48"
     }
   },
   "batches": {
@@ -47001,10 +47016,11 @@
         }
       ],
       "status": "running",
-      "completed": 0,
-      "reserved": 0,
-      "measured": 0,
-      "reported": 0
+      "completed": 1,
+      "reserved": 21,
+      "measured": 1,
+      "reported": 21,
+      "lastDay": 49
     }
   },
   "voices": {
