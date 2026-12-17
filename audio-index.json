@@ -23,6 +23,9 @@
     },
     "J4bIp70tzyazNCFxUfjl": {
       "label": "LA guy"
+    },
+    "r7GZ5En4CdSStWRjBtqn": {
+      "label": "New york last"
     }
   },
   "entries": {
@@ -30132,6 +30135,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 31390,
       "sha256": "d4319f58b5440259f73d17ae8b461801532d2697e52e781435b719106c100311"
+    },
+    "We will endeavor to reply within two days. [Formal. En conversación, try to.]": {
+      "file": "audio/7b9b7c0699a7973433be75e5abf7348ba1505880a4d2f41d11213dc7e5280964.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 32225,
+      "sha256": "edb0ce011e8cc91149556a48dde7ad3f4d604487c166855f85a98d77ddc53ee4"
     }
   }
 }
