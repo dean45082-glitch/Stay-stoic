@@ -30758,6 +30758,83 @@
       "voiceLabel": "New york last",
       "bytes": 88650,
       "sha256": "11222d06310acfc3cb4a2499499195fe9da065225e3388505a18a97a18a1e678"
+    },
+    "Would you have told him? [Escuchar por separado would you, have y him. Volver a oír la frase completa.]": {
+      "file": "audio/eac6b63fe2795e4a4b97a7eff644553671efca168f8a43f046820495d1697d14.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 90322,
+      "sha256": "60d2a02185557030d219217aa7c24b34cc62be11eb9a53d012a4bb32f7c2ca07"
+    },
+    "I didn't say she stole the money. [Repetir tres veces con énfasis en I, say y money, respectivamente.]": {
+      "file": "audio/2d6e91ed22e1d67595d1d28597212d3fc1844a8c7bfbe2d52b30aeb641119830.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 67752,
+      "sha256": "e2939314702250382afc9ceda43f3fb139ab4c9712bfb499a140786045b73023"
+    },
+    "“You booked it for Friday?” “I booked it ON Friday, for Sunday,” said Mo. “Check the confirmation, will you?” I had heard the sentence as one quick stretch of speech and missed the contrast between the day of booking and the day of the visit.": {
+      "file": "audio/31b7e194cb5462d8686cf3b4457b2aabe4f2963a9c6733472fda10ba3afb08a3.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 204007,
+      "sha256": "7aa8acfb547f5b9431bb838f915822573548703f907bbe6a128feb0826779258"
+    },
+    "We changed the route because it was safer. The change of route improved safety.": {
+      "file": "audio/305d5f4d2b7fa7c824246958f7f8d0fc9fee6693d6893154f206b07773756b5c.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 61901,
+      "sha256": "29c375172d949e2f4c134c9f4d720b862ec6ed102798e8cd1bcb369290e02dd8"
+    },
+    "If I had learned to swim as a kid, I'd feel more comfortable in the water now. If I were more patient, I wouldn't have given up so quickly. We can go tomorrow as long as the weather holds.": {
+      "file": "audio/e4cfdecfc68ce65df2197ecc5c8419bb73a72e4f76c4a8edc1670a4087148249.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 125848,
+      "sha256": "57369c08b6ce779501bdc19506cffb447e5db5ad11de513d7f72afaa33a5ab61"
+    },
+    "Had I known the trail was closed, I would have taken the bus. She might have missed the sign. We needn't have rushed.": {
+      "file": "audio/fabed41703922e163bcce76dc0008e2063864708d814ee3097a45a216de4e3ac.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 93247,
+      "sha256": "fa1a16fbde2d972d50437a71f21c8ebb9c0000def1f20cb3487fd5051cbff058"
+    },
+    "“If we'd checked the leak sooner, the room would be open now,” I told Jo. “We can still meet here as long as the side room is dry.” The notice used a more formal register: “Following the closure of the main room, should visitors require assistance, staff will direct them to the side room.”": {
+      "file": "audio/b4f98519ea0e7b16ef13bdf32bf88bc64e6e3d5e7438755cca58a04ce1169e41.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 206932,
+      "sha256": "5abaf13ceecdd125d80dfb1deddff24bb24df29247384101443e0613df5e49a6"
+    },
+    "The statue is believed to be a copy. The guide denied having called it an original and urged us to look at the label.": {
+      "file": "audio/6fbc78c37ef475b8354ccf91afbd97a4d60455499e1d48b553954d7411f575c4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 91576,
+      "sha256": "19fcf40fd9b26b05aa914e5aae8a35b366b732e5d108cf431507bac4d9a26609"
+    },
+    "Having read the label, we understood the guide's point. The statue displayed by the entrance was made in the 1800s.": {
+      "file": "audio/fb403aff6be5f25dfa709520be07fad9e31b6668f2ec06fca01f74bbf50fc253.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 104950,
+      "sha256": "09506ae2d22e855e37e507f3ae2ef104ba8e1082b98be61b2a6ca96b2203ffbe"
+    },
+    "“Perfect. Another flat tire,” she said, looking at the bike. It was the last straw.": {
+      "file": "audio/963e07d0f2ce7d32aae29b1c0484a6fb6dae5ba07688372215808dbdc1dfbe4b.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 66498,
+      "sha256": "a10ce3087341f3533781a6f576c8ad7eb0f453ad047f9292877c249e3d5823b5"
+    },
+    "The statue displayed by the entrance is believed to be a copy. The guide denied having called it an original and urged us to read the label. Having read it, we realized the date referred to the original mold. “Perfect. Another clue I walked straight past,” Jo said; that was the last straw for her theory.": {
+      "file": "audio/998feddd255d101bc6e7e4cb5f4597e10a5def51dc924a646d33048135e7f6ef.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 267954,
+      "sha256": "86c24a070ba7900ffb8903084063bcc610ff0d7ebd0e097ccdf6526c0e694cc4"
     }
   }
 }
