@@ -30142,6 +30142,97 @@
       "voiceLabel": "New york last",
       "bytes": 32225,
       "sha256": "edb0ce011e8cc91149556a48dde7ad3f4d604487c166855f85a98d77ddc53ee4"
+    },
+    "I managed to catch the last train.": {
+      "file": "audio/acd09b29f6f3bdaf087f61f273ea4c41418d42fbb35980702dfd523b3acfbcdf.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 27628,
+      "sha256": "9b68c8c45ea988d0c1563c90f2a37318ae2bbaa44e9d714fd2dde24a5f873dc4"
+    },
+    "I strive to keep my promises, even when it's inconvenient.": {
+      "file": "audio/51f60769f235a95b369e46a35188e345b6bd4fbcf2f40013111b7461e3478f78.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 43510,
+      "sha256": "d6f0265dc0d76f7ee4e98f3f2330b126df77608d1df3ccedf073c46ed25c888f"
+    },
+    "After missing the flight, we vowed to leave earlier next time.": {
+      "file": "audio/de47b5bfe24d27dffd83c6bc27b353ffc1b5a95c7bdfd0c19cc67b16e11fef57.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 47272,
+      "sha256": "8ced31fe960c813ff4c53d38cbad7c699b2457c0fa13ad0d7be88c8a53aec015"
+    },
+    "The organizer claimed the hall would be ready on Friday and vowed to tell us if anything changed. The crew endeavoured to finish early and managed to open on time, although they are still striving to improve the lighting.": {
+      "file": "audio/ebef888087d431367a3d71a4ed51ce16d465995c04e412da509f6cc49db29837.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 170570,
+      "sha256": "efc4743a7a79701891315c900102aa68b6738f1f1a1cc1ab8764a0e4b68d3260"
+    },
+    "Taking the early train means getting up at five. I meant to text you, but I forgot.": {
+      "file": "audio/f4d05a942bd61425aae59bc66ceada24e0a9c9cd3f8dc975e2dc89e327e49442.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 64826,
+      "sha256": "18b289fa5bb18b30fd6085e15df49f8e3c917ac4d101abf5e5d617e5146cbb16"
+    },
+    "I regret selling my guitar. We regret to inform you that tonight's show has been canceled.": {
+      "file": "audio/6f4998102d8831a300a80199653f0260442fa486f4414609dced9db8387419f8.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 74439,
+      "sha256": "c43428a8bff8938f962d5354a8c47119dd396dbf58abddb84898d2a2386a6294"
+    },
+    "He went on talking after everyone had left. He introduced himself and went on to explain the rules.": {
+      "file": "audio/544cf2f5c8c57d29ead08ff8885115037267a90cf8e3de178d6bee3fc4666b75.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 78201,
+      "sha256": "645f0be8356b5196d40d985f54c91291503011b16cbc375b5e8d4cd0e23b2e84"
+    },
+    "I propose meeting at noon. The museum proposes to reopen in May.": {
+      "file": "audio/fb4fe8c37d1424cd775617d600b9aac482e1a55150a81ad6fc255dc3d356cc02.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 56885,
+      "sha256": "09e9297f9a71386fe7dec45092801139bb45cf8c816a16109a77c7b29045fb00"
+    },
+    "We stopped talking when the film began. We stopped to talk to our neighbor on the way home.": {
+      "file": "audio/30bf5ddd0afb06e491267311ee0a711ac4fd3e5046ca2ce93e60df7c3b81c56d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 69424,
+      "sha256": "81c6e32d8e9b854588ab7786ca7324eb031faa1986de9d224a61997a1382687e"
+    },
+    "“I meant to stop by early,” said Al, “but helping at the door meant missing the opening.” He regretted arriving late. After the talk, he went on to propose a shorter introduction next time, then stopped to thank the volunteers.": {
+      "file": "audio/ed4aef832634a6000242761757e19576fd45172523a9c35136a4e65149cbccfc.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 173496,
+      "sha256": "8b95b260203d8b08f916ece79d4d70709ce485b9baedf0551416fdf61e02d4b2"
+    },
+    "I'm used to hearing traffic at night.": {
+      "file": "audio/a24fa7cedbcaf3517d2972612e3fcd10599aa8bb7788cc6321a4af101f480361.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 30136,
+      "sha256": "73ee342996915992e7b762aa075c41db89a84aee3a62e17a71c03ad9ca0c382a"
+    },
+    "It took a while to get used to driving on the left.": {
+      "file": "audio/0353b40a428c86059e9140292a0f6db25b7168d0a02b72ab8750f3b2b88dd870.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 38077,
+      "sha256": "4985f0928616694fbb2fefe512639d1df47fd73c1356c0e8b4a5529eb30bd56b"
+    },
+    "I'm looking forward to seeing you again.": {
+      "file": "audio/8f982088ebd5410cdd3d441e51b83ac624d39b17de55ed32b89a59c213b6691a.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 29300,
+      "sha256": "05e7cf812aac3a7d706e1716bd315042109e171cee7a93a97840cb223b4d8106"
     }
   }
 }
