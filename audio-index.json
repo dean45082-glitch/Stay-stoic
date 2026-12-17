@@ -30233,6 +30233,111 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 29300,
       "sha256": "05e7cf812aac3a7d706e1716bd315042109e171cee7a93a97840cb223b4d8106"
+    },
+    "The neighbors objected to cutting down the trees.": {
+      "file": "audio/ea88f363a67f3fe354fce3b579618642f30867fd2ada090c2fcd5f6c65544507.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 36823,
+      "sha256": "bd33f2821d04ae66b5bfca3adc429777591c9a2a288ad26054c6bec743a87900"
+    },
+    "She took a photography class with a view to entering a local competition.": {
+      "file": "audio/7f6d9411492c926e7c1d120eedbc3393a651c573af440c27d030e7da3535d674.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 60647,
+      "sha256": "15d64e67aa06f7b36c210890f7d98c8426b3b7d5c36e35f0344ba0e9ee000ea9"
+    },
+    "I was used to working late, so getting used to the village's early closing times took a while. I rented a bicycle with a view to shopping before work. I look forward to quieter evenings now, though I still object to having no bus after nine.": {
+      "file": "audio/f0ec04b5712df9117d0404e5ff059d7152bc5aa973a175f889049b472a246f13.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 195647,
+      "sha256": "a4575a3394ab0a0bb287a3f67329988e48dd0196d21e0d8e622d354c512be83c"
+    },
+    "I had difficulty understanding the announcement. I had trouble finding the entrance.": {
+      "file": "audio/a95632388ff5997df6edb8b41de755c73f3a91e29f2d92a5f3a3969fdaaba496.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 66498,
+      "sha256": "8ad87393d0c82664cae65d920e52b4240365aeaf1fa0adef09e0777e7e9d9395"
+    },
+    "It's no good calling him now. It's no use looking for the keys here.": {
+      "file": "audio/4b5348c96499910527e52e8c0b0239744ac5c1713ba810716b4ab82804ff0e43.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 53123,
+      "sha256": "f59d01ab254f673291cb75caaad7704f68389e5caf95ac2500e5a80450d35a6c"
+    },
+    "There's no point in waiting if the last bus has already left.": {
+      "file": "audio/d930845d01c99ecfd2a3b8a911ed1b6f1566f6b9f1a26d405734160915d63c31.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 45600,
+      "sha256": "24318be28d1236faa7ae47a8098fcde8545e3ff6986b0905461c851a75f51469"
+    },
+    "I had trouble following the walking route because several signs were missing. It was no use guessing which path to take, and there was no point in pressing on after dark. We turned back and asked for a map the next morning.": {
+      "file": "audio/a1cc48e84454d2cb136bb2fb849134c9b515155d00fdbc85ae093aa5537f0ef6.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 153434,
+      "sha256": "2c700997c8614c06b7abbc7ab0b2fefac906a44dc13f3353a2c84d1b88fdd456"
+    },
+    "I met her for coffee to catch up with her. I ran to catch up with the group.": {
+      "file": "audio/a58506a161b18c26dba5ea5fc5a916529911fd2049122c45135e1dcb0cd4e53d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 61901,
+      "sha256": "c37dfa083991cca286d85277e8d7e29915f6edaddd3a0fd0a782360aadc970ab"
+    },
+    "She speaks so fast that I can barely keep up with her.": {
+      "file": "audio/29fcf2396777c25ce6a3113f0e1986845e4ccbb724f9d25ec3c4f93ce91152fe.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 41838,
+      "sha256": "c4303bdf02431fe8007304cedf5356b69caea867714d316df6bedca2208c5b60"
+    },
+    "I'll go check on the dog before we leave.": {
+      "file": "audio/e46a164bbe795f5ef49675a42b6a5aef4db238a9e0571ef1e46249f94ed2d15d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 33897,
+      "sha256": "99d1cd79b014370e5d72b85ca781bacd7b1a97e2cdc25f80a4261308a3a1791b"
+    },
+    "I'll look into why the heating keeps shutting off.": {
+      "file": "audio/20d46dfef2e1af42c3105be7f70cad0ffdf3865221907e855aa679a07c70bbd4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 38077,
+      "sha256": "ec2c8043d6bd45362abf5ab82d8580060bda1e0f8a57abe84bc1c984cd771cd2"
+    },
+    "“Move over so I can sit down,” said Bea. We'd arranged to catch up, but I couldn't keep up with her account of the leak. I offered to check on the downstairs neighbor while she looked into who could repair the pipe.": {
+      "file": "audio/5dd4a3c0535a593db6e3c326b372021c87c06ea7b5576cb7725d8cec806be865.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 166808,
+      "sha256": "03b8996eb95012b466d7a13bcfaa8df2ac4353a7632a8ba8e85845a9b6190805"
+    },
+    "Let's switch over to the other channel.": {
+      "file": "audio/35596976f724c870b6115e2d7c31a228976b9bce1427762a7de9b1199ee10ffc.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 28464,
+      "sha256": "1586605c88d30154d54008e7db6e51bd3c92f4f7a791c4316780dcc90bb5d036"
+    },
+    "The sound kept cutting out. I cut out sugary drinks for a month.": {
+      "file": "audio/d1017140d37aa7103bd30fff4c75a8aeab46481b5ff626ce5d77a2f3aed16c00.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 47690,
+      "sha256": "66bb572dcdcbd420bd19bb2ccac94015e02472a48219ffa1b8757a982949698e"
+    },
+    "The internet went down during the storm. Prices usually go down after the holidays.": {
+      "file": "audio/b1d1128b5d2daf58fa79c3e4a77616bfbaea5cbc1522684b6290391c34e5f6e7.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 71096,
+      "sha256": "4c5427063f7ddf72dbdc3d30159941d3340cff9f8e1679efe9702c61277e7b06"
     }
   }
 }
