@@ -1,100 +1,54 @@
-name: Generate C1 NY sofisticado renewal audio
-# retry-after-tts-only-guard
-
+name: C1 two-voice Flash audio
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths:
-      - '.github/workflows/generate-c1-primary-audio.yml'
-
+    branches: [c1-flash-49-69-marco]
+    paths: ['scripts/final-c1-fill.cjs', '.github/workflows/generate-c1-primary-audio.yml']
 permissions:
   contents: write
-
 concurrency:
-  group: stay-stoic-c1-primary-audio
+  group: stay-stoic-audio-generation
   cancel-in-progress: false
-
 jobs:
   generate:
+    if: github.repository == 'dean45082-glitch/Stay-stoic' && github.ref == 'refs/heads/c1-flash-49-69-marco' && github.run_attempt == 1
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-
-      - name: Validate C1 generator without API calls
-        run: |
-          node --check scripts/generate-c1-audio.cjs
-          node --test scripts/audio.test.cjs scripts/player.test.cjs scripts/offline.test.cjs scripts/modules-storage.test.cjs
-
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           ref: audio-assets
           path: audio-store
-
-      - name: Configure audio checkpoint author
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify coverage, previous files and spending ceiling
         run: |
           git -C audio-store config user.name 'github-actions[bot]'
           git -C audio-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-
-      - name: Verify decoder
-        run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-          ffmpeg -version
-
-      - name: Plan C1 batch without API calls
-        run: node scripts/generate-c1-audio.cjs audio-store --dry-run
-
-      - name: Generate approved C1 renewal batch
+          node scripts/final-c1-fill.cjs audio-store
+      - name: Fill C1 daily lessons using primary account only
         env:
-          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: node scripts/generate-c1-audio.cjs audio-store --generate
-
-      - name: Preserve C1 checkpoint
+          XI_PRIMARY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: node scripts/final-c1-fill.cjs audio-store --live
+      - name: Collect C1 recordings
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: StayStoic-C1-NY-audio-checkpoint
-          path: |
-            audio-store/audio
-            audio-store/ledger.json
-            audio-store/audio-index.json
-            audio-store/audio-index.js
-          retention-days: 90
-
-      - name: Package Android and web with verified audio
-        if: success()
-        run: node scripts/package-offline.cjs audio-store
-
-      - uses: actions/setup-java@v4
-        if: success()
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - uses: gradle/actions/setup-gradle@v4
-        if: success()
-        with:
-          gradle-version: '8.7'
-
-      - name: Build Android APK
-        if: success()
-        run: gradle assembleDebug
-
+        run: |
+          node - <<'NODE'
+          const fs=require('fs'),dir='audio-store/',batch='marco-c1-daily-49-69-20261216';
+          const ledger=JSON.parse(fs.readFileSync(dir+'ledger.json'));
+          if(!ledger.batches[batch])process.exit(0);
+          fs.mkdirSync('delta/audio',{recursive:true});
+          for(const [id,r] of Object.entries(ledger.entries)) if(r.batch===batch&&r.status==='complete')fs.copyFileSync(dir+'audio/'+id+'.mp3','delta/audio/'+id+'.mp3');
+          for(const file of ['audio-index.js','audio-index.json'])fs.copyFileSync(dir+file,'delta/'+file);
+          fs.writeFileSync('delta/report.json',JSON.stringify(ledger.batches[batch]));
+          NODE
       - uses: actions/upload-artifact@v4
-        if: success()
+        if: always()
         with:
-          name: StayStoic-2.4.0-C1-NY-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
-          retention-days: 90
-
-      - uses: actions/upload-artifact@v4
-        if: success()
-        with:
-          name: StayStoic-2.4.0-C1-NY-offline-web
-          path: offline-web/
-          retention-days: 90
+          name: C1-Flash-49-69
+          path: delta
+          if-no-files-found: warn
