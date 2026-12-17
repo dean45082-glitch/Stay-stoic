@@ -30548,6 +30548,111 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 68588,
       "sha256": "6a0b9c86a0d8118f55b1d5e629d030f55dbead717386838fefb6f8d371822089"
+    },
+    "They cut corners on the repairs and the leak came back. We hit the jackpot with that little café.": {
+      "file": "audio/8bb44229f72f52fdaa235c3bb4abf4a0c381e190aff0629b630e2f2a1cf3a5af.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 74439,
+      "sha256": "88bd98ed7a4c857229f600cb77ffa6059e04363d4cec8d6555e6f616f3731bed"
+    },
+    "We've cleaned most of the house. Let's call it a day.": {
+      "file": "audio/fd5bf6c72ba0a499e265d7540d02987740883062322448f9452d5fb0c30e27e4.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 41838,
+      "sha256": "7980c021f29dbb42b765eb9c53bcb887010cdb8dd5b261ec8676306e517e0efe"
+    },
+    "The first studio cost an arm and a leg, and we could barely make ends meet. When its landlord cut corners on repairs, we called it a day. Losing the space was a blessing in disguise: we hit the jackpot with a cheaper room that already had soundproofing.": {
+      "file": "audio/4a045f14aa887938c2c5a2dd252f3d30e0900285db45f6f3aa357b146d35fd75.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 187706,
+      "sha256": "a6cba060134b13dec473fcface49c391f20af5c25367311776c8a9409237982d"
+    },
+    "At the end of the day, it's your decision. By and large, we had a great trip.": {
+      "file": "audio/51f8778ade92cd10ef60ccaf8ad9482aab457b78ba5939ae6bf281d9c79fdaaf.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 54377,
+      "sha256": "cb32b5618222524ea70117aac14134fa99a651a9dc40318a9f2538676f1ea340"
+    },
+    "In the grand scheme of things, ten minutes isn't a big deal. I only eat fast food once in a blue moon.": {
+      "file": "audio/ce87e94481baaf170cc9e60dca66ea90d1ed0fefe4b4a623dec7b3dd3243fee9.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 87396,
+      "sha256": "4f85acdd81b18a87efc3fa532fe87987a3a2c275b0be574f95e23fd320320307"
+    },
+    "Her name is on the tip of my tongue. If you read between the lines, he wasn't happy about leaving.": {
+      "file": "audio/6f82c75a352df7fdfc84406dab4f4bca04fbe7a443105958742eb9b04b75aa80.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 61065,
+      "sha256": "5ad85b511171ea5176b741b8c9f74374c7f09c7e650319ab08a756b32bba0e22"
+    },
+    "Off the top of my head, I'd say it takes an hour. That's a tough one to call, but I'd go with the earlier train.": {
+      "file": "audio/d726669ebaf2518f97d7ca8dbd024c00f505c5451c8d98650258059167f404b6.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 87814,
+      "sha256": "b266d6eae0af2b1a04d488ac5f6ec051d41ae996283b84cb574082e1b8b11ac7"
+    },
+    "“Off the top of my head, we meet there once in a blue moon,” said Lee. “The name's on the tip of my tongue.” I read between the lines: by and large, nobody minded changing venues. At the end of the day, it was the company that mattered.": {
+      "file": "audio/21868331efbd5e2f9d13cfaa21e917b4949006cf79ae4554701ca12234af8da1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 198573,
+      "sha256": "0161fe4f28d2ea2b2d8969ebfa6e92fdfb7f7849f74278c328cabd5273723235"
+    },
+    "If we leave now, we run the risk of missing the call. I'm trying to strike a balance between saving money and enjoying the trip.": {
+      "file": "audio/1aad8a36af2fbd3ecb962c55cc3e45f2d67eb1e8bef2690b2804f7d73cd8c979.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 90322,
+      "sha256": "b3a66a02966a14c63a957de6e50836786677d27af4ed872a5ee8e8d8406f4e65"
+    },
+    "He struggled to contain his anger when he heard the news. She was bitterly disappointed when the trip was canceled.": {
+      "file": "audio/5acc284f2cdc9df49eaa55c19c3937d86e600cade0bd086f4728b95b5b7e1ad4.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 95337,
+      "sha256": "01e2b481e3a8c73f2daf4b650b0d9a91059a26842c5f7cd9a0a7cf99e6825210"
+    },
+    "It was blatantly obvious that the door had been forced open. It's virtually impossible to find parking here after six.": {
+      "file": "audio/32db19400efe91df13dc906cdb6dc622b89f511d9cfdc001263b3b44eba1c88b.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 88650,
+      "sha256": "370cfb702c21d1fdf708eb8a2b88884b4f58a3834c3aea92c5103668ef4eb2f5"
+    },
+    "The organizers tried to strike a balance between cost and safety. It was blatantly obvious that the exit was blocked, and moving the equipment alone was virtually impossible. I was bitterly disappointed, but I contained my anger: opening anyway would run the risk of trapping people.": {
+      "file": "audio/081dea1f6724762c9f25f0599c805c659dd5545f4eebdaec2f1fb981b75a60bf.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 206932,
+      "sha256": "975d84925f720ff85bd632cc51bef55e9f9e13f41e8df5fa8053ecc50e3fde9e"
+    },
+    "Granted, the trip is expensive, but it's something I've always wanted to do. The trail is steep. Furthermore, it gets slippery after rain.": {
+      "file": "audio/1e31fd816aa47651bb97b0fe5411a8304b0fffaa00555fea1282197c396009c9.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 117071,
+      "sha256": "2d819926d096e488c9ba768f4ed9aeab4b5034656717bd098600c243b47256eb"
+    },
+    "A clear sky can make the ground cool rapidly at night. Conversely, cloud cover can slow that cooling. Notwithstanding the rain, the event went ahead.": {
+      "file": "audio/b0ac01f4893edc515aee17f110d909480d4668b8e1351ec47ce80909a489570e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 118325,
+      "sha256": "6ea9e12ee8cd7523383e045db56f05325dbcb9afd8d103252ca0a6ff6c3049d9"
+    },
+    "The evidence suggests that the animal returned at night. It would appear that the trail is closed for repairs.": {
+      "file": "audio/6ceba190587450dcd491bd02ad7dc25cd87f2ecad692cb4136c1d983149fbb04.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 83634,
+      "sha256": "024a873548442d65499676b0ea38eae341443760178e944438e9b9ec153806e4"
     }
   }
 }
