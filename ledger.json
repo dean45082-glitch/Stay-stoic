@@ -49167,6 +49167,96 @@
       "modelId": "eleven_flash_v2_5",
       "type": "source",
       "spokenSha256": "82c6d919f69243ff30cf03475111be6eea787806390a4c49208ee88e73f12b22"
+    },
+    "48bf9b4f142ab45cac6f33cf99415bca6ca8e07608a031237aa76560fec2204b": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 10074,
+      "sha256": "2ef84a13b2dd3984b1deff4869410df4a3c374e26a04d641de90a8137f92036d",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 2,
+      "reported": 2,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "choice",
+      "spokenSha256": "48bf9b4f142ab45cac6f33cf99415bca6ca8e07608a031237aa76560fec2204b"
+    },
+    "f826b6e0c7965b86b0b9da44e6326650a2c1c83ceb46da840bfd6551f4069bc5": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 11327,
+      "sha256": "1b39b967442e1512dbf8f8742b3d2da0502137a581b71fa9770e101cfc3b64eb",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 3,
+      "reported": 2,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "choice",
+      "spokenSha256": "f826b6e0c7965b86b0b9da44e6326650a2c1c83ceb46da840bfd6551f4069bc5"
+    },
+    "e73a985aaee4f39b297d9ddcefa2119b4b593c14d043615a0336bbe3dd92dc62": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 62736,
+      "sha256": "2aeb1da7e2d5d8eb950f4798293f721d1c62e32a343a6bd4fff827c5cb516d4c",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 45,
+      "reported": 45,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "model",
+      "spokenSha256": "e73a985aaee4f39b297d9ddcefa2119b4b593c14d043615a0336bbe3dd92dc62"
+    },
+    "a28f45d7af2a79b7dcdaa9fa1598c6daeea55c541f7c7eea1920945cefc6ed75": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 26374,
+      "sha256": "342e7640b5427cdfeac3be1374e825e37916a74c25ee90513d9d3e60d5a2a869",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 15,
+      "reported": 15,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "model",
+      "spokenSha256": "a28f45d7af2a79b7dcdaa9fa1598c6daeea55c541f7c7eea1920945cefc6ed75"
+    },
+    "836d164a657a9477fab39ce8785cb0ff62de40eb84091cbf014b2d2af20d67f1": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 47690,
+      "sha256": "01062a4128c08b4cf7041bbccf68aed3a2766f0856c9aa318fc2d7b93f823f69",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 29,
+      "reported": 29,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "source",
+      "spokenSha256": "836d164a657a9477fab39ce8785cb0ff62de40eb84091cbf014b2d2af20d67f1"
+    },
+    "0c4215bac6e759aadccf75da90d3c3cc9b6cf1576e0f539ced3ae5aa0a7a745e": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 31390,
+      "sha256": "33f81200917da8a65c8d8889fac32edbc877770728eb13d9940ea3cac601873b",
+      "status": "complete",
+      "batch": "peak-marco-flash-47-50-dec20-2026",
+      "estimatedCredits": 19,
+      "reported": 18,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "source",
+      "spokenSha256": "0c4215bac6e759aadccf75da90d3c3cc9b6cf1576e0f539ced3ae5aa0a7a745e"
     }
   },
   "batches": {
@@ -49878,18 +49968,30 @@
       "cap": 4112,
       "total": 1690,
       "missing": 391,
-      "items": 95,
+      "items": 96,
       "first": 47,
       "last": 50,
       "cost": 4097,
       "hash": "c042f6dc37ceb334498c5e4db15b0ee406d69d2163af111f5dcc0779d0d012de",
       "chars": 8152,
-      "status": "running",
-      "completed": 90,
-      "reserved": 3984,
-      "measured": 90,
-      "reported": 3984,
-      "lastDay": 50
+      "status": "complete",
+      "completed": 96,
+      "reserved": 4095,
+      "measured": 96,
+      "reported": 4095,
+      "lastDay": 50,
+      "completedDays": 49,
+      "day50": 15,
+      "voices": [
+        [
+          "NY sofisticado",
+          47
+        ],
+        [
+          "New york last",
+          49
+        ]
+      ]
     }
   },
   "voices": {

@@ -31465,6 +31465,48 @@
       "voiceLabel": "New york last",
       "bytes": 61901,
       "sha256": "db93a3907686fc3584db71ddc5f33b2122688f26e6241ee7187d85a6bd7a4ac3"
+    },
+    "mask": {
+      "file": "audio/48bf9b4f142ab45cac6f33cf99415bca6ca8e07608a031237aa76560fec2204b.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 10074,
+      "sha256": "2ef84a13b2dd3984b1deff4869410df4a3c374e26a04d641de90a8137f92036d"
+    },
+    "widen": {
+      "file": "audio/f826b6e0c7965b86b0b9da44e6326650a2c1c83ceb46da840bfd6551f4069bc5.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 11327,
+      "sha256": "1b39b967442e1512dbf8f8742b3d2da0502137a581b71fa9770e101cfc3b64eb"
+    },
+    "Which factors could account for the discrepancy and explain why these two readings differ?": {
+      "file": "audio/e73a985aaee4f39b297d9ddcefa2119b4b593c14d043615a0336bbe3dd92dc62.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 62736,
+      "sha256": "2aeb1da7e2d5d8eb950f4798293f721d1c62e32a343a6bd4fff827c5cb516d4c"
+    },
+    "Both measures need explaining.": {
+      "file": "audio/a28f45d7af2a79b7dcdaa9fa1598c6daeea55c541f7c7eea1920945cefc6ed75.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 26374,
+      "sha256": "342e7640b5427cdfeac3be1374e825e37916a74c25ee90513d9d3e60d5a2a869"
+    },
+    "The TUB widget rounds a decimal before applying the alert.": {
+      "file": "audio/836d164a657a9477fab39ce8785cb0ff62de40eb84091cbf014b2d2af20d67f1.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 47690,
+      "sha256": "01062a4128c08b4cf7041bbccf68aed3a2766f0856c9aa318fc2d7b93f823f69"
+    },
+    "Can I say both missed by one percent?": {
+      "file": "audio/0c4215bac6e759aadccf75da90d3c3cc9b6cf1576e0f539ced3ae5aa0a7a745e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 31390,
+      "sha256": "33f81200917da8a65c8d8889fac32edbc877770728eb13d9940ea3cac601873b"
     }
   }
 }
