@@ -31255,6 +31255,111 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 89486,
       "sha256": "8d180dd8da3c108f714f746db9dd2281445611ef1797f53616d4645b4e794437"
+    },
+    "I understand the stated limits. I’ll check my recorded hours before committing.": {
+      "file": "audio/1051a3419b2da430efcf0ae41ae0ac1531dccb287545b0e712e9633563de2391.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 65662,
+      "sha256": "472dc7290207ea367cdeff57cb54810d91c93a83f79bbc26be4dbc2474645796"
+    },
+    "Any additional coverage depends on reconciling my timecard against both limits.": {
+      "file": "audio/c663249a909680f939d33ba8574debbd9834f32ed62dabe0cb8a862a830c7f08.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 61065,
+      "sha256": "7b01596666930f4c51f865f42384191772e8acd266308adddb84875c7e9d8aa3"
+    },
+    "Before I blank another block, I need the corrected daily and weekly totals.": {
+      "file": "audio/b11f2dde922e856ee30e0a5f762344a93aeb422dd753313a5bf49812fe7aa3d6.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 69424,
+      "sha256": "c923c553fcad23c4fcf3d0afba166393b51f34d248cf2dba87b484d293e6b224"
+    },
+    "commit to": {
+      "file": "audio/e52e9ec90ac8f9c7a537a8deea630456a3132b3bf433ca23122b84c8777cb98b.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 15089,
+      "sha256": "39a8d28688bd12500ed1b9326ec59c68c72ee9cdfe4b334d288c3c4867fd87db"
+    },
+    "Before I commit to another block, I need the corrected daily and weekly totals.": {
+      "file": "audio/ffc4acc7adf6708d41b8b90f92d9098d5ee56190a826747016e8a41b82fcbca9.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 67334,
+      "sha256": "5e6028551e529b0f9eb88032a8c532ed1cbd318be327ed26c0c220278b34d730"
+    },
+    "Checking hours before accepting.": {
+      "file": "audio/2185670f396d5d61388934b1fbd9b6b41bd79250ec531e2400346e1364b4d7a4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 26374,
+      "sha256": "22f989a7b03349393360c1f306b57c03edc13e705bc1f1cdb53880bb5590eb26"
+    },
+    "I’ve reviewed the daily and weekly limits for this exercise. Any additional assignment depends on reconciling the missing time entry and checking the revised totals against both limits.": {
+      "file": "audio/456e980efebed3d6d566bb834a4a8f6e871757ca60755c88c7616e44f04aa50c.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 138387,
+      "sha256": "beb88e574822ce766cb3d93eefaed89ae8815b46fd340516c0fe6d4b513cf344"
+    },
+    "The timecard is missing yesterday’s final punch.": {
+      "file": "audio/70db0c18f317c5696edaf7ad5d28aed6fdbdc72ec7a7cf0387ba247e5becd2d7.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 41003,
+      "sha256": "909eed200f19b6cdb825eb08b76cf2ad98a0bb382ef9537f6a682fd421cb20ce"
+    },
+    "Which hours are missing, and how do they change each applicable total?": {
+      "file": "audio/832ad4ddf1bb75d91a58aa48d31592bd77a11bc2b049e5e7e4689356aa94ec7e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 49362,
+      "sha256": "9a76fdb585347bf26ce516910f80702282b60b56beb69938162342d2fb66a688"
+    },
+    "Which shifts did the weekly indicator show as available before correction?": {
+      "file": "audio/267f472a5175afa025345a07940ab78d1f6daf73570a5d240139bd1deb6ba136.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 59811,
+      "sha256": "299b616dd868e03f3f48e535e2ca95d1f98c47cc570bd5829d863a9492d0a47c"
+    },
+    "The timecard is missing yesterday’s final punch. Which hours are missing, and how do they change each applicable total?": {
+      "file": "audio/d37d0bc9e4ec29a78765f8b7d084ac4343236abf64df82600d19990e601d293c.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 84470,
+      "sha256": "8909be385a2439bd14e753d432039e0d2a729c7bc36797f27d55dbd25da5d6a1"
+    },
+    "56 recorded hours plus two omitted. Calculate the corrected total and explain what daily check still remains.": {
+      "file": "audio/e95414824f07ec77b6ddb49483f9b9acaa0e6a308db875d0d337367d5eeda93b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 99099,
+      "sha256": "e23cc806ad4fbb7b5c6021143632a0d0b3dab7d2e1e69bc0e9b0cf7be4a83439"
+    },
+    "With the missing two-hour block, the total would be fifty-eight hours. Check the daily breakdown before committing.": {
+      "file": "audio/38349df571124a9bd323b2d948fffb6f4dce63970152483d49d87dc8c039e40b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 91158,
+      "sha256": "04808e87f629f7bc2541a6b86038816fa2fd677183a195cdb17c91044f2b70cb"
+    },
+    "Can you cover three more hours under the stated sixty-hour cap?": {
+      "file": "audio/1020a215874f340ddd89a9d2d099116d9455c7f90a393957aae2647215a0a66b.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 50198,
+      "sha256": "73aa3a47e0260b28c723696de4ca2e5e4098838d442f3e19ded39cf3c8998411"
+    },
+    "With the missing block included, three more would bring me to sixty-one.": {
+      "file": "audio/19cf413daedba5b4a3e170cd2e3d3b1b54ba72ca8f9db7e681b809f36b5e097e.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 55213,
+      "sha256": "880723ca634e0a1e7742c24a6f8560bec1292a17eac773ebecf6280d7421f5e1"
     }
   }
 }
