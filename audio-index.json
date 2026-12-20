@@ -31150,6 +31150,111 @@
       "voiceLabel": "New york last",
       "bytes": 95337,
       "sha256": "25b6586d0bde240f6f1405ec235d678b11d7555de101da22d9c97732a013d5e8"
+    },
+    "If the eight collected items are part of the same dashboard count, twenty-two still need collection. Verify that match first.": {
+      "file": "audio/b036dbc7ff031786d89e7db0f30730ddb70b2c31c10723874805a70222d93981.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 105786,
+      "sha256": "de11d9dc0b70b9d8cc069cc0a9058a16450fcc54565ed898be71af3509018ca6"
+    },
+    "How many still need pickup?": {
+      "file": "audio/561f42cbff04ab644ab5195e0f6f480ebbd9eb62422f01ac44bcbb5b654ab498.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 21776,
+      "sha256": "9169ae982fb5df0868f2a98c3fd4689497a48db7133ee5163c2a10b7bfc16ded"
+    },
+    "Twenty-two need pickup if those eight are the only completed items.": {
+      "file": "audio/d9b60f974de9ebe81b048be681a87ad0bae3cbae849bce09632273ccd45fb3bc.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51034,
+      "sha256": "69c119dbf28072fd8690b433f372a8c9286cbc2d4394b68c6c4f211defc0f8a0"
+    },
+    "Thirty still need pickup until the dashboard reflects all eight collections.": {
+      "file": "audio/02c9304198be8dae540886631923bc1db5d237ddc852fa1c8e841a993604857e.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 63572,
+      "sha256": "248281011cfaacd066d5aa746580f9eeb40df9cd59e847918d95dac31c8dae1f"
+    },
+    "Can you authorize a reduction now if the dashboard still lists thirty but eight are physically complete?": {
+      "file": "audio/c26ef029e0ab92b185e6321bff84634e083040388a1cb6d1e916e2c76099271c.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 78201,
+      "sha256": "8448ba68ae575e17a8b5f711f527eecf9b65201a528bcb3391d69aa6370070c7"
+    },
+    "If the eight pickups belong to those thirty entries, twenty-two still need collection. I’d reconcile the scans and release people in stages if the physical queue keeps shrinking.": {
+      "file": "audio/7b6675bc1f170dcd204d81f5e6f65f52624928e079ba88997a23b4a2944b1680.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 142149,
+      "sha256": "559580d48ce1a351b0e7aa164e2d99be8e6db965bd460dc732df59ff687cb400"
+    },
+    "Leadership wants fewer people in Problem Solve, but collection is already behind. What can we offer?": {
+      "file": "audio/b865a2d239722b846553d898c2350b4e46354643fd5ae7637ad03cafe3ecd7b2.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 77783,
+      "sha256": "fb189ca60cfd45af367b6594d98f8e7a42af2598ecd86b34d42bd68b30015a3a"
+    },
+    "Five more collections are confirmed.": {
+      "file": "audio/10adcaf3cefc7a5f17f69e94b17d08cf9cd55d7d6ef5786372bef8b70326615b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 27210,
+      "sha256": "797b7376d335133451dbcba7f47776e14ecaaf88fb0f188125049e1e0a9c7d9d"
+    },
+    "Update the physical backlog to seventeen and reconcile the scans.": {
+      "file": "audio/1a72f7acc1af4030bae527ab266c355c99418a99f95f3314261c4fa36c105adb.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 51034,
+      "sha256": "8e3d4dfa2d868103be6151fb87993301cb213d8602a0280d06e1d0a4099418d2"
+    },
+    "Leave the physical backlog at twenty-two until the five new collections appear on-screen.": {
+      "file": "audio/521488ddba90985d4222b98eb37ac70ee020ba87e0b5df0b6dede6e917668bce.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 67752,
+      "sha256": "fea23f3f68ccab597d5f1dd6870938a6af109d2016ef5b41ed81d4752f0913be"
+    },
+    "Can everyone confirm they understand the daily and weekly limits in today’s message? The offer’s there if the hours work out. I wouldn’t read too much into the green tick next to the week until yesterday’s punch is straightened out.": {
+      "file": "audio/dd9b4b8d29f3550ecd0f47ddf07beb77380adcf8505cb2b871f24b93e1a96ae7.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 179347,
+      "sha256": "ef6c7809f276cb1b072a09884d5a645cada7e02838049d3efa45008ff31f5ddd"
+    },
+    "The offer remains conditional on corrected records and both applicable limits.": {
+      "file": "audio/2310364131d7754af27adffdbb391472915d6ba70c9cde6f96172cb7b8e1ead7.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 59811,
+      "sha256": "608d06e0f0c722ea5f3068c849492d678cfd9482350601644c50f61cda28cd2e"
+    },
+    "The weekly indicator authorizes the work as long as the missing time is added afterward.": {
+      "file": "audio/004a3686c6f959a9edd7ea7a91a0480f45c94a4f787f42df630872816daca779.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 71514,
+      "sha256": "f5ac695c9529a01fe0b650efe362fc0a2dae7b6d693b3b3815aa2a4e8b4d1244"
+    },
+    "The missing punch invalidates the offer even if corrected hours fit both limits.": {
+      "file": "audio/c5288d5596a091467f4eb41b7843a8b80762d43079dccb43fd15254935b7c52d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 70260,
+      "sha256": "5ad0221aa8a1fff0383d3f1a52037c43c266872f17f2eaf33e810fbd31438f13"
+    },
+    "“If the hours work out” reserves acceptance. A weekly indicator cannot settle the daily question.": {
+      "file": "audio/1b0e504053d8a84ca8cf8ff62334e553a38e0b5a5e42967e9b6d78bf29befa25.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 89486,
+      "sha256": "8d180dd8da3c108f714f746db9dd2281445611ef1797f53616d4645b4e794437"
     }
   }
 }
