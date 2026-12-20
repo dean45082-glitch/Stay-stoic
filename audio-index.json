@@ -31360,6 +31360,111 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 55213,
       "sha256": "880723ca634e0a1e7742c24a6f8560bec1292a17eac773ebecf6280d7421f5e1"
+    },
+    "Three hours fit the displayed weekly balance. I’ll take them and correct yesterday’s punch afterward.": {
+      "file": "audio/161b4889e5a2a6f9a5db652f73843d902756cd4d176de3f0c30f5a704a592f97.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 67334,
+      "sha256": "283f53d3df823cd41774362e3e6fa4e711b172df45c999e172357d717062c601"
+    },
+    "Two hours look available under the weekly cap. Why won’t you accept a two-hour block right now?": {
+      "file": "audio/f96c53c9d67bf15a02432b802f61d285d90d0c895a39018180fbb4e21d546062.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 75275,
+      "sha256": "5c594ecfd7377de15e8db4f541c67ea0607a26ad41f2fd5bfc2aba6e45eaef54"
+    },
+    "The missing block would bring the weekly total to fifty-eight. A two-hour assignment would exhaust the weekly allowance, and the daily limit still needs checking. I’ll confirm both before accepting.": {
+      "file": "audio/b7cb55d0828f51e2d4b217c42e140cc3e7be123a7d820ee7354bd1f3f4e23709.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 136297,
+      "sha256": "0862ac7fd8539860189f394c7ab7b08a5562f4fd7b9a49647f4b2770d4775482"
+    },
+    "Can everyone confirm they understand the daily and weekly limits in today’s message?": {
+      "file": "audio/2b38337bfd38514b0be67af7f4910987aa4e539c53d3512deb69a2be395e4426.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 66498,
+      "sha256": "6862489d32c682379b045b33127cfe5b542eebf58735b6fc2eec8dd64f70edfb"
+    },
+    "The lead offers a shorter assignment.": {
+      "file": "audio/0dcf7e7e2528d5882378a8b5785cc5ecee9ec7ecf74e7394c8299ac6f0fe3e8a.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 31390,
+      "sha256": "8812fbfdc02df2a232c465437d4275c667ab96109e854f8d8481f7dd2e5ee1c2"
+    },
+    "Verify the daily total too before accepting any additional time.": {
+      "file": "audio/41184c7590f10ce7e7bc8bc0c473f312a92bc680c120dd73ead7ef014570a83e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 50198,
+      "sha256": "ad12e6642020d25bd7816e7d902cdd60c14147ca4ff3c8067717831f25d02d71"
+    },
+    "Accept two hours because the corrected weekly total would reach exactly sixty.": {
+      "file": "audio/48d1912fe57cddb9ce6387c1be9c2d27e8e57f9605cd80d1028ccb77a1547aa1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 67752,
+      "sha256": "664e2ca2ac6844fe661f1fe7e83aaae17edf49e3ea735a51adcc78dd06b0c465"
+    },
+    "We’re at sixteen percent TUB and sixty-four TPH. Which measures need a bridge under this plan? Someone’s put “one off on both” in the draft. It reads neatly, but I suspect I’ll be asked one of what, and in which direction.": {
+      "file": "audio/a1f1b5ea2a3c81ab51c259e313c1315364b1ee5094c01425fc8bcf118f62e0bc.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 184781,
+      "sha256": "eb473da1d4a601a9b82109d4dfc0f6827fe0b67907f460f5d9e986e77d2b38c6"
+    },
+    "The draft omits the distinct units and direction of each miss.": {
+      "file": "audio/6893b68097b468bd6c72b39d845d6658f6087cf54a17935ff748ee18f6b1f01d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51452,
+      "sha256": "1d93465a1d39c4f68c927a5245f83ad0cd84e70143e37f5ef1e6a56309d566e2"
+    },
+    "The two misses can share a percentage because each differs by one.": {
+      "file": "audio/1906540344724807810371061f0b1ef7c7757c3550b7959d32095c08866fe186.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51452,
+      "sha256": "206adf80827f2adf6368ae29c9e9a201f3745fcddc0a97519e0fb50a302e543b"
+    },
+    "The speaker wants both metrics converted to hourly counts before reporting.": {
+      "file": "audio/bdf778d27c090a3c5ad2133ad3fc9b709afd54cf9b6c23c3e47cecf3ea9a8ca6.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 60647,
+      "sha256": "b63316c42f70453f5e24ba1a2bccbe5ec5c6ffcbbc9e272836318763d8988f97"
+    },
+    "“One of what” challenges the unit. “Which direction” asks whether each metric sits above or below its own trigger.": {
+      "file": "audio/52b084c8bfb313bfe4cad9052c04ab90dba94c5ce80c6cc6abad8019ddb3fba9.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 106622,
+      "sha256": "9eb8e3c780279639b369cfaee2d307f4888ee6f59488df014c65041f2f530e9a"
+    },
+    "Both do. TUB is above fifteen percent and TPH is below sixty-five.": {
+      "file": "audio/72f8901be5ea5177785007543843a2cfb2da618579ca6daf6a1c5bc2236169b1.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 56885,
+      "sha256": "d352a7c291caa8f277b852ba450222956aac86ae8c15cd652f25c16587b41deb"
+    },
+    "Each metric crossed its reporting threshold in a different direction.": {
+      "file": "audio/06c332a0e75f0831ba1d7967d0f7d650c4d58def548ef15144ebbb10b4f58cdd.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 54377,
+      "sha256": "79f7cb3cfd169b19adf20dd45cf624f8e29217b6d3f54c8257cdf0e7bba5a1eb"
+    },
+    "Which factors could blank the discrepancy and explain why these two readings differ?": {
+      "file": "audio/82c6d919f69243ff30cf03475111be6eea787806390a4c49208ee88e73f12b22.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 61901,
+      "sha256": "db93a3907686fc3584db71ddc5f33b2122688f26e6241ee7187d85a6bd7a4ac3"
     }
   }
 }
