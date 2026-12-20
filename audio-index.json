@@ -31045,6 +31045,111 @@
       "voiceLabel": "New york last",
       "bytes": 169734,
       "sha256": "b06298285145b8b8484bd178b59a37e00ecf448cef1521c852b884ca9188fe6e"
+    },
+    "The lead is open to reductions linked to verified physical demand.": {
+      "file": "audio/433123cb4499ae932498920f42ac90509a54e5ba5023c7e7e55c9273323882b0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 50198,
+      "sha256": "25e21010cd645624b9457967cdf06248212921918803483e6220ab5b51a70cd2"
+    },
+    "The lead wants to eliminate collection coverage once scans catch up.": {
+      "file": "audio/2c70a14e3b24a28afad5225b0bed51ba405813569fd7b897964bf53db9750e8f.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 53123,
+      "sha256": "e749764ad5037b595d45c689ff80013ef4256ea15c57924cbae041a26d0aca59"
+    },
+    "The displayed total should determine the first reduction before a physical check.": {
+      "file": "audio/4c4c9fc0ce87e886038947acef4c651ac61e460acc3883247d78424ade79118f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 59811,
+      "sha256": "ec6197f01de0c75deb07ab6202fba2a6862c7e03864f9425ede4283653794ed4"
+    },
+    "“Not looking for a reason” anticipates an objection. The qualification concerns the basis for a staffing change.": {
+      "file": "audio/beea0b9a23bec01b63a4b41cbb6c05ae6cea67a08100c65b773170cf126d8ac5.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 97845,
+      "sha256": "b6e47eb9ac88b3e1a2a4a251a74dc8bcc3f8c056663677aa60565a6a85466f57"
+    },
+    "I’d propose a phased reduction tied to the size of the queue.": {
+      "file": "audio/bf9d14df2e1018bb2185aacb0549288b8fed710d9c8d3d72b2e888da6619ab7c.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 46436,
+      "sha256": "093fb10a3a81e042a50342637eb54301f5b85c04f9d042bfc0d6a210352a3dc0"
+    },
+    "I recommend linking staffing reductions to verified collection progress.": {
+      "file": "audio/856d109928c19c93f3c66dd554140ec9775af6daad4566227b896237d04346c8.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 62736,
+      "sha256": "4e4a7f6d36ee73bc5647b533eabc28a2bf7c058294609dfb24d6896f11f4e635"
+    },
+    "phase in": {
+      "file": "audio/ea644de2b1af67226a383e48ea3d6ea20dca645aecf964df143317872bd8e909.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 16761,
+      "sha256": "500d9369b85ed0c2879809dfaaeb0ee5b4405933beb7d6cd2f02930720cf84d2"
+    },
+    "We could phase in the reduction over three intervals, reviewing the queue after each one.": {
+      "file": "audio/50c8467ecb089087121679c8a1fee341a9126ebf0fd45b1a4dfa81d23c42850f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 63572,
+      "sha256": "a5c7c64f6efb2a9c843bcdb47ef2c3afd472bf1d4dee36f403fe2d8dbb56f07f"
+    },
+    "Reduce in stages as the queue clears.": {
+      "file": "audio/f0fe1763ed55bb5ba0a466a84e83aff27b1d004a9226930431942909f0162e59.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 33897,
+      "sha256": "0b15ee46dde2728112d1973bad612242061fdf471ef5d8579d7cd184c2739f8b"
+    },
+    "I recommend reducing Problem Solve staffing in stages. We’ll reconcile collected items with the displayed queue and assess the physical backlog before releasing each additional person.": {
+      "file": "audio/243d49fe51b41cf9775a9547278be4c8ac68a02a611c89073e2a678222d720e2.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 142149,
+      "sha256": "b36ee46f7c76e485dce157c520367824491b296a57c2df00e16d88862d3e510c"
+    },
+    "The queue includes items already collected but awaiting a scan.": {
+      "file": "audio/710c2f2f064e554e20e8545b0a897326f07ded2d3c84b8cd366340085c5538ce.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51452,
+      "sha256": "16d5dc74533c9a1c185de37a6fb1dba9ed1ca05384e836ba722243a6b9c1a53c"
+    },
+    "Which of the dashboard items were collected but still lack a scan?": {
+      "file": "audio/1ed676fda1bb9284276da9987c3731153055219ca6cc92298d070dbeb36fd902.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 45600,
+      "sha256": "b5cb16e2a850983ee74afcc0e0cca7340a792824a6e60cc29be6bb8b4ac58385"
+    },
+    "How many people were originally scheduled for the collection role?": {
+      "file": "audio/6b5de648abe9a47e784985945624f7343785eea245e6cea2fc108429beca0b42.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 45600,
+      "sha256": "07a90b3a5150587abac0ebc05f6cd1bbb7e1d1d9ecb8841a422bf98f52278366"
+    },
+    "The queue includes items already collected but awaiting a scan. Which of the dashboard items were collected but still lack a scan?": {
+      "file": "audio/719ce60c321ec25771983c4ba46e89b6c70a8916fd39ee591cf9ac27473d1634.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 111220,
+      "sha256": "cdbe4574a65341e6f4c812a4c1dd955b137657a75785c4aed46351aaf53b5916"
+    },
+    "The dashboard shows 30 pending, but eight are already collected. Reconcile the records before proposing a reduction.": {
+      "file": "audio/41df25e5899c9a836ce257e6f35179903b2dcf62e2bd7cecbc758efdbdc09bbf.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 95337,
+      "sha256": "25b6586d0bde240f6f1405ec235d678b11d7555de101da22d9c97732a013d5e8"
     }
   }
 }
