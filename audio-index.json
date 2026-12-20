@@ -30835,6 +30835,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 267954,
       "sha256": "86c24a070ba7900ffb8903084063bcc610ff0d7ebd0e097ccdf6526c0e694cc4"
+    },
+    "AFE one averaged four percent last hour. Can you look into the last ten minutes separately? I’m getting two very different versions of the same hour. If the last few minutes are doing all the damage, that’s a rather different call from saying it’s been bad throughout.": {
+      "file": "audio/5c577fb16353fcca08d2a1ec465cf2d6df4b6dd096f43af7e64ef0c4c34df4bd.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 218635,
+      "sha256": "6e78276200f8acd23105f248856d539487deffd6124ce2cffc9cde3d2f88913e"
     }
   }
 }
