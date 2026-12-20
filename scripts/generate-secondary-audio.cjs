@@ -6,7 +6,7 @@ const OLD_VOICE_ID='WbNN0ZquKxio6sawH5yC';
 const SECONDARY_VOICE_ID='VcxTwjcCv1kVfys2U7LT';
 const TOTAL_BUDGET=10000;
 const BATCH_ID='2026-10-20-secondary-renewal';
-const profile={voiceId:SECONDARY_VOICE_ID,modelId:'eleven_multilingual_v2',format:'mp3_44100_128',settings:{stability:0.5,similarity_boost:0.75,style:0,use_speaker_boost:true,speed:1}};
+const profile={voiceId:SECONDARY_VOICE_ID,modelId:require('./stay-tts-defaults.json').model,format:'mp3_44100_128',settings:{stability:0.5,similarity_boost:0.75,style:0,use_speaker_boost:true,speed:1}};
 const edits={'Discuss something (nunca "discuss about")':'Discuss something','Comes in (para productos)':'Comes in',"That's funny (irónico)":"That's funny",'wanna = want to':'Wanna. Want to.','gotta = have got to':'Gotta. Have got to.','gonna = going to':'Gonna. Going to.','(To be/get) off on the wrong foot':'To get off on the wrong foot','A drop in the bucket/ocean':'A drop in the bucket','although / though':'Although. Though.','what if...':'What if?'};
 const deferred=new Set(['(To) beat','Are we still on for...?', "I'd rather... than..."]);
 
@@ -147,7 +147,7 @@ async function generate(root,store,live){
    const target=path.join(store,'audio',item.id+'.mp3');
    fs.writeFileSync(target,bytes);
    const valid=validateMp3(target);
-   row.status='complete';row.bytes=valid.bytes;row.sha256=valid.sha256;
+   row.status='complete';row.modelId=profile.modelId;row.bytes=valid.bytes;row.sha256=valid.sha256;
 
    const newEntry={file:'audio/'+item.id+'.mp3',sha256:valid.sha256,bytes:valid.bytes,voiceId:SECONDARY_VOICE_ID,voiceLabel:'Eminem style'};
    index.entries[item.original]=newEntry;

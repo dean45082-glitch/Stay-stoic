@@ -9,7 +9,7 @@ const {validate,snapshot}=require('./generate-audio.cjs');
 
 const VOICE_ID='WbNN0ZquKxio6sawH5yC';
 const VOICE_LABEL='NY sofisticado';
-const MODEL_ID='eleven_flash_v2_5';
+const MODEL_ID=require('./stay-tts-defaults.json').model;
 const FORMAT='mp3_44100_128';
 const BATCH_ID='2026-11-12-c1-primary';
 const MAX_DAY=42;

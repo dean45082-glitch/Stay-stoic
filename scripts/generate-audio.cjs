@@ -58,11 +58,11 @@ async function generate({manifest,store,live=false,persist=()=>{},request=fetch,
  try {
   for(const item of pending){
    attempted++;ledger.entries[item.id].status='in_flight';write(file,ledger);
-   const response=await request('https://api.elevenlabs.io/v1/text-to-speech/'+manifest.profile.voiceId+'?output_format='+manifest.profile.format,{method:'POST',headers:{'xi-api-key':process.env.ELEVENLABS_API_KEY,'Content-Type':'application/json'},body:JSON.stringify({text:item.text,model_id:manifest.profile.modelId,voice_settings:manifest.profile.settings}),signal:AbortSignal.timeout(60000)});
+   const response=await request('https://api.elevenlabs.io/v1/text-to-speech/'+manifest.profile.voiceId+'?output_format='+manifest.profile.format,{method:'POST',headers:{'xi-api-key':process.env.ELEVENLABS_API_KEY,'Content-Type':'application/json'},body:JSON.stringify({text:item.text,model_id:require('./stay-tts-defaults.json').model,voice_settings:manifest.profile.settings}),signal:AbortSignal.timeout(60000)});
    if(!response.ok)throw Error('ElevenLabs HTTP '+response.status+'; stopped without retry');
    const bytes=Buffer.from(await response.arrayBuffer());const target=path.join(store,'audio',item.id+'.mp3');fs.writeFileSync(target,bytes);
    const valid=validate(target,null,decode);
-   ledger.entries[item.id]={status:'complete',batch:batch.id,estimatedCredits:item.credits,...valid};write(file,ledger);generated++;
+   ledger.entries[item.id]={status:'complete',batch:batch.id,modelId:require('./stay-tts-defaults.json').model,estimatedCredits:item.credits,...valid};write(file,ledger);generated++;
    if(generated%10===0){snapshot(manifest,ledger,store);persist('Save '+generated+' generated audio files');console.log('Completed '+generated+'/'+pending.length);}
   }
   ledger.batches[batch.id].status='complete';
