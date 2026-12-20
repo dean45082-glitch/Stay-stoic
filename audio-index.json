@@ -30842,6 +30842,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 218635,
       "sha256": "6e78276200f8acd23105f248856d539487deffd6124ce2cffc9cde3d2f88913e"
+    },
+    "The speaker wants to locate deterioration within the hour before characterizing the trend.": {
+      "file": "audio/b7ffdd9db2a76a0ec89daee8d074451f0105390e3deb13d01a4dfe086dad2200.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 66498,
+      "sha256": "c4511a44225bf608a3e6769ac6b2fb649611630f644c41896f5262da55086508"
     }
   }
 }
