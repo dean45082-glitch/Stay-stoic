@@ -56633,12 +56633,38 @@
       "items": 6,
       "estimated": 195,
       "hash": "83a02f544fc06da2628c08d8842bcfb2a3b33dc691aa2a4f5a4670d1e35358d8",
-      "status": "running",
+      "status": "complete",
       "completed": 6,
       "reserved": 77,
       "measured": 6,
       "reported": 77,
-      "lastDay": 50
+      "lastDay": 50,
+      "voices": [
+        [
+          "NY sofisticado",
+          1
+        ],
+        [
+          "New york last",
+          1
+        ],
+        [
+          "Chris",
+          1
+        ],
+        [
+          "Roger",
+          1
+        ],
+        [
+          "Eric",
+          1
+        ],
+        [
+          "Liam",
+          1
+        ]
+      ]
     }
   },
   "voices": {
