@@ -5,15 +5,15 @@ android {
     compileSdk 35
     buildTypes {
         debug {
-            applicationIdSuffix '.path300'
+            applicationIdSuffix '.prince310'
         }
     }
     defaultConfig {
         applicationId 'com.staystoic.app'
         minSdk 26
         targetSdk 35
-        versionCode 39
-        versionName '3.0.0'
+        versionCode 40
+        versionName '3.1.0'
     }
 }
 

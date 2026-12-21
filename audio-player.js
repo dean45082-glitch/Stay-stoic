@@ -1,8 +1,8 @@
 (function (w) {
   'use strict';
-  let current=null,serial=0,timer=null;
+  let interrupted=null,current=null,serial=0,timer=null;
   const normalize=s=>String(s).normalize('NFC').replace(/\s+/g,' ').trim();
-  function stop(){serial++;if(timer)clearTimeout(timer);timer=null;if(current){current.onerror=null;current.onended=null;current.onplaying=null;current.pause();current.removeAttribute('src');current.load();current=null;}try{w.AndroidTTS?.stop?.();}catch{}try{w.speechSynthesis?.cancel();}catch{}}
+  function stop(){const cb=interrupted;interrupted=null;serial++;cb?.();if(timer)clearTimeout(timer);timer=null;if(current){current.onerror=null;current.onended=null;current.onplaying=null;current.pause();current.removeAttribute('src');current.load();current=null;}try{w.AndroidTTS?.stop?.();}catch{}try{w.speechSynthesis?.cancel();}catch{}}
   function native(text,rate,status){
     if(w.AndroidTTS?.speak){w.AndroidTTS.setSpeechRate?.(rate);w.AndroidTTS.speak(text);status?.("Android text-to-speech.");return;}
     if(!w.speechSynthesis){status?.("Audio unavailable on this device.");return;}
@@ -16,15 +16,15 @@
     return entry&&/^audio\/[a-f0-9]{64}\.mp3$/.test(entry.file)?entry:null;
   }
   function hasSavedAudio(text){return !!getSavedEntry(text);}
-  function speakSavedOnly(text,rate=0.9,status){
+  function speakSavedOnly(text,rate=0.9,status,onInterrupt){
     stop();const token=serial;if(!text||!String(text).trim())return false;
     const entry=getSavedEntry(text);
-    if(!entry){status?.("No saved recording for this text.");return false;}
+    if(!entry){status?.("No saved recording for this text.");return false;}interrupted=onInterrupt;
     try{
       const audio=new w.Audio(entry.file);current=audio;audio.playbackRate=rate;audio.preservesPitch=true;
       audio.onplaying=()=>{if(token===serial)status?.((entry.voiceLabel||"Saved audio")+" · existing recording.");};
-      audio.onended=()=>{if(token===serial){current=null;status?.("Playback complete.");}};
-      audio.onerror=()=>{if(token===serial){current=null;status?.("The saved recording is unavailable.");}};
+      audio.onended=()=>{if(token===serial){current=null;interrupted=null;status?.("Playback complete.");}};
+      audio.onerror=()=>{if(token===serial){current=null;interrupted=null;status?.("The saved recording is unavailable.");}};
       const playing=audio.play();if(playing?.catch)playing.catch(()=>{if(token===serial)status?.("Couldn’t play the saved recording.");});
       return true;
     }catch{status?.("Couldn’t play the saved recording.");return false;}

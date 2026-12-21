@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Stay Stoic+ · Writing coach</title>
+<style>
+*{box-sizing:border-box}body{background:#171612;color:#f4ebdb;margin:0;font:16px/1.55 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:32px 20px}
+header{border-bottom:1px solid #595040;letter-spacing:.15em;text-transform:uppercase;font-size:13px;padding-bottom:16px}
+header,h2,button,a{color:#e4bd88}h1{font:36px/1.2 Georgia,serif;margin:28px 0 12px}h2{font-size:15px}
+p{color:#d8cebf}textarea,button{background:#27231d;color:inherit;border:1px solid #796346;border-radius:10px;padding:12px;font:inherit}
+textarea{display:block;width:100%;margin:12px 0 18px;background:#1f1d18}button{cursor:pointer;color:#e4bd88}
+[role=alert]{color:#f5ac86}#answer,#task{white-space:pre-wrap;overflow-wrap:anywhere}footer{border-top:1px solid #595040;margin-top:30px;font-size:14px}
+</style></head><body>
+<main><header>Stay Stoic+</header><h1>Writing coach</h1>
+<section id="input"><p>Paste the exercise you copied from the Android app. You can review it before sending it to Gemini.</p>
+<label for="data">Exercise from Stay Stoic+</label><textarea id="data" rows="5" spellcheck="false" autocomplete="off" maxlength="26030" placeholder="Touch and hold here, then choose Paste"></textarea>
+<button id="load">Review exercise</button>
+<p id="message" role="alert"></p></section>
+<section id="preview" hidden><h2 id="field"></h2><p id="task"></p><h2>Your response</h2><p id="answer"></p><div id="coach"></div>
+<button id="another">Paste another exercise</button></section>
+<footer><p>Return to the Android app to continue your lesson. This review does not change your score or your progress.</p></footer></main>
+<script src="/vendor/react.production.min.js"></script><script src="/vendor/react-dom.production.min.js"></script>
+<script src="/audio-player.js"></script><script src="/writing-coach.js?v=prince310"></script><script src="/coach-mobile.js?v=prince310"></script></body></html>

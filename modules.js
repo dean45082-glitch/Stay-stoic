@@ -318,8 +318,8 @@
           }, "Five independent courses. Each keeps its own progress.")
         ),
         h(ModuleCard, {
-          title: 'The Stoic Path', author: 'MARCUS AURELIUS', image: 'marcus-aurelius.webp',
-          subtitle: 'Read the classics, weigh a dilemma and practice a virtue in everyday life.',
+          title: 'The Stoic & The Prince', author: 'MARCUS AURELIUS & MACHIAVELLI', image: 'marcus-aurelius.webp',
+          subtitle: 'Practice Stoic virtues and explore all 26 chapters of The Prince through everyday choices.',
           done: w.StoicPathCount?.() || 0, total: 60, onClick: () => onSelect('path')
         }),
         h(ModuleCard, {
@@ -1092,7 +1092,7 @@
     useEffect(w.resetStayStoicScroll, [moduleId]);
 
     const titles = {
-      path:'The Stoic Path', english: 'English My Way',
+      path:'The Stoic & The Prince', english: 'English My Way',
       c1: 'My Way to C1',
       amazon: 'My Way Up at Amazon', peak:'My Way Up at Amazon: Peak Season'
     };
