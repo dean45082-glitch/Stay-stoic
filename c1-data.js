@@ -3,7 +3,7 @@ window.C1_COURSE = {
   "id": "c1",
   "name": "My Way to C1",
   "totalDays": 69,
-  "source": "Stay Estoic · Parte 2",
+  "source": "Stay Stoic+ · Course 2",
   "storage": {
     "meta": "staystoic_c1_meta_v1",
     "progress": "staystoic_c1_progress_v1"
@@ -11,18 +11,18 @@ window.C1_COURSE = {
   "days": [
     {
       "day": 1,
-      "title": "Organizar un fin de semana",
-      "focus": "Cleft con what",
+      "title": "Planning a weekend",
+      "focus": "What-clefts",
       "lexis": "iron out the details, catch up with",
-      "listening": "Acentuar qué hace falta para ponerse de acuerdo",
+      "listening": "Stress what the group needs to agree on.",
       "working": {
-        "goal": "Poner el foco donde quieres con cleft sentences, reubicar una objeción con It's not so much X as Y y manejar iron out / catch up with con naturalidad.",
-        "base": "Cleft con what. La base es What + sujeto + verbo + be + foco. We need more time presenta la idea de forma directa. What we need is more time prepara al oyente para que more time sea la información clave. En What I'm worried about is how much we'll end up spending, what introduce la preocupación y la parte después de is la concreta.",
-        "contrast": "It's not so much X as Y. Esta fórmula reubica la objeción. It's not so much the drive as having to rush back on Sunday. El viaje puede importar, pero el verdadero peso recae en tener que regresar con prisa. Al decirlo, enfatiza drive y rush back para hacer perceptible el contraste. In principle, yeah reconoce un acuerdo general y deja abierta la discusión de los detalles. Verbos en contexto. Iron out the details es resolver asuntos pendientes antes de concretar un plan. Con pronombre, usa iron them out. Catch up with someone puede ser ponerse al día con alguien (I caught up with Nina over coffee) o alcanzarlo físicamente (I ran to catch up with Nina). El resto de la frase te orienta.",
-        "tip": "Enfatiza las palabras que sostienen el contraste. En conversación, la prosodia ayuda a que el oyente detecte qué información estás corrigiendo o priorizando.",
-        "deepen": "No basta con reconocer la cleft: compara la versión directa con la versión focalizada y explica por qué el hablante elige una u otra.",
-        "checkPrompt": "It's not so much the price as having to pay before we know who can come. ¿Le preocupa principalmente el precio o comprometerse antes de tiempo?",
-        "checkAnswer": "Le preocupa comprometerse antes de saber quién puede ir. La prioridad aparece después de as."
+        "goal": "Use a what-cleft to highlight a priority. Reframe an objection with “It’s not so much X as Y.”",
+        "base": "“We need more time” states the need directly. “What we need is more time” saves the key information for the end. Build it with what + subject + verb + be + focus. In “What I’m worried about is how much we’ll end up spending,” the last clause names the concern.",
+        "contrast": "“It’s not so much the drive as having to rush back on Sunday.” The drive may matter, but the rush carries more weight. Stress “drive” and “rush back.” To iron out details is to settle them. With a pronoun, say “iron them out.” You can catch up with a friend over coffee or run to catch up with someone.",
+        "tip": "Stress what the group needs to agree on.",
+        "deepen": "Compare the direct request with the cleft. Which would you choose if everyone was arguing about the wrong problem?",
+        "checkPrompt": "“It’s not so much the price as having to pay before we know who can come.” Which issue carries more weight?",
+        "checkAnswer": "Committing too early. The stronger objection follows “as.”"
       },
       "models": [
         "What we need is a plan that works for everyone.",
@@ -37,37 +37,37 @@ window.C1_COURSE = {
       ],
       "reading": "Maya suggested a day trip so everyone could catch up. Leo was free on Saturday, but Nina could only go on Sunday. What they needed was a plan that worked for everyone. Maya offered to call them that evening to iron out the details.",
       "questions": [
-        "¿Por qué la llamada todavía no confirma la excursión?"
+        "Why doesn’t the call confirm the trip yet?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Organizar un fin de semana”. Usa al menos una forma de Cleft con what, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Planning a weekend.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Advocate: Defender o abogar públicamente por una causa.",
-        "Catch on: Ponerse de moda / Entender o captar una idea tardíamente.",
+        "Advocate · publicly support a proposal or cause.",
+        "Catch on · become popular, or finally understand.",
         "Propose + -ing: I propose holding a special briefing session to iron out issues.",
-        "The man standing next to the CEO is the head of HR. Comparar con the man who is standing.",
-        "I didn't say she stole the money. · Quizá lo insinué o di a entender."
+        "The man standing next to the CEO is the head of HR. Compare with the man who is standing.",
+        "I didn't say she stole the money. · Perhaps I only implied it."
       ],
       "readingAnswers": [
         {
           "answer": "Maya wants to iron out the details, so the call is meant to resolve the scheduling conflict rather than announce a final plan.",
-          "evidence": "Leo y Nina tienen disponibilidades distintas; iron out señala que quedan detalles por resolver."
+          "evidence": "Leo and Nina can go on different days. “Iron out” signals that details remain open."
         }
       ]
     },
     {
       "day": 2,
-      "title": "Un amigo que todavía no llega",
-      "focus": "Must have, might have, can't have",
+      "title": "A friend who hasn’t arrived",
+      "focus": "Must have, might have, can’t have",
       "lexis": "overlook, run the risk of",
-      "listening": "Distinguir certeza de posibilidad",
+      "listening": "Distinguish a strong inference from a possibility.",
       "working": {
-        "goal": "Deducir sobre el pasado sin afirmar más de lo que permite la evidencia usando must have, might have y can't have.",
-        "base": "Modales de deducción en el pasado. Usa modal + have + participio pasado. He must have gone expresa una deducción fuerte. He might have gone presenta una posibilidad. He can't have gone expresa que el hablante considera esa explicación incompatible con la evidencia. Compara He must have left already (deducción) con He had to leave early (obligación). Después del modal se usa have, incluso con he o she.",
-        "contrast": "Verbos en contexto. Overlook puede significar pasar algo por alto (He overlooked the new address). Con una vista, cambia de sentido (The room overlooks the park). Run the risk of + -ing introduce una consecuencia posible de una decisión: If we leave now, we run the risk of missing him.",
-        "tip": "Tip de escucha. En conversación, must have y might have suelen oírse como must've y might've, con have reducido. Escucha el modal y el participio (gone, seen, thought), aunque el sonido intermedio sea breve. En la escritura, conserva have o 've.",
-        "deepen": "Para profundizar. Evalúa la fuerza de la evidencia, además de reconocer el modal. Responder debajo de una dirección demuestra que hubo una respuesta, pero deja abierta la pregunta de si la persona leyó la dirección con atención.",
-        "checkPrompt": "Alex respondió “See you there” debajo de la dirección nueva. ¿Qué es más prudente: He must have read it carefully o He might have overlooked the change?",
-        "checkAnswer": "He might have overlooked the change. La respuesta por sí sola admite ambas posibilidades."
+        "goal": "Draw conclusions about the past without overstating the evidence.",
+        "base": "Use a modal + have + past participle. “He must have gone” expresses a strong inference. “He might have gone” suggests a possibility. “He can’t have gone” rules it out. Compare “He must have left” with “He had to leave,” which describes an obligation.",
+        "contrast": "“He overlooked the new address” means he missed it. “The room overlooks the park” describes a view. Use “run the risk of” with a gerund, as in “We run the risk of missing him.”",
+        "tip": "Listen for must’ve and might’ve. Even when the middle sound is faint, write have or ’ve.",
+        "deepen": "A reply under an address proves that someone responded. What does it tell you about how carefully they read the message?",
+        "checkPrompt": "Alex wrote “See you there” beneath the new address. Which is safer, “He must have read it carefully” or “He might have overlooked the change”?",
+        "checkAnswer": "He might have overlooked the change. His reply alone leaves both possibilities open."
       },
       "models": [
         "He must have left already.",
@@ -82,37 +82,37 @@ window.C1_COURSE = {
       ],
       "reading": "Alex said he'd meet us at the new café, but twenty minutes later he sent a photo of the old one. He might have overlooked the new address. He must have gone to the old café, but he can't have known we were already waiting here. If we leave now, we run the risk of missing him.",
       "questions": [
-        "¿Qué deducción tiene más respaldo: que fue al café antiguo o que pasó por alto la dirección?"
+        "Which inference has stronger support, that Alex went to the old café or that he missed the change of address?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un amigo que todavía no llega”. Usa al menos una forma de Must have, might have, can't have, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A friend who hasn’t arrived.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Concede: Admitir que algo es cierto tras haberlo negado.",
-        "Come across: Transmitir una impresión (ej. He comes across as confident).",
+        "Concede · admit a point, often reluctantly.",
+        "Come across · give an impression, or find by chance.",
         "Propose + to-inf: The municipal council proposes to implement new bike lanes.",
         "The software running on that server is outdated.",
-        "I didn't say she stole the money. · Quizá dije que robó otra cosa."
+        "I didn't say she stole the money. · Perhaps I said she stole something else."
       ],
       "readingAnswers": [
         {
           "answer": "His visit to the old café is more strongly supported by the photo. Overlooking the address is one possible explanation for why he went there.",
-          "evidence": "Must have marca una deducción fuerte; might have presenta una explicación posible."
+          "evidence": "“Must have” marks a strong inference. “Might have” introduces one possible explanation."
         }
       ]
     },
     {
       "day": 3,
-      "title": "Recomendar una película",
-      "focus": "Concesión con granted",
+      "title": "Recommending a movie",
+      "focus": "Concession with granted",
       "lexis": "strike a balance, highlight",
-      "listening": "Oír la pausa entre la concesión y la opinión",
+      "listening": "Listen for the pause between the concession and the verdict.",
       "working": {
-        "goal": "Practicar Concesión con granted en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Granted, the film is slow at first, but the ending is worth the wait. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The review highlights how much the story depends on atmosphere. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír la pausa entre la concesión y la opinión",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también strike a balance, highlight para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Concesión con granted y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Concession with granted.",
+        "base": "“Granted, the film is slow at first, but the ending is worth the wait.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The review highlights how much the story depends on atmosphere.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for the pause between the concession and the verdict.",
+        "deepen": "Rephrase the main idea using today’s language (strike a balance, highlight). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Granted” concedes a point. The decisive judgment comes after “but.” Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Granted, the film is slow at first, but the ending is worth the wait.",
@@ -126,36 +126,36 @@ window.C1_COURSE = {
       ],
       "reading": "Granted, the film is slow at first, but the ending is worth the wait. I want my review to highlight the atmosphere and strike a balance between giving readers a reason to watch and spoiling the twist.",
       "questions": [
-        "¿La lentitud inicial es la conclusión de la reseña o una concesión?"
+        "Is the slow opening the reviewer’s verdict or a concession?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Recomendar una película”. Usa al menos una forma de Concesión con granted, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Recommending a movie.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Contradict: Contradecir o refutar una afirmación.",
-        "Get across: Hacer entender o comunicar un mensaje con éxito.",
+        "Contradict · say something that conflicts with a claim.",
+        "Get across · communicate an idea clearly.",
         "Propose + to-inf: Our international department proposes to build three new facilities.",
         "Anyone wishing to apply for the grant must submit their paperwork by Friday."
       ],
       "readingAnswers": [
         {
           "answer": "It is a concession. The writer admits the film starts slowly before giving the stronger judgment that the ending makes it worthwhile.",
-          "evidence": "Granted concede un punto; but introduce la valoración que pesa más."
+          "evidence": "“Granted” concedes a point. The decisive judgment comes after “but.”"
         }
       ]
     },
     {
       "day": 4,
-      "title": "Cómo te habría cambiado una mudanza",
-      "focus": "Condicional mixto pasado → presente",
+      "title": "How a move might have changed you",
+      "focus": "Mixed conditional · past to present",
       "lexis": "dwell on, adapt",
-      "listening": "Reconocer las formas reducidas de would have y would be",
+      "listening": "Listen for reduced forms of “would have” and “would be.”",
       "working": {
-        "goal": "Practicar Condicional mixto pasado → presente en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: If I had taken that job in London, I would be living there now. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: If I hadn't moved away, I'd probably see them every week. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Reconocer las formas reducidas de would have y would be",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también dwell on, adapt para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Condicional mixto pasado → presente y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Mixed conditional · past to present.",
+        "base": "“If I had taken that job in London, I would be living there now.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “If I hadn't moved away, I'd probably see them every week.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for reduced forms of “would have” and “would be.”",
+        "deepen": "Rephrase the main idea using today’s language (dwell on, adapt). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Had moved” places the condition in the past. “Now” places the imagined result in the present. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "If I had taken that job in London, I would be living there now.",
@@ -169,36 +169,36 @@ window.C1_COURSE = {
       ],
       "reading": "If I had moved to Bristol when I had the chance, I'd probably be more comfortable living alone now. I try not to dwell on that decision: I still have time to adapt to a new city if I decide to move.",
       "questions": [
-        "¿La persona se mudó y ahora se arrepiente, o imagina una consecuencia presente?"
+        "Did the speaker move and now regret it, or imagine a present consequence?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cómo te habría cambiado una mudanza”. Usa al menos una forma de Condicional mixto pasado → presente, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “How a move might have changed you.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Demonstrate: Demostrar o evidenciar con pruebas.",
-        "Make up for: Compensar una falta, error o pérdida.",
+        "Demonstrate · show through evidence or an example.",
+        "Make up for · compensate for something missing.",
         "Be used to: Our technicians are used to working under intense pressure.",
         "The terms agreed upon during the meeting are non-negotiable."
       ],
       "readingAnswers": [
         {
           "answer": "They did not move then. They are imagining how a past move could have made them more comfortable living alone today.",
-          "evidence": "Had moved sitúa la condición en el pasado; now sitúa el resultado imaginado en el presente."
+          "evidence": "“Had moved” places the condition in the past. “Now” places the imagined result in the present."
         }
       ]
     },
     {
       "day": 5,
-      "title": "Un amigo anuncia una mudanza",
+      "title": "A friend announces a move",
       "focus": "Echo questions",
       "lexis": "Off the top of my head, move over",
-      "listening": "Oír interés y escepticismo en la entonación",
+      "listening": "Notice how intonation conveys interest or skepticism.",
       "working": {
-        "goal": "Practicar Echo questions en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: A: I've decided to move abroad. B: Have you, now? Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Off the top of my head, I'd say the first month will be the hardest. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír interés y escepticismo en la entonación",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también Off the top of my head, move over para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Echo questions y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Echo questions.",
+        "base": "“A: I've decided to move abroad. B: Have you, now?” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Off the top of my head, I'd say the first month will be the hardest.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Notice how intonation conveys interest or skepticism.",
+        "deepen": "Rephrase the main idea using today’s language (Off the top of my head, move over). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "Sam was distracted, so the question could be a request for clarification. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "A: I've decided to move abroad. B: Have you, now?",
@@ -212,36 +212,36 @@ window.C1_COURSE = {
       ],
       "reading": "“I'm moving to Cardiff.” “You're moving where?” asked Sam, who'd been looking down at his phone. I asked him to move over so I could show him the map. “Off the top of my head, it's about two hours by train,” I said.",
       "questions": [
-        "¿La pregunta de Sam expresa necesariamente desaprobación?"
+        "Does Sam’s question necessarily express disapproval?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un amigo anuncia una mudanza”. Usa al menos una forma de Echo questions, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A friend announces a move.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Emphasize / Underline / Highlight: Enfatizar o recalcar un punto.",
-        "Put up with: Soportar o tolerar a alguien o algo molesto.",
+        "Emphasize / Underline / Highlight · draw particular attention to something.",
+        "Put up with · tolerate something unpleasant.",
         "Be used to: She is used to dealing with demanding international clients.",
         "The ideas presented in his book completely changed my perspective."
       ],
       "readingAnswers": [
         {
           "answer": "No. He may simply have missed the destination because he was looking at his phone; the echo question asks for that detail again.",
-          "evidence": "El contexto de la distracción apoya una petición de aclaración, no un juicio sobre la mudanza."
+          "evidence": "Sam was distracted, so the question could be a request for clarification."
         }
       ]
     },
     {
       "day": 6,
-      "title": "Lo que cuenta un documental de naturaleza",
-      "focus": "Pasiva impersonal y relativa reducida",
+      "title": "What a nature documentary can tell us",
+      "focus": "Impersonal passive and reduced relative clauses",
       "lexis": "The evidence suggests…, demonstrate",
-      "listening": "Separar lo observado de lo que se deduce",
+      "listening": "Separate an observation from a deduction.",
       "working": {
-        "goal": "Practicar Pasiva impersonal y relativa reducida en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: It is widely believed that the species returns to the same nesting area. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The birds observed near the coast were moving north. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Separar lo observado de lo que se deduce",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también The evidence suggests…, demonstrate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Pasiva impersonal y relativa reducida y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Impersonal passive and reduced relative clauses.",
+        "base": "“It is widely believed that the species returns to the same nesting area.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The birds observed near the coast were moving north.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Separate an observation from a deduction.",
+        "deepen": "Rephrase the main idea using today’s language (The evidence suggests…, demonstrate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“One of several” narrows the claim. “Is believed” separates interpretation from observation. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "It is widely believed that the species returns to the same nesting area.",
@@ -256,36 +256,36 @@ window.C1_COURSE = {
       ],
       "reading": "The evidence suggests that the birds use the river to navigate. In the documentary, tags attached to six birds demonstrate how closely their routes follow the water. It is believed that the river is one of several landmarks they use.",
       "questions": [
-        "¿El documental afirma que el río es la única referencia?"
+        "Does the documentary say the river is the only landmark?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Lo que cuenta un documental de naturaleza”. Usa al menos una forma de Pasiva impersonal y relativa reducida, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “What a nature documentary can tell us.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Hypothesize: Formular una hipótesis.",
-        "Stand out: Destacar, resaltar sobre los demás.",
+        "Hypothesize · propose an explanation to test.",
+        "Stand out · be easy to notice.",
         "Get used to: It took me nearly six months to get used to living in Tokyo.",
         "Having reviewed the applications, the committee selected three finalists."
       ],
       "readingAnswers": [
         {
           "answer": "No. The tracked routes support a link with the river, but the narrator describes it as one of several possible landmarks.",
-          "evidence": "One of several limita el alcance; is believed distingue la interpretación de la observación."
+          "evidence": "“One of several” narrows the claim. “Is believed” separates interpretation from observation."
         }
       ]
     },
     {
       "day": 7,
-      "title": "Repaso · Una escapada improvisada",
-      "focus": "Cleft + modal de deducción + concesión",
+      "title": "Review · A last-minute getaway",
+      "focus": "Clefts, deduction and concession",
       "lexis": "iron out, granted",
-      "listening": "Escuchar las versiones de dos amigos y reformular lo que pasó",
+      "listening": "Compare two friends’ accounts and retell what happened.",
       "working": {
-        "goal": "Practicar Cleft + modal de deducción + concesión en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: What we needed was a backup plan. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: They might have taken the wrong road. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Escuchar las versiones de dos amigos y reformular lo que pasó",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también iron out, granted para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Cleft + modal de deducción + concesión y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Clefts, deduction and concession.",
+        "base": "“What we needed was a backup plan.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “They might have taken the wrong road.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Compare two friends’ accounts and retell what happened.",
+        "deepen": "Rephrase the main idea using today’s language (iron out, granted). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "The cleft emphasizes a confirmed booking. “Granted” acknowledges the cost. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "What we needed was a backup plan.",
@@ -300,36 +300,36 @@ window.C1_COURSE = {
       ],
       "reading": "We thought the cabin was free, but the owner hasn't answered. She might have missed my message. Granted, the campsite costs more, but it can be booked tonight. What we need is a firm reservation before we iron out the rest.",
       "questions": [
-        "¿Qué prioridad justifica considerar el camping aunque sea más caro?"
+        "What priority makes camping worth considering despite the higher price?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Repaso · Una escapada improvisada”. Usa al menos una forma de Cleft + modal de deducción + concesión, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Review · A last-minute getaway.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Illustrate: Explicar o clarificar mediante ejemplos.",
-        "Tell off: Regañar o reñir severamente a alguien.",
+        "Illustrate · make an idea clear with an example.",
+        "Tell off · speak angrily to someone about a mistake.",
         "Get used to: New employees must quickly get used to operating our software.",
         "Having spent all his savings on the startup, he had to look for a part-time job."
       ],
       "readingAnswers": [
         {
           "answer": "The group needs a confirmed place to stay. The campsite costs more, but it is the option they can secure tonight.",
-          "evidence": "La cleft enfoca la reserva confirmada; granted reconoce el inconveniente del precio."
+          "evidence": "The cleft emphasizes a confirmed booking. “Granted” acknowledges the cost."
         }
       ]
     },
     {
       "day": 8,
-      "title": "Un descubrimiento en un museo",
-      "focus": "Inversión con only when y never before",
+      "title": "A discovery at the museum",
+      "focus": "Inversion after only when and never before",
       "lexis": "hit the nail on the head, illustrate",
-      "listening": "Oír la pausa y el énfasis de la apertura",
+      "listening": "Listen for the pause and emphasis after the opening phrase.",
       "working": {
-        "goal": "Practicar Inversión con only when y never before en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Only when the lights came on did we notice the inscription. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Never before had the museum displayed the object in public. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír la pausa y el énfasis de la apertura",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también hit the nail on the head, illustrate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Inversión con only when y never before y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Inversion after only when and never before.",
+        "base": "“Only when the lights came on did we notice the inscription.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Never before had the museum displayed the object in public.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for the pause and emphasis after the opening phrase.",
+        "deepen": "Rephrase the main idea using today’s language (hit the nail on the head, illustrate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Only when” introduces the clue that changed the interpretation. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Only when the lights came on did we notice the inscription.",
@@ -344,36 +344,36 @@ window.C1_COURSE = {
       ],
       "reading": "Only when the guide turned the painting over did we notice a date on the back. “That explains why the frame looks newer,” said Rosa. She hit the nail on the head: the guide used the date to illustrate how the painting and frame came from different periods. Never before had I thought to look behind a painting.",
       "questions": [
-        "¿Qué cambió la interpretación del marco?"
+        "What changed the interpretation of the frame?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un descubrimiento en un museo”. Usa al menos una forma de Inversión con only when y never before, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A discovery at the museum.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Incorporate: Incluir o integrar algo en un todo.",
-        "Be on the same page: Estar de acuerdo, tener la misma información.",
+        "Incorporate · make something part of a larger whole.",
+        "Be on the same page · share the same understanding.",
         "Look forward to: We look forward to establishing a long-lasting partnership.",
         "Knowing how strict the rules are, I decided to follow every step."
       ],
       "readingAnswers": [
         {
           "answer": "The date on the back gave Rosa a reason to treat the frame and the painting as objects from different periods.",
-          "evidence": "Only when sitúa la pista decisiva justo antes del cambio de interpretación."
+          "evidence": "“Only when” introduces the clue that changed the interpretation."
         }
       ]
     },
     {
       "day": 9,
-      "title": "Dos explicaciones de un apagón",
-      "focus": "Nominalización",
+      "title": "Two explanations for a blackout",
+      "focus": "Nominalization",
       "lexis": "go down, disrupt",
-      "listening": "Reconocer la misma idea en un relato y en un artículo",
+      "listening": "Recognize the same point in conversation and in an article.",
       "working": {
-        "goal": "Practicar Nominalización en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: We changed the route because the power went down. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The change of route prevented a longer delay. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Reconocer la misma idea en un relato y en un artículo",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también go down, disrupt para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Nominalización y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Nominalization.",
+        "base": "“We changed the route because the power went down.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The change of route prevented a longer delay.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Recognize the same point in conversation and in an article.",
+        "deepen": "Rephrase the main idea using today’s language (go down, disrupt). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Discovery” confirms the find. “Still disputed” leaves its cause open. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "We changed the route because the power went down.",
@@ -388,36 +388,36 @@ window.C1_COURSE = {
       ],
       "reading": "The lights went down as the band plugged in its equipment. The venue blamed an overload, but the discovery of a damaged cable prompted a second inspection. The interruption disrupted the set; its cause was still disputed.",
       "questions": [
-        "¿Qué queda por resolver aunque se haya encontrado el cable?"
+        "What remains unresolved even after the cable was found?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Dos explicaciones de un apagón”. Usa al menos una forma de Nominalización, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Two explanations for a blackout.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Postulate: Postular o proponer un principio básico.",
-        "See eye to eye: Coincidir plenamente con la opinión de alguien.",
+        "Postulate · suggest an assumption as a starting point.",
+        "See eye to eye · agree on a particular point.",
         "Look forward to: The research team is looking forward to presenting their findings.",
         "Damaged during transit, the package was returned to the sender."
       ],
       "readingAnswers": [
         {
           "answer": "The inspectors still need to establish whether the damaged cable caused the outage or whether the circuit was overloaded.",
-          "evidence": "The discovery confirma el hallazgo, mientras still disputed indica que la causa sigue abierta."
+          "evidence": "“Discovery” confirms the find. “Still disputed” leaves its cause open."
         }
       ]
     },
     {
       "day": 10,
-      "title": "Cambiar los planes de un picnic",
+      "title": "Changing plans for a picnic",
       "focus": "Provided that, as long as, supposing",
       "lexis": "switch over to, run low on",
-      "listening": "Distinguir condición de resultado",
+      "listening": "Tell the condition apart from its result.",
       "working": {
-        "goal": "Practicar Provided that, as long as, supposing en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: We can have the picnic provided that the weather improves. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We can stay outside as long as the wind doesn't get stronger. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Distinguir condición de resultado",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también switch over to, run low on para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Provided that, as long as, supposing y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Provided that, as long as, supposing.",
+        "base": "“We can have the picnic provided that the weather improves.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We can stay outside as long as the wind doesn't get stronger.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Tell the condition apart from its result.",
+        "deepen": "Rephrase the main idea using today’s language (switch over to, run low on). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Provided that” adds a second, independent condition. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "We can have the picnic provided that the weather improves.",
@@ -432,36 +432,36 @@ window.C1_COURSE = {
       ],
       "reading": "We can keep the picnic outdoors as long as the rain holds off. Supposing it starts early, we can switch over to the covered terrace, provided that the caretaker opens it. We're running low on water, so I'll bring another bottle either way.",
       "questions": [
-        "¿Por qué la terraza todavía no es un plan seguro?"
+        "Why is the terrace still a tentative plan?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cambiar los planes de un picnic”. Usa al menos una forma de Provided that, as long as, supposing, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Changing plans for a picnic.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Refute: Desmentir o impugnar un argumento.",
-        "Agree to disagree: Aceptar que se tienen opiniones distintas sin discutir.",
+        "Refute · show that an argument is wrong.",
+        "Agree to disagree · accept that an issue remains unresolved.",
         "Object to: The shareholders heavily objected to merging with a competitor.",
-        "Deducción fuerte. They must have missed the train. They're never this late."
+        "Strong inference · They must have missed the train. They're never this late."
       ],
       "readingAnswers": [
         {
           "answer": "It depends on the caretaker opening it. Rain alone is not enough to make the backup plan work.",
-          "evidence": "Provided that introduce una segunda condición independiente."
+          "evidence": "“Provided that” adds a second, independent condition."
         }
       ]
     },
     {
       "day": 11,
-      "title": "Dos amigos recuerdan una discusión",
-      "focus": "Deny, urge, concede en reported speech",
+      "title": "Two friends revisit an argument",
+      "focus": "Deny, urge and concede in reported speech",
       "lexis": "play devil's advocate",
-      "listening": "Oír el contraste al enfatizar I, say o money",
+      "listening": "Shift the stress between “I,” “say” and “money.”",
       "working": {
-        "goal": "Practicar Deny, urge, concede en reported speech en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: He denied having said that the money was missing. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She urged me to explain what I had actually heard. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír el contraste al enfatizar I, say o money",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también play devil's advocate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Deny, urge, concede en reported speech y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Deny, urge and concede in reported speech.",
+        "base": "“He denied having said that the money was missing.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She urged me to explain what I had actually heard.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Shift the stress between “I,” “say” and “money.”",
+        "deepen": "Rephrase the main idea using today’s language (play devil's advocate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Conceded” marks what Mia accepts. “Denied” limits what she admits about intent. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "He denied having said that the money was missing.",
@@ -476,36 +476,36 @@ window.C1_COURSE = {
       ],
       "reading": "Mia denied having tried to embarrass Dan at dinner. She said she had only wanted to play devil's advocate, but conceded that her timing had been poor. Dan urged her to raise disagreements in private next time.",
       "questions": [
-        "¿Qué admite Mia sin aceptar toda la acusación?"
+        "What does Mia admit without accepting the entire accusation?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Dos amigos recuerdan una discusión”. Usa al menos una forma de Deny, urge, concede en reported speech, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Two friends revisit an argument.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Accelerate: Acelerar o agilizar un proceso.",
-        "Play devil's advocate: Defender el punto de vista opuesto solo por debatir.",
+        "Accelerate · make something happen faster.",
+        "Play devil's advocate · challenge an idea to test its strength.",
         "Object to: Local residents objected to building a factory near the reserve.",
-        "Deducción negativa. She can't have accessed the files. She didn't have permission to open that folder."
+        "Negative inference · She can't have accessed the files. She didn't have permission to open that folder."
       ],
       "readingAnswers": [
         {
           "answer": "She admits that the timing was poor but denies that embarrassing Dan was her intention.",
-          "evidence": "Conceded delimita lo que reconoce; denied separa esa admisión de la intención que le atribuyen."
+          "evidence": "“Conceded” marks what Mia accepts. “Denied” limits what she admits about intent."
         }
       ]
     },
     {
       "day": 12,
-      "title": "Un castillo y un cajón secreto",
-      "focus": "Inversión locativa y con participio",
+      "title": "A castle and a hidden drawer",
+      "focus": "Locative inversion and fronted participles",
       "lexis": "hidden away, uncover",
-      "listening": "Identificar el lugar antes de que aparezca el sujeto",
+      "listening": "Identify the setting before you hear the subject.",
       "working": {
-        "goal": "Practicar Inversión locativa y con participio en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: At the end of the corridor stood a narrow wooden cabinet. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Hidden away in the back of the drawer were three old letters. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Identificar el lugar antes de que aparezca el sujeto",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también hidden away, uncover para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Inversión locativa y con participio y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Locative inversion and fronted participles.",
+        "base": "“At the end of the corridor stood a narrow wooden cabinet.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Hidden away in the back of the drawer were three old letters.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Identify the setting before you hear the subject.",
+        "deepen": "Rephrase the main idea using today’s language (hidden away, uncover). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Although” contrasts a documented date with a motive that remains unknown. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "At the end of the corridor stood a narrow wooden cabinet.",
@@ -519,36 +519,36 @@ window.C1_COURSE = {
       ],
       "reading": "Hidden away behind the cabinet was a narrow drawer. Inside lay a list of repairs dated 1742. It helped the curator uncover when the west staircase had been rebuilt, although it did not say why.",
       "questions": [
-        "¿Qué resuelve el hallazgo y qué deja sin explicar?"
+        "What does the discovery resolve, and what does it leave unexplained?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un castillo y un cajón secreto”. Usa al menos una forma de Inversión locativa y con participio, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A castle and a hidden drawer.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Commence: Comenzar o iniciar (formal).",
-        "Burn the midnight oil: Quedarse trabajando o estudiando hasta muy tarde.",
+        "Commence · begin, especially in formal contexts.",
+        "Burn the midnight oil · work late into the night.",
         "With a view to: The company restructured its hierarchy with a view to boosting efficiency.",
-        "Posibilidad. The client might have overlooked the attachment. Let's resend it."
+        "Possibility · The client might have overlooked the attachment. Let's resend it."
       ],
       "readingAnswers": [
         {
           "answer": "The list helps date the rebuilding of the staircase, but it does not explain why the work was needed.",
-          "evidence": "Although contrasta la fecha documentada con el motivo que sigue faltando."
+          "evidence": "“Although” contrasts a documented date with a motive that remains unknown."
         }
       ]
     },
     {
       "day": 13,
-      "title": "Cocinar juntos",
-      "focus": "Tags con shall we? y will you?",
+      "title": "Cooking together",
+      "focus": "Tags with shall we? and will you?",
       "lexis": "spare, seal, call it a day",
-      "listening": "Distinguir sugerencias, peticiones y recordatorios",
+      "listening": "Distinguish suggestions, requests and reminders.",
       "working": {
-        "goal": "Practicar Tags con shall we? y will you? en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Let's taste the sauce again, shall we? Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Don't forget to seal the container, will you? No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Distinguir sugerencias, peticiones y recordatorios",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también spare, seal, call it a day para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Tags con shall we? y will you? y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Tags with shall we? and will you?.",
+        "base": "“Let's taste the sauce again, shall we?” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Don't forget to seal the container, will you?” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Distinguish suggestions, requests and reminders.",
+        "deepen": "Rephrase the main idea using today’s language (spare, seal, call it a day). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Will you?” accompanies the request for the jar. “Shall we?” invites a joint decision. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Let's taste the sauce again, shall we?",
@@ -563,36 +563,36 @@ window.C1_COURSE = {
       ],
       "reading": "“Spare me a clean jar, will you?” asked Lena. “We'll seal the last batch and call it a day, shall we?” There was fruit left on the counter, but nobody offered to start another batch.",
       "questions": [
-        "¿La segunda pregunta solicita un objeto o busca acuerdo sobre terminar?"
+        "Is the second question a request for an object or a suggestion to finish together?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cocinar juntos”. Usa al menos una forma de Tags con shall we? y will you?, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Cooking together.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Diminish: Disminuir, reducir el tamaño o la importancia de algo.",
-        "Go the extra mile: Hacer un esfuerzo adicional superior al requerido.",
+        "Diminish · become smaller or less important.",
+        "Go the extra mile · make an extra effort.",
         "With a view to: He enrolled in a bootcamp with a view to changing his career path.",
-        "Crítica. You shouldn't have sent that email without proofreading it first."
+        "Criticism · You shouldn't have sent that email without proofreading it first."
       ],
       "readingAnswers": [
         {
           "answer": "It seeks agreement to finish after sealing the last batch; the request for an object comes in the first question.",
-          "evidence": "Will you acompaña la petición del frasco; shall we invita a acordar una acción conjunta."
+          "evidence": "“Will you?” accompanies the request for the jar. “Shall we?” invites a joint decision."
         }
       ]
     },
     {
       "day": 14,
-      "title": "Repaso · Reseñar un misterio",
-      "focus": "Nominalización + reported speech",
+      "title": "Review · Reviewing a mystery",
+      "focus": "Nominalization and reported speech",
       "lexis": "uncover, concede",
-      "listening": "Reconstruir lo que dijo cada personaje",
+      "listening": "Reconstruct what each person said.",
       "working": {
-        "goal": "Practicar Nominalización + reported speech en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The discovery of the hidden letter changed the investigation. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The witness conceded that she had entered the room earlier. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Reconstruir lo que dijo cada personaje",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también uncover, concede para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Nominalización + reported speech y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Nominalization and reported speech.",
+        "base": "“The discovery of the hidden letter changed the investigation.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The witness conceded that she had entered the room earlier.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Reconstruct what each person said.",
+        "deepen": "Rephrase the main idea using today’s language (uncover, concede). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Conceded” acknowledges initial difficulty. “Just before” reveals the timing of the twist. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The discovery of the hidden letter changed the investigation.",
@@ -607,36 +607,36 @@ window.C1_COURSE = {
       ],
       "reading": "The detective's discovery of a second key changed the direction of the case. The reviewer conceded that she hadn't spotted the clue on her first viewing. She said the film let viewers uncover the truth just before the detective did.",
       "questions": [
-        "¿Qué elogia la reseñista pese a no haber visto la pista al principio?"
+        "What does the reviewer praise despite missing the clue at first?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Repaso · Reseñar un misterio”. Usa al menos una forma de Nominalización + reported speech, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Review · Reviewing a mystery.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Enhance: Mejorar, potenciar o realzar el valor o calidad de algo.",
-        "Hit the ground running: Empezar una actividad con gran energía y éxito.",
+        "Enhance · improve the quality or value of something.",
+        "Hit the ground running · start a task at full speed.",
         "Have difficulty: Many independent retailers had great difficulty surviving the recession.",
-        "Acción realizada que resultó innecesaria. We needn't have rushed to the airport. The flight was delayed."
+        "An action that proved unnecessary · We needn't have rushed to the airport. The flight was delayed."
       ],
       "readingAnswers": [
         {
           "answer": "She praises the timing of the reveal: the clue is easy to miss, but viewers can solve the mystery before the detective does.",
-          "evidence": "Conceded admite una dificultad inicial y just before precisa el efecto del giro."
+          "evidence": "“Conceded” acknowledges initial difficulty. “Just before” reveals the timing of the twist."
         }
       ]
     },
     {
       "day": 15,
-      "title": "Una bicicleta que necesita arreglo",
-      "focus": "Causativos con have/get something done",
+      "title": "A bike that needs fixing",
+      "focus": "Causatives with have/get something done",
       "lexis": "look into, sort out",
-      "listening": "Entender quién realiza la acción",
+      "listening": "Identify who actually performs the action.",
       "working": {
-        "goal": "Practicar Causativos con have/get something done en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I need to have my bike serviced before the trip. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We finally got the brakes replaced yesterday. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Entender quién realiza la acción",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también look into, sort out para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Causativos con have/get something done y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Causatives with have/get something done.",
+        "base": "“I need to have my bike serviced before the trip.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We finally got the brakes replaced yesterday.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Identify who actually performs the action.",
+        "deepen": "Rephrase the main idea using today’s language (look into, sort out). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Still pulls left” identifies a symptom that survived the repair. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I need to have my bike serviced before the trip.",
@@ -651,36 +651,36 @@ window.C1_COURSE = {
       ],
       "reading": "I had the front brake replaced last week, but the bike still pulls left when I stop. The mechanic promised to look into the alignment. I'll get the wheel checked before the next ride so we can sort out what's causing it.",
       "questions": [
-        "¿Por qué la primera reparación no cierra el problema?"
+        "Why didn’t the first repair settle the problem?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una bicicleta que necesita arreglo”. Usa al menos una forma de Causativos con have/get something done, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A bike that needs fixing.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Fluctuate: Cambiar continuamente de nivel o dirección.",
-        "Keep your chin up: Mantener el ánimo alto ante la adversidad.",
+        "Fluctuate · rise and fall over time.",
+        "Keep your chin up · stay hopeful through a setback.",
         "Have difficulty: I had some difficulty understanding his thick accent.",
-        "Opción razonable dadas las circunstancias. We might as well start dinner. They're running late."
+        "A reasonable option in the circumstances · We might as well start dinner. They're running late."
       ],
       "readingAnswers": [
         {
           "answer": "The brake was replaced, but the symptom remains. The wheel and alignment still need to be checked.",
-          "evidence": "Still pulls left indica que el trabajo hecho no resolvió el síntoma."
+          "evidence": "“Still pulls left” identifies a symptom that survived the repair."
         }
       ]
     },
     {
       "day": 16,
-      "title": "Una oportunidad que dejaste pasar",
-      "focus": "Condicional mixto presente → pasado",
+      "title": "An opportunity you passed up",
+      "focus": "Mixed conditional · present to past",
       "lexis": "bitterly disappointed, keep up with",
-      "listening": "Reconocer la reducción de wouldn't have",
+      "listening": "Listen for the reduced form of “wouldn’t have.”",
       "working": {
-        "goal": "Practicar Condicional mixto presente → pasado en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: If I were more decisive, I would have accepted the opportunity last year. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: If I spoke fluent German, I would have applied for that position in Berlin. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Reconocer la reducción de wouldn't have",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también bitterly disappointed, keep up with para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Condicional mixto presente → pasado y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Mixed conditional · present to past.",
+        "base": "“If I were more decisive, I would have accepted the opportunity last year.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “If I spoke fluent German, I would have applied for that position in Berlin.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for the reduced form of “wouldn’t have.”",
+        "deepen": "Rephrase the main idea using today’s language (bitterly disappointed, keep up with). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“If I were” describes a current trait. “Would have enrolled” imagines a different past. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "If I were more decisive, I would have accepted the opportunity last year.",
@@ -694,36 +694,36 @@ window.C1_COURSE = {
       ],
       "reading": "I'm bitterly disappointed that I turned down the editing course. If I were better at asking for help, I would have enrolled instead of worrying that I couldn't keep up with the others.",
       "questions": [
-        "¿Qué rasgo presente usa la persona para explicar una decisión pasada?"
+        "What present trait does the speaker use to explain a past decision?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una oportunidad que dejaste pasar”. Usa al menos una forma de Condicional mixto presente → pasado, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “An opportunity you passed up.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Implement: Poner en marcha, ejecutar un plan o medida.",
-        "Pull your socks up: Ponerse las pilas, mejorar el esfuerzo o rendimiento.",
+        "Implement · put a plan into practice.",
+        "Pull your socks up · make a stronger effort, especially in British usage.",
         "Have trouble: The development team is having trouble finding the security breach.",
-        "Preferencia sobre la acción de otra persona. I would rather you didn't disclose this information yet."
+        "A preference about someone else’s actions · I would rather you didn't disclose this information yet."
       ],
       "readingAnswers": [
         {
           "answer": "They find it hard to ask for help, and they believe that made them turn down the course.",
-          "evidence": "If I were describe una dificultad actual; would have enrolled imagina otra decisión pasada."
+          "evidence": "“If I were” describes a current trait. “Would have enrolled” imagines a different past."
         }
       ]
     },
     {
       "day": 17,
-      "title": "Después de leer el diario de un explorador",
-      "focus": "Having reviewed y relativas reducidas",
+      "title": "An explorer’s journal",
+      "focus": "Having reviewed and reduced relative clauses",
       "lexis": "flesh out, incorporate",
-      "listening": "Identificar la secuencia de los hechos",
+      "listening": "Put the events in chronological order.",
       "working": {
-        "goal": "Practicar Having reviewed y relativas reducidas en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Having reviewed the diary, I noticed that two dates did not match. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The notes written during the expedition were surprisingly detailed. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Identificar la secuencia de los hechos",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también flesh out, incorporate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Having reviewed y relativas reducidas y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Having reviewed and reduced relative clauses.",
+        "base": "“Having reviewed the diary, I noticed that two dates did not match.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The notes written during the expedition were surprisingly detailed.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Put the events in chronological order.",
+        "deepen": "Rephrase the main idea using today’s language (flesh out, incorporate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Marked them as uncertain” distinguishes including material from vouching for it. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Having reviewed the diary, I noticed that two dates did not match.",
@@ -738,36 +738,36 @@ window.C1_COURSE = {
       ],
       "reading": "Having reviewed the explorer's diary, the editor decided to flesh out the account of the river crossing. She incorporated notes found in a separate notebook, but marked them as uncertain because they had no date.",
       "questions": [
-        "¿Por qué incluir las notas no equivale a presentarlas como seguras?"
+        "Why can the notes be included without treating them as reliable facts?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Después de leer el diario de un explorador”. Usa al menos una forma de Having reviewed y relativas reducidas, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “An explorer’s journal.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Maximize / Minimize: Llevar al máximo o al mínimo.",
-        "Be in a pickle / tight spot: Estar en un apuro o en una situación complicada.",
+        "Maximize / Minimize · increase or reduce as far as possible.",
+        "Be in a pickle / tight spot · be in a difficult situation.",
         "Have trouble: If you have trouble keeping up with the workload, please let us know.",
-        "Pasiva impersonal. It is widely believed that inflation will drop next quarter."
+        "Impersonal passive · It is widely believed that inflation will drop next quarter."
       ],
       "readingAnswers": [
         {
           "answer": "The notes add detail, but without a date the editor cannot be sure they refer to that crossing.",
-          "evidence": "Marked them as uncertain separa la decisión de incorporar material de la certeza sobre su origen."
+          "evidence": "“Marked them as uncertain” distinguishes including material from vouching for it."
         }
       ]
     },
     {
       "day": 18,
-      "title": "Un aguacero arruina una excursión",
-      "focus": "Inversión con so y cleft con all",
-      "lexis": "Ironía, sarcasmo y back up en el tráfico",
-      "listening": "Separar las palabras de la intención",
+      "title": "A downpour spoils a day trip",
+      "focus": "Inversion with so and all-clefts",
+      "lexis": "irony, sarcasm and traffic backing up",
+      "listening": "Listen for a gap between literal meaning and intent.",
       "working": {
-        "goal": "Practicar Inversión con so y cleft con all en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: So heavy was the rain that we could barely see the road. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: All we wanted was somewhere dry to wait. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Separar las palabras de la intención",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también Ironía, sarcasmo y back up en el tráfico para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Inversión con so y cleft con all y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Inversion with so and all-clefts.",
+        "base": "“So heavy was the rain that we could barely see the road.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “All we wanted was somewhere dry to wait.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for a gap between literal meaning and intent.",
+        "deepen": "Rephrase the main idea using today’s language (irony, sarcasm and traffic backing up). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "The positive word “Perfect” clashes with the flooded trail. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "So heavy was the rain that we could barely see the road.",
@@ -782,36 +782,36 @@ window.C1_COURSE = {
       ],
       "reading": "So heavy was the rain that traffic backed up on the only road out. All we wanted was somewhere dry to wait. “Perfect. Another flooded trail,” Maya said as she folded the useless map.",
       "questions": [
-        "¿Está celebrando Maya lo que ve? ¿Qué pista lo aclara?"
+        "Is Maya pleased by what she sees? Which words tell you?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un aguacero arruina una excursión”. Usa al menos una forma de Inversión con so y cleft con all, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A downpour spoils a day trip.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Modify: Modificar o alterar parcialmente para mejorar.",
-        "Be up in the air: Estar en el aire, sin decidir o resolver aún.",
+        "Modify · change part of something.",
+        "Be up in the air · remain undecided.",
         "It’s no good: It’s no good arguing with the inspector; his decision is final.",
-        "Pasiva con sujeto. The CEO is rumored to be stepping down next month."
+        "Personal passive · The CEO is rumored to be stepping down next month."
       ],
       "readingAnswers": [
         {
           "answer": "No. “Perfect” is sarcastic because the trail is flooded and she is giving up on using the map.",
-          "evidence": "La palabra positiva choca con el problema concreto de la escena."
+          "evidence": "The positive word “Perfect” clashes with the flooded trail."
         }
       ]
     },
     {
       "day": 19,
-      "title": "Una conversación sobre limitar las pantallas",
+      "title": "A conversation about screen time",
       "focus": "Furthermore, conversely, notwithstanding",
       "lexis": "virtually impossible, cut out",
-      "listening": "Seguir un argumento de varios turnos",
+      "listening": "Follow an argument across several turns.",
       "working": {
-        "goal": "Practicar Furthermore, conversely, notwithstanding en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The limit may reduce distractions. Furthermore, it may improve sleep. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Conversely, strict limits can be hard to maintain. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Seguir un argumento de varios turnos",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también virtually impossible, cut out para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Furthermore, conversely, notwithstanding y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Furthermore, conversely, notwithstanding.",
+        "base": "“The limit may reduce distractions. Furthermore, it may improve sleep.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Conversely, strict limits can be hard to maintain.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow an argument across several turns.",
+        "deepen": "Rephrase the main idea using today’s language (virtually impossible, cut out). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Conversely” introduces the alternative. “Notwithstanding” acknowledges a limitation. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The limit may reduce distractions. Furthermore, it may improve sleep.",
@@ -826,36 +826,36 @@ window.C1_COURSE = {
       ],
       "reading": "Cutting out screens entirely is virtually impossible for students who need them for homework. Furthermore, a total ban could make group work harder. Conversely, a limit on recreational use might help. Notwithstanding these benefits, the school should test the policy first.",
       "questions": [
-        "¿Qué propuesta distingue el autor de una prohibición total?"
+        "How does the author’s proposal differ from a total ban?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una conversación sobre limitar las pantallas”. Usa al menos una forma de Furthermore, conversely, notwithstanding, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A conversation about screen time.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Transform: Cambiar por completo la forma o el carácter de algo.",
-        "Bite the bullet: Apechugar, tomar una decisión difícil pero necesaria.",
+        "Transform · change the nature of something completely.",
+        "Bite the bullet · face a difficult task despite your reluctance.",
         "It’s no good: It's no good trying to fix this machine yourself without the manual.",
-        "Pasiva con it. It has been verified that the breach originated internally."
+        "Passive with it · It has been verified that the breach originated internally."
       ],
       "readingAnswers": [
         {
           "answer": "The author favors testing a limit on recreational use while allowing screens for necessary schoolwork.",
-          "evidence": "Conversely introduce la alternativa y notwithstanding evita presentarla como una solución probada."
+          "evidence": "“Conversely” introduces the alternative. “Notwithstanding” acknowledges a limitation."
         }
       ]
     },
     {
       "day": 20,
-      "title": "Un malentendido entre amigos",
-      "focus": "Should have, needn't have, would rather",
+      "title": "A misunderstanding between friends",
+      "focus": "Should have, needn’t have, would rather",
       "lexis": "To be perfectly honest…, check on",
-      "listening": "Oír la diferencia entre crítica y preferencia",
+      "listening": "Distinguish criticism from a preference.",
       "working": {
-        "goal": "Practicar Should have, needn't have, would rather en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: You shouldn't have sent the message before checking the details. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We needn't have rushed; they were still waiting for us. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír la diferencia entre crítica y preferencia",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también To be perfectly honest…, check on para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Should have, needn't have, would rather y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Should have, needn’t have, would rather.",
+        "base": "“You shouldn't have sent the message before checking the details.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We needn't have rushed; they were still waiting for us.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Distinguish criticism from a preference.",
+        "deepen": "Rephrase the main idea using today’s language (To be perfectly honest…, check on). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Should have” names an omission. “Needn’t have” identifies an unnecessary action. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "You shouldn't have sent the message before checking the details.",
@@ -870,36 +870,36 @@ window.C1_COURSE = {
       ],
       "reading": "“To be perfectly honest, you should have checked on me before you left,” said Eva. “But you needn't have come all the way back. I'd rather you called next time.”",
       "questions": [
-        "¿Eva quería que volvieran o que se comunicaran con ella?"
+        "Did Eva want them to come back or to get in touch?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un malentendido entre amigos”. Usa al menos una forma de Should have, needn't have, would rather, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A misunderstanding between friends.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Vary: Variar, diferir o cambiar según las circunstancias.",
-        "Face the music: Dar la cara, afrontar las consecuencias de tus actos.",
+        "Vary · differ or change across cases.",
+        "Face the music · accept the consequences.",
         "It’s no use: It’s no use crying over spilled milk; we need a solution immediately.",
-        "Causativo. We need to have the budget approved by Friday."
+        "Causative · We need to have the budget approved by Friday."
       ],
       "readingAnswers": [
         {
           "answer": "She wanted them to check on her, preferably by calling. She says coming back was unnecessary.",
-          "evidence": "Should have marca lo que faltó; needn't have señala lo que se hizo sin necesidad."
+          "evidence": "“Should have” names an omission. “Needn’t have” identifies an unnecessary action."
         }
       ]
     },
     {
       "day": 21,
-      "title": "Repaso · Un viaje con planes cruzados",
-      "focus": "Participio perfecto + concesión + modal de crítica",
+      "title": "Review · A trip with conflicting plans",
+      "focus": "Perfect participles, concession and criticism",
       "lexis": "dwell on, look into",
-      "listening": "Resumir qué pasó y qué habría sido mejor hacer",
+      "listening": "Summarize what happened and what would have worked better.",
       "working": {
-        "goal": "Practicar Participio perfecto + concesión + modal de crítica en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Having checked the booking twice, we still went to the wrong terminal. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Granted, the signs were confusing, but we should have asked. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Resumir qué pasó y qué habría sido mejor hacer",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también dwell on, look into para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Participio perfecto + concesión + modal de crítica y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Perfect participles, concession and criticism.",
+        "base": "“Having checked the booking twice, we still went to the wrong terminal.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Granted, the signs were confusing, but we should have asked.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Summarize what happened and what would have worked better.",
+        "deepen": "Rephrase the main idea using today’s language (dwell on, look into). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Granted” acknowledges an outside factor. “Should have” admits personal responsibility. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Having checked the booking twice, we still went to the wrong terminal.",
@@ -914,36 +914,36 @@ window.C1_COURSE = {
       ],
       "reading": "Having looked into the booking, I realized we'd been given two different departure times. Granted, the email was confusing, but we should have called before leaving. There was no point in dwelling on it once the agent offered to rebook us.",
       "questions": [
-        "¿El hablante atribuye toda la culpa al correo?"
+        "Does the speaker blame the email entirely?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Repaso · Un viaje con planes cruzados”. Usa al menos una forma de Participio perfecto + concesión + modal de crítica, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Review · A trip with conflicting plans.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Acknowledge: Reconocer o admitir una realidad.",
-        "Play it by ear: Improvisar según vayan surgiendo las cosas.",
+        "Acknowledge · recognize or admit a fact.",
+        "Play it by ear · decide as events unfold.",
         "It’s no use: It’s no use pretending you understand if you can't solve the problem.",
-        "Causativo. I need to have my car serviced before the road trip."
+        "Causative · I need to have my car serviced before the road trip."
       ],
       "readingAnswers": [
         {
           "answer": "No. The email contributed to the mix-up, but the group also accepts that they should have checked by phone.",
-          "evidence": "Granted admite el factor externo; should have reconoce una acción propia omitida."
+          "evidence": "“Granted” acknowledges an outside factor. “Should have” admits personal responsibility."
         }
       ]
     },
     {
       "day": 22,
-      "title": "Un aviso para quienes visitan una biblioteca",
-      "focus": "Condicionales invertidos con should, had y were",
+      "title": "A notice for library visitors",
+      "focus": "Inverted conditionals with should, had and were",
       "lexis": "phase out, notify",
-      "listening": "Comparar el ritmo de un aviso y una explicación informal",
+      "listening": "Compare the rhythm of a formal notice with a casual explanation.",
       "working": {
-        "goal": "Practicar Condicionales invertidos con should, had y were en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Should you require assistance, please ask at the front desk. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Had I known the reading room was closed, I would have come earlier. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Comparar el ritmo de un aviso y una explicación informal",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también phase out, notify para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Condicionales invertidos con should, had y were y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Inverted conditionals with should, had and were.",
+        "base": "“Should you require assistance, please ask at the front desk.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Had I known the reading room was closed, I would have come earlier.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Compare the rhythm of a formal notice with a casual explanation.",
+        "deepen": "Rephrase the main idea using today’s language (phase out, notify). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Had we phased out” imagines a different past. “Were the problem to recur” anticipates a possible future. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Should you require assistance, please ask at the front desk.",
@@ -958,36 +958,36 @@ window.C1_COURSE = {
       ],
       "reading": "Should the scanner stop working, please notify the front desk. Had we phased out the old cards already, visitors would have had no backup last week. Were the problem to recur, staff would keep accepting both cards for another month.",
       "questions": [
-        "¿Deben desechar los visitantes sus tarjetas antiguas ya?"
+        "Should visitors throw away their old cards now?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un aviso para quienes visitan una biblioteca”. Usa al menos una forma de Condicionales invertidos con should, had y were, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A notice for library visitors.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Assess / Evaluate: Evaluar o tasar minuciosamente.",
-        "Take it with a grain of salt: Tomárselo con reservas, no creerlo al pie de la letra.",
+        "Assess / Evaluate · judge the value, quality or extent of something.",
+        "Take it with a grain of salt · treat a claim with some skepticism.",
         "There is no point in: There is no point in scrutinizing minor details that won't change outcomes.",
-        "Causativo. They managed to get the project approved despite the budget cuts."
+        "Causative · They managed to get the project approved despite the budget cuts."
       ],
       "readingAnswers": [
         {
           "answer": "No. The old cards provided a backup and may still be accepted if the problem returns.",
-          "evidence": "Had we phased out plantea algo que no ocurrió; were the problem to recur indica el escenario futuro."
+          "evidence": "“Had we phased out” imagines a different past. “Were the problem to recur” anticipates a possible future."
         }
       ]
     },
     {
       "day": 23,
-      "title": "Un debate sobre el final de una serie",
-      "focus": "Hedging + cleft con it",
+      "title": "Debating a series finale",
+      "focus": "Hedging and it-clefts",
       "lexis": "That's a tough one to call, contradict",
-      "listening": "Distinguir certeza, reserva y desacuerdo",
+      "listening": "Listen for certainty, hesitation and disagreement.",
       "working": {
-        "goal": "Practicar Hedging + cleft con it en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: It would appear that the final scene contradicts what we were told earlier. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The evidence suggests that the character knew more than she admitted. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Distinguir certeza, reserva y desacuerdo",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también That's a tough one to call, contradict para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Hedging + cleft con it y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Hedging and it-clefts.",
+        "base": "“It would appear that the final scene contradicts what we were told earlier.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The evidence suggests that the character knew more than she admitted.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for certainty, hesitation and disagreement.",
+        "deepen": "Rephrase the main idea using today’s language (That's a tough one to call, contradict). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Seems” and “made me wonder” soften the claim. “It was … that” singles out the clue. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "It would appear that the final scene contradicts what we were told earlier.",
@@ -1002,36 +1002,36 @@ window.C1_COURSE = {
       ],
       "reading": "“That's a tough one to call,” said Jo. “The ending seems to contradict what we saw in episode two. But it was the empty chair that made me wonder whether the final scene was a memory.”",
       "questions": [
-        "¿Jo afirma que el final es un recuerdo o plantea esa lectura?"
+        "Does Jo insist the ending is a memory or offer that as one interpretation?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un debate sobre el final de una serie”. Usa al menos una forma de Hedging + cleft con it, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Debating a series finale.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Contemplate: Sopesar o considerar una opción a futuro.",
-        "The last straw: La gota que colmó el vaso.",
+        "Contemplate · consider a possibility carefully.",
+        "The last straw · the final annoyance that becomes too much.",
         "There is no point in: There is no point in waiting for a reply since the deadline passed.",
-        "Verbo de reporte + gerundio. He denied leaking the information."
+        "Reporting verb + gerund · He denied leaking the information."
       ],
       "readingAnswers": [
         {
           "answer": "Jo raises it as a possibility, based on the empty chair, rather than stating it as a fact.",
-          "evidence": "Seems y made me wonder moderan la certeza; it was…that resalta la pista."
+          "evidence": "“Seems” and “made me wonder” soften the claim. “It was … that” singles out the clue."
         }
       ]
     },
     {
       "day": 24,
-      "title": "Cómo se restauró un jardín público",
-      "focus": "Pasiva + nominalización",
+      "title": "Restoring a public garden",
+      "focus": "Passive forms and nominalization",
       "lexis": "strike a balance, advocate",
-      "listening": "Comparar un relato oral y una nota de divulgación",
+      "listening": "Compare a spoken account with a short article for the public.",
       "working": {
-        "goal": "Practicar Pasiva + nominalización en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The garden was restored after years of neglect. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The restoration of the garden changed how the space was used. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Comparar un relato oral y una nota de divulgación",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también strike a balance, advocate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Pasiva + nominalización y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Passive forms and nominalization.",
+        "base": "“The garden was restored after years of neglect.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The restoration of the garden changed how the space was used.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Compare a spoken account with a short article for the public.",
+        "deepen": "Rephrase the main idea using today’s language (strike a balance, advocate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“But” introduces a specific exception with a reason behind it. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The garden was restored after years of neglect.",
@@ -1046,36 +1046,36 @@ window.C1_COURSE = {
       ],
       "reading": "The garden was restored after residents advocated for keeping the old paths. The removal of several fences improved access, but one was retained around the pond to strike a balance between openness and safety.",
       "questions": [
-        "¿Por qué conservar una cerca no contradice el objetivo de abrir el jardín?"
+        "How does keeping a fence fit the goal of opening up the garden?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cómo se restauró un jardín público”. Usa al menos una forma de Pasiva + nominalización, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Restoring a public garden.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Deduce: Deducir o inferir una conclusión lógica.",
-        "A blessing in disguise: Un mal que por bien viene / No hay mal que por bien no venga.",
+        "Deduce · reach a conclusion from evidence.",
+        "A blessing in disguise · a setback that later helps you.",
         "The politician consistently denied having accepted bribes.",
-        "Gerundio perfecto. She denied having seen the document."
+        "Perfect gerund · She denied having seen the document."
       ],
       "readingAnswers": [
         {
           "answer": "Most fences were removed to improve access, but the pond still needed a safety barrier.",
-          "evidence": "But presenta una excepción con un motivo concreto, no un abandono del objetivo."
+          "evidence": "“But” introduces a specific exception with a reason behind it."
         }
       ]
     },
     {
       "day": 25,
-      "title": "Parar a descansar durante un viaje",
+      "title": "Stopping for a break on a road trip",
       "focus": "Regret doing/to say, stop doing/to do",
       "lexis": "At the end of the day…",
-      "listening": "Oír cómo cambia el sentido con -ing y to",
+      "listening": "Listen for a change in meaning between the gerund and the infinitive.",
       "working": {
-        "goal": "Practicar Regret doing/to say, stop doing/to do en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I regret selling my old camera. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We regret to inform you that the road is closed. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Oír cómo cambia el sentido con -ing y to",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también At the end of the day… para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Regret doing/to say, stop doing/to do y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Regret doing/to say, stop doing/to do.",
+        "base": "“I regret selling my old camera.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We regret to inform you that the road is closed.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Listen for a change in meaning between the gerund and the infinitive.",
+        "deepen": "Rephrase the main idea using today’s language (At the end of the day…). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Regretted ignoring” looks back. “Stopped to stretch” describes a purpose. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I regret selling my old camera.",
@@ -1091,36 +1091,36 @@ window.C1_COURSE = {
       ],
       "reading": "“I regret to say the next rest area is closed,” the driver told us. We stopped to stretch at a lay-by instead. I regretted ignoring the earlier signs, but at the end of the day it was better to stop driving than push on while tired.",
       "questions": [
-        "¿Qué acción se lamenta y cuál se hace para descansar?"
+        "Which action does the speaker regret, and what did they stop to do?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Parar a descansar durante un viaje”. Usa al menos una forma de Regret doing/to say, stop doing/to do, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Stopping for a break on a road trip.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Discern: Distinguir, percibir o notar algo que no es obvio.",
-        "Cost an arm and a leg: Costar un ojo de la cara (muy caro).",
+        "Discern · notice a subtle difference.",
+        "Cost an arm and a leg · be very expensive.",
         "She later regretted not having backed up her doctoral thesis.",
-        "Verbo de reporte + objeto + infinitivo. She urged me to apply for the promotion."
+        "Reporting verb + object + infinitive · She urged me to apply for the promotion."
       ],
       "readingAnswers": [
         {
           "answer": "The speaker regrets ignoring the signs. The group pauses the journey in order to stretch.",
-          "evidence": "Regretted ignoring mira a una decisión pasada; stopped to stretch expresa propósito."
+          "evidence": "“Regretted ignoring” looks back. “Stopped to stretch” describes a purpose."
         }
       ]
     },
     {
       "day": 26,
-      "title": "Distintas versiones de una historia de barrio",
-      "focus": "Gerundio perfecto y pasivo en reported speech",
+      "title": "Different versions of a neighborhood story",
+      "focus": "Perfect and passive gerunds in reported speech",
       "lexis": "object to doing, refute",
-      "listening": "Distinguir acción, secuencia y responsable",
+      "listening": "Identify the action, its timing and the person responsible.",
       "working": {
-        "goal": "Practicar Gerundio perfecto y pasivo en reported speech en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: She denied having changed the story. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: He objected to being described as the person responsible. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Distinguir acción, secuencia y responsable",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también object to doing, refute para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Gerundio perfecto y pasivo en reported speech y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Perfect and passive gerunds in reported speech.",
+        "base": "“She denied having changed the story.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “He objected to being described as the person responsible.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Identify the action, its timing and the person responsible.",
+        "deepen": "Rephrase the main idea using today’s language (object to doing, refute). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "The flyer offers a way to check the story independently of Nora’s denial. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "She denied having changed the story.",
@@ -1135,36 +1135,36 @@ window.C1_COURSE = {
       ],
       "reading": "Nora objected to being described as the organizer of the protest. She denied having called the meeting, and a dated flyer named another organizer. That evidence helped refute the claim that Nora had invited the residents herself.",
       "questions": [
-        "¿Qué evidencia debilita la versión que señala a Nora?"
+        "What evidence weakens the account that blames Nora?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Distintas versiones de una historia de barrio”. Usa al menos una forma de Gerundio perfecto y pasivo en reported speech, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Different versions of a neighborhood story.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Envisage / Envision: Visualizar o prever una situación futura.",
-        "Cut corners: Escatimar gastos o saltarse pasos para ahorrar tiempo/dinero.",
+        "Envisage / Envision · picture a future possibility.",
+        "Cut corners · skip important steps to save time or money.",
         "Introverted individuals rarely enjoy being put on the spot.",
-        "Preposición + gerundio. The board objected to expanding operations."
+        "Preposition + gerund · The board objected to expanding operations."
       ],
       "readingAnswers": [
         {
           "answer": "The dated flyer names a different organizer, so it challenges the claim that Nora called the meeting herself.",
-          "evidence": "El volante aporta una pista comprobable más allá de la negativa de Nora."
+          "evidence": "The flyer offers a way to check the story independently of Nora’s denial."
         }
       ]
     },
     {
       "day": 27,
-      "title": "Un podcast sobre un descubrimiento histórico",
-      "focus": "Infinitivo perfecto y pasivo",
+      "title": "A podcast about a historical discovery",
+      "focus": "Perfect and passive infinitives",
       "lexis": "hypothesize, postulate",
-      "listening": "Seguir el argumento y contarlo con tus palabras",
+      "listening": "Follow the argument and restate it in your own words.",
       "working": {
-        "goal": "Practicar Infinitivo perfecto y pasivo en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The object is believed to have been buried for centuries. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The inscription appears to have been added later. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Seguir el argumento y contarlo con tus palabras",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también hypothesize, postulate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Infinitivo perfecto y pasivo y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Perfect and passive infinitives.",
+        "base": "“The object is believed to have been buried for centuries.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The inscription appears to have been added later.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the argument and restate it in your own words.",
+        "deepen": "Rephrase the main idea using today’s language (hypothesize, postulate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Appears to have been repaired” describes visible evidence without identifying an owner. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The object is believed to have been buried for centuries.",
@@ -1179,36 +1179,36 @@ window.C1_COURSE = {
       ],
       "reading": "The host hypothesized that the seal had been brought from a coastal town. It appears to have been repaired before burial. A historian postulated that it had passed through several owners, but said the repair alone was not enough to prove that.",
       "questions": [
-        "¿Qué hipótesis no se puede demostrar solo con la reparación?"
+        "Which theory cannot be proved by the repair alone?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un podcast sobre un descubrimiento histórico”. Usa al menos una forma de Infinitivo perfecto y pasivo, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A podcast about a historical discovery.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Grasp: Comprender a fondo un concepto complejo.",
-        "Hit the jackpot: Ganar la lotería / Tener un éxito enorme y repentino.",
+        "Grasp · understand a complex idea.",
+        "Hit the jackpot · have an exceptionally lucky break.",
         "The film director loathes being questioned about his personal life.",
-        "Cláusula con that. He conceded that their competitors had a superior product."
+        "That-clause · He conceded that their competitors had a superior product."
       ],
       "readingAnswers": [
         {
           "answer": "The repair does not establish that the seal passed through several owners. One owner could also have had it repaired.",
-          "evidence": "Appears to have been repaired se limita al indicio visible; no identifica a sus dueños."
+          "evidence": "“Appears to have been repaired” describes visible evidence without identifying an owner."
         }
       ]
     },
     {
       "day": 28,
-      "title": "Repaso · Decidir entre dos planes con información incompleta",
-      "focus": "Cleft + modal + cambio de registro",
-      "lexis": "Recuperar verbos y expresiones del calendario",
-      "listening": "Escuchar un diálogo, explicarlo a un amigo y escribir un resumen",
+      "title": "Review · Choosing between two plans with limited information",
+      "focus": "Clefts, modals and changes in register",
+      "lexis": "verbs and expressions from earlier lessons",
+      "listening": "Explain the conversation to a friend, then write a summary.",
       "working": {
-        "goal": "Practicar Cleft + modal + cambio de registro en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: What matters most is how strong the evidence is. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She might have overlooked one detail. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Escuchar un diálogo, explicarlo a un amigo y escribir un resumen",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también Recuperar verbos y expresiones del calendario para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de Cleft + modal + cambio de registro y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Clefts, modals and changes in register.",
+        "base": "“What matters most is how strong the evidence is.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She might have overlooked one detail.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Explain the conversation to a friend, then write a summary.",
+        "deepen": "Rephrase the main idea using today’s language (verbs and expressions from earlier lessons). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Hold” and “reserve it provisionally” express the same request in different registers. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "What matters most is how strong the evidence is.",
@@ -1224,36 +1224,36 @@ window.C1_COURSE = {
       ],
       "reading": "The cheaper room might have been booked already; the host hasn't replied. What we need is somewhere we can confirm before the train leaves. “Can you hold the other room until six?” I asked, then wrote, “Would it be possible to reserve it provisionally?”",
       "questions": [
-        "¿Por qué se reformula la petición sin cambiar el objetivo?"
+        "Why does the speaker rephrase the request while keeping the same goal?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Repaso · Decidir entre dos planes con información incompleta”. Usa al menos una forma de Cleft + modal + cambio de registro, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Review · Choosing between two plans with limited information.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Ponder: Meditar o reflexionar profundamente sobre algo.",
-        "Make ends meet: Llegar a fin de mes a nivel económico.",
+        "Ponder · think deeply about something.",
+        "Make ends meet · cover everyday expenses.",
         "The journalist wrote a book about having been detained by foreign authorities.",
-        "Cláusula con that. He insisted that we postpone the vote."
+        "That-clause · He insisted that we postpone the vote."
       ],
       "readingAnswers": [
         {
           "answer": "The written version sounds more formal, but both requests aim to hold the second room while the first remains uncertain.",
-          "evidence": "Hold y reserve it provisionally conservan la misma intención con distinto registro."
+          "evidence": "“Hold” and “reserve it provisionally” express the same request in different registers."
         }
       ]
     },
     {
       "day": 29,
-      "title": "Una salida que cambia de rumbo",
+      "title": "A change of direction",
       "focus": "come up with · fall through · call off · end up",
       "lexis": "come up with, fall through, call off, end up",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar come up with · fall through · call off · end up en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Can you come up with somewhere else to eat? Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Our camping plans fell through when it started snowing. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también come up with, fall through, call off, end up para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de come up with · fall through · call off · end up y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. come up with · fall through · call off · end up.",
+        "base": "“Can you come up with somewhere else to eat?” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Our camping plans fell through when it started snowing.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (come up with, fall through, call off, end up). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Called off” marks cancellation. “Ended up” introduces an unexpected result. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Can you come up with somewhere else to eat?",
@@ -1268,36 +1268,36 @@ window.C1_COURSE = {
       ],
       "reading": "We'd planned to meet at the park, but the concert was called off when it started raining. Our outdoor plan fell through. Maya came up with a backup plan. We ended up at her place watching an old comedy.",
       "questions": [
-        "¿Qué se canceló y qué plan surgió como respuesta?"
+        "What was canceled, and what did they plan instead?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una salida que cambia de rumbo”. Usa al menos una forma de come up with · fall through · call off · end up, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A change of direction.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Scrutinize: Examinar minuciosamente algo.",
-        "At the end of the day: Al fin y al cabo / A fin de cuentas.",
+        "Scrutinize · examine something in detail.",
+        "At the end of the day · when all factors are considered.",
         "He felt a deep sense of relief after having been cleared of all charges.",
-        "Metáforas. Dissect a problem, be a rising star, cloud the issue."
+        "Metaphors · Dissect a problem, be a rising star, cloud the issue."
       ],
       "readingAnswers": [
         {
           "answer": "The concert was called off, so Maya suggested watching a film at her place instead.",
-          "evidence": "Called off marca la cancelación; ended up presenta el resultado no previsto."
+          "evidence": "“Called off” marks cancellation. “Ended up” introduces an unexpected result."
         }
       ]
     },
     {
       "day": 30,
-      "title": "Hacer planes y cumplirlos",
+      "title": "Making plans and following through",
       "focus": "iron out · follow through · weigh up · sort out",
       "lexis": "iron out, follow through, weigh up, sort out",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar iron out · follow through · weigh up · sort out en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Let's iron out the details before we book the flights. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She said she'd help me move, and she followed through. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también iron out, follow through, weigh up, sort out para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de iron out · follow through · weigh up · sort out y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. iron out · follow through · weigh up · sort out.",
+        "base": "“Let's iron out the details before we book the flights.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She said she'd help me move, and she followed through.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (iron out, follow through, weigh up, sort out). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Arrived on Friday” is the detail that supports “followed through.” Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Let's iron out the details before we book the flights.",
@@ -1312,36 +1312,36 @@ window.C1_COURSE = {
       ],
       "reading": "We weighed up two venues and picked the smaller one. The owner agreed to iron out the timing with us if we sorted out the deposit that week. When the deposit arrived on Friday, she knew we'd followed through.",
       "questions": [
-        "¿Qué demuestra que el grupo cumplió y no solo prometió?"
+        "What shows that the group kept its promise?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Hacer planes y cumplirlos”. Usa al menos una forma de iron out · follow through · weigh up · sort out, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Making plans and following through.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Speculate: Conjeturar o teorizar sin bases firmes.",
-        "By and large: En líneas generales / Por lo general.",
+        "Speculate · suggest a possibility without firm evidence.",
+        "By and large · in general.",
         "The lost city of Atlantis is rumored to have sunk into the ocean.",
-        "Play devil's advocate · cuestionar una idea para poner a prueba sus argumentos."
+        "Play devil's advocate · test a position by arguing against it."
       ],
       "readingAnswers": [
         {
           "answer": "The deposit arrived by the agreed deadline, showing that the group acted on its promise.",
-          "evidence": "Arrived on Friday es el hecho que justifica followed through."
+          "evidence": "“Arrived on Friday” is the detail that supports “followed through.”"
         }
       ]
     },
     {
       "day": 31,
-      "title": "Cuando algo sale mal",
+      "title": "When things go wrong",
       "focus": "run into · encounter · deal with · rule out",
       "lexis": "run into, encounter, deal with, rule out",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar run into · encounter · deal with · rule out en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: We ran into a problem with our tickets at the station. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: You may encounter delays on this route. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también run into, encounter, deal with, rule out para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de run into · encounter · deal with · rule out y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. run into · encounter · deal with · rule out.",
+        "base": "“We ran into a problem with our tickets at the station.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “You may encounter delays on this route.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (run into, encounter, deal with, rule out). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“The same error that morning” points to a recurring problem. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "We ran into a problem with our tickets at the station.",
@@ -1356,36 +1356,36 @@ window.C1_COURSE = {
       ],
       "reading": "We ran into a problem with our tickets at the station. The clerk had encountered the same error that morning, so she ruled out a mistake in our booking and dealt with the faulty scanner instead.",
       "questions": [
-        "¿Por qué dejó la empleada de investigar la reserva?"
+        "Why did the employee stop investigating the reservation?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cuando algo sale mal”. Usa al menos una forma de run into · encounter · deal with · rule out, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “When things go wrong.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Alleviate: Aliviar, mitigar o atenuar un problema o dolor.",
-        "In the grand scheme of things: En el fondo / Mirando el panorama general.",
+        "Alleviate · ease pain or reduce a problem.",
+        "In the grand scheme of things · when seen in a wider context.",
         "The cyberattack is widely believed to have originated from an offshore server.",
-        "Take a leaf out of someone's book · seguir el ejemplo de alguien."
+        "Take a leaf out of someone's book · follow someone’s example."
       ],
       "readingAnswers": [
         {
           "answer": "She recognized the same error from earlier and treated the scanner as the likely source of the problem.",
-          "evidence": "The same error that morning vincula el fallo con un problema repetido."
+          "evidence": "“The same error that morning” points to a recurring problem."
         }
       ]
     },
     {
       "day": 32,
-      "title": "Una noticia difícil",
+      "title": "Difficult news",
       "focus": "face up to · cope with · overcome · acknowledge",
       "lexis": "face up to, cope with, overcome, acknowledge",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar face up to · cope with · overcome · acknowledge en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I had to face up to the fact that I couldn't afford the trip. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She's still learning to cope with living alone. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también face up to, cope with, overcome, acknowledge para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de face up to · cope with · overcome · acknowledge y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. face up to · cope with · overcome · acknowledge.",
+        "base": "“I had to face up to the fact that I couldn't afford the trip.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She's still learning to cope with living alone.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (face up to, cope with, overcome, acknowledge). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“A first step” limits the claim about what the budget achieved. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I had to face up to the fact that I couldn't afford the trip.",
@@ -1400,36 +1400,36 @@ window.C1_COURSE = {
       ],
       "reading": "When her father lost his job, Ana had to face up to the fact that he needed help. He acknowledged that he was struggling to cope with the uncertainty. They made a budget together, a first step toward overcoming the immediate shortfall.",
       "questions": [
-        "¿El presupuesto ya solucionó el problema o fue un paso inicial?"
+        "Did the budget solve the problem or mark a first step?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una noticia difícil”. Usa al menos una forma de face up to · cope with · overcome · acknowledge, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Difficult news.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Compromise: Poner en peligro o arriesgar una reputación o principio.",
-        "On the tip of my tongue: Tener algo en la punta de la lengua.",
+        "Compromise · put a principle or reputation at risk.",
+        "On the tip of my tongue · almost able to remember a word.",
         "The board decreed that the new regulations are to be implemented by midnight.",
-        "Call it a day · dar por terminada la actividad del día."
+        "Call it a day · stop working for the day."
       ],
       "readingAnswers": [
         {
           "answer": "It was a first step toward dealing with the shortfall. It did not end the uncertainty about his job.",
-          "evidence": "A first step limita lo conseguido y evita confundir avance con solución."
+          "evidence": "“A first step” limits the claim about what the budget achieved."
         }
       ]
     },
     {
       "day": 33,
-      "title": "Pequeñas tensiones entre amigos",
+      "title": "Friction between friends",
       "focus": "bring up · back down · put up with · tell off",
       "lexis": "bring up, back down, put up with, tell off",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar bring up · back down · put up with · tell off en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I didn't want to bring up the argument at dinner. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: He refused to back down, even after he saw the receipt. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también bring up, back down, put up with, tell off para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de bring up · back down · put up with · tell off y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. bring up · back down · put up with · tell off.",
+        "base": "“I didn't want to bring up the argument at dinner.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “He refused to back down, even after he saw the receipt.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (bring up, back down, put up with, tell off). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Refused to back down” separates a change of timing from a change of position. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I didn't want to bring up the argument at dinner.",
@@ -1444,36 +1444,36 @@ window.C1_COURSE = {
       ],
       "reading": "I brought up the noise after midnight. Ben told me off for mentioning it in front of our guests, but I refused to back down: I couldn't put up with another sleepless night. We agreed to finish the conversation in private.",
       "questions": [
-        "¿El acuerdo final implica que el narrador retiró la queja?"
+        "Does the final agreement mean the narrator withdrew the complaint?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Pequeñas tensiones entre amigos”. Usa al menos una forma de bring up · back down · put up with · tell off, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Friction between friends.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Detract (from): Restar valor o mérito a algo.",
-        "Once in a blue moon: Muy de vez en cuando / Una vez cada mil años.",
+        "Detract (from) · reduce the value or appeal of something.",
+        "Once in a blue moon · very rarely.",
         "This highly confidential document needs to be shredded immediately after perusal.",
-        "Hit the nail on the head · dar en el clavo."
+        "Hit the nail on the head · identify the exact issue."
       ],
       "readingAnswers": [
         {
           "answer": "No. They changed where they would discuss it, but the narrator did not withdraw the complaint.",
-          "evidence": "Refused to back down distingue ceder en el asunto de aceptar otro momento para hablar."
+          "evidence": "“Refused to back down” separates a change of timing from a change of position."
         }
       ]
     },
     {
       "day": 34,
-      "title": "Hacerse entender",
+      "title": "Making yourself understood",
       "focus": "come across · get across · stand out · catch on",
       "lexis": "come across, get across, stand out, catch on",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar come across · get across · stand out · catch on en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I hope I didn't come across as rude. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I was trying to get across how much the visit meant to me. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también come across, get across, stand out, catch on para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de come across · get across · stand out · catch on y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. come across · get across · stand out · catch on.",
+        "base": "“I hope I didn't come across as rude.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I was trying to get across how much the visit meant to me.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (come across, get across, stand out, catch on). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Once people heard how…” links understanding the proposal to its growing appeal. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I hope I didn't come across as rude.",
@@ -1488,36 +1488,36 @@ window.C1_COURSE = {
       ],
       "reading": "At first, my announcement came across as abrupt. I wanted to get across that the club needed volunteers, so I added one concrete story to make the message stand out. Once people heard how the scheme worked, the idea caught on.",
       "questions": [
-        "¿Qué hizo que la idea empezara a ganar aceptación?"
+        "What helped the idea gain acceptance?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Hacerse entender”. Usa al menos una forma de come across · get across · stand out · catch on, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Making yourself understood.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Exacerbate: Empeorar o agravar una situación ya mala.",
-        "Read between the lines: Leer entre líneas (captar el sentido oculto).",
+        "Exacerbate · make a bad situation worse.",
+        "Read between the lines · infer what someone leaves unsaid.",
         "The cathedral is documented to have been constructed over a span of two centuries.",
         "Iron out the details before you sign off on the project."
       ],
       "readingAnswers": [
         {
           "answer": "The story helped people understand what volunteering would achieve, so the idea began to gain support.",
-          "evidence": "Once people heard how… vincula entender la propuesta con que se difundiera."
+          "evidence": "“Once people heard how…” links understanding the proposal to its growing appeal."
         }
       ]
     },
     {
       "day": 35,
-      "title": "Lo que pasa después",
+      "title": "What happens next",
       "focus": "make up for · take over · do without · do away with",
       "lexis": "make up for, take over, do without, do away with",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar make up for · take over · do without · do away with en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I'll make up for missing your birthday by taking you to dinner. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Can you take over for a minute while I answer the door? No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también make up for, take over, do without, do away with para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de make up for · take over · do without · do away with y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. make up for · take over · do without · do away with.",
+        "base": "“I'll make up for missing your birthday by taking you to dinner.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Can you take over for a minute while I answer the door?” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (make up for, take over, do without, do away with). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Do without” means managing in the absence of something. “Do away with” implies deliberate removal. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I'll make up for missing your birthday by taking you to dinner.",
@@ -1532,11 +1532,11 @@ window.C1_COURSE = {
       ],
       "reading": "To make up for losing our venue, I offered to take over the booking. We could do without a stage, but we decided to do away with printed tickets only after the new venue confirmed it could scan phones.",
       "questions": [
-        "¿Qué cosa aceptaron no tener y cuál eliminaron deliberadamente?"
+        "What did they agree to do without, and what did they deliberately remove?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Lo que pasa después”. Usa al menos una forma de make up for · take over · do without · do away with, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “What happens next.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Hinder: Obstaculizar, entorpecer o retrasar el progreso.",
+        "Hinder · make progress more difficult.",
         "Advocate: Many economists advocate lowering interest rates.",
         "The missing architectural blueprints are thought to have been destroyed in the fire.",
         "Flesh out the outline before presenting it to the client."
@@ -1544,24 +1544,24 @@ window.C1_COURSE = {
       "readingAnswers": [
         {
           "answer": "They could manage without a stage. They deliberately replaced printed tickets once phone scanning was available.",
-          "evidence": "Do without expresa prescindir de algo; do away with señala eliminarlo como decisión."
+          "evidence": "“Do without” means managing in the absence of something. “Do away with” implies deliberate removal."
         }
       ]
     },
     {
       "day": 36,
-      "title": "Ponerse las pilas y descansar",
+      "title": "Getting to work and taking a break",
       "focus": "knuckle down · burn out · suck up to · lay off",
       "lexis": "knuckle down, burn out, suck up to, lay off",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar knuckle down · burn out · suck up to · lay off en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I need to knuckle down and finish studying for my exam. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I was studying every night and started to burn out. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también knuckle down, burn out, suck up to, lay off para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de knuckle down · burn out · suck up to · lay off y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. knuckle down · burn out · suck up to · lay off.",
+        "base": "“I need to knuckle down and finish studying for my exam.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I was studying every night and started to burn out.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (knuckle down, burn out, suck up to, lay off). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Knuckle down” signals commitment. “Burn out” explains the request for an adjustment. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I need to knuckle down and finish studying for my exam.",
@@ -1576,36 +1576,36 @@ window.C1_COURSE = {
       ],
       "reading": "Nina wanted to knuckle down and finish the club newsletter, but she'd been working every night and was starting to burn out. Instead of sucking up to the editor for an extension, she asked directly. He told her to lay off the late nights and send a shorter issue.",
       "questions": [
-        "¿Por qué pedir una prórroga no significa que Nina quiera evitar el trabajo?"
+        "Why doesn’t asking for an extension mean Nina wants to avoid the work?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Ponerse las pilas y descansar”. Usa al menos una forma de knuckle down · burn out · suck up to · lay off, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Getting to work and taking a break.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Jeopardize: Poner en serio peligro o riesgo (un proyecto, la salud).",
+        "Jeopardize · put something in danger.",
         "Advocate: The committee does not advocate implementing structural changes.",
         "Not only did she ace the interview, but she also negotiated a higher starting salary.",
-        "Dwell on the past · darle vueltas al pasado."
+        "Dwell on the past · keep returning to past events."
       ],
       "readingAnswers": [
         {
           "answer": "She still intends to finish the newsletter; she needs a realistic workload after working too many late nights.",
-          "evidence": "Knuckle down muestra su intención de trabajar; burn out explica por qué necesita un ajuste."
+          "evidence": "“Knuckle down” signals commitment. “Burn out” explains the request for an adjustment."
         }
       ]
     },
     {
       "day": 37,
-      "title": "Un viaje y un giro inesperado",
+      "title": "An unexpected turn on a trip",
       "focus": "embark on / upon · blunder into · bring about · carry out",
       "lexis": "embark on / upon, blunder into, bring about, carry out",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar embark on / upon · blunder into · bring about · carry out en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: They embarked on a yearlong trip across South America. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We blundered into the wrong room and interrupted a wedding rehearsal. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también embark on / upon, blunder into, bring about, carry out para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de embark on / upon · blunder into · bring about · carry out y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. embark on / upon · blunder into · bring about · carry out.",
+        "base": "“They embarked on a yearlong trip across South America.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We blundered into the wrong room and interrupted a wedding rehearsal.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (embark on / upon, blunder into, bring about, carry out). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Before carrying out” makes checking the schedule part of the decision. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "They embarked on a yearlong trip across South America.",
@@ -1620,36 +1620,36 @@ window.C1_COURSE = {
       ],
       "reading": "We embarked on a cycling trip with a printed map and blundered into a road closure. The detour brought about an unexpected change: we had time to visit a village we'd planned to skip. Before carrying out the revised plan, we checked the last ferry time.",
       "questions": [
-        "¿Por qué comprobar el ferry antes de seguir el nuevo plan?"
+        "Why check the ferry before going ahead with the new plan?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un viaje y un giro inesperado”. Usa al menos una forma de embark on / upon · blunder into · bring about · carry out, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “An unexpected turn on a trip.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Mitigate: Atenuar o reducir la severidad de un impacto negativo.",
+        "Mitigate · make the effects less severe.",
         "Contemplate: The board is contemplating expanding our operations.",
         "Barely had I closed my eyes when the alarm went off.",
-        "Phase out the old software · retirar gradualmente el software antiguo."
+        "Phase out the old software · gradually retire the old program."
       ],
       "readingAnswers": [
         {
           "answer": "The detour gave them a new opportunity, but the last ferry still limited how much time they could spend in the village.",
-          "evidence": "Before carrying out muestra que comprobar el horario forma parte de decidir si el plan es viable."
+          "evidence": "“Before carrying out” makes checking the schedule part of the decision."
         }
       ]
     },
     {
       "day": 38,
-      "title": "Una charla sobre el barrio",
+      "title": "A conversation about the neighborhood",
       "focus": "advocate · concede · contradict · refute",
       "lexis": "advocate, concede, contradict, refute",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar advocate · concede · contradict · refute en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: She advocates keeping the park open later in the summer. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I concede that the old route is shorter, but the new one is safer. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también advocate, concede, contradict, refute para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de advocate · concede · contradict · refute y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. advocate · concede · contradict · refute.",
+        "base": "“She advocates keeping the park open later in the summer.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I concede that the old route is shorter, but the new one is safer.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (advocate, concede, contradict, refute). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Some” and “most” mark the gap between an observation and a generalization. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "She advocates keeping the park open later in the summer.",
@@ -1664,36 +1664,36 @@ window.C1_COURSE = {
       ],
       "reading": "At the meeting, Luis advocated for keeping the playground open late. He conceded that some neighbors had complained about noise. But when a speaker claimed most complaints came from the playground, Luis showed records that contradicted her account and refuted the claim.",
       "questions": [
-        "¿Qué diferencia hay entre lo que Luis admite y lo que refuta?"
+        "What does Luis concede, and what does he refute?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una charla sobre el barrio”. Usa al menos una forma de advocate · concede · contradict · refute, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A conversation about the neighborhood.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Overcome: Superar o vencer un obstáculo o trauma.",
+        "Overcome · succeed despite a difficulty.",
         "Contemplate: He is seriously contemplating resigning from his post.",
         "Never before had the company faced such a severe financial crisis.",
-        "run a risk · We run the risk of missing the deadline. · Corremos el riesgo de incumplir el plazo."
+        "run a risk · We run the risk of missing the deadline."
       ],
       "readingAnswers": [
         {
           "answer": "He accepts that complaints exist but refutes the claim that most of them came from the playground.",
-          "evidence": "Some y most distinguen el hecho que admite de la generalización que cuestiona."
+          "evidence": "“Some” and “most” mark the gap between an observation and a generalization."
         }
       ]
     },
     {
       "day": 39,
-      "title": "Contar cómo funciona algo",
+      "title": "Explaining how something works",
       "focus": "demonstrate · emphasize / underline / highlight · illustrate · incorporate",
       "lexis": "demonstrate, emphasize / underline / highlight, illustrate, incorporate",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar demonstrate · emphasize / underline / highlight · illustrate · incorporate en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The instructor demonstrated how to change a bike tire. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She emphasized the need to lock the door. The empty shelves underline how quickly supplies ran out. The guide highlights the best places to stop. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también demonstrate, emphasize / underline / highlight, illustrate, incorporate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de demonstrate · emphasize / underline / highlight · illustrate · incorporate y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. demonstrate · emphasize / underline / highlight · illustrate · incorporate.",
+        "base": "“The instructor demonstrated how to change a bike tire.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She emphasized the need to lock the door. The empty shelves underline how quickly supplies ran out. The guide highlights the best places to stop.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (demonstrate, emphasize / underline / highlight, illustrate, incorporate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "The final contrast shows what the first demonstration cannot prove. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The instructor demonstrated how to change a bike tire.",
@@ -1708,36 +1708,36 @@ window.C1_COURSE = {
       ],
       "reading": "To demonstrate how the filter works, Jae poured cloudy water through it. She highlighted the clear sample, then used a diagram to illustrate which particles had been trapped. She incorporated a second sample to emphasize that clear water isn't necessarily safe to drink.",
       "questions": [
-        "¿Por qué añadió Jae una segunda muestra?"
+        "Why did Jae add a second sample?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Contar cómo funciona algo”. Usa al menos una forma de demonstrate · emphasize / underline / highlight · illustrate · incorporate, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Explaining how something works.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Trigger: Desencadenar o provocar una reacción inmediata.",
+        "Trigger · cause a response or event.",
         "Defer: The department decided to defer publishing the results.",
         "Rarely do we see this level of dedication in a junior developer.",
-        "strike a balance · We need to strike a balance between speed and accuracy. · Hay que encontrar un equilibrio entre rapidez y precisión."
+        "strike a balance · We need to strike a balance between speed and accuracy."
       ],
       "readingAnswers": [
         {
           "answer": "She wanted to prevent people from equating clear water with safe drinking water.",
-          "evidence": "The final contrast explains the limit of what the first demonstration proves."
+          "evidence": "The final contrast shows what the first demonstration cannot prove."
         }
       ]
     },
     {
       "day": 40,
-      "title": "Una explicación científica",
+      "title": "A scientific explanation",
       "focus": "hypothesize · postulate · deduce · speculate",
       "lexis": "hypothesize, postulate, deduce, speculate",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar hypothesize · postulate · deduce · speculate en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The researchers hypothesized that the birds were following the coastline. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The author postulates that the custom began as a way to mark the end of winter. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también hypothesize, postulate, deduce, speculate para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de hypothesize · postulate · deduce · speculate y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. hypothesize · postulate · deduce · speculate.",
+        "base": "“The researchers hypothesized that the birds were following the coastline.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The author postulates that the custom began as a way to mark the end of winter.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (hypothesize, postulate, deduce, speculate). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "Temperature records establish a time. Missing wind data leaves the cause uncertain. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The researchers hypothesized that the birds were following the coastline.",
@@ -1752,36 +1752,36 @@ window.C1_COURSE = {
       ],
       "reading": "The team hypothesized that the pond cooled faster because it was shallow. One researcher postulated a link with wind exposure as well. From the temperature logs they could deduce when cooling began, but without wind records they could only speculate about its cause.",
       "questions": [
-        "¿Qué pueden deducir y sobre qué solo pueden especular?"
+        "What can they deduce, and what can they only speculate about?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una explicación científica”. Usa al menos una forma de hypothesize · postulate · deduce · speculate, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A scientific explanation.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Undermine: Minar, desgastar o debilitar la autoridad o confianza.",
+        "Undermine · gradually weaken support or confidence.",
         "Defer: We cannot defer making this investment.",
         "Seldom have I experienced such exceptional customer service.",
-        "contain your anger · She struggled to contain her anger during the meeting. · Le costó contener el enojo durante la reunión."
+        "contain your anger · She struggled to contain her anger during the meeting."
       ],
       "readingAnswers": [
         {
           "answer": "They can deduce when the cooling began, but they cannot establish whether wind helped cause it.",
-          "evidence": "Los registros de temperatura aportan una hora; faltan registros del viento para atribuir una causa."
+          "evidence": "Temperature records establish a time. Missing wind data leaves the cause uncertain."
         }
       ]
     },
     {
       "day": 41,
-      "title": "Cambios en un lugar conocido",
+      "title": "Changes in a familiar place",
       "focus": "accelerate · commence · diminish · enhance",
       "lexis": "accelerate, commence, diminish, enhance",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar accelerate · commence · diminish · enhance en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The warmer weather accelerated the melting of the snow. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The ceremony will commence at noon. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también accelerate, commence, diminish, enhance para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de accelerate · commence · diminish · enhance y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. accelerate · commence · diminish · enhance.",
+        "base": "“The warmer weather accelerated the melting of the snow.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The ceremony will commence at noon.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (accelerate, commence, diminish, enhance). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Once” links relief to a change in access, which can happen before the project ends. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The warmer weather accelerated the melting of the snow.",
@@ -1796,36 +1796,36 @@ window.C1_COURSE = {
       ],
       "reading": "Work on the old square will commence in March. The council hopes to accelerate repairs before summer and enhance pedestrian access. It expects disruption to diminish once the temporary walkway opens, even though the square will still be under construction.",
       "questions": [
-        "¿Cuándo se espera que disminuyan las molestias y por qué?"
+        "When should the disruption ease, and why?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cambios en un lugar conocido”. Usa al menos una forma de accelerate · commence · diminish · enhance, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Changes in a familiar place.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Account for: Explicar el motivo de algo / Representar un porcentaje.",
+        "Account for · explain a result or make up a share of a total.",
         "Involve: Upgrading the security infrastructure involves scrutinizing every user account.",
         "Only when the data was analyzed did they realize the mistake.",
-        "bitterly disappointed · They were bitterly disappointed by the decision. · La decisión los decepcionó profundamente."
+        "bitterly disappointed · They were bitterly disappointed by the decision."
       ],
       "readingAnswers": [
         {
           "answer": "Disruption should diminish when the temporary walkway opens, because people will have an easier route through the square.",
-          "evidence": "Once relaciona la reducción de las molestias con un acceso concreto, no con el fin de las obras."
+          "evidence": "“Once” links relief to a change in access, which can happen before the project ends."
         }
       ]
     },
     {
       "day": 42,
-      "title": "Cosas que cambian según el día",
+      "title": "What changes from day to day",
       "focus": "fluctuate · vary · modify · transform",
       "lexis": "fluctuate, vary, modify, transform",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar fluctuate · vary · modify · transform en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Ticket prices fluctuate throughout the week. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The bus schedule varies depending on the day. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también fluctuate, vary, modify, transform para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de fluctuate · vary · modify · transform y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. fluctuate · vary · modify · transform.",
+        "base": "“Ticket prices fluctuate throughout the week.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The bus schedule varies depending on the day.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (fluctuate, vary, modify, transform). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Didn’t … overnight” limits the claim. The number of new sign-ups gives a measurable effect. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Ticket prices fluctuate throughout the week.",
@@ -1840,36 +1840,36 @@ window.C1_COURSE = {
       ],
       "reading": "Attendance at our market fluctuates from week to week, and stall fees vary by location. We modified the layout so the cheapest stalls were easier to find. It didn't transform the market overnight, but more first-time sellers signed up the next month.",
       "questions": [
-        "¿El autor presenta el cambio como una transformación total?"
+        "Does the author describe a complete transformation?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cosas que cambian según el día”. Usa al menos una forma de fluctuate · vary · modify · transform, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “What changes from day to day.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Bring about: Provocar, causar que algo suceda.",
+        "Bring about · cause a change.",
         "Involve: Landing a managerial position involves taking on higher stress.",
         "Only by working together can we overcome this obstacle.",
-        "blatantly obvious · The error was blatantly obvious once we checked the numbers. · El error saltaba a la vista al revisar los números."
+        "blatantly obvious · The error was blatantly obvious once we checked the numbers."
       ],
       "readingAnswers": [
         {
           "answer": "No. The new layout produced an early improvement, but it did not transform the entire market immediately.",
-          "evidence": "Didn't…overnight limita el alcance y la cifra de nuevas altas aporta un efecto concreto."
+          "evidence": "“Didn’t … overnight” limits the claim. The number of new sign-ups gives a measurable effect."
         }
       ]
     },
     {
       "day": 43,
-      "title": "Hacer que algo funcione mejor",
+      "title": "Making a process work better",
       "focus": "implement · maximize / minimize · phase out · account for",
       "lexis": "implement, maximize / minimize, phase out, account for",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar implement · maximize / minimize · phase out · account for en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The city implemented a new bus schedule in June. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Open the curtains to maximize natural light. Leave early to minimize the risk of missing your flight. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también implement, maximize / minimize, phase out, account for para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de implement · maximize / minimize · phase out · account for y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. implement · maximize / minimize · phase out · account for.",
+        "base": "“The city implemented a new bus schedule in June.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Open the curtains to maximize natural light. Leave early to minimize the risk of missing your flight.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (implement, maximize / minimize, phase out, account for). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Once riders had switched” places removal at the end of a transition. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The city implemented a new bus schedule in June.",
@@ -1884,36 +1884,36 @@ window.C1_COURSE = {
       ],
       "reading": "The city implemented a new bus timetable to maximize connections and minimize long waits. It kept both evening routes for a month to account for workers on late shifts, then phased out the older route once riders had switched.",
       "questions": [
-        "¿Por qué mantuvo las dos rutas al principio?"
+        "Why were both routes kept at first?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Hacer que algo funcione mejor”. Usa al menos una forma de implement · maximize / minimize · phase out · account for, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Making a process work better.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Carry out: Llevar a cabo, ejecutar (un experimento, orden, tarea).",
+        "Carry out · perform a task or investigation.",
         "Postpone: They had to postpone launching the new software.",
         "Little did they know that the project was about to be canceled.",
-        "virtually impossible · It was virtually impossible to hear over the radio. · Era prácticamente imposible oír por la radio."
+        "virtually impossible · It was virtually impossible to hear over the radio."
       ],
       "readingAnswers": [
         {
           "answer": "The city wanted to account for late-shift workers and give them time to switch before removing the older route.",
-          "evidence": "Once riders had switched convierte la retirada en el último paso de una transición."
+          "evidence": "“Once riders had switched” places removal at the end of a transition."
         }
       ]
     },
     {
       "day": 44,
-      "title": "Pensar antes de decidir",
+      "title": "Thinking before deciding",
       "focus": "assess / evaluate · contemplate · ponder · scrutinize",
       "lexis": "assess / evaluate, contemplate, ponder, scrutinize",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar assess / evaluate · contemplate · ponder · scrutinize en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The mechanic assessed the damage. We evaluated three routes before choosing one. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I'm contemplating taking a year off to travel. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también assess / evaluate, contemplate, ponder, scrutinize para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de assess / evaluate · contemplate · ponder · scrutinize y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. assess / evaluate · contemplate · ponder · scrutinize.",
+        "base": "“The mechanic assessed the damage. We evaluated three routes before choosing one.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I'm contemplating taking a year off to travel.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (assess / evaluate, contemplate, ponder, scrutinize). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“A smaller change” shows how the review opened up a less disruptive option. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The mechanic assessed the damage. We evaluated three routes before choosing one.",
@@ -1928,36 +1928,36 @@ window.C1_COURSE = {
       ],
       "reading": "We contemplated moving the book club online. To assess the idea, we evaluated attendance records and scrutinized the dates when people dropped out. That made us ponder a smaller change: starting later rather than abandoning in-person meetings.",
       "questions": [
-        "¿Por qué contemplan cambiar la hora en vez de pasar a reuniones virtuales?"
+        "Why consider changing the meeting time instead of moving online?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Pensar antes de decidir”. Usa al menos una forma de assess / evaluate · contemplate · ponder · scrutinize, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Thinking before deciding.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Come up with: Idear o proponer (una idea, plan o solución).",
+        "Come up with · think of a solution or idea.",
         "Postpone: The government has postponed adjusting the tax rates.",
         "Under no circumstances should you share your password.",
-        "Notwithstanding introduce una concesión en un registro formal. Notwithstanding the costs, the project was a success. A pesar de los costos, el proyecto fue un éxito."
+        "Formal concession · Notwithstanding the costs, the project was a success."
       ],
       "readingAnswers": [
         {
           "answer": "Reviewing the attendance patterns gave them a reason to consider timing as the problem rather than the meeting format.",
-          "evidence": "A smaller change indica que la revisión les permitió considerar una alternativa menos drástica."
+          "evidence": "“A smaller change” shows how the review opened up a less disruptive option."
         }
       ]
     },
     {
       "day": 45,
-      "title": "Notar lo que no es evidente",
+      "title": "Noticing what isn’t obvious",
       "focus": "discern · grasp · envisage / envision · detract from",
       "lexis": "discern, grasp, envisage / envision, detract from",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar discern · grasp · envisage / envision · detract from en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I could barely discern the words over the music. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: It took a second to grasp why everyone was laughing. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también discern, grasp, envisage / envision, detract from para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de discern · grasp · envisage / envision · detract from y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. discern · grasp · envisage / envision · detract from.",
+        "base": "“I could barely discern the words over the music.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “It took a second to grasp why everyone was laughing.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (discern, grasp, envisage / envision, detract from). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "Difficulty with the map motivates the change. “Detract from” points to what could be lost. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I could barely discern the words over the music.",
@@ -1972,36 +1972,36 @@ window.C1_COURSE = {
       ],
       "reading": "At first, I couldn't discern why visitors rushed past the exhibit. Once I grasped that the map was hard to read, I could envisage a simpler route. We kept the original lighting because a brighter display might detract from the atmosphere.",
       "questions": [
-        "¿Qué cambio quiere hacer y qué efecto quiere evitar?"
+        "What change does the speaker want, and what effect do they want to avoid?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Notar lo que no es evidente”. Usa al menos una forma de discern · grasp · envisage / envision · detract from, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Noticing what isn’t obvious.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Deal with: Lidiar con, gestionar o tratar un asunto.",
+        "Deal with · take action to handle a problem.",
         "Resent: The senior staff resented being excluded from the process.",
         "On no account should you sign a contract without reading the fine print.",
-        "Furthermore añade un argumento y encaja bien en escritura formal. The system is outdated. Furthermore, it poses a serious security risk. El sistema está obsoleto. Además, representa un riesgo grave de seguridad."
+        "Adding a point · The system is outdated. Furthermore, it poses a serious security risk."
       ],
       "readingAnswers": [
         {
           "answer": "The narrator wants a clearer route without changing lighting that contributes to the atmosphere.",
-          "evidence": "La dificultad del mapa explica el cambio; detract from identifica lo que podría perderse con otra intervención."
+          "evidence": "Difficulty with the map motivates the change. “Detract from” points to what could be lost."
         }
       ]
     },
     {
       "day": 46,
-      "title": "Una dificultad y sus consecuencias",
+      "title": "A problem and its consequences",
       "focus": "alleviate · compromise · exacerbate · hinder",
       "lexis": "alleviate, compromise, exacerbate, hinder",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar alleviate · compromise · exacerbate · hinder en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: A short walk can help alleviate stress. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Sharing that password could compromise your privacy. We compromised on where to eat. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también alleviate, compromise, exacerbate, hinder para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de alleviate · compromise · exacerbate · hinder y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. alleviate · compromise · exacerbate · hinder.",
+        "base": "“A short walk can help alleviate stress.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Sharing that password could compromise your privacy. We compromised on where to eat.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (alleviate, compromise, exacerbate, hinder). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“But” introduces an unintended consequence of using that pickup point. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "A short walk can help alleviate stress.",
@@ -2016,36 +2016,36 @@ window.C1_COURSE = {
       ],
       "reading": "Adding an extra shuttle could alleviate crowding, but using the narrow lane might compromise pedestrian safety. Roadworks already hinder access, and sending more vehicles through the lane could exacerbate the problem. The organizers looked for a wider pickup point.",
       "questions": [
-        "¿Por qué la idea del transporte adicional necesita otro punto de recogida?"
+        "Why would the extra transportation need a different pickup point?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una dificultad y sus consecuencias”. Usa al menos una forma de alleviate · compromise · exacerbate · hinder, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A problem and its consequences.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Face up to: Afrontar y aceptar una realidad difícil.",
+        "Face up to · accept an uncomfortable reality.",
         "Resent: She resented having to justify her hours to a new manager.",
         "At no time did she imply that the results were guaranteed.",
-        "Conversely presenta una relación inversa. Higher demand can drive prices up. Conversely, weaker demand can push them down. Una mayor demanda puede subir los precios. A la inversa, una demanda más débil puede bajarlos."
+        "Reversing the relationship · Higher demand can drive prices up. Conversely, weaker demand can push them down."
       ],
       "readingAnswers": [
         {
           "answer": "An extra shuttle may ease crowding, but the narrow lane would make pedestrian access and safety worse.",
-          "evidence": "But introduce un efecto negativo de la solución si se aplica en ese lugar."
+          "evidence": "“But” introduces an unintended consequence of using that pickup point."
         }
       ]
     },
     {
       "day": 47,
-      "title": "Riesgo, confianza y prevención",
+      "title": "Risk, trust and prevention",
       "focus": "jeopardize · mitigate · trigger · undermine",
       "lexis": "jeopardize, mitigate, trigger, undermine",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar jeopardize · mitigate · trigger · undermine en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: One missed connection could jeopardize the rest of the trip. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The town planted trees to mitigate the effects of extreme heat. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también jeopardize, mitigate, trigger, undermine para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de jeopardize · mitigate · trigger · undermine y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. jeopardize · mitigate · trigger · undermine.",
+        "base": "“One missed connection could jeopardize the rest of the trip.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The town planted trees to mitigate the effects of extreme heat.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (jeopardize, mitigate, trigger, undermine). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Undermine confidence” names an indirect consequence of the drill. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "One missed connection could jeopardize the rest of the trip.",
@@ -2060,36 +2060,36 @@ window.C1_COURSE = {
       ],
       "reading": "Publishing an untested alarm plan could jeopardize the event. False alarms might trigger unnecessary evacuations and undermine confidence in the staff. To mitigate the risk, the organizers ran a drill before explaining the plan to visitors.",
       "questions": [
-        "¿Qué riesgo intenta reducir el simulacro además de una evacuación innecesaria?"
+        "Besides an unnecessary evacuation, what risk is the drill meant to reduce?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Riesgo, confianza y prevención”. Usa al menos una forma de jeopardize · mitigate · trigger · undermine, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Risk, trust and prevention.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Fall through: Fracasar, no materializarse (un plan, trato o negocio).",
+        "Fall through · fail to happen as planned.",
         "Claim: The new startup claims to possess a revolutionary algorithm.",
         "Had I known you were coming, I would have prepared the guest room.",
-        "Granted reconoce un punto antes de matizarlo. Granted, the initial investment is high, but the long-term returns could justify it. Es cierto que la inversión inicial es alta, pero el rendimiento a largo plazo podría justificarla."
+        "Concede a point before qualifying it · Granted, the initial investment is high, but the long-term returns could justify it."
       ],
       "readingAnswers": [
         {
           "answer": "It helps prevent people from losing trust in the staff because of repeated false alarms.",
-          "evidence": "Undermine confidence señala una consecuencia indirecta, distinta del traslado físico de personas."
+          "evidence": "“Undermine confidence” names an indirect consequence of the drill."
         }
       ]
     },
     {
       "day": 48,
-      "title": "Un festival aplazado",
+      "title": "A postponed festival",
       "focus": "defer · postpone · involve · resent",
       "lexis": "defer, postpone, involve, resent",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar defer · postpone · involve · resent en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The organizers deferred announcing the lineup until Friday. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We postponed leaving until the rain let up. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también defer, postpone, involve, resent para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de defer · postpone · involve · resent y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. defer · postpone · involve · resent.",
+        "base": "“The organizers deferred announcing the lineup until Friday.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We postponed leaving until the rain let up.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (defer, postpone, involve, resent). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Postpone” applies to the event. “Defer” applies to the decision. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The organizers deferred announcing the lineup until Friday.",
@@ -2104,81 +2104,81 @@ window.C1_COURSE = {
       ],
       "reading": "Heavy winds forced us to postpone the festival. The board deferred its decision on refunds until the new date was confirmed. That involved asking stallholders about their availability, but some resented having to wait for an answer.",
       "questions": [
-        "¿Qué se aplazó y por qué la decisión sobre reembolsos quedó pendiente?"
+        "What was postponed, and why did the refund decision have to wait?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un festival aplazado”. Usa al menos una forma de defer · postpone · involve · resent, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “A postponed festival.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Follow through: Llevar algo a término, cumplir una promesa o plan.",
+        "Follow through · do what you said you would do.",
         "Claim: He claims to know the politician personally.",
         "Should you require further assistance, please contact us.",
-        "Afirmación directa. This will cause a problem."
+        "Direct claim · This will cause a problem."
       ],
       "readingAnswers": [
         {
           "answer": "The festival moved to a later date, while the board put off deciding on refunds until it knew whether stallholders could attend.",
-          "evidence": "Postpone se refiere al evento; defer se refiere a la decisión."
+          "evidence": "“Postpone” applies to the event. “Defer” applies to the decision."
         }
       ]
     },
     {
       "day": 49,
-      "title": "Lo que prometes y lo que logras",
+      "title": "Promises and results",
       "focus": "claim · endeavour / endeavor · manage · strive · vow",
       "lexis": "claim, endeavour / endeavor, manage, strive, vow",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar claim · endeavour / endeavor · manage · strive · vow en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: He claims to know a shortcut to the beach. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We will endeavor to reply within two days. [Formal. En conversación, try to.] No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también claim, endeavour / endeavor, manage, strive, vow para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de claim · endeavour / endeavor · manage · strive · vow y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. claim · endeavour / endeavor · manage · strive · vow.",
+        "base": "“He claims to know a shortcut to the beach.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We will endeavor to reply within two days.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (claim, endeavour / endeavor, manage, strive, vow). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Managed” marks a result. “Are still striving” marks an ongoing effort. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "He claims to know a shortcut to the beach.",
-        "We will endeavor to reply within two days. [Formal. En conversación, try to.]",
+        "We will endeavor to reply within two days. [Formal. In conversation, use “try to.”]",
         "I managed to catch the last train.",
         "I strive to keep my promises, even when it's inconvenient.",
         "After missing the flight, we vowed to leave earlier next time."
       ],
       "shadowing": [
         "He claims to know a shortcut to the beach.",
-        "We will endeavor to reply within two days. [Formal. En conversación, try to.]",
+        "We will endeavor to reply within two days. [Formal. In conversation, use “try to.”]",
         "I managed to catch the last train."
       ],
       "reading": "The organizer claimed the hall would be ready on Friday and vowed to tell us if anything changed. The crew endeavoured to finish early and managed to open on time, although they are still striving to improve the lighting.",
       "questions": [
-        "¿Qué se logró y qué sigue siendo un esfuerzo en curso?"
+        "What did they achieve, and what are they still working toward?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Lo que prometes y lo que logras”. Usa al menos una forma de claim · endeavour / endeavor · manage · strive · vow, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Promises and results.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Iron out: Resolver o pulir pequeños detalles o desacuerdos.",
+        "Iron out · resolve small remaining problems.",
         "Endeavour: Our representatives endeavour to resolve all complaints quickly.",
         "Were he my employee, I would address the issue immediately.",
-        "Probabilidad alta. This is highly likely to cause a problem."
+        "Strong likelihood · This is highly likely to cause a problem."
       ],
       "readingAnswers": [
         {
           "answer": "They managed to open on time, but improving the lighting remains an ongoing effort.",
-          "evidence": "Managed indica logro; are still striving indica un objetivo todavía pendiente."
+          "evidence": "“Managed” marks a result. “Are still striving” marks an ongoing effort."
         }
       ]
     },
     {
       "day": 50,
-      "title": "Un verbo, dos sentidos",
+      "title": "One verb, two meanings",
       "focus": "mean · regret · go on · propose · stop",
       "lexis": "mean, regret, go on, propose, stop",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar mean · regret · go on · propose · stop en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Taking the early train means getting up at five. I meant to text you, but I forgot. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I regret selling my guitar. We regret to inform you that tonight's show has been canceled. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también mean, regret, go on, propose, stop para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de mean · regret · go on · propose · stop y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. mean · regret · go on · propose · stop.",
+        "base": "“Taking the early train means getting up at five. I meant to text you, but I forgot.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I regret selling my guitar. We regret to inform you that tonight's show has been canceled.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (mean, regret, go on, propose, stop). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Meant to stop by” expresses intent. “Meant missing” describes a consequence. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Taking the early train means getting up at five. I meant to text you, but I forgot.",
@@ -2194,36 +2194,36 @@ window.C1_COURSE = {
       ],
       "reading": "“I meant to stop by early,” said Al, “but helping at the door meant missing the opening.” He regretted arriving late. After the talk, he went on to propose a shorter introduction next time, then stopped to thank the volunteers.",
       "questions": [
-        "¿Qué significa mean en cada una de las dos primeras partes?"
+        "How does the meaning of “mean” change between its first two uses?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Un verbo, dos sentidos”. Usa al menos una forma de mean · regret · go on · propose · stop, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “One verb, two meanings.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Look into: Investigar, examinar a fondo un asunto.",
+        "Look into · investigate.",
         "Endeavour: The institution will always endeavour to protect members' privacy.",
         "What ruined the negotiation was his arrogant attitude.",
-        "Impresión preliminar. It would appear that this could lead to complications."
+        "First impression · It would appear that this could lead to complications."
       ],
       "readingAnswers": [
         {
           "answer": "He intended to arrive early, but helping at the door had the consequence of making him miss the opening.",
-          "evidence": "Meant to stop by expresa intención; meant missing expresa consecuencia."
+          "evidence": "“Meant to stop by” expresses intent. “Meant missing” describes a consequence."
         }
       ]
     },
     {
       "day": 51,
-      "title": "Acostumbrarse a un lugar",
+      "title": "Getting used to a place",
       "focus": "be used to · get used to · look forward to · object to · with a view to",
       "lexis": "be used to, get used to, look forward to, object to, with a view to",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar be used to · get used to · look forward to · object to · with a view to en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I'm used to hearing traffic at night. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: It took a while to get used to driving on the left. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también be used to, get used to, look forward to, object to, with a view to para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de be used to · get used to · look forward to · object to · with a view to y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. be used to · get used to · look forward to · object to · with a view to.",
+        "base": "“I'm used to hearing traffic at night.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “It took a while to get used to driving on the left.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (be used to, get used to, look forward to, object to, with a view to). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Though” introduces the objection that remains after the adjustment. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I'm used to hearing traffic at night.",
@@ -2239,36 +2239,36 @@ window.C1_COURSE = {
       ],
       "reading": "I was used to working late, so getting used to the village's early closing times took a while. I rented a bicycle with a view to shopping before work. I look forward to quieter evenings now, though I still object to having no bus after nine.",
       "questions": [
-        "¿Qué muestra que adaptarse no implica estar de acuerdo con todo?"
+        "What shows that getting used to a place does not mean agreeing with everything?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Acostumbrarse a un lugar”. Usa al menos una forma de be used to · get used to · look forward to · object to · with a view to, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Getting used to a place.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Rule out: Descartar una posibilidad.",
+        "Rule out · eliminate a possibility.",
         "Manage: The legal team managed to iron out the discrepancies.",
         "What the team needs right now is clear leadership.",
-        "Conclusión basada en evidencia. The evidence suggests that the change reduced delays."
+        "Conclusion based on evidence · The evidence suggests that the change reduced delays."
       ],
       "readingAnswers": [
         {
           "answer": "The narrator has adjusted to earlier hours and enjoys quiet evenings, but still objects to the lack of a late bus.",
-          "evidence": "Though marca la objeción que permanece después de la adaptación."
+          "evidence": "“Though” introduces the objection that remains after the adjustment."
         }
       ]
     },
     {
       "day": 52,
-      "title": "Cuando algo cuesta o deja de valer la pena",
+      "title": "When it’s no longer worth the effort",
       "focus": "have difficulty / have trouble · it's no good / it's no use · there is no point in",
       "lexis": "have difficulty / have trouble, it's no good / it's no use, there is no point in",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar have difficulty / have trouble · it's no good / it's no use · there is no point in en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I had difficulty understanding the announcement. I had trouble finding the entrance. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: It's no good calling him now. It's no use looking for the keys here. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también have difficulty / have trouble, it's no good / it's no use, there is no point in para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de have difficulty / have trouble · it's no good / it's no use · there is no point in y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. have difficulty / have trouble · it's no good / it's no use · there is no point in.",
+        "base": "“I had difficulty understanding the announcement. I had trouble finding the entrance.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “It's no good calling him now. It's no use looking for the keys here.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (have difficulty / have trouble, it's no good / it's no use, there is no point in). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“It was no use” and “there was no point in” rule out two actions for different reasons. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I had difficulty understanding the announcement. I had trouble finding the entrance.",
@@ -2282,36 +2282,36 @@ window.C1_COURSE = {
       ],
       "reading": "I had trouble following the walking route because several signs were missing. It was no use guessing which path to take, and there was no point in pressing on after dark. We turned back and asked for a map the next morning.",
       "questions": [
-        "¿Qué hace que seguir caminando deje de valer la pena?"
+        "At what point does it stop being worth walking farther?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cuando algo cuesta o deja de valer la pena”. Usa al menos una forma de have difficulty / have trouble · it's no good / it's no use · there is no point in, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “When it’s no longer worth the effort.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Run into / Encounter: Toparse con (un problema o dificultad).",
+        "Run into / Encounter · meet or experience something unexpectedly.",
         "Manage: The logistics team managed to deliver the cargo on time.",
         "What I love about working here is the flexibility.",
-        "Suposición extendida. It is widely assumed that the change will reduce delays."
+        "Common assumption · It is widely assumed that the change will reduce delays."
       ],
       "readingAnswers": [
         {
           "answer": "Missing signs made guessing unreliable, and darkness made continuing even less useful.",
-          "evidence": "It was no use y there was no point in descartan dos acciones distintas por razones concretas."
+          "evidence": "“It was no use” and “there was no point in” rule out two actions for different reasons."
         }
       ]
     },
     {
       "day": 53,
-      "title": "Casa, amigos y conversación",
+      "title": "Home, friends and conversation",
       "focus": "move over · catch up with · keep up with · check on · look into",
       "lexis": "move over, catch up with, keep up with, check on, look into",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar move over · catch up with · keep up with · check on · look into en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Could you move over a little so I can sit down? Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I met her for coffee to catch up with her. I ran to catch up with the group. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también move over, catch up with, keep up with, check on, look into para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de move over · catch up with · keep up with · check on · look into y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. move over · catch up with · keep up with · check on · look into.",
+        "base": "“Could you move over a little so I can sit down?” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I met her for coffee to catch up with her. I ran to catch up with the group.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (move over, catch up with, keep up with, check on, look into). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Check on” focuses on a person. “Look into” introduces an investigation. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Could you move over a little so I can sit down?",
@@ -2327,36 +2327,36 @@ window.C1_COURSE = {
       ],
       "reading": "“Move over so I can sit down,” said Bea. We'd arranged to catch up, but I couldn't keep up with her account of the leak. I offered to check on the downstairs neighbor while she looked into who could repair the pipe.",
       "questions": [
-        "¿Qué divide el grupo entre dos personas y por qué?"
+        "What task do two people split, and why?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Casa, amigos y conversación”. Usa al menos una forma de move over · catch up with · keep up with · check on · look into, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Home, friends and conversation.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Sort out: Solucionar, organizar o poner en orden un problema.",
+        "Sort out · resolve a problem or organize details.",
         "Strive: As an organization, we strive to enhance the quality of life.",
         "What bothers me the most is his lack of punctuality.",
-        "Informal, con un compañero · We need to sort out why these numbers don't match."
+        "Informal, with a colleague · We need to sort out why these numbers don't match."
       ],
       "readingAnswers": [
         {
           "answer": "One person checks whether the neighbor is all right while the other finds out who can repair the pipe.",
-          "evidence": "Check on se centra en la persona; look into abre una investigación sobre la reparación."
+          "evidence": "“Check on” focuses on a person. “Look into” introduces an investigation."
         }
       ]
     },
     {
       "day": 54,
-      "title": "Cuando se corta algo o se atasca",
+      "title": "When things cut out or back up",
       "focus": "switch over to · cut out · go down · back up · run low on",
       "lexis": "switch over to, cut out, go down, back up, run low on",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar switch over to · cut out · go down · back up · run low on en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Let's switch over to the other channel. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The sound kept cutting out. I cut out sugary drinks for a month. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también switch over to, cut out, go down, back up, run low on para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de switch over to · cut out · go down · back up · run low on y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. switch over to · cut out · go down · back up · run low on.",
+        "base": "“Let's switch over to the other channel.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The sound kept cutting out. I cut out sugary drinks for a month.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (switch over to, cut out, go down, back up, run low on). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Kept cutting out” signals a recurring fault. “Run low on” adds a practical limit. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Let's switch over to the other channel.",
@@ -2372,42 +2372,42 @@ window.C1_COURSE = {
       ],
       "reading": "Our internet went down halfway through the meeting, so I switched over to my phone. The audio kept cutting out, and requests began to back up in the chat. When the phone started to run low on power, I sent everyone the notes instead.",
       "questions": [
-        "¿Por qué cambiar al teléfono no bastó?"
+        "Why wasn’t switching to the phone enough?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Cuando se corta algo o se atasca”. Usa al menos una forma de switch over to · cut out · go down · back up · run low on, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “When things cut out or back up.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Weigh up: Sopesar las ventajas y desventajas de algo.",
+        "Weigh up · consider the advantages and drawbacks.",
         "Strive: Educators must strive to accommodate diverse learning styles.",
         "It was Julia who came up with the winning strategy.",
-        "Estándar, en una reunión · We need to resolve the difference between the two reports."
+        "Neutral, in a meeting · We need to resolve the difference between the two reports."
       ],
       "readingAnswers": [
         {
           "answer": "The phone connection still interrupted the audio, and the battery was running low, so sending notes was more reliable.",
-          "evidence": "Kept cutting out marca un problema repetido; run low on añade un límite práctico."
+          "evidence": "“Kept cutting out” signals a recurring fault. “Run low on” adds a practical limit."
         }
       ]
     },
     {
       "day": 55,
-      "title": "Preparativos y verbos con usos específicos",
+      "title": "Preparation and specialized uses of verbs",
       "focus": "seal · spare · backfill · claw back / claw back a bid",
       "lexis": "seal, spare, backfill, claw back / claw back a bid",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar seal · spare · backfill · claw back / claw back a bid en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Seal the bag so the chips stay fresh. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Can you spare a minute? We've got a spare key if you need one. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también seal, spare, backfill, claw back / claw back a bid para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de seal · spare · backfill · claw back / claw back a bid y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. seal · spare · backfill · claw back / claw back a bid.",
+        "base": "“Seal the bag so the chips stay fresh.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Can you spare a minute? We've got a spare key if you need one.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (seal, spare, backfill, claw back / claw back a bid). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Claw back” means recovering money already lost. The deadline is the condition. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Seal the bag so the chips stay fresh.",
         "Can you spare a minute? We've got a spare key if you need one.",
         "The crew backfilled the trench after laying the pipe. The library is hiring someone to backfill the vacant position.",
-        "The airline clawed back the refund after finding a duplicate payment. For the site-specific phrase claw back a bid, retain the original wording and confirm what bid refers to from a real example before teaching a definition."
+        "The airline clawed back the refund after finding a duplicate payment. Claw back a bid."
       ],
       "shadowing": [
         "Seal the bag so the chips stay fresh.",
@@ -2416,36 +2416,36 @@ window.C1_COURSE = {
       ],
       "reading": "Before we sealed the crates, I asked the team to spare one for the display. We needed to backfill a vacant shift to finish packing. If we met the pickup deadline, we could claw back part of the deposit we'd lost when we changed the booking.",
       "questions": [
-        "¿Qué beneficio depende de cubrir el turno y terminar a tiempo?"
+        "What benefit depends on covering the shift and finishing on time?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Preparativos y verbos con usos específicos”. Usa al menos una forma de seal · spare · backfill · claw back / claw back a bid, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Preparation and specialized uses of verbs.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Blunder into: Meterse en un problema por pura torpeza.",
+        "Blunder into · enter a situation by mistake.",
         "Vow: The newly elected mayor vowed to alleviate traffic congestion.",
         "It is the lack of communication that causes most of our internal issues.",
-        "Formal, en un informe · We need to identify the cause of the discrepancy and reconcile the figures."
+        "Formal, in a report · We need to identify the cause of the discrepancy and reconcile the figures."
       ],
       "readingAnswers": [
         {
           "answer": "Meeting the pickup deadline would allow them to recover part of the deposit.",
-          "evidence": "Claw back se refiere a recuperar dinero ya perdido; la condición es cumplir el plazo."
+          "evidence": "“Claw back” means recovering money already lost. The deadline is the condition."
         }
       ]
     },
     {
       "day": 56,
-      "title": "Reseñas y conversación",
+      "title": "Reviews and conversation",
       "focus": "dwell on · flesh out · sign off on · catch on",
       "lexis": "dwell on, flesh out, sign off on, catch on",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar dwell on · flesh out · sign off on · catch on en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Let's not dwell on what went wrong. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The story has a good ending, but you need to flesh out the characters. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también dwell on, flesh out, sign off on, catch on para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de dwell on · flesh out · sign off on · catch on y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. dwell on · flesh out · sign off on · catch on.",
+        "base": "“Let's not dwell on what went wrong.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The story has a good ending, but you need to flesh out the characters.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (dwell on, flesh out, sign off on, catch on). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Before she could sign off on it” introduces the requirement for approval. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Let's not dwell on what went wrong.",
@@ -2460,36 +2460,36 @@ window.C1_COURSE = {
       ],
       "reading": "The editor didn't want the review to dwell on the weak opening. She asked me to flesh out the argument about the ending before she could sign off on it. She thought the film might catch on if readers understood what made it distinctive.",
       "questions": [
-        "¿Qué tiene que ocurrir antes de que la editora apruebe la reseña?"
+        "What needs to happen before the editor signs off on the review?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Reseñas y conversación”. Usa al menos una forma de dwell on · flesh out · sign off on · catch on, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Reviews and conversation.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Burn out: Quedarse exhausto o quemado por exceso de trabajo.",
+        "Burn out · become exhausted from sustained pressure.",
         "Vow: Activists have vowed to fight the new legislation.",
         "It was only yesterday that I found out about the merger.",
-        "To be perfectly honest, … introduce una opinión franca. Puede sonar directo según el tono."
+        "“To be perfectly honest…” signals a frank opinion. Tone matters."
       ],
       "readingAnswers": [
         {
           "answer": "The writer needs to develop the argument about the ending rather than spend more space on the opening.",
-          "evidence": "Before she could sign off on it hace explícito el requisito para aprobarla."
+          "evidence": "“Before she could sign off on it” introduces the requirement for approval."
         }
       ]
     },
     {
       "day": 57,
-      "title": "Diferencias de opinión",
+      "title": "Differences of opinion",
       "focus": "be on the same page / see eye to eye · agree to disagree · play devil's advocate · hit the nail on the head",
       "lexis": "be on the same page / see eye to eye, agree to disagree, play devil's advocate, hit the nail on the head",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar be on the same page / see eye to eye · agree to disagree · play devil's advocate · hit the nail on the head en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Let's make sure we're on the same page about when to leave. We don't always see eye to eye on money. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: We clearly have different tastes, so let's agree to disagree. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también be on the same page / see eye to eye, agree to disagree, play devil's advocate, hit the nail on the head para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de be on the same page / see eye to eye · agree to disagree · play devil's advocate · hit the nail on the head y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. be on the same page / see eye to eye · agree to disagree · play devil's advocate · hit the nail on the head.",
+        "base": "“Let's make sure we're on the same page about when to leave. We don't always see eye to eye on money.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “We clearly have different tastes, so let's agree to disagree.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (be on the same page / see eye to eye, agree to disagree, play devil's advocate, hit the nail on the head). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“On the same page” signals broad agreement. “Agreed to disagree” sets a boundary. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Let's make sure we're on the same page about when to leave. We don't always see eye to eye on money.",
@@ -2504,80 +2504,80 @@ window.C1_COURSE = {
       ],
       "reading": "We were on the same page about cutting costs, though we didn't see eye to eye on closing early. I played devil's advocate and asked who would lose access. Rae hit the nail on the head: the late slot mattered most to shift workers. We agreed to disagree about weekends.",
       "questions": [
-        "¿En qué coincidían y qué desacuerdo decidieron dejar abierto?"
+        "Where did they agree, and which disagreement did they leave open?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Diferencias de opinión”. Usa al menos una forma de be on the same page / see eye to eye · agree to disagree · play devil's advocate · hit the nail on the head, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Differences of opinion.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Call off: Cancelar un evento o actividad programada.",
+        "Call off · cancel a planned event.",
         "Mean + -ing: Accepting this promotion will mean relocating to Geneva.",
         "It was the marketing campaign that triggered the sudden spike in sales.",
-        "At the end of the day, it comes down to … resume el factor decisivo. Encaja en conversación."
+        "“At the end of the day, it comes down to…” names the deciding factor."
       ],
       "readingAnswers": [
         {
           "answer": "They agreed on reducing costs but left the weekend hours unresolved.",
-          "evidence": "On the same page identifica el acuerdo general; agreed to disagree delimita el desacuerdo que queda."
+          "evidence": "“On the same page” signals broad agreement. “Agreed to disagree” sets a boundary."
         }
       ]
     },
     {
       "day": 58,
-      "title": "Esfuerzo y ánimo",
+      "title": "Effort and encouragement",
       "focus": "burn the midnight oil / go the extra mile · hit the ground running · keep your chin up / pull your socks up · take a leaf out of someone's book",
       "lexis": "burn the midnight oil / go the extra mile, hit the ground running, keep your chin up / pull your socks up, take a leaf out of someone's book",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar burn the midnight oil / go the extra mile · hit the ground running · keep your chin up / pull your socks up · take a leaf out of someone's book en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: I burned the midnight oil finishing my essay. Our host went the extra mile and picked us up at the station. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: She studied the route the night before so she could hit the ground running on her first day as a guide. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también burn the midnight oil / go the extra mile, hit the ground running, keep your chin up / pull your socks up, take a leaf out of someone's book para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de burn the midnight oil / go the extra mile · hit the ground running · keep your chin up / pull your socks up · take a leaf out of someone's book y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. burn the midnight oil / go the extra mile · hit the ground running · keep your chin up / pull your socks up · take a leaf out of someone's book.",
+        "base": "“I burned the midnight oil finishing my essay. Our host went the extra mile and picked us up at the station.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “She studied the route the night before so she could hit the ground running on her first day as a guide.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (burn the midnight oil / go the extra mile, hit the ground running, keep your chin up / pull your socks up, take a leaf out of someone's book). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Without having to go the extra mile” points to avoiding unnecessary effort. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "I burned the midnight oil finishing my essay. Our host went the extra mile and picked us up at the station.",
         "She studied the route the night before so she could hit the ground running on her first day as a guide.",
-        "Keep your chin up. You'll get another chance. The coach told us to pull our socks up before the next match. [Pull your socks up es especialmente británico.]",
+        "Keep your chin up. You'll get another chance. The coach told us to pull our socks up before the next match. [“Pull your socks up” is especially common in Britain.]",
         "I might take a leaf out of your book and leave my phone outside the bedroom."
       ],
       "shadowing": [
         "I burned the midnight oil finishing my essay. Our host went the extra mile and picked us up at the station.",
         "She studied the route the night before so she could hit the ground running on her first day as a guide.",
-        "Keep your chin up. You'll get another chance. The coach told us to pull our socks up before the next match. [Pull your socks up es especialmente británico.]"
+        "Keep your chin up. You'll get another chance. The coach told us to pull our socks up before the next match. [“Pull your socks up” is especially common in Britain.]"
       ],
       "reading": "I burned the midnight oil trying to prepare for my first shift. “Keep your chin up,” said Jo. “Take a leaf out of Maya's book: ask for the checklist before you start. That'll help you hit the ground running without having to go the extra mile every night.”",
       "questions": [
-        "¿Jo aconseja trabajar todavía más o prepararse de otra manera?"
+        "Does Jo recommend working even harder or preparing differently?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Esfuerzo y ánimo”. Usa al menos una forma de burn the midnight oil / go the extra mile · hit the ground running · keep your chin up / pull your socks up · take a leaf out of someone's book, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Effort and encouragement.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Cope with: Sobrellevar o lidiar con éxito una situación estresante.",
+        "Cope with · manage under difficult conditions.",
         "Mean + -ing: Failing this final exam means losing the scholarship.",
         "All I want is a straight answer.",
-        "Off the top of my head, I'd say … avisa que la respuesta es una primera impresión."
+        "“Off the top of my head, I’d say…” signals a first impression."
       ],
       "readingAnswers": [
         {
           "answer": "Jo suggests a more effective way to prepare: use Maya's example and ask for a checklist instead of working late every night.",
-          "evidence": "Without having to go the extra mile aclara que el consejo busca reducir el esfuerzo innecesario."
+          "evidence": "“Without having to go the extra mile” points to avoiding unnecessary effort."
         }
       ]
     },
     {
       "day": 59,
-      "title": "Planes inciertos",
+      "title": "Uncertain plans",
       "focus": "be in a pickle / be in a tight spot · be up in the air / play it by ear · bite the bullet / face the music · take it with a grain of salt / the last straw",
       "lexis": "be in a pickle / be in a tight spot, be up in the air / play it by ear, bite the bullet / face the music, take it with a grain of salt / the last straw",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar be in a pickle / be in a tight spot · be up in the air / play it by ear · bite the bullet / face the music · take it with a grain of salt / the last straw en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: We're in a pickle. I locked the keys inside. I was in a tight spot when the last train was canceled. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The dates are still up in the air. Let's play it by ear and see how the weather looks. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también be in a pickle / be in a tight spot, be up in the air / play it by ear, bite the bullet / face the music, take it with a grain of salt / the last straw para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de be in a pickle / be in a tight spot · be up in the air / play it by ear · bite the bullet / face the music · take it with a grain of salt / the last straw y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. be in a pickle / be in a tight spot · be up in the air / play it by ear · bite the bullet / face the music · take it with a grain of salt / the last straw.",
+        "base": "“We're in a pickle. I locked the keys inside. I was in a tight spot when the last train was canceled.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The dates are still up in the air. Let's play it by ear and see how the weather looks.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (be in a pickle / be in a tight spot, be up in the air / play it by ear, bite the bullet / face the music, take it with a grain of salt / the last straw). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "The “last straw” marks the tipping point. “Bit the bullet” conveys the cost of acting. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "We're in a pickle. I locked the keys inside. I was in a tight spot when the last train was canceled.",
@@ -2592,36 +2592,36 @@ window.C1_COURSE = {
       ],
       "reading": "We were in a pickle: the venue was still up in the air the day before the show. I took the owner's promise with a grain of salt and wanted to play it by ear. When she missed our final call, that was the last straw. We bit the bullet and told the performers we'd moved the show.",
       "questions": [
-        "¿Qué hizo que dejaran de esperar y actuaran?"
+        "What finally prompted them to act instead of waiting?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Planes inciertos”. Usa al menos una forma de be in a pickle / be in a tight spot · be up in the air / play it by ear · bite the bullet / face the music · take it with a grain of salt / the last straw, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Uncertain plans.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Do away with: Abolir, eliminar o deshacerse de una norma o servicio.",
+        "Do away with · eliminate something deliberately.",
         "Mean + to-inf: I am genuinely sorry; I didn't mean to jeopardize your position.",
         "All they did was complain about the new system.",
-        "That's a tough one to call, but … reconoce que es difícil decidir o predecir el resultado."
+        "“That’s a tough one to call, but…” acknowledges uncertainty."
       ],
       "readingAnswers": [
         {
           "answer": "The missed final call was the last straw. It pushed them to make the difficult decision to move the show.",
-          "evidence": "Last straw indica el hecho que rebasa el límite; bit the bullet muestra que actuar costaba."
+          "evidence": "The “last straw” marks the tipping point. “Bit the bullet” conveys the cost of acting."
         }
       ]
     },
     {
       "day": 60,
-      "title": "Dinero y giros inesperados",
+      "title": "Money and unexpected turns",
       "focus": "a blessing in disguise · cost an arm and a leg / make ends meet · cut corners / hit the jackpot · call it a day",
       "lexis": "a blessing in disguise, cost an arm and a leg / make ends meet, cut corners / hit the jackpot, call it a day",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar a blessing in disguise · cost an arm and a leg / make ends meet · cut corners / hit the jackpot · call it a day en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Missing the train was a blessing in disguise. I ran into an old friend at the station. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: That apartment costs an arm and a leg. It's hard to make ends meet when rent keeps going up. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también a blessing in disguise, cost an arm and a leg / make ends meet, cut corners / hit the jackpot, call it a day para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de a blessing in disguise · cost an arm and a leg / make ends meet · cut corners / hit the jackpot · call it a day y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. a blessing in disguise · cost an arm and a leg / make ends meet · cut corners / hit the jackpot · call it a day.",
+        "base": "“Missing the train was a blessing in disguise. I ran into an old friend at the station.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “That apartment costs an arm and a leg. It's hard to make ends meet when rent keeps going up.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (a blessing in disguise, cost an arm and a leg / make ends meet, cut corners / hit the jackpot, call it a day). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“A blessing in disguise” revises the first impression once the cheaper, quieter room appears. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Missing the train was a blessing in disguise. I ran into an old friend at the station.",
@@ -2636,36 +2636,36 @@ window.C1_COURSE = {
       ],
       "reading": "The first studio cost an arm and a leg, and we could barely make ends meet. When its landlord cut corners on repairs, we called it a day. Losing the space was a blessing in disguise: we hit the jackpot with a cheaper room that already had soundproofing.",
       "questions": [
-        "¿Por qué perder el primer estudio termina siendo algo positivo?"
+        "How did losing the first studio turn out to be a good thing?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Dinero y giros inesperados”. Usa al menos una forma de a blessing in disguise · cost an arm and a leg / make ends meet · cut corners / hit the jackpot · call it a day, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Money and unexpected turns.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Do without: Prescindir de algo, arreglárselas sin ello.",
+        "Do without · manage without something.",
         "Mean + to-inf: The government didn't mean to spark such intense public outrage.",
         "The thing that worries me is the tight deadline.",
-        "Lugar · An ancient castle stood on the hilltop. · On the hilltop stood an ancient castle."
+        "Location · An ancient castle stood on the hilltop. · On the hilltop stood an ancient castle."
       ],
       "readingAnswers": [
         {
           "answer": "It led them to a cheaper room that already met an important need, so they gained something from the setback.",
-          "evidence": "Blessing in disguise cambia la valoración inicial; la sala más barata y aislada justifica ese giro."
+          "evidence": "“A blessing in disguise” revises the first impression once the cheaper, quieter room appears."
         }
       ]
     },
     {
       "day": 61,
-      "title": "Frases para el día a día",
+      "title": "Everyday expressions",
       "focus": "at the end of the day / by and large · in the grand scheme of things / once in a blue moon · on the tip of my tongue / read between the lines · off the top of my head / that's a tough one to call",
       "lexis": "at the end of the day / by and large, in the grand scheme of things / once in a blue moon, on the tip of my tongue / read between the lines, off the top of my head / that's a tough one to call",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar at the end of the day / by and large · in the grand scheme of things / once in a blue moon · on the tip of my tongue / read between the lines · off the top of my head / that's a tough one to call en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: At the end of the day, it's your decision. By and large, we had a great trip. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: In the grand scheme of things, ten minutes isn't a big deal. I only eat fast food once in a blue moon. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también at the end of the day / by and large, in the grand scheme of things / once in a blue moon, on the tip of my tongue / read between the lines, off the top of my head / that's a tough one to call para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de at the end of the day / by and large · in the grand scheme of things / once in a blue moon · on the tip of my tongue / read between the lines · off the top of my head / that's a tough one to call y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. at the end of the day / by and large · in the grand scheme of things / once in a blue moon · on the tip of my tongue / read between the lines · off the top of my head / that's a tough one to call.",
+        "base": "“At the end of the day, it's your decision. By and large, we had a great trip.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “In the grand scheme of things, ten minutes isn't a big deal. I only eat fast food once in a blue moon.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (at the end of the day / by and large, in the grand scheme of things / once in a blue moon, on the tip of my tongue / read between the lines, off the top of my head / that's a tough one to call). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Once in a blue moon” offers a clue. “Read between the lines” introduces an inference. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "At the end of the day, it's your decision. By and large, we had a great trip.",
@@ -2680,36 +2680,36 @@ window.C1_COURSE = {
       ],
       "reading": "“Off the top of my head, we meet there once in a blue moon,” said Lee. “The name's on the tip of my tongue.” I read between the lines: by and large, nobody minded changing venues. At the end of the day, it was the company that mattered.",
       "questions": [
-        "¿Qué interpreta el narrador más allá de las palabras de Lee?"
+        "What does the narrator read into Lee’s words?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Frases para el día a día”. Usa al menos una forma de at the end of the day / by and large · in the grand scheme of things / once in a blue moon · on the tip of my tongue / read between the lines · off the top of my head / that's a tough one to call, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Everyday expressions.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Embark on / upon: Emprender o comenzar un gran proyecto o viaje.",
+        "Embark on / upon · begin a journey or undertaking.",
         "Regret + -ing: I deeply regret not going the extra mile during my master's.",
-        "Pasado → presente. If I had taken that job in London, I would be living there now.",
-        "Grado con so · The presentation was so boring that I fell asleep. · So boring was the presentation that I fell asleep."
+        "Past to present · If I had taken that job in London, I would be living there now.",
+        "Degree with so · The presentation was so boring that I fell asleep. · So boring was the presentation that I fell asleep."
       ],
       "readingAnswers": [
         {
           "answer": "The group probably isn't attached to the old venue; they rarely use it and care more about seeing each other.",
-          "evidence": "Once in a blue moon aporta una pista; read between the lines presenta una interpretación."
+          "evidence": "“Once in a blue moon” offers a clue. “Read between the lines” introduces an inference."
         }
       ]
     },
     {
       "day": 62,
-      "title": "Equilibrio, riesgo y reacciones",
+      "title": "Balance, risk and reactions",
       "focus": "run the risk of / strike a balance · contain your anger / bitterly disappointed · blatantly obvious / virtually impossible",
       "lexis": "run the risk of / strike a balance, contain your anger / bitterly disappointed, blatantly obvious / virtually impossible",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar run the risk of / strike a balance · contain your anger / bitterly disappointed · blatantly obvious / virtually impossible en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: If we leave now, we run the risk of missing the call. I'm trying to strike a balance between saving money and enjoying the trip. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: He struggled to contain his anger when he heard the news. She was bitterly disappointed when the trip was canceled. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también run the risk of / strike a balance, contain your anger / bitterly disappointed, blatantly obvious / virtually impossible para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de run the risk of / strike a balance · contain your anger / bitterly disappointed · blatantly obvious / virtually impossible y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. run the risk of / strike a balance · contain your anger / bitterly disappointed · blatantly obvious / virtually impossible.",
+        "base": "“If we leave now, we run the risk of missing the call. I'm trying to strike a balance between saving money and enjoying the trip.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “He struggled to contain his anger when he heard the news. She was bitterly disappointed when the trip was canceled.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (run the risk of / strike a balance, contain your anger / bitterly disappointed, blatantly obvious / virtually impossible). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Run the risk of trapping people” identifies the safety objection that remains. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "If we leave now, we run the risk of missing the call. I'm trying to strike a balance between saving money and enjoying the trip.",
@@ -2723,36 +2723,36 @@ window.C1_COURSE = {
       ],
       "reading": "The organizers tried to strike a balance between cost and safety. It was blatantly obvious that the exit was blocked, and moving the equipment alone was virtually impossible. I was bitterly disappointed, but I contained my anger: opening anyway would run the risk of trapping people.",
       "questions": [
-        "¿Por qué contener el enojo no significa aceptar que abran?"
+        "Why doesn’t controlling your anger mean agreeing to open?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Equilibrio, riesgo y reacciones”. Usa al menos una forma de run the risk of / strike a balance · contain your anger / bitterly disappointed · blatantly obvious / virtually impossible, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Balance, risk and reactions.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "End up: Terminar o acabar en una situación o lugar no planeados.",
+        "End up · reach a final situation, often unexpectedly.",
         "Regret + -ing: He regrets making such an impulsive statement on live television.",
-        "Pasado → presente. If I hadn't missed my flight yesterday, I would be sitting in the conference room right now.",
-        "Participio inicial · The stolen documents were hidden away in the back of the drawer. · Hidden away in the back of the drawer were the stolen documents."
+        "Past to present · If I hadn't missed my flight yesterday, I would be sitting in the conference room right now.",
+        "Fronted participle · The stolen documents were hidden away in the back of the drawer. · Hidden away in the back of the drawer were the stolen documents."
       ],
       "readingAnswers": [
         {
           "answer": "The speaker controls their reaction but still considers opening unsafe because the exit is blocked.",
-          "evidence": "Run the risk of trapping people expresa la objeción de seguridad que sigue vigente."
+          "evidence": "“Run the risk of trapping people” identifies the safety objection that remains."
         }
       ]
     },
     {
       "day": 63,
-      "title": "Expresar una opinión con matices",
+      "title": "Expressing a nuanced opinion",
       "focus": "granted / furthermore · conversely / notwithstanding · the evidence suggests / it would appear · to be perfectly honest / it comes down to",
       "lexis": "granted / furthermore, conversely / notwithstanding, the evidence suggests / it would appear, to be perfectly honest / it comes down to",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar granted / furthermore · conversely / notwithstanding · the evidence suggests / it would appear · to be perfectly honest / it comes down to en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Granted, the trip is expensive, but it's something I've always wanted to do. The trail is steep. Furthermore, it gets slippery after rain. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: A clear sky can make the ground cool rapidly at night. Conversely, cloud cover can slow that cooling. Notwithstanding the rain, the event went ahead. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también granted / furthermore, conversely / notwithstanding, the evidence suggests / it would appear, to be perfectly honest / it comes down to para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de granted / furthermore · conversely / notwithstanding · the evidence suggests / it would appear · to be perfectly honest / it comes down to y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. granted / furthermore · conversely / notwithstanding · the evidence suggests / it would appear · to be perfectly honest / it comes down to.",
+        "base": "“Granted, the trip is expensive, but it's something I've always wanted to do. The trail is steep. Furthermore, it gets slippery after rain.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “A clear sky can make the ground cool rapidly at night. Conversely, cloud cover can slow that cooling. Notwithstanding the rain, the event went ahead.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (granted / furthermore, conversely / notwithstanding, the evidence suggests / it would appear, to be perfectly honest / it comes down to). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“The evidence suggests” is cautious. Only one class took part. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Granted, the trip is expensive, but it's something I've always wanted to do. The trail is steep. Furthermore, it gets slippery after rain.",
@@ -2767,36 +2767,36 @@ window.C1_COURSE = {
       ],
       "reading": "Granted, the trial was short. Furthermore, only one class took part. The evidence suggests the new routine helped that class; conversely, it would be premature to expect the same result elsewhere. To be perfectly honest, it comes down to whether the next trial confirms the result.",
       "questions": [
-        "¿El hablante recomienda adoptar la rutina en todas las clases ya?"
+        "Does the speaker recommend introducing the routine in every class right away?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Expresar una opinión con matices”. Usa al menos una forma de granted / furthermore · conversely / notwithstanding · the evidence suggests / it would appear · to be perfectly honest / it comes down to, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Expressing a nuanced opinion.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Knuckle down: Ponerse a trabajar o estudiar en serio y con rigor.",
+        "Knuckle down · start working seriously.",
         "Regret + to-inf: We regret to inform you that your application has been rejected.",
-        "Pasado → presente. If she had taken the technical course last year, she would have more job options today.",
+        "Past to present · If she had taken the technical course last year, she would have more job options today.",
         "We need to analyze the data before we decide what to do. · We need a thorough analysis of the data before making a final decision."
       ],
       "readingAnswers": [
         {
           "answer": "No. The result is encouraging, but the speaker wants confirmation from a broader follow-up trial.",
-          "evidence": "The evidence suggests mantiene la cautela; la participación de una sola clase limita la conclusión."
+          "evidence": "“The evidence suggests” is cautious. Only one class took part."
         }
       ]
     },
     {
       "day": 64,
-      "title": "Una invitación y lo que ocurrió antes",
-      "focus": "gerundio perfecto · gerundio pasivo · gerundio perfecto pasivo",
-      "lexis": "gerundio perfecto, gerundio pasivo, gerundio perfecto pasivo",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "An invitation and what came before",
+      "focus": "Perfect, passive and perfect passive gerunds",
+      "lexis": "Perfect, passive and perfect passive gerunds",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar gerundio perfecto · gerundio pasivo · gerundio perfecto pasivo en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: She regretted not having checked the address before leaving. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: I don't enjoy being interrupted while I'm telling a story. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también gerundio perfecto, gerundio pasivo, gerundio perfecto pasivo para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de gerundio perfecto · gerundio pasivo · gerundio perfecto pasivo y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Perfect, passive and perfect passive gerunds.",
+        "base": "“She regretted not having checked the address before leaving.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “I don't enjoy being interrupted while I'm telling a story.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Perfect, passive and perfect passive gerunds). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Having been invited” refers to a past invitation. “Being asked” concerns a request. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "She regretted not having checked the address before leaving.",
@@ -2810,36 +2810,36 @@ window.C1_COURSE = {
       ],
       "reading": "Lina resented having been invited only after the program was printed. Having helped design the event, she had expected to be consulted earlier. She didn't mind being asked to introduce the speakers, but she wanted the organizers to acknowledge her earlier work.",
       "questions": [
-        "¿Qué molesta a Lina y qué acepta hacer?"
+        "What bothers Lina, and what does she agree to do?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una invitación y lo que ocurrió antes”. Usa al menos una forma de gerundio perfecto · gerundio pasivo · gerundio perfecto pasivo, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “An invitation and what came before.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Lay off: Despedir trabajadores por motivos económicos.",
+        "Lay off · let workers go, or stop bothering someone.",
         "Regret + to-inf: The airline regrets to announce the cancellation of flight BA204.",
-        "Condición general → pasado. If she were more organized, she wouldn't have missed the deadline yesterday.",
+        "General condition to past result · If she were more organized, she wouldn't have missed the deadline yesterday.",
         "The government intervened quickly, so the economy recovered. · The government's swift intervention led to a rapid economic recovery."
       ],
       "readingAnswers": [
         {
           "answer": "She is upset about being invited so late, not about introducing the speakers. She still wants recognition for her earlier work.",
-          "evidence": "Having been invited mira a una acción recibida y pasada; being asked señala una petición que acepta."
+          "evidence": "“Having been invited” refers to a past invitation. “Being asked” concerns a request."
         }
       ]
     },
     {
       "day": 65,
-      "title": "Relatos y hallazgos",
-      "focus": "infinitivo perfecto · infinitivo pasivo · infinitivo perfecto pasivo",
-      "lexis": "infinitivo perfecto, infinitivo pasivo, infinitivo perfecto pasivo",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "Stories and discoveries",
+      "focus": "Perfect, passive and perfect passive infinitives",
+      "lexis": "Perfect, passive and perfect passive infinitives",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar infinitivo perfecto · infinitivo pasivo · infinitivo perfecto pasivo en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The lost painting is believed to have disappeared during the move. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: The tickets need to be printed before you leave. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también infinitivo perfecto, infinitivo pasivo, infinitivo perfecto pasivo para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de infinitivo perfecto · infinitivo pasivo · infinitivo perfecto pasivo y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Perfect, passive and perfect passive infinitives.",
+        "base": "“The lost painting is believed to have disappeared during the move.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “The tickets need to be printed before you leave.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Perfect, passive and perfect passive infinitives). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Seems to have belonged” is tentative. “Due to be examined” places verification in the future. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The lost painting is believed to have disappeared during the move.",
@@ -2853,36 +2853,36 @@ window.C1_COURSE = {
       ],
       "reading": "The notebook appears to have been found beneath a loose floorboard. It seems to have belonged to the first owner, although the initials are hard to read. It is due to be examined next week, before the museum labels it for display.",
       "questions": [
-        "¿Por qué todavía no debería identificarse al dueño en la etiqueta?"
+        "Why is it too early to name the owner on the label?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Relatos y hallazgos”. Usa al menos una forma de infinitivo perfecto · infinitivo pasivo · infinitivo perfecto pasivo, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Stories and discoveries.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Phased out: Eliminar algo de forma gradual o progresiva.",
+        "Phased out · gradually removed from use.",
         "Go on + -ing: The professor went on talking despite the students' evident boredom.",
-        "Condición general → pasado. If I spoke fluent German, I would have applied for that position in Berlin.",
-        "A: I've decided to quit my job. B: Have you, now? What are you planning to do? Con un tono cálido puede mostrar interés. Con otro tono puede sonar escéptico."
+        "General condition to past result · If I spoke fluent German, I would have applied for that position in Berlin.",
+        "A: I've decided to quit my job. B: Have you, now? What are you planning to do? Tone can signal curiosity or skepticism."
       ],
       "readingAnswers": [
         {
           "answer": "The initials are unclear, so the attribution is tentative until the notebook can be examined.",
-          "evidence": "Seems to have belonged expresa una atribución provisional; due to be examined sitúa la comprobación en el futuro."
+          "evidence": "“Seems to have belonged” is tentative. “Due to be examined” places verification in the future."
         }
       ]
     },
     {
       "day": 66,
-      "title": "Una pista inesperada",
-      "focus": "inversión negativa y enfática · inversión locativa y participio inicial · cleft con what, it y all",
-      "lexis": "inversión negativa y enfática, inversión locativa y participio inicial, cleft con what, it y all",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "An unexpected clue",
+      "focus": "Negative and emphatic inversion · place and participles first · what-, it- and all-clefts",
+      "lexis": "Negative and emphatic inversion · place and participles first · what-, it- and all-clefts",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar inversión negativa y enfática · inversión locativa y participio inicial · cleft con what, it y all en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: Only after I checked the photo did I notice the date. So strange was the message that I read it twice. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: At the end of the path stood a small stone house. Hidden under the stairs were three boxes of letters. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también inversión negativa y enfática, inversión locativa y participio inicial, cleft con what, it y all para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de inversión negativa y enfática · inversión locativa y participio inicial · cleft con what, it y all y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Negative and emphatic inversion · place and participles first · what-, it- and all-clefts.",
+        "base": "“Only after I checked the photo did I notice the date. So strange was the message that I read it twice.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “At the end of the path stood a small stone house. Hidden under the stairs were three boxes of letters.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Negative and emphatic inversion · place and participles first · what-, it- and all-clefts). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“What we needed” identifies the gap. “It was the torch…” singles out what resolved it. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "Only after I checked the photo did I notice the date. So strange was the message that I read it twice.",
@@ -2896,79 +2896,79 @@ window.C1_COURSE = {
       ],
       "reading": "Only after we lifted the mat did we see the scratches. Hidden beneath it was a brass key. Never before had we noticed the lock on the old cupboard. What we needed was a better light; it was the torch that finally showed where the key fitted.",
       "questions": [
-        "¿Qué hace falta además de encontrar la llave para resolver el misterio?"
+        "What else is needed to solve the mystery once the key is found?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una pista inesperada”. Usa al menos una forma de inversión negativa y enfática · inversión locativa y participio inicial · cleft con what, it y all, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “An unexpected clue.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Suck up to: Hacer la pelota o adular a alguien para obtener beneficio.",
+        "Suck up to · try to gain favor by flattering someone.",
         "Go on + -ing: Even after the alarm went off, he went on working.",
         "Provided that they lower the price, we'll sign the agreement.",
-        "A: He rarely helps around the house. B: Doesn't he? I thought he was very helpful. La respuesta reacciona al sentido casi negativo de rarely."
+        "A: He rarely helps around the house. B: Doesn't he? I thought he was very helpful. The reply picks up the negative force of “rarely.”"
       ],
       "readingAnswers": [
         {
           "answer": "They need better light to see where the key fits. Finding it alone does not identify its lock.",
-          "evidence": "What we needed enfoca la carencia; it was the torch… identifica qué permitió resolverla."
+          "evidence": "“What we needed” identifies the gap. “It was the torch…” singles out what resolved it."
         }
       ]
     },
     {
       "day": 67,
-      "title": "Una conversación, varias lecturas",
-      "focus": "echo questions y tags · connected speech · énfasis contrastivo",
-      "lexis": "echo questions y tags, connected speech, énfasis contrastivo",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "One conversation, several interpretations",
+      "focus": "Echoes and tags · connected speech · contrastive stress",
+      "lexis": "Echoes and tags · connected speech · contrastive stress",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar echo questions y tags · connected speech · énfasis contrastivo en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: A: I've booked the earlier train. B: Have you? Let's check the departure time, shall we? Don't forget your ticket, will you? Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Would you have told him? [Escuchar por separado would you, have y him. Volver a oír la frase completa.] No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también echo questions y tags, connected speech, énfasis contrastivo para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de echo questions y tags · connected speech · énfasis contrastivo y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Echoes and tags · connected speech · contrastive stress.",
+        "base": "“A: I've booked the earlier train. B: Have you? Let's check the departure time, shall we? Don't forget your ticket, will you?” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Would you have told him?” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Echoes and tags · connected speech · contrastive stress). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“ON Friday” contrasts with “for Sunday.” The echo question reveals the initial misunderstanding. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "A: I've booked the earlier train. B: Have you? Let's check the departure time, shall we? Don't forget your ticket, will you?",
-        "Would you have told him? [Escuchar por separado would you, have y him. Volver a oír la frase completa.]",
-        "I didn't say she stole the money. [Repetir tres veces con énfasis en I, say y money, respectivamente.]"
+        "Would you have told him? [Listen for “would you,” “have” and “him” separately, then replay the full sentence.]",
+        "I didn't say she stole the money. [Repeat three times. Stress “I,” then “say,” then “money.”]"
       ],
       "shadowing": [
         "A: I've booked the earlier train. B: Have you? Let's check the departure time, shall we? Don't forget your ticket, will you?",
-        "Would you have told him? [Escuchar por separado would you, have y him. Volver a oír la frase completa.]",
-        "I didn't say she stole the money. [Repetir tres veces con énfasis en I, say y money, respectivamente.]"
+        "Would you have told him? [Listen for “would you,” “have” and “him” separately, then replay the full sentence.]",
+        "I didn't say she stole the money. [Repeat three times. Stress “I,” then “say,” then “money.”]"
       ],
       "reading": "“You booked it for Friday?” “I booked it ON Friday, for Sunday,” said Mo. “Check the confirmation, will you?” I had heard the sentence as one quick stretch of speech and missed the contrast between the day of booking and the day of the visit.",
       "questions": [
-        "¿Qué malentendido corrige el énfasis en ON?"
+        "What misunderstanding does the stress on “ON” correct?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Una conversación, varias lecturas”. Usa al menos una forma de echo questions y tags · connected speech · énfasis contrastivo, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “One conversation, several interpretations.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Take over: Tomar el control, el mando o el relevo de algo.",
+        "Take over · assume control or responsibility.",
         "Go on + to-inf: After graduating from Oxford, she went on to become a prominent lawyer.",
         "We can proceed as long as the team approves the plan.",
-        "Sugerencia compartida. Let's have a look at the metrics, shall we?"
+        "Shared suggestion · Let’s have a look at the metrics, shall we?"
       ],
       "readingAnswers": [
         {
           "answer": "Friday was the day Mo made the booking; Sunday was the day of the visit.",
-          "evidence": "ON Friday contrasta con for Sunday; la pregunta eco hace visible la interpretación inicial."
+          "evidence": "“ON Friday” contrasts with “for Sunday.” The echo question reveals the initial misunderstanding."
         }
       ]
     },
     {
       "day": 68,
-      "title": "El mismo mensaje para dos públicos",
-      "focus": "nominalización y registro · condicionales mixtos y alternativas a if · condicionales invertidos y modales",
-      "lexis": "nominalización y registro, condicionales mixtos y alternativas a if, condicionales invertidos y modales",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "One message for two audiences",
+      "focus": "Nominalization and register · mixed conditionals · alternatives to if · inversion and modals",
+      "lexis": "Nominalization and register · mixed conditionals · alternatives to if · inversion and modals",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar nominalización y registro · condicionales mixtos y alternativas a if · condicionales invertidos y modales en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: We changed the route because it was safer. The change of route improved safety. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: If I had learned to swim as a kid, I'd feel more comfortable in the water now. If I were more patient, I wouldn't have given up so quickly. We can go tomorrow as long as the weather holds. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también nominalización y registro, condicionales mixtos y alternativas a if, condicionales invertidos y modales para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de nominalización y registro · condicionales mixtos y alternativas a if · condicionales invertidos y modales y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Nominalization and register · mixed conditionals · alternatives to if · inversion and modals.",
+        "base": "“We changed the route because it was safer. The change of route improved safety.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “If I had learned to swim as a kid, I'd feel more comfortable in the water now. If I were more patient, I wouldn't have given up so quickly. We can go tomorrow as long as the weather holds.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Nominalization and register · mixed conditionals · alternatives to if · inversion and modals). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "“Closure” turns the action into a noun. “Should visitors require…” makes the condition formal. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "We changed the route because it was safer. The change of route improved safety.",
@@ -2982,36 +2982,36 @@ window.C1_COURSE = {
       ],
       "reading": "“If we'd checked the leak sooner, the room would be open now,” I told Jo. “We can still meet here as long as the side room is dry.” The notice used a more formal register: “Following the closure of the main room, should visitors require assistance, staff will direct them to the side room.”",
       "questions": [
-        "¿Qué cambia al pasar de la conversación al aviso y qué información se conserva?"
+        "What changes between the conversation and the notice, and which facts stay the same?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “El mismo mensaje para dos públicos”. Usa al menos una forma de nominalización y registro · condicionales mixtos y alternativas a if · condicionales invertidos y modales, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “One message for two audiences.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Back down: Ceder, dar su brazo a torcer en una discusión.",
+        "Back down · withdraw a demand or concede a point.",
         "Go on + to-inf: The CEO spoke and then went on to outline the future goals.",
         "Supposing they don't accept the offer, what's our backup plan?",
-        "Recordatorio con imperativo negativo. Don't forget to send the invoice, will you?"
+        "Reminder · Don’t forget to send the invoice, will you?"
       ],
       "readingAnswers": [
         {
           "answer": "The notice replaces the personal explanation with a formal announcement, but it still tells people that the side room is the alternative.",
-          "evidence": "Closure nominaliza la acción y should visitors require… formula una condición de modo formal."
+          "evidence": "“Closure” turns the action into a noun. “Should visitors require…” makes the condition formal."
         }
       ]
     },
     {
       "day": 69,
-      "title": "Contar lo que se sabe",
-      "focus": "pasiva y reported speech · cláusulas de participio y relativas reducidas · lenguaje figurado",
-      "lexis": "pasiva y reported speech, cláusulas de participio y relativas reducidas, lenguaje figurado",
-      "listening": "Ritmo natural, intención, reducción y énfasis.",
+      "title": "Reporting what you know",
+      "focus": "Passive forms and reported speech · participles and reduced relatives · figurative language",
+      "lexis": "Passive forms and reported speech · participles and reduced relatives · figurative language",
+      "listening": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
       "working": {
-        "goal": "Practicar pasiva y reported speech · cláusulas de participio y relativas reducidas · lenguaje figurado en una situación de inglés general y usarlo para expresar significado, actitud o relación entre ideas con precisión C1.",
-        "base": "Parte del modelo: The statue is believed to be a copy. The guide denied having called it an original and urged us to look at the label. Identifica la forma que sostiene el significado y qué información presenta como principal.",
-        "contrast": "Compáralo con: Having read the label, we understood the guide's point. The statue displayed by the entrance was made in the 1800s. No memorices solo palabras: decide qué cambia en foco, certeza, registro, secuencia o intención.",
-        "tip": "Ritmo natural, intención, reducción y énfasis.",
-        "deepen": "En nivel C1 debes justificar tu interpretación con evidencia lingüística. Usa también pasiva y reported speech, cláusulas de participio y relativas reducidas, lenguaje figurado para reformular la misma idea sin perder el matiz.",
-        "checkPrompt": "¿Qué elemento del lenguaje del día te permite inferir el foco, la certeza, la actitud o la relación entre las ideas?",
-        "checkAnswer": "La respuesta debe señalar una forma concreta de pasiva y reported speech · cláusulas de participio y relativas reducidas · lenguaje figurado y explicar qué aporta al significado, no limitarse a traducirla."
+        "goal": "Use the following language in context and explain how it shapes the listener’s interpretation. Passive forms and reported speech · participles and reduced relatives · figurative language.",
+        "base": "“The statue is believed to be a copy. The guide denied having called it an original and urged us to look at the label.” Identify the words that carry the main point. Which part sets the context?",
+        "contrast": "Compare that with “Having read the label, we understood the guide's point. The statue displayed by the entrance was made in the 1800s.” Listen for a change in focus, certainty, timing or register. Explain how the change affects the message.",
+        "tip": "Follow the rhythm. Listen for reduced sounds, shifts in emphasis and the speaker’s intent.",
+        "deepen": "Rephrase the main idea using today’s language (Passive forms and reported speech · participles and reduced relatives · figurative language). Justify your wording with evidence from the passage.",
+        "checkPrompt": "Which words reveal the speaker’s attitude or the relationship between ideas? Explain the effect of changing one of them.",
+        "checkAnswer": "Read what the date actually refers to. Jo’s ironic reaction signals a change of mind. Try saying the same idea in a more neutral tone."
       },
       "models": [
         "The statue is believed to be a copy. The guide denied having called it an original and urged us to look at the label.",
@@ -3025,19 +3025,19 @@ window.C1_COURSE = {
       ],
       "reading": "The statue displayed by the entrance is believed to be a copy. The guide denied having called it an original and urged us to read the label. Having read it, we realized the date referred to the original mold. “Perfect. Another clue I walked straight past,” Jo said; that was the last straw for her theory.",
       "questions": [
-        "¿Por qué el año de la etiqueta ya no respalda la teoría de Jo?"
+        "Why does the year on the label no longer support Jo’s theory?"
       ],
-      "oralChallenge": "Habla durante 30–45 segundos sobre “Contar lo que se sabe”. Usa al menos una forma de pasiva y reported speech · cláusulas de participio y relativas reducidas · lenguaje figurado, después reformula una de tus frases de una manera más precisa o más natural.",
+      "oralChallenge": "Speak for 30–45 seconds about “Reporting what you know.” Work in at least one of today’s patterns or expressions. Then rephrase one sentence to make it more precise or natural.",
       "sourceExamples": [
-        "Bring up: Mencionar o sacar a relucir un tema en una conversación.",
+        "Bring up · raise a subject in conversation.",
         "Propose + -ing: The architect proposed modifying the building's layout.",
         "But for your timely warning, we would have lost millions.",
-        "I didn't say she stole the money. · Quizá alguien más lo dijo. Yo no."
+        "I didn't say she stole the money. · Perhaps somebody else said it."
       ],
       "readingAnswers": [
         {
           "answer": "It dates the mold rather than the statue itself, so it doesn't establish when this particular statue was made.",
-          "evidence": "El referente de la fecha cambia al leer la etiqueta; la reacción irónica señala que Jo abandona su teoría."
+          "evidence": "Read what the date actually refers to. Jo’s ironic reaction signals a change of mind."
         }
       ]
     }

@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Stay Stoic</title>
+<title>Stay Stoic+</title>
 <link rel="manifest" href="manifest.json" />
 <link rel="icon" href="app-icon.webp" />
 <link rel="apple-touch-icon" href="app-icon.webp" />
 <meta name="theme-color" content="#1C1B18" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="Stay Stoic" />
+<meta name="apple-mobile-web-app-title" content="Stay Stoic+" />
 <script>
   if (window.AndroidTTS || location.href.startsWith('file:///android_asset/')) {
     document.documentElement.classList.add('android-app');
@@ -167,6 +167,20 @@
     border-left: 1.5px solid currentColor;
     transform: rotate(45deg);
   }
+
+  .stoic-moment .reading-text { margin: 9px 0; color: #ede6d6; font: italic 17px/1.43 Georgia, 'Times New Roman', serif; }
+  .reading-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+  .reading-actions .stoic-flip-button { min-height: 44px; }
+  .reading-actions .stoic-flip-button + button { background: transparent; color: #d6cbb5; border-color: #524c41; }
+  .reading-exercise { color: #f2ebdd; font-size: 15px; line-height: 1.55; margin: 10px 0 14px; }
+  .reading-label { border-top: 1px solid #494131; padding-top: 10px; color: #ccb888; font-size: 12px; font-weight: 650; }
+  .stoic-moment .stoic-moment-reference { font-size: 11px; }
+  @media(max-width: 480px) {
+    .stoic-moment .stoic-moment-copy { width: 100%; padding: 16px; }
+    .stoic-moment .stoic-moment-author, .stoic-moment .stoic-moment-reference, .reading-actions { max-width: 73%; }
+    .stoic-moment .stoic-moment-bust { width: min(28%, 95px); right: -3px; bottom: 0; }
+    .reading-actions .stoic-flip-button { padding-inline: 8px; }
+  }
 </style>
 </head>
 <body>
@@ -174,13 +188,13 @@
 
 <script src="vendor/react.production.min.js"></script>
 <script src="vendor/react-dom.production.min.js"></script>
-<script src="data1.js"></script>
-<script src="data2.js"></script>
+<script src="data1.js?v=en-290"></script>
+<script src="data2.js?v=en-290"></script>
 <script src="audio-index.js?v=peak-287"></script>
-<script src="audio-player.js"></script>
-<script src="writing-coach.js?v=study-284"></script>
-<script src="stoic-moments.js?v=peak-2"></script>
-<script src="c1-data.js"></script>
+<script src="audio-player.js?v=en-290"></script>
+<script src="writing-coach.js?v=en-290"></script>
+<script src="stoic-moments.js?v=en-290"></script>
+<script src="c1-data.js?v=en-290"></script>
 <script src="amazon-data-part1.js"></script>
 <script src="amazon-data-part2.js"></script>
 <script src="amazon-data-part3.js"></script>
@@ -200,13 +214,13 @@
 <script src="amazon-data-part17.js"></script>
 <script src="amazon-data-part18.js"></script>
 <script src="amazon-data.js"></script>
-<script src="amazon-module.js?v=study-284"></script>
-<script src="peak-data.js?v=peak-c1-282"></script>
-<script src="peak-module.js?v=study-284"></script>
-<script src="assessment.js?v=study-284"></script>
-<script src="grade-panel.js?v=study-284"></script>
-<script src="modules.js?v=study-284"></script>
-<script src="app.js?v=study-284"></script>
+<script src="amazon-module.js?v=en-290"></script>
+<script src="peak-data.js?v=en-290"></script>
+<script src="peak-module.js?v=en-290"></script>
+<script src="assessment.js?v=en-290"></script>
+<script src="grade-panel.js?v=en-290"></script>
+<script src="modules.js?v=en-290"></script>
+<script src="app.js?v=en-290"></script>
 
 <script>
 if (location.protocol !== "file:" && "serviceWorker" in navigator) {

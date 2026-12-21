@@ -73,22 +73,22 @@
       if (w.AndroidTTS?.speak) {
         w.AndroidTTS.setSpeechRate?.(r);
         w.AndroidTTS.speak(text);
-        status?.('Audio nativo de Android.');
+        status?.("Android text-to-speech.");
         return;
       }
       if (!w.speechSynthesis) {
-        status?.('Audio no disponible.');
+        status?.("Audio unavailable.");
         return;
       }
       w.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'en-US';
       u.rate = r;
-      u.onend = () => status?.('Audio terminado.');
-      u.onerror = () => status?.('No se pudo reproducir el audio.');
+      u.onend = () => status?.("Playback complete.");
+      u.onerror = () => status?.("Unable to play audio.");
       w.speechSynthesis.speak(u);
     } catch {
-      status?.('No se pudo reproducir el audio.');
+      status?.("Unable to play audio.");
     }
   }
 
@@ -160,7 +160,7 @@
     }));
   }
 
-  function ModuleCard({ title, subtitle, author, image, done, total, onClick, preparing, english=false }) {
+  function ModuleCard({ title, subtitle, author, image, done, total, onClick, preparing, english=true }) {
     const started = done > 0;
     const value = total ? pct(done, total) : 0;
     return h('div', {
@@ -215,7 +215,7 @@
                 fontSize: 11,
                 fontWeight: 700
               }
-            }, 'En preparación')
+            }, "Coming soon")
           : h(React.Fragment, null,
               h(ProgressLine, { value }),
               h('div', {
@@ -227,8 +227,8 @@
                   fontSize: 11
                 }
               },
-                h('span', { style: { color: COLORS.marbleDim } }, english ? done + ' of ' + total + ' days' : done + ' de ' + total + ' días'),
-                h('span', { style: { color: COLORS.bronzeLight, fontWeight: 800 } }, english ? (started ? 'Continue ›' : 'Start ›') : (started ? 'Continuar ›' : 'Empezar ›'))
+                h('span', { style: { color: COLORS.marbleDim } }, english ? done + ' of ' + total + ' days' : done + " of " + total + " days"),
+                h('span', { style: { color: COLORS.bronzeLight, fontWeight: 800 } }, english ? (started ? 'Continue ›' : 'Start ›') : (started ? "Continue ›" : "Start ›"))
               )
             )
       ),
@@ -306,19 +306,19 @@
               lineHeight: 1.08,
               marginBottom: 8
             }
-          }, 'Elige tu camino'),
+          }, "Choose your path"),
           h('div', {
             style: {
               color: COLORS.marbleDim,
               fontSize: 13,
               lineHeight: 1.55
             }
-          }, 'Cuatro caminos independientes. Tu progreso se conserva por separado en cada módulo.')
+          }, "Four independent courses. Each keeps its own progress.")
         ),
         h(ModuleCard, {
           title: 'English My Way',
-          subtitle: 'Tu curso actual de inglés. Conserva exactamente tu calendario y progreso existentes.',
-          author: 'MARCO AURELIO',
+          subtitle: "Build a foundation in grammar, listening and everyday expressions.",
+          author: "MARCUS AURELIUS",
           image: 'marcus-aurelius.webp',
           done: legacyDone,
           total: 150,
@@ -326,8 +326,8 @@
         }),
         h(ModuleCard, {
           title: 'My Way to C1',
-          subtitle: 'Inglés general avanzado: matices, inferencia, ritmo natural, reformulación y producción propia.',
-          author: 'EPICTETO',
+          subtitle: "Explore nuance, inference, natural rhythm and the art of rephrasing.",
+          author: "EPICTETUS",
           image: 'epictetus.webp',
           done: c1Done,
           total: w.C1_COURSE?.totalDays || 69,
@@ -335,8 +335,8 @@
         }),
         h(ModuleCard, {
           title: 'My Way Up at Amazon',
-          subtitle: 'Inglés C1 para operaciones, coaching, handovers, incidentes y crecimiento dentro de Amazon.',
-          author: 'SÉNECA',
+          subtitle: "Practice C1 English for operations, coaching, handovers and incident response.",
+          author: "SENECA",
           image: 'seneca.webp',
           done: amazonDone,
           total: w.AMAZON_COURSE?.lessons?.length ?? 0,
@@ -348,9 +348,9 @@
     );
   }
 
-  function ModuleTopBar({ title, onModules, english=false }) {
+  function ModuleTopBar({ title, onModules, english=true }) {
     return h('nav', {
-      'aria-label': english ? 'Module navigation' : 'Navegación de módulos',
+      'aria-label': english ? 'Module navigation' : "Module navigation",
       lang: english ? 'en' : undefined,
       className: 'module-banner'
     },
@@ -370,8 +370,8 @@
           type: 'button',
           onClick: onModules,
           className: 'module-return',
-          'aria-label': english ? 'Back to modules' : 'Volver a módulos'
-        }, h('span', { className: 'module-return-chevron', 'aria-hidden': true }), english ? 'Modules' : 'Módulos'),
+          'aria-label': english ? 'Back to modules' : "Back to modules"
+        }, h('span', { className: 'module-return-chevron', 'aria-hidden': true }), english ? 'Modules' : "Modules"),
         h('div', {
           style: {
             color: COLORS.bronzeLight,
@@ -462,7 +462,7 @@
       },
         h('img', {
           src: 'epictetus.webp',
-          alt: 'Epicteto',
+          alt: "Epictetus",
           style: {
             width: 54,
             height: 54,
@@ -485,7 +485,7 @@
               fontSize: 11,
               marginTop: 3
             }
-          }, 'Día ' + meta.day + ' de ' + total + ' · ' + value + '% completado')
+          }, "Day " + meta.day + " of " + total + ' · ' + value + "% complete")
         )
       ),
       h(ProgressLine, { value }),
@@ -500,7 +500,7 @@
             letterSpacing: 1.1,
             marginBottom: 7
           }
-        }, 'LECCIÓN DE HOY'),
+        }, "TODAY’S LESSON"),
         h('div', {
           style: {
             color: COLORS.marble,
@@ -516,10 +516,10 @@
             lineHeight: 1.55,
             marginTop: 8
           }
-        }, lesson?.focus || 'Inglés general avanzado')
+        }, lesson?.focus || "Advanced English")
       ),
       h('div', { style: { ...card, padding: '0 16px' } },
-        ['Qué estamos trabajando', 'Estructuras modelo', 'Shadowing · 3 rondas', 'Lectura profunda', 'Reto oral', 'Audio / Velocidad'].map((x, i) =>
+        ["Today’s focus", "Model sentences", "Shadowing · 3 rounds", "Deep reading", "Speaking challenge", "Audio speed"].map((x, i) =>
           h('div', {
             key: x,
             style: {
@@ -532,11 +532,11 @@
         )
       ),
       h(w.StoicGrades.Status,{course:'c1',day:meta.day,completed:meta.completedDays}),
-      h('button', { onClick: onOpenDay, style: primary(COLORS.bronze) }, meta.completedDays?.includes(meta.day) ? 'Repasar día ' + meta.day : 'Continuar'),
+      h('button', { onClick: onOpenDay, style: primary(COLORS.bronze) }, meta.completedDays?.includes(meta.day) ? "Review day " + meta.day : "Continue"),
       h('button', {
         onClick: onCalendar,
         style: { ...ghost, width: '100%', marginTop: 10 }
-      }, '▦ Ver calendario')
+      }, "▦ Calendar")
     );
   }
 
@@ -556,7 +556,7 @@
           fontSize: 25,
           marginBottom: 6
         }
-      }, 'Calendario · My Way to C1'),
+      }, "Calendar · My Way to C1"),
       h('div', {
         style: {
           color: COLORS.marbleDim,
@@ -564,7 +564,7 @@
           lineHeight: 1.5,
           marginBottom: 18
         }
-      }, '✓ Verde: último día guardado · Bronce: día actual · Todos los días están disponibles para repaso.'),
+      }, "✓ Green marks your last saved day. Bronze marks the current day. Review any day at any time."),
       weeks.map((range, wi) => h('div', {
         key: wi,
         style: { marginBottom: 18 }
@@ -576,7 +576,7 @@
             letterSpacing: .6,
             marginBottom: 7
           }
-        }, 'BLOQUE ' + (wi + 1) + ' · DÍAS ' + range[0] + '–' + range[1]),
+        }, "BLOCK " + (wi + 1) + " · DAYS " + range[0] + '–' + range[1]),
         h('div', {
           style: {
             display: 'flex',
@@ -590,7 +590,7 @@
             return h('button', {
               key: d,
               onClick: () => onPick(d),
-              'aria-label': last ? `Día ${d}, último guardado` : `Día ${d}`,
+              'aria-label': last ? `Day ${d}, last saved` : `Day ${d}`,
               style: {
                 width: 38,
                 height: 38,
@@ -636,13 +636,13 @@
     return h('div', { style: card },
       h(SectionTitle, {
         num: '1',
-        title: 'Qué estamos trabajando',
-        subtitle: 'Objetivo · base · contraste · matiz · comprobación'
+        title: "Today’s focus",
+        subtitle: "Goal · pattern · contrast · nuance · quick check"
       }),
-      block('QUÉ VAS A PRACTICAR', wkg.goal),
-      block('LA BASE', wkg.base),
-      block('CONTRASTE Y TIP', [wkg.contrast, wkg.tip].filter(Boolean).join(' ')),
-      block('PARA PROFUNDIZAR', wkg.deepen),
+      block("WHAT YOU’LL PRACTICE", wkg.goal),
+      block("THE PATTERN", wkg.base),
+      block("CONTRAST AND TECHNIQUE", [wkg.contrast, wkg.tip].filter(Boolean).join(' ')),
+      block("A CLOSER LOOK", wkg.deepen),
       h('details', {
         style: {
           marginTop: 12,
@@ -658,7 +658,7 @@
             fontSize: 12.5,
             fontWeight: 700
           }
-        }, 'Comprobación breve'),
+        }, "Quick check"),
         h('div', {
           style: {
             color: COLORS.marbleDim,
@@ -674,7 +674,7 @@
             lineHeight: 1.55,
             marginTop: 9
           }
-        }, 'Respuesta razonada: ' + wkg.checkAnswer)
+        }, "Why it works — " + wkg.checkAnswer)
       )
     );
   }
@@ -711,7 +711,7 @@
           letterSpacing: 1.1,
           marginBottom: 6
         }
-      }, 'DÍA ' + lesson.day + ' · C1'),
+      }, "DAY " + lesson.day + ' · C1'),
       h('div', {
         style: {
           color: COLORS.marble,
@@ -730,11 +730,11 @@
         }
       }, lesson.focus),
       h(C1Moment, { day: lesson.day }),
-      h('p',{style:{color:COLORS.bronzeLight,fontSize:14}},'Evaluación · 85% para aprobar'+(lesson.day%7===0?' · Examen semanal':'')),
+      h('p',{style:{color:COLORS.bronzeLight,fontSize:14}},"Assessment · 85% to pass"+(lesson.day%7===0?" · Weekly exam":'')),
       h(WorkingCard, { lesson }),
 
       h('div', { style: card },
-        h(SectionTitle, { num: '2', title: 'Estructuras modelo', subtitle: 'Forma, significado y matiz en contexto.' }),
+        h(SectionTitle, { num: '2', title: "Model sentences", subtitle: "Form, meaning and nuance in context." }),
         (lesson.models || []).map((text, i) => h('div', {
           key: i,
           style: {
@@ -769,7 +769,7 @@
               cursor: 'pointer',
               fontSize: 11.5
             }
-          }, 'Más ejemplos del banco C1 del documento (' + lesson.sourceExamples.length + ')'),
+          }, "More C1 examples (" + lesson.sourceExamples.length + ')'),
           h('div', { style: { marginTop: 8 } },
             lesson.sourceExamples.map((x, i) => h('div', {
               key: i,
@@ -786,11 +786,11 @@
       ),
 
       h('div', { style: card },
-        h(SectionTitle, { num: '3', title: 'Shadowing', subtitle: 'Tres rondas · sentido, fragmentos y ritmo natural.' }),
+        h(SectionTitle, { num: '3', title: 'Shadowing', subtitle: "Three rounds to practice meaning, phrasing and rhythm." }),
         [
-          ['Ronda 1 · Escucha', 'Escucha sin repetir. Identifica intención, palabras tónicas y reducciones.'],
-          ['Ronda 2 · Fragmentos', 'Repite por grupos de sentido. Mantén la entonación y las conexiones.'],
-          ['Ronda 3 · Ritmo natural', 'Di la frase completa junto al audio sin sacrificar claridad por velocidad.']
+          ["Round 1 · Listen", "Listen without repeating. Identify the speaker’s intent, stressed words and reduced sounds."],
+          ["Round 2 · Phrasing", "Repeat in meaningful chunks. Match the intonation and link the sounds."],
+          ["Round 3 · Natural rhythm", "Speak along with the full recording. Keep your words clear as you pick up speed."]
         ].map((r, idx) => h('div', {
           key: idx,
           style: {
@@ -836,7 +836,7 @@
       ),
 
       h('div', { style: card },
-        h(SectionTitle, { num: '4', title: 'Lectura profunda', subtitle: 'Comprensión, evidencia e inferencia.' }),
+        h(SectionTitle, { num: '4', title: "Deep reading", subtitle: "Comprehension, evidence and inference." }),
         h('div', {
           style: {
             color: COLORS.marble,
@@ -849,7 +849,7 @@
         h('button', {
           onClick: () => c1Speak(lesson.reading, rate, setStatus),
           style: { ...ghost, color: COLORS.bronzeLight, marginBottom: 12 }
-        }, '🔊 Escuchar lectura'),
+        }, "🔊 Listen to the passage"),
         h('div', {
           style: {
             color: COLORS.bronzeLight,
@@ -858,7 +858,7 @@
             letterSpacing: .7,
             marginBottom: 7
           }
-        }, 'PREGUNTAS'),
+        }, "QUESTIONS"),
         (lesson.questions || []).map((q, i) => h('div', {
           key: i,
           style: {
@@ -871,15 +871,15 @@
           h('div', null, (i + 1) + '. ' + q),
           h(ReadingDraft,{key:lesson.day+'_'+i,lesson,q,i,rate}),
           lesson.readingAnswers?.[i] && h('details', { style: { marginTop: 7 } },
-            h('summary', { style: { cursor: 'pointer', color: COLORS.bronzeLight } }, 'Ver ejemplo de respuesta'),
+            h('summary', { style: { cursor: 'pointer', color: COLORS.bronzeLight } }, "Show sample answer"),
             h('p', { lang: 'en', style: { color: COLORS.marble, margin: '8px 0 4px' } }, lesson.readingAnswers[i].answer),
-            h('p', { style: { margin: '0 0 6px' } }, 'Pista del texto: ' + lesson.readingAnswers[i].evidence)
+            h('p', { style: { margin: '0 0 6px' } }, "Textual evidence — " + lesson.readingAnswers[i].evidence)
           )
         ))
       ),
 
       h('div', { style: card },
-        h(SectionTitle, { num: '5', title: 'Reto oral', subtitle: 'Responde, matiza y reformula en inglés.' }),
+        h(SectionTitle, { num: '5', title: "Speaking challenge", subtitle: "Answer, qualify your point and rephrase it." }),
         h('div', {
           style: {
             color: COLORS.marble,
@@ -891,7 +891,7 @@
         h('textarea', {
           value: draft,
           onChange: e => onSaveDraft(e.target.value),
-          placeholder: 'Opcional: prepara aquí una idea breve antes de decirla en voz alta…',
+          placeholder: "Optional draft before you speak…",
           style: {
             width: '100%',
             minHeight: 92,
@@ -911,7 +911,7 @@
       ),
 
       h('div', { style: card },
-        h(SectionTitle, { num: '6', title: 'Audio / Velocidad', subtitle: 'Baja el ritmo para practicar y vuelve a velocidad natural.' }),
+        h(SectionTitle, { num: '6', title: "Audio speed", subtitle: "Slow the audio down for practice, then return to a natural pace." }),
         h('div', {
           style: {
             display: 'grid',
@@ -944,13 +944,13 @@
               if (i >= lines.length) return;
               w.StoicAudio.speakSavedOnly(lines[i], rate, message => {
                 setStatus(message);
-                if (message === 'Audio terminado.') next(i + 1);
+                if (message === "Playback complete.") next(i + 1);
               });
             };
             next(0);
           },
           style: primary(COLORS.bronze)
-        }, '🔊 Reproducir práctica completa'),
+        }, "🔊 Play the full practice set"),
         status && h('div', {
           style: {
             color: COLORS.marbleDim,
@@ -984,7 +984,7 @@
           padding: 24,
           fontFamily: sans
         }
-      }, 'No se pudo cargar el contenido C1.');
+      }, "Couldn’t load the C1 lessons.");
     }
 
     const total = course.totalDays;
@@ -1055,14 +1055,14 @@
           h('button', {
             onClick: () => setView('home'),
             style: { ...ghost, marginBottom: 16 }
-          }, '‹ Volver'),
+          }, "‹ Back"),
           h(C1Calendar, { meta, onPick: openDay })
         ),
         view === 'day' && h(React.Fragment, null,
           h('button', {
             onClick: () => setView('home'),
             style: { ...ghost, marginBottom: 16 }
-          }, '‹ Inicio C1'),
+          }, "‹ C1 home"),
           h(C1Lesson, {
             lesson,
             meta,
@@ -1105,7 +1105,7 @@
         !moduleId ? h(ModuleHub, { onSelect:setModuleId }) :
           Module ? h(Module) : h('div', {
             style:{ color:COLORS.marble, padding:24, fontFamily:sans }
-          }, 'Cargando ' + titles[moduleId] + '…')
+          }, "Loading " + titles[moduleId] + '…')
       )
     );
   }

@@ -93,11 +93,11 @@ function speakWithStatus(text, setStatus) {
     if (window.AndroidTTS && typeof window.AndroidTTS.speak === "function") {
       if (typeof window.AndroidTTS.setSpeechRate === "function") window.AndroidTTS.setSpeechRate(rate);
       window.AndroidTTS.speak(text);
-      setStatus("✅ Audio nativo de Android activo.");
+      setStatus("✅ Android speech is ready.");
       return;
     }
     if (!window.speechSynthesis) {
-      setStatus("❌ Audio no disponible en este dispositivo.");
+      setStatus("❌ Audio is unavailable on this device.");
       return;
     }
     const synth = window.speechSynthesis;
@@ -106,18 +106,18 @@ function speakWithStatus(text, setStatus) {
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "en-US";
     u.rate = rate;
-    u.onstart = () => setStatus("🔊 Reproduciendo... (voces disponibles: " + voices.length + ")");
-    u.onend = () => setStatus("✅ Terminó sin errores.");
-    u.onerror = e => setStatus("❌ Error al reproducir: " + (e.error || "desconocido"));
+    u.onstart = () => setStatus("🔊 Playing… (available voices: " + voices.length + ")");
+    u.onend = () => setStatus("✅ Playback finished.");
+    u.onerror = e => setStatus("❌ Playback error: " + (e.error || "unknown"));
     synth.speak(u);
     if (synth.paused) synth.resume();
     setTimeout(() => {
       if (synth.speaking === false && synth.pending === false) {
-        setStatus(s => s.startsWith("🔊") ? "⚠️ No se detectó audio real (puede que el entorno bloquee el sonido). Voces: " + voices.length : s);
+        setStatus(s => s.startsWith("🔊") ? "⚠️ No sound detected. Audio may be blocked. Available voices: " + voices.length : s);
       }
     }, 800);
   } catch (e) {
-    setStatus("❌ Excepción: " + e.message);
+    setStatus("❌ Error: " + e.message);
   }
 }
 function normalizeAnswer(s) {
@@ -127,89 +127,303 @@ function normalizeAnswer(s) {
 /* ===================== HELPERS DE CONTENIDO ===================== */
 
 const MODAL_DAILY_STRUCTURES = {
-  11: [
-    ["Yo lo habría hecho distinto.","I would've done it differently."],
-    ["Lo habría hecho distinto si pudiera volver atrás.","I'd've done it differently if I could go back."],
-    ["Preferiría luchar por la paz que quedarme callado.","I'd rather fight for peace than stay silent."],
-    ["En retrospectiva, no habría contenido lo que pensaba.","In hindsight, I wouldn't have held back what I thought."],
-    ["Ojalá hubiera dejado ir ese resentimiento antes.","If only I'd let go of that resentment sooner."],
-    ["Habría reaccionado distinto si hubiera tenido más perspectiva.","I would've reacted differently if I'd had more perspective."],
-    ["Ella habría preferido esperar que actuar por impulso.","She would've rather waited than acted on impulse."],
-    ["Nosotros no habríamos contenido la verdad por tanto tiempo.","We wouldn't have held back the truth for so long."],
-    ["En retrospectiva, ellos habrían tomado otra decisión.","In hindsight, they would've made a different decision."],
-    ["Yo habría dejado ir la discusión mucho antes.","I would've let the argument go much sooner."],
-    ["Él habría hablado distinto si hubiera sabido el resultado.","He would've spoken differently if he'd known the outcome."],
-    ["Ojalá no hubiéramos esperado hasta el último momento.","If only we hadn't waited until the last moment."],
-    ["Habría preferido perder la discusión que perder la calma.","I'd rather have lost the argument than lost my calm."],
-    ["Ella no habría contenido su opinión si se hubiera sentido segura.","She wouldn't have held back her opinion if she'd felt safe."],
-    ["En retrospectiva, yo habría sido más paciente.","In hindsight, I would've been more patient."],
-    ["Ellos habrían hecho las paces si hubieran dejado ir el orgullo.","They would've made peace if they'd let go of their pride."],
-    ["Ojalá hubiera manejado esa conversación de otra manera.","If only I'd handled that conversation differently."],
-    ["Habríamos elegido otra ruta si hubiéramos visto el riesgo.","We would've chosen another path if we'd seen the risk."]
+  "11": [
+    [
+      "Modal: would've / I'd've · Statement",
+      "I would've done it differently."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "I'd've done it differently if I could go back."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "I'd rather fight for peace than stay silent."
+    ],
+    [
+      "Modal: would've / I'd've · Negative form",
+      "In hindsight, I wouldn't have held back what I thought."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "If only I'd let go of that resentment sooner."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "I would've reacted differently if I'd had more perspective."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "She would've rather waited than acted on impulse."
+    ],
+    [
+      "Modal: would've / I'd've · Negative form",
+      "We wouldn't have held back the truth for so long."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "In hindsight, they would've made a different decision."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "I would've let the argument go much sooner."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "He would've spoken differently if he'd known the outcome."
+    ],
+    [
+      "Modal: would've / I'd've · Negative form",
+      "If only we hadn't waited until the last moment."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "I'd rather have lost the argument than lost my calm."
+    ],
+    [
+      "Modal: would've / I'd've · Negative form",
+      "She wouldn't have held back her opinion if she'd felt safe."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "In hindsight, I would've been more patient."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "They would've made peace if they'd let go of their pride."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "If only I'd handled that conversation differently."
+    ],
+    [
+      "Modal: would've / I'd've · Statement",
+      "We would've chosen another path if we'd seen the risk."
+    ]
   ],
-  12: [
-    ["Eso debió haber sido duro.","That must've been rough."],
-    ["Debo haber parecido más molesto de lo que pensaba.","I must've looked more upset than I thought."],
-    ["Debes aceptar lo que ya pasó.","You must come to grips with what already happened."],
-    ["Ella debe haber asumido que no íbamos a llegar.","She must've assumed we weren't going to make it."],
-    ["Ese resultado debió haber parecido inevitable.","That outcome must've seemed inevitable."],
-    ["Su reacción debe haber venido de una deducción equivocada.","His reaction must've come from a wrong deduction."],
-    ["Ellos deben haber llegado a aceptar la situación anoche.","They must've come to grips with the situation last night."],
-    ["Debimos haber confundido certeza con una simple suposición.","We must've mistaken certainty for a simple assumption."],
-    ["Él debe haber pensado que la decisión era inevitable.","He must've thought the decision was inevitable."],
-    ["Algo debe haber cambiado después de esa conversación.","Something must've changed after that conversation."],
-    ["Ella debe haber sacado esa conclusión por lo que vio.","She must've made that deduction from what she saw."],
-    ["Debes haber asumido demasiado sin suficiente evidencia.","You must've assumed too much without enough evidence."],
-    ["Ellos deben haber sentido mucha certeza en ese momento.","They must've felt very certain at that moment."],
-    ["Debimos haber entendido mal la señal.","We must've misunderstood the signal."],
-    ["Eso debe haberles ayudado a aceptar la realidad.","That must've helped them come to grips with reality."],
-    ["Él debe haber visto el cambio como algo inevitable.","He must've seen the change as inevitable."],
-    ["Ella debe haber supuesto que ya lo sabíamos.","She must've assumed we already knew."],
-    ["Nuestra deducción debe haber sido incompleta.","Our deduction must've been incomplete."]
+  "12": [
+    [
+      "Modal: must've · Statement",
+      "That must've been rough."
+    ],
+    [
+      "Modal: must've · Statement",
+      "I must've looked more upset than I thought."
+    ],
+    [
+      "Modal: must've · Statement",
+      "You must come to grips with what already happened."
+    ],
+    [
+      "Modal: must've · Negative form",
+      "She must've assumed we weren't going to make it."
+    ],
+    [
+      "Modal: must've · Statement",
+      "That outcome must've seemed inevitable."
+    ],
+    [
+      "Modal: must've · Statement",
+      "His reaction must've come from a wrong deduction."
+    ],
+    [
+      "Modal: must've · Statement",
+      "They must've come to grips with the situation last night."
+    ],
+    [
+      "Modal: must've · Statement",
+      "We must've mistaken certainty for a simple assumption."
+    ],
+    [
+      "Modal: must've · Statement",
+      "He must've thought the decision was inevitable."
+    ],
+    [
+      "Modal: must've · Statement",
+      "Something must've changed after that conversation."
+    ],
+    [
+      "Modal: must've · Statement",
+      "She must've made that deduction from what she saw."
+    ],
+    [
+      "Modal: must've · Statement",
+      "You must've assumed too much without enough evidence."
+    ],
+    [
+      "Modal: must've · Statement",
+      "They must've felt very certain at that moment."
+    ],
+    [
+      "Modal: must've · Statement",
+      "We must've misunderstood the signal."
+    ],
+    [
+      "Modal: must've · Statement",
+      "That must've helped them come to grips with reality."
+    ],
+    [
+      "Modal: must've · Statement",
+      "He must've seen the change as inevitable."
+    ],
+    [
+      "Modal: must've · Statement",
+      "She must've assumed we already knew."
+    ],
+    [
+      "Modal: must've · Statement",
+      "Our deduction must've been incomplete."
+    ]
   ],
-  13: [
-    ["Debería haber podido resolverlo solo.","I should've been able to figure it out alone."],
-    ["No debiste haberte molestado por eso.","You shouldn't have gotten upset about that."],
-    ["Ella debería poder demostrar lo que vale pronto.","She should be able to prove herself soon."],
-    ["Debería haber podido ganarme mi lugar sin apresurarme.","I should've been able to earn my place without rushing."],
-    ["Él debería haber podido manejar mejor la curva de aprendizaje.","He should've been able to handle the learning curve better."],
-    ["Deberíamos haber podido avanzar paso a paso.","We should've been able to work our way up step by step."],
-    ["Ella debería haber podido demostrar lo que valía bajo presión.","She should've been able to prove herself under pressure."],
-    ["No deberías haber esperado dominarlo de inmediato.","You shouldn't have expected to master it immediately."],
-    ["Ellos deberían haber podido pagar su derecho de piso con paciencia.","They should've been able to pay their dues with patience."],
-    ["Yo debería haber podido aprender de ese error antes.","I should've been able to learn from that mistake sooner."],
-    ["Él debería haber podido ganarse la confianza del equipo.","He should've been able to earn the team's trust."],
-    ["Nosotros deberíamos haber podido superar esa curva de aprendizaje.","We should've been able to get through that learning curve."],
-    ["Ella no debería haber dudado tanto de sí misma.","She shouldn't have doubted herself so much."],
-    ["Deberías haber podido demostrar tu progreso con hechos.","You should've been able to prove your progress through actions."],
-    ["Ellos deberían haber podido avanzar sin saltarse etapas.","They should've been able to work their way up without skipping steps."],
-    ["Yo no debería haber esperado resultados instantáneos.","I shouldn't have expected instant results."],
-    ["Él debería haber podido demostrar que se había ganado su lugar.","He should've been able to prove he'd earned his place."],
-    ["Deberíamos haber podido ver esa dificultad como parte del proceso.","We should've been able to see that difficulty as part of the process."]
+  "13": [
+    [
+      "Modal: should've been able to · Statement",
+      "I should've been able to figure it out alone."
+    ],
+    [
+      "Modal: should've been able to · Negative form",
+      "You shouldn't have gotten upset about that."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "She should be able to prove herself soon."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "I should've been able to earn my place without rushing."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "He should've been able to handle the learning curve better."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "We should've been able to work our way up step by step."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "She should've been able to prove herself under pressure."
+    ],
+    [
+      "Modal: should've been able to · Negative form",
+      "You shouldn't have expected to master it immediately."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "They should've been able to pay their dues with patience."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "I should've been able to learn from that mistake sooner."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "He should've been able to earn the team's trust."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "We should've been able to get through that learning curve."
+    ],
+    [
+      "Modal: should've been able to · Negative form",
+      "She shouldn't have doubted herself so much."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "You should've been able to prove your progress through actions."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "They should've been able to work their way up without skipping steps."
+    ],
+    [
+      "Modal: should've been able to · Negative form",
+      "I shouldn't have expected instant results."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "He should've been able to prove he'd earned his place."
+    ],
+    [
+      "Modal: should've been able to · Statement",
+      "We should've been able to see that difficulty as part of the process."
+    ]
   ],
-  14: [
-    ["Deberías haberlo sabido mejor.","You ought to have known better."],
-    ["Ella debería haber asumido esa responsabilidad.","She ought to have taken that responsibility."],
-    ["Deberíamos haber cumplido con esa obligación formal.","We ought to have met that formal obligation."],
-    ["En retrospectiva, yo debería haber hablado antes.","In hindsight, I ought to have spoken sooner."],
-    ["Ellos deberían haber aclarado la expectativa desde el principio.","They ought to have clarified the expectation from the start."],
-    ["Él debería haber sabido que eso tendría consecuencias.","He ought to have known that would have consequences."],
-    ["Yo debería haber asumido más responsabilidad por el resultado.","I ought to have taken more responsibility for the outcome."],
-    ["Ella debería haber manejado esa obligación con más cuidado.","She ought to have handled that obligation more carefully."],
-    ["En retrospectiva, deberíamos haber preguntado antes de asumir.","In hindsight, we ought to have asked before assuming."],
-    ["Ellos deberían haber sabido mejor que ignorar esa señal.","They ought to have known better than to ignore that sign."],
-    ["Tú deberías haber dejado clara tu expectativa.","You ought to have made your expectation clear."],
-    ["Yo debería haber cumplido lo que prometí.","I ought to have followed through on what I promised."],
-    ["Ella debería haber aceptado su parte de responsabilidad.","She ought to have accepted her share of the responsibility."],
-    ["Nosotros deberíamos haber tratado esa obligación como prioritaria.","We ought to have treated that obligation as a priority."],
-    ["En retrospectiva, él debería haber sido más directo.","In hindsight, he ought to have been more direct."],
-    ["Ellos deberían haber sabido mejor que depender de una suposición.","They ought to have known better than to rely on an assumption."],
-    ["Deberías haber ajustado tu expectativa a la realidad.","You ought to have adjusted your expectation to reality."],
-    ["Yo debería haber respondido con más responsabilidad.","I ought to have responded with more responsibility."]
+  "14": [
+    [
+      "Modal: ought to have · Statement",
+      "You ought to have known better."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "She ought to have taken that responsibility."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "We ought to have met that formal obligation."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "In hindsight, I ought to have spoken sooner."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "They ought to have clarified the expectation from the start."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "He ought to have known that would have consequences."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "I ought to have taken more responsibility for the outcome."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "She ought to have handled that obligation more carefully."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "In hindsight, we ought to have asked before assuming."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "They ought to have known better than to ignore that sign."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "You ought to have made your expectation clear."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "I ought to have followed through on what I promised."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "She ought to have accepted her share of the responsibility."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "We ought to have treated that obligation as a priority."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "In hindsight, he ought to have been more direct."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "They ought to have known better than to rely on an assumption."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "You ought to have adjusted your expectation to reality."
+    ],
+    [
+      "Modal: ought to have · Statement",
+      "I ought to have responded with more responsibility."
+    ]
   ]
 };
-
-
 const DEEP_READING_WEEK1 = [
   [
     "Tomorrow I'll be enduring another demanding day, but I won't be wasting energy on what I can't control.",
@@ -729,7 +943,7 @@ function StayStoicApp() {
         color: C.marbleDim,
         fontFamily: sans
       }
-    }, "Cargando…"));
+    }, "Loading…"));
   }
   return /*#__PURE__*/React.createElement("div", {
     style: pageStyle
@@ -765,7 +979,7 @@ function StayStoicApp() {
   }, /*#__PURE__*/React.createElement("button", {
     onClick: () => bookmarkDay(activeDay),
     style: ghostBtn
-  }, "📍 Marcar como mi día actual")), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
+  }, "📍 Set as my current day")), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
     day: activeDay,
     week: week,
     reviewMode: reviewMode,
@@ -798,59 +1012,6 @@ function StayStoicApp() {
   })));
 }
 
-
-const STOIC_MOMENTS = [
-  { author: "MARCO AURELIO", quote: "Gobierna tu mente; lo externo no necesita gobernarte." },
-  { author: "SÉNECA", quote: "La dificultad revela la fuerza que la comodidad mantiene escondida." },
-  { author: "EPICTETO", quote: "Distingue lo que depende de ti y suelta lo demás." },
-  { author: "MARCO AURELIO", quote: "Tu vida toma la forma de los pensamientos que alimentas." },
-  { author: "SÉNECA", quote: "No esperes una vida sin problemas; aprende a atravesarlos mejor." },
-  { author: "EPICTETO", quote: "La libertad empieza cuando dejas de exigir que todo ocurra a tu manera." },
-  { author: "MARCO AURELIO", quote: "Haz lo correcto aunque nadie esté mirando." },
-  { author: "SÉNECA", quote: "El tiempo es tu posesión más valiosa; no lo entregues sin pensar." },
-  { author: "EPICTETO", quote: "No controles el resultado; controla tu respuesta." },
-  { author: "MARCO AURELIO", quote: "Lo que obstaculiza el camino puede convertirse en parte del camino." },
-  { author: "SÉNECA", quote: "La calma se entrena antes de necesitarla." },
-  { author: "EPICTETO", quote: "Practica hoy la persona que quieres ser bajo presión." },
-  { author: "MARCO AURELIO", quote: "No añadas una segunda herida con una mala interpretación." },
-  { author: "SÉNECA", quote: "Quien necesita poco conserva más libertad." },
-  { author: "EPICTETO", quote: "La opinión que das a un hecho puede doler más que el hecho mismo." },
-  { author: "MARCO AURELIO", quote: "Cada mañana es otra oportunidad para actuar con carácter." },
-  { author: "SÉNECA", quote: "Prepararte para la adversidad reduce el poder de la sorpresa." },
-  { author: "EPICTETO", quote: "Si quieres mejorar, acepta parecer principiante por un tiempo." },
-  { author: "MARCO AURELIO", quote: "No desperdicies el presente discutiendo con lo inevitable." },
-  { author: "SÉNECA", quote: "La riqueza también consiste en saber cuándo ya tienes suficiente." },
-  { author: "EPICTETO", quote: "No pidas menos dificultades; construye mejor juicio." },
-  { author: "MARCO AURELIO", quote: "Tu tarea es sencilla: pensar con claridad y actuar con justicia." },
-  { author: "SÉNECA", quote: "Una mente ocupada no siempre es una mente bien dirigida." },
-  { author: "EPICTETO", quote: "Antes de reaccionar, pregúntate qué parte sí está bajo tu control." },
-  { author: "MARCO AURELIO", quote: "La paciencia también es una forma de fortaleza." },
-  { author: "SÉNECA", quote: "No conviertas una posibilidad futura en sufrimiento presente." },
-  { author: "EPICTETO", quote: "El progreso se nota más en tus reacciones que en tus palabras." },
-  { author: "MARCO AURELIO", quote: "Cumple tu deber sin necesitar aplausos." },
-  { author: "SÉNECA", quote: "La disciplina de hoy compra tranquilidad para mañana." },
-  { author: "EPICTETO", quote: "No es pérdida si nunca estuvo realmente bajo tu control." },
-  { author: "MARCO AURELIO", quote: "No te rebajes intentando vencer a alguien en su propio mal carácter." },
-  { author: "SÉNECA", quote: "Aprende a estar contigo mismo sin necesitar escapar." },
-  { author: "EPICTETO", quote: "Tu carácter se fortalece cada vez que eliges bien bajo presión." },
-  { author: "MARCO AURELIO", quote: "El presente es suficiente para practicar virtud." },
-  { author: "SÉNECA", quote: "Quien vive aplazando también aplaza su propia vida." },
-  { author: "EPICTETO", quote: "No confundas comodidad con libertad." },
-  { author: "MARCO AURELIO", quote: "Acepta el momento y úsalo bien." },
-  { author: "SÉNECA", quote: "Un contratiempo puede ser entrenamiento si decides aprender de él." },
-  { author: "EPICTETO", quote: "No necesitas controlar a otros para gobernarte a ti mismo." },
-  { author: "MARCO AURELIO", quote: "Haz menos, pero haz lo necesario con plena atención." },
-  { author: "SÉNECA", quote: "La serenidad requiere límites, no solo buenas intenciones." },
-  { author: "EPICTETO", quote: "No negocies tus principios por una emoción momentánea." },
-  { author: "MARCO AURELIO", quote: "Lo que hoy parece pesado también pasará." },
-  { author: "SÉNECA", quote: "Ensaya mentalmente la pérdida para valorar mejor lo que tienes." },
-  { author: "EPICTETO", quote: "La práctica convierte la filosofía en carácter." },
-  { author: "MARCO AURELIO", quote: "Sé exigente con tus actos y comprensivo con los ajenos." },
-  { author: "SÉNECA", quote: "No toda urgencia merece tu atención." },
-  { author: "EPICTETO", quote: "Tu paz mejora cuando tus expectativas se vuelven más realistas." },
-  { author: "MARCO AURELIO", quote: "No busques una ocasión perfecta para actuar correctamente." },
-  { author: "SÉNECA", quote: "Vive de modo que el final del día no te encuentre debiéndote a ti mismo." }
-];
 
 function StoicMomentCard({ day }) {
   return React.createElement(window.StayStoicMoment, { day, moduleId: 'english' });
@@ -887,7 +1048,7 @@ function Header({
     }
   }, /*#__PURE__*/React.createElement("img", {
     src: "marcus-aurelius.webp",
-    alt: "Marco Aurelio",
+    alt: "Marcus Aurelius",
     style: {
       width: 46,
       height: 46,
@@ -913,7 +1074,7 @@ function Header({
       fontSize: 12,
       marginTop: 4
     }
-  }, "Día ", meta.day, " de ", TOTAL_DAYS))), /*#__PURE__*/React.createElement("button", {
+  }, "Day ", meta.day, " of ", TOTAL_DAYS))), /*#__PURE__*/React.createElement("button", {
     onClick: onProgress,
     style: {
       ...ghostBtn,
@@ -1002,19 +1163,19 @@ function HomeView({
       fontSize: 14,
       fontWeight: 700
     }
-  }, "Día ", meta.day, " de ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
+  }, "Day ", meta.day, " of ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 11.5,
       marginTop: 3
     }
-  }, exam ? "Examen semanal" : "Modo enfoque")), /*#__PURE__*/React.createElement("div", {
+  }, exam ? "Weekly exam" : "Focus mode")), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.bronzeLight,
       fontSize: 11.5,
       fontWeight: 700
     }
-  }, completedPct, "% completado")), /*#__PURE__*/React.createElement("div", {
+  }, completedPct, "% complete")), /*#__PURE__*/React.createElement("div", {
     style: {
       height: 5,
       background: C.bgSoft,
@@ -1049,7 +1210,7 @@ function HomeView({
       letterSpacing: 1.1,
       marginBottom: 7
     }
-  }, exam ? "EXAMEN" : "LECCIÓN DE HOY"), /*#__PURE__*/React.createElement("div", {
+  }, exam ? "EXAM" : "TODAY’S LESSON"), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marble,
       fontFamily: serif,
@@ -1063,14 +1224,14 @@ function HomeView({
       lineHeight: 1.55,
       marginTop: 7
     }
-  }, exam ? "Pon a prueba lo trabajado durante la semana." : "Aprende. Aplica. Repite hasta que la estructura salga con naturalidad.")),
+  }, exam ? "Test what you practiced this week." : "Learn the pattern, use it, then repeat until it feels natural.")),
 
   !exam && /*#__PURE__*/React.createElement("div", {
     style: {
       ...cardStyle,
       padding: "0 16px"
     }
-  }, moduleRow(1, "Estructuras modelo", "Observa cómo se usa la gramática en contexto."), moduleRow(2, "Shadowing", "Escucha, repite y practica en 3 rondas."), moduleRow(3, "Lectura profunda", "Lee por significado y analiza la estructura."), moduleRow(4, "Audio / Velocidad", "Ajusta el ritmo de todos los audios.")),
+  }, moduleRow(1, "Model sentences", "Notice how the grammar works in context."), moduleRow(2, "Shadowing", "Listen and repeat in three rounds."), moduleRow(3, "Deep reading", "Read for meaning, then examine the structure."), moduleRow(4, "Audio speed", "Set the pace for all recordings.")),
 
   /*#__PURE__*/React.createElement("button", {
     onClick: onOpenDay,
@@ -1081,7 +1242,7 @@ function HomeView({
       fontSize: 17,
       fontWeight: 700
     }
-  }, exam ? "Comenzar examen semanal" : "Continuar", " ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, exam ? "Start weekly exam" : "Continue", " ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })),
 
@@ -1096,7 +1257,7 @@ function HomeView({
     }
   }, /*#__PURE__*/React.createElement(Calendar, {
     size: 14
-  }), " Ver calendario"),
+  }), " Calendar"),
 
   /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1107,7 +1268,7 @@ function HomeView({
       marginTop: 22,
       paddingBottom: 6
     }
-  }, "DISCIPLINA HOY · MÁS LIBERTAD MAÑANA"),
+  }, "DISCIPLINE TODAY · MORE FREEDOM TOMORROW"),
 
   /*#__PURE__*/React.createElement("button", {
     onClick: onReset,
@@ -1117,7 +1278,7 @@ function HomeView({
     }
   }, /*#__PURE__*/React.createElement(RotateCcw, {
     size: 13
-  }), " Reiniciar progreso"));
+  }), " Reset progress"));
 }
 function CalendarView({
   meta,
@@ -1129,20 +1290,20 @@ function CalendarView({
     style: ghostBtn
   }, /*#__PURE__*/React.createElement(ChevronLeft, {
     size: 14
-  }), " Volver"), /*#__PURE__*/React.createElement("div", {
+  }), " Back"), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.marble,
       fontSize: 20,
       margin: "14px 0 4px"
     }
-  }, "Día 1 — ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
+  }, "Day 1 · ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 12,
       marginBottom: 16
     }
-  }, "Verde: completado · Bronce: día actual · Toca cualquier día para practicarlo (todos están abiertos)"), WEEKS.map(w => /*#__PURE__*/React.createElement("div", {
+  }, "Green marks completed days. Bronze marks today. Tap any day to practice."), WEEKS.map(w => /*#__PURE__*/React.createElement("div", {
     key: w.id,
     style: {
       marginBottom: 16
@@ -1154,7 +1315,7 @@ function CalendarView({
       marginBottom: 6,
       letterSpacing: 0.5
     }
-  }, "SEMANA ", w.id, " · ", w.title.toUpperCase()), /*#__PURE__*/React.createElement("div", {
+  }, "WEEK ", w.id, " · ", w.title.toUpperCase()), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       flexWrap: "wrap",
@@ -1252,7 +1413,7 @@ function DayFlow({
       textTransform: "uppercase",
       marginBottom: 6
     }
-  }, "DÍA ", day, reviewMode ? " · MODO REPASO" : " · SESIÓN ACTUAL"), /*#__PURE__*/React.createElement("div", {
+  }, "DAY ", day, reviewMode ? " · REVIEW" : " · CURRENT SESSION"), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marble,
       fontFamily: serif,
@@ -1266,7 +1427,7 @@ function DayFlow({
       fontSize: 12,
       lineHeight: 1.5
     }
-  }, "Practica la estructura, escucha con intención y termina produciendo por tu cuenta.")), stage === "intro" && /*#__PURE__*/React.createElement(StoicMomentCard, {
+  }, "Practice the pattern, listen closely and finish with your own words.")), stage === "intro" && /*#__PURE__*/React.createElement(StoicMomentCard, {
     day: day
   }), /*#__PURE__*/React.createElement(StageDots, {
     stage: stage
@@ -1413,7 +1574,7 @@ function IntroStage({
       letterSpacing: 0.8,
       marginBottom: 10
     }
-  }, "VOCABULARIO CLAVE"), /*#__PURE__*/React.createElement("div", {
+  }, "KEY VOCABULARY"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "grid",
       gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
@@ -1467,7 +1628,7 @@ function IntroStage({
       ...cardStyle,
       padding: "18px 16px"
     }
-  }, head("1", "Estructuras modelo", "Observa cómo se usa en contexto.", structureModel.length + " frases"), structureModel.map((item, i) => /*#__PURE__*/React.createElement("div", {
+  }, head("1", "Model sentences", "Notice how the pattern works in context.", structureModel.length + " sentences"), structureModel.map((item, i) => /*#__PURE__*/React.createElement("div", {
     key: i,
     style: {
       display: "flex",
@@ -1508,14 +1669,14 @@ function IntroStage({
       ...cardStyle,
       padding: "18px 16px"
     }
-  }, head("2", "Shadowing", "Escucha, repite y practica.", "3 rondas"), /*#__PURE__*/React.createElement("div", {
+  }, head("2", "Shadowing", "Listen first, then repeat.", "3 rounds"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "grid",
       gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
       gap: 8,
       marginBottom: 12
     }
-  }, [["1","Escucha"],["2","Repite con texto"],["3","Oculta y repite"]].map((step, i) => /*#__PURE__*/React.createElement("div", {
+  }, [["1","Listen"],["2","Read and repeat"],["3","Repeat from memory"]].map((step, i) => /*#__PURE__*/React.createElement("div", {
     key: i,
     style: {
       border: `1px solid ${i===0 ? C.bronze : C.line}`,
@@ -1565,14 +1726,14 @@ function IntroStage({
       ...ghostBtn,
       marginTop: 10
     }
-  }, shadowHidden ? "Mostrar texto" : "Ocultar texto · ronda 3")),
+  }, shadowHidden ? "Show text" : "Hide text · round 3")),
 
   /*#__PURE__*/React.createElement("div", {
     style: {
       ...cardStyle,
       padding: "18px 16px"
     }
-  }, head("3", "Lectura profunda", "Lee por significado y analiza la estructura.", deepReading.length + " líneas"), deepReading.map((line, i) => /*#__PURE__*/React.createElement("div", {
+  }, head("3", "Deep reading", "Read for meaning, then examine the structure.", deepReading.length + " lines"), deepReading.map((line, i) => /*#__PURE__*/React.createElement("div", {
     key: "deep-"+i,
     style: {
       display: "flex",
@@ -1594,7 +1755,7 @@ function IntroStage({
       letterSpacing: 0.6,
       marginBottom: 4
     }
-  }, "LÍNEA ", i+1), /*#__PURE__*/React.createElement("div", {
+  }, "LINE ", i+1), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marble,
       fontFamily: serif,
@@ -1618,14 +1779,14 @@ function IntroStage({
       fontSize: 11.5,
       lineHeight: 1.5
     }
-  }, "Primero, lee por el significado. Después, fíjate en la estructura y cómo se usa en contexto.")),
+  }, "Read for meaning first. Then look at how the sentence patterns carry the story.")),
 
   /*#__PURE__*/React.createElement("div", {
     style: {
       ...cardStyle,
       padding: "18px 16px"
     }
-  }, head("4", "Audio / Velocidad", "Selecciona la velocidad para todos los audios.", null), /*#__PURE__*/React.createElement("div", {
+  }, head("4", "Audio speed", "Choose a playback speed.", null), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "grid",
       gridTemplateColumns: "repeat(5, minmax(0, 1fr))",
@@ -1651,12 +1812,12 @@ function IntroStage({
       marginTop: 10,
       lineHeight: 1.45
     }
-  }, "La velocidad seleccionada se aplica a todos los audios de la lección."),
+  }, "This speed applies to every recording in the lesson."),
   /*#__PURE__*/React.createElement("div", {style:{fontSize:11,color:C.marbleDim,marginTop:10}},
-    window.AndroidTTS ? "Los audios incluidos funcionan sin conexión. Las frases pendientes usan la voz de Android." :
-    /*#__PURE__*/React.createElement("button", {style:ghostBtn,onClick:()=>window.StoicAudio?.downloadOffline(setOfflineStatus)}, "Guardar audios para usar sin conexión"),
+    window.AndroidTTS ? "Saved recordings work offline. Your device reads any lines without a recording." :
+    /*#__PURE__*/React.createElement("button", {style:ghostBtn,onClick:()=>window.StoicAudio?.downloadOffline(setOfflineStatus)}, "Download audio for offline use"),
     /*#__PURE__*/React.createElement("div", {role:"status",style:{marginTop:6}},offlineStatus),
-    /*#__PURE__*/React.createElement("div", {style:{marginTop:6}}, "Voz NY sofisticado · elevenlabs.io"))),
+    /*#__PURE__*/React.createElement("div", {style:{marginTop:6}}, "NY sofisticado · elevenlabs.io"))),
 
   extras.length > 0 && /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1671,7 +1832,7 @@ function IntroStage({
       letterSpacing: 0.6,
       marginBottom: 8
     }
-  }, "BANCO DE EXPRESIONES"), extras.map((e,i) => /*#__PURE__*/React.createElement("div", {
+  }, "EXPRESSION BANK"), extras.map((e,i) => /*#__PURE__*/React.createElement("div", {
     key:i,
     style:{
       display:"flex",
@@ -1705,7 +1866,7 @@ function IntroStage({
       fontSize: 17,
       fontWeight: 700
     }
-  }, "Continuar ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Continue ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -1751,7 +1912,7 @@ function ReorderStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 6-7 · ORDENA LA FRASE · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 6–7 · PUT THE WORDS IN ORDER · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1801,14 +1962,14 @@ function ReorderStage({
     }
   }, /*#__PURE__*/React.createElement(RotateCcw, {
     size: 13
-  }), " Reiniciar"), done && /*#__PURE__*/React.createElement("button", {
+  }), " Reset"), done && /*#__PURE__*/React.createElement("button", {
     onClick: submit,
     style: {
       ...primaryBtn(correct ? C.verdigris : C.terracotta),
       flex: 2,
       marginTop: 0
     }
-  }, correct ? "¡Correcto! Siguiente" : "Ver y continuar", " ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, correct ? "Correct! Next" : "Show answer and continue", " ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 16
   }))), done && !correct && /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1816,7 +1977,7 @@ function ReorderStage({
       fontSize: 12.5,
       marginTop: 10
     }
-  }, "Frase correcta: ", /*#__PURE__*/React.createElement("span", {
+  }, "Correct sentence — ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: C.marble,
       fontStyle: "italic"
@@ -1857,7 +2018,7 @@ function FillExtraStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 8-9 · COMPLETA (BANCO) · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 8–9 · FILL THE GAP · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1865,7 +2026,7 @@ function FillExtraStage({
       fontSize: 11,
       marginBottom: 8
     }
-  }, "COMPLETA LA EXPRESIÓN"), /*#__PURE__*/React.createElement("div", {
+  }, "COMPLETE THE EXPRESSION"), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.gold,
@@ -1906,7 +2067,7 @@ function FillExtraStage({
   })), picked && /*#__PURE__*/React.createElement("button", {
     onClick: () => submit(picked === fb.correct),
     style: primaryBtn(C.bronze)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -1937,7 +2098,7 @@ function McGramStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 10-11 · OPCIÓN MÚLTIPLE · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 10–11 · MULTIPLE CHOICE · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1945,7 +2106,7 @@ function McGramStage({
       fontSize: 11,
       marginBottom: 8
     }
-  }, "TRADUCE AL INGLÉS"), /*#__PURE__*/React.createElement("div", {
+  }, "CHOOSE THE SENTENCE THAT COMPLETES THE GAP"), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.marble,
@@ -1986,7 +2147,7 @@ function McGramStage({
   })), picked && /*#__PURE__*/React.createElement("button", {
     onClick: () => submit(picked === item.en),
     style: primaryBtn(C.bronze)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2016,13 +2177,13 @@ function McExtraStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 12-13 · ¿CUÁL ESTÁ BIEN ESCRITA? · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 12–13 · CHECK THE SPELLING · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 12,
       marginBottom: 14
     }
-  }, "Elige la expresión correcta:"), /*#__PURE__*/React.createElement("div", {
+  }, "Choose the correct expression."), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       flexDirection: "column",
@@ -2058,7 +2219,7 @@ function McExtraStage({
   })), picked && /*#__PURE__*/React.createElement("button", {
     onClick: () => submit(picked === item.phrase),
     style: primaryBtn(C.bronze)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2127,7 +2288,7 @@ function PairsStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 14-15 · JUNTAR PARES (gramática + banco)"), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 14–15 · MATCH EACH CUE TO ITS SENTENCE OR EXPRESSION"), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2208,7 +2369,7 @@ function PairsStage({
   })))), done && /*#__PURE__*/React.createElement("button", {
     onClick: finish,
     style: primaryBtn(C.bronze)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2248,7 +2409,7 @@ function TranslateGramStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 16-17 · TRADUCE (ESCRIBE) · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 16–17 · REBUILD THE SENTENCE · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2257,7 +2418,7 @@ function TranslateGramStage({
       marginBottom: 8,
       letterSpacing: 0.5
     }
-  }, "ESPAÑOL"), /*#__PURE__*/React.createElement("div", {
+  }, "FILL THE GAP WITH THE WORDS AFTER THE DOT. TYPE THE FULL SENTENCE."), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.marble,
@@ -2268,7 +2429,7 @@ function TranslateGramStage({
     value: text,
     onChange: e => setText(e.target.value),
     disabled: !!checked,
-    placeholder: "Escribe tu respuesta en inglés...",
+    placeholder: "Write your sentence…",
     style: {
       width: "100%",
       background: C.bg,
@@ -2285,7 +2446,7 @@ function TranslateGramStage({
       color: C.marbleDim,
       fontSize: 12.5
     }
-  }, "Respuesta correcta: ", /*#__PURE__*/React.createElement("span", {
+  }, "Model answer — ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: "#8FB09E",
       fontStyle: "italic"
@@ -2297,10 +2458,10 @@ function TranslateGramStage({
       ...primaryBtn(C.bronze),
       opacity: text.trim() ? 1 : 0.4
     }
-  }, "Comprobar") : /*#__PURE__*/React.createElement("button", {
+  }, "Check") : /*#__PURE__*/React.createElement("button", {
     onClick: next,
     style: primaryBtn(checked.correct ? C.verdigris : C.terracotta)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2348,7 +2509,7 @@ function TranslateExtraStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 18-19 · COMPLETA ESCRIBIENDO (BANCO) · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
+  }, "STEPS 18–19 · COMPLETE THE EXPRESSION · ", idx + 1, "/", items.length), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2356,7 +2517,7 @@ function TranslateExtraStage({
       fontSize: 11,
       marginBottom: 8
     }
-  }, "ESCRIBE LA PALABRA QUE FALTA"), /*#__PURE__*/React.createElement("div", {
+  }, "TYPE THE MISSING WORD"), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.gold,
@@ -2368,7 +2529,7 @@ function TranslateExtraStage({
     value: text,
     onChange: e => setText(e.target.value),
     disabled: !!checked,
-    placeholder: "Escribe la palabra...",
+    placeholder: "Type the word…",
     style: {
       width: "100%",
       background: C.bg,
@@ -2385,12 +2546,12 @@ function TranslateExtraStage({
       color: C.marbleDim,
       fontSize: 12.5
     }
-  }, "Era: ", /*#__PURE__*/React.createElement("span", {
+  }, "Answer — ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: "#8FB09E",
       fontStyle: "italic"
     }
-  }, gb.correct), " — frase completa: ", /*#__PURE__*/React.createElement("span", {
+  }, gb.correct), " · full expression — ", /*#__PURE__*/React.createElement("span", {
     style: {
       color: C.marble,
       fontStyle: "italic"
@@ -2402,10 +2563,10 @@ function TranslateExtraStage({
       ...primaryBtn(C.bronze),
       opacity: text.trim() ? 1 : 0.4
     }
-  }, "Comprobar") : /*#__PURE__*/React.createElement("button", {
+  }, "Check") : /*#__PURE__*/React.createElement("button", {
     onClick: next,
     style: primaryBtn(checked.correct ? C.verdigris : C.terracotta)
-  }, "Siguiente ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Next ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2423,7 +2584,7 @@ function FreeStage({
       fontSize: 11,
       marginBottom: 6
     }
-  }, "PASO 20 · CREA TU PROPIA FRASE"), /*#__PURE__*/React.createElement("div", {
+  }, "STEP 20 · WRITE YOUR OWN SENTENCE"), /*#__PURE__*/React.createElement("div", {
     style: cardStyle
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2431,7 +2592,7 @@ function FreeStage({
       fontSize: 11,
       marginBottom: 8
     }
-  }, "FRASE SEMILLA"), /*#__PURE__*/React.createElement("div", {
+  }, "STARTING POINT"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: "flex",
       alignItems: "center",
@@ -2456,14 +2617,14 @@ function FreeStage({
       fontSize: 12,
       margin: "16px 0 8px"
     }
-  }, "Escribe 2 frases propias, inspiradas en la de arriba:"), [0, 1].map(i => React.createElement(React.Fragment, {key:i}, React.createElement("textarea", {
+  }, "Write two sentences inspired by the example above."), [0, 1].map(i => React.createElement(React.Fragment, {key:i}, React.createElement("textarea", {
     value: freeInputs[i],
     onChange: e => {
       const arr = [...freeInputs];
       arr[i] = e.target.value;
       setFreeInputs(arr);
     },
-    placeholder: `Frase propia ${i + 1}...`,
+    placeholder: `Your sentence ${i + 1}...`,
     rows: 2,
     style: {
       width: "100%",
@@ -2487,7 +2648,7 @@ function FreeStage({
       ...primaryBtn(C.bronze),
       opacity: !freeInputs[0].trim() || !freeInputs[1].trim() ? 0.4 : 1
     }
-  }, "Terminar día ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Finish day ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2506,7 +2667,7 @@ function ExamBlock({
       fontSize: 12,
       marginBottom: 4
     }
-  }, "Pregunta ", examState.idx + 1, " / ", examState.items.length, " · aciertos: ", examState.score), /*#__PURE__*/React.createElement(ProgressBar, {
+  }, "Question ", examState.idx + 1, " / ", examState.items.length, " · correct answers: ", examState.score), /*#__PURE__*/React.createElement(ProgressBar, {
     current: examState.idx + 1,
     total: examState.items.length,
     color: C.terracotta
@@ -2518,7 +2679,7 @@ function ExamBlock({
       fontSize: 11,
       marginBottom: 8
     }
-  }, "TRADUCE AL INGLÉS"), /*#__PURE__*/React.createElement("div", {
+  }, "CHOOSE THE SENTENCE THAT COMPLETES THE GAP"), /*#__PURE__*/React.createElement("div", {
     style: {
       fontFamily: serif,
       color: C.marble,
@@ -2559,7 +2720,7 @@ function ExamBlock({
   })), examState.answered && /*#__PURE__*/React.createElement("button", {
     onClick: onExamNext,
     style: primaryBtn(C.bronze)
-  }, examState.idx + 1 < examState.items.length ? "Siguiente" : "Ver resultado", " ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, examState.idx + 1 < examState.items.length ? "Next" : "See results", " ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })));
 }
@@ -2597,29 +2758,29 @@ function DoneView({
       fontSize: 22,
       marginBottom: 6
     }
-  }, reviewMode ? "Repaso terminado" : isExam ? "Examen terminado" : "Sesión terminada"), isExam ? /*#__PURE__*/React.createElement("div", {
+  }, reviewMode ? "Review complete" : isExam ? "Exam complete" : "Session complete"), isExam ? /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 14,
       marginBottom: 6
     }
-  }, examState.score, " de ", examState.items.length, " correctas") : /*#__PURE__*/React.createElement("div", {
+  }, examState.score, " of ", examState.items.length, " correct") : /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 14,
       marginBottom: 6
     }
-  }, results.correct, " lograste · ", results.wrong, " se cayeron"), /*#__PURE__*/React.createElement("div", {
+  }, results.correct, " correct · ", results.wrong, " to revisit"), /*#__PURE__*/React.createElement("div", {
     style: {
       color: passed ? "#8FB09E" : C.terracotta,
       fontSize: 15,
       fontFamily: serif,
       marginBottom: 24
     }
-  }, "Efectividad: ", pct, "%"), reviewMode ? /*#__PURE__*/React.createElement("button", {
+  }, "Accuracy: ", pct, "%"), reviewMode ? /*#__PURE__*/React.createElement("button", {
     onClick: onBackHome,
     style: primaryBtn(C.bronze)
-  }, "Volver al inicio ", /*#__PURE__*/React.createElement(ChevronRight, {
+  }, "Back to home ", /*#__PURE__*/React.createElement(ChevronRight, {
     size: 18
   })) : passed ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
     onClick: onComplete,
@@ -2645,7 +2806,7 @@ function DoneView({
       fontSize: 15,
       fontStyle: "italic"
     }
-  }, "Gira el anillo — Stay Stoic")) : /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+  }, "Spin the ring · Stay Stoic")) : /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
     style: {
       width: 96,
       height: 96,
@@ -2666,12 +2827,12 @@ function DoneView({
       marginBottom: 18,
       lineHeight: 1.5
     }
-  }, "No alcanzaste el ", needed, "% necesario para avanzar.", /*#__PURE__*/React.createElement("br", null), isExam ? "Repite este mismo examen." : "Repite la sesión de hoy."), /*#__PURE__*/React.createElement("button", {
+  }, "You need ", needed, "% to move on.", /*#__PURE__*/React.createElement("br", null), isExam ? "Retake this exam." : "Repeat today’s session."), /*#__PURE__*/React.createElement("button", {
     onClick: onRepeat,
     style: primaryBtn(C.terracotta)
   }, /*#__PURE__*/React.createElement(RotateCcw, {
     size: 16
-  }), " ", isExam ? "Repetir examen" : "Repetir sesión")));
+  }), " ", isExam ? "Retake exam" : "Repeat session")));
 }
 function ProgressView({
   meta,
@@ -2684,7 +2845,7 @@ function ProgressView({
     style: ghostBtn
   }, /*#__PURE__*/React.createElement(HomeIcon, {
     size: 13
-  }), " Volver"), /*#__PURE__*/React.createElement("div", {
+  }), " Back"), /*#__PURE__*/React.createElement("div", {
     style: {
       marginTop: 18
     }
@@ -2694,20 +2855,20 @@ function ProgressView({
       fontSize: 12,
       marginBottom: 10
     }
-  }, "PUENTES QUE MÁS SE CAEN"), /*#__PURE__*/React.createElement(BarRow, {
-    label: "be (Futuro Continuo)",
+  }, "PATTERNS TO REVIEW"), /*#__PURE__*/React.createElement(BarRow, {
+    label: "be (future continuous)",
     value: b.be,
     max: max
   }), /*#__PURE__*/React.createElement(BarRow, {
-    label: "have (Perfectos)",
+    label: "have (perfect tenses)",
     value: b.have,
     max: max
   }), /*#__PURE__*/React.createElement(BarRow, {
-    label: "been (Perfectos Continuos)",
+    label: "been (perfect continuous)",
     value: b.been,
     max: max
   }), /*#__PURE__*/React.createElement(BarRow, {
-    label: "modales + have",
+    label: "modals + have",
     value: b.modal,
     max: max
   })), /*#__PURE__*/React.createElement("div", {
@@ -2720,14 +2881,14 @@ function ProgressView({
       fontSize: 12,
       marginBottom: 10
     }
-  }, "HISTORIAL DE EXÁMENES"), meta.examHistory.length === 0 && /*#__PURE__*/React.createElement("div", {
+  }, "EXAM HISTORY"), meta.examHistory.length === 0 && /*#__PURE__*/React.createElement("div", {
     style: {
       color: C.marbleDim,
       fontSize: 13
     }
-  }, "Todavía no has hecho ningún examen."), meta.examHistory.slice().reverse().map((e, i) => /*#__PURE__*/React.createElement(Row, {
+  }, "You haven’t taken an exam yet."), meta.examHistory.slice().reverse().map((e, i) => /*#__PURE__*/React.createElement(Row, {
     key: i,
-    label: `Día ${e.day}`,
+    label: `Day ${e.day}`,
     value: `${e.score}/${e.total}`
   }))), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2744,7 +2905,7 @@ function ProgressView({
       color: C.marble,
       fontSize: 13
     }
-  }, "Racha más larga: ", meta.streak, " días")));
+  }, "Longest streak: ", meta.streak, " days")));
 }
 function BarRow({
   label,

@@ -1730,7 +1730,7 @@ window.PEAK_LESSONS = [
   },
   {
     "day": 21,
-    "reference": "GUÍA LATERAL",
+    "reference": "SIDE GUIDE",
     "title": "Loose guide rail",
     "stage": "Maintenance and evidence",
     "goal": "Pinpoint the observed symptom, separate evidence from diagnosis, and verify closure.",

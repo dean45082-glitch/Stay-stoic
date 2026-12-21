@@ -9,8 +9,8 @@
  const row={display:'flex',flexWrap:'wrap',gap:7,marginTop:9};
  const sub={fontSize:14,color:dim,lineHeight:1.55,margin:'8px 0'};
  const caption={fontWeight:650,color:gold,fontSize:14,letterSpacing:.35};
- const labels={Grammar:'Gramática',Listening:'Escucha','Word order':'Orden de palabras',Inference:'Inferencia',Reading:'Lectura',
-   'Sentence structure':'Estructuras',Vocabulary:'Vocabulario',Sequence:'Secuencia',Decisions:'Decisiones',Evidence:'Evidencia'};
+ const labels={Grammar:"Grammar",Listening:"Listen",'Word order':"Word order",Inference:"Inference",Reading:"Reading",
+   'Sentence structure':"Sentence patterns",Vocabulary:"Vocabulary",Sequence:"Sequence",Decisions:"Decisions",Evidence:"Evidence"};
  function btn(text,click,disabled=false,main=false,key){
     return h('button',{key,type:'button',onClick:click,disabled,style:{...base,opacity:disabled?.55:1,
       ...(main?{width:'100%',background:'#8A6D3B',color:'white',fontWeight:650,textAlign:'center',marginTop:10}:null)}},text);
@@ -35,19 +35,19 @@
    let longest=0,streak=0;
    for(const d of [...solved].sort((a,b)=>a-b)){streak=solved.has(d-1)?streak+1:1;longest=Math.max(streak,longest);}
    return h('details',{style:box},
-     h('summary',{style:{...caption,cursor:'pointer'}},en?'Scores & review':'Notas y repasos',' · ',en?'Pass ':'Mínimo ',target+'%'),
-     h('p',{style:sub},(en?'Longest run of consecutive lessons · ':'Mejor racha de lecciones consecutivas · ')+longest),
-     h('p',{style:sub},(en?'Due for review · ':'Repasos pendientes · ')+n),
+     h('summary',{style:{...caption,cursor:'pointer'}},en?'Scores & review':"Scores & review",' · ',en?'Pass ':"Pass ",target+'%'),
+     h('p',{style:sub},(en?'Longest run of consecutive lessons · ':"Longest streak · ")+longest),
+     h('p',{style:sub},(en?'Due for review · ':"Due for review · ")+n),
      h('p',{style:sub},en?'Up to two missed items return per study day. The weekly exam follows each seventh lesson.':
-       'Cada día se recuperan hasta dos errores pendientes. Cada siete lecciones hay un examen de diez preguntas.'),
-     h('strong',{style:caption},en?'Errors by skill':'Errores por habilidad'),
+       "Review up to two missed items each day. A ten-question exam follows every seventh lesson."),
+     h('strong',{style:caption},en?'Errors by skill':"Errors by skill"),
      misses.length?misses.map(([tag,num])=>h('div',{key:tag,style:{...sub,display:'flex',justifyContent:'space-between'}},en?tag:labels[tag]||tag,h('b',null,num))):
-       h('p',{style:sub},en?'No errors recorded yet.':'Todavía no hay errores registrados.'),
-     h('strong',{style:caption},en?'Score history':'Historial de notas'),
+       h('p',{style:sub},en?'No errors recorded yet.':"No errors recorded yet."),
+     h('strong',{style:caption},en?'Score history':"Score history"),
      list.length?h('div',{style:{maxHeight:298,overflowY:'auto'}},list.map((r,i)=>h('div',{key:i,style:{...sub,borderTop:'1px solid '+line,paddingTop:8}},
        h('b',{style:{color:r.pass?green:'#ffb599'}},Math.round(r.correct*100/r.total)+'% '),r.correct+'/'+r.total+' · ',
-       r.phase==='exam'?(en?'Weekly exam':'Examen semanal'):(en?'Lesson':'Lección'),' · ',(en?'Day ':'Día ')+r.day,' · ',
-       (en?'Attempt ':'Intento ')+r.attempt))):h('p',{style:sub},en?'Your scores will appear here.':'Aquí aparecerán las notas de tus próximos intentos.'));
+       r.phase==='exam'?(en?'Weekly exam':"Weekly exam"):(en?'Lesson':"Lesson"),' · ',(en?'Day ':"Day ")+r.day,' · ',
+       (en?'Attempt ':"Attempt ")+r.attempt))):h('p',{style:sub},en?'Your scores will appear here.':"Your scores will appear here."));
  }
  function Task({item,submit,seed}){
    const [draft,setDraft]=useState(''),[picked,setPicked]=useState([]);
@@ -75,7 +75,7 @@
    const en=course==='peak',min=G.thresholds[course];
    const current=book.days[day]||{}, weekly=day%7===0,phase=weekly&&current.day?.pass?'exam':'day';
    const test=current[phase],state=current.completed||{},result=test?.result;
-   const target=en?'Pass mark '+min+'%':'Mínimo '+min+'%';
+   const target=en?'Pass mark '+min+'%':"Pass "+min+'%';
    const focusId='assessment-'+course+'-'+day;
    function update(change){
      const next=G.read(course);
@@ -86,12 +86,12 @@
    }
    const summary=(chunk)=>h('div',{style:{color:chunk.pass?green:'#ffb699',fontSize:18,fontWeight:650,marginTop:12},role:'status'},
        chunk.result.correct+'/'+chunk.result.total+' · '+Math.round(100*chunk.result.correct/chunk.result.total)+'% · ',
-       chunk.pass?(en?'Passed':'Aprobado'):(en?'Try again':'Reintentar'));
+       chunk.pass?(en?'Passed':"Passed"):(en?'Try again':"Try again"));
    const explainer=en?'The first check counts for the five decisions. Finish all nine exercises, then take the listening and language check. AI feedback is optional.':
-     course==='amazon'?'Cuenta el primer intento de cada actividad. Termina tu aplicación breve. Los días cortos incluyen preguntas extra de vocabulario y escucha.':
-     'Responde la pregunta de lectura y completa diez preguntas de comprensión, escucha y estructuras. La revisión con IA es opcional.';
-   if(done)return h('div',{style:box},h('strong',{style:{color:green}},en?'✓ Day completed':'✓ Día completado'),
-     current.day?.result&&summary(current.day),current.exam?.result&&h('div',null,en?'Weekly exam':'Examen semanal',summary(current.exam)));
+     course==='amazon'?"Your first attempt counts. Finish the short application. Shorter lessons include extra listening and vocabulary questions.":
+     "Answer the reading prompt, then complete ten comprehension, listening and grammar questions. AI feedback is optional.";
+   if(done)return h('div',{style:box},h('strong',{style:{color:green}},en?'✓ Day completed':"✓ Day completed"),
+     current.day?.result&&summary(current.day),current.exam?.result&&h('div',null,en?'Weekly exam':"Weekly exam",summary(current.exam)));
    const missing=course==='peak'?Array.from({length:9},(_,i)=>i).filter(i=>!state[i]):
      course==='amazon'?lesson.activities.map((_,i)=>i).filter(i=>!state[i]):[];
    const readDone=()=>{try{return lesson.questions.every((_,i)=>!!JSON.parse(localStorage.getItem('staystoic_c1_reading_draft_'+day+'_'+i))?.trim());}catch{return false;}};
@@ -105,34 +105,34 @@
    const item=id?G.question(course,id):null;
    const topic=t=>en?t:labels[t]||t;
    const reviewCount=test?.ids.filter(k=>G.question(course,k).day<day).length||0;
-   return h('section',{id:focusId,style:{...box,scrollMarginTop:18},'aria-label':en?'Assessment':'Evaluación'},
-     h('div',{style:caption},phase==='exam'?(en?'Weekly exam':'Examen semanal'):(en?'Daily score':'Nota del día'),' · ',target),
-     phase==='exam'&&h('div',{style:sub},(en?'Daily score · ':'Nota del día · ')+current.day.result.correct+'/'+current.day.result.total,
-       h('p',null,(en?'Ten questions from days ':'Diez preguntas de los días ')+(day-6)+'–'+day+'.')),
+   return h('section',{id:focusId,style:{...box,scrollMarginTop:18},'aria-label':en?'Assessment':"Assessment"},
+     h('div',{style:caption},phase==='exam'?(en?'Weekly exam':"Weekly exam"):(en?'Daily score':"Daily score"),' · ',target),
+     phase==='exam'&&h('div',{style:sub},(en?'Daily score · ':"Daily score · ")+current.day.result.correct+'/'+current.day.result.total,
+       h('p',null,(en?'Ten questions from days ':"Ten questions from days ")+(day-6)+'–'+day+'.')),
      !test&&phase==='day'&&h('div',null,h('p',{style:sub},explainer),
-       weekly&&h('p',{style:{...sub,color:gold}},en?'Weekly exam follows this check.':'Hoy también hay examen semanal.'),
-       missing.length>0&&h('div',{style:sub},en?'Use “Check and compare” in these exercises.':'Resuelve estas actividades.',
+       weekly&&h('p',{style:{...sub,color:gold}},en?'Weekly exam follows this check.':"A weekly exam follows this check."),
+       missing.length>0&&h('div',{style:sub},en?'Use “Check and compare” in these exercises.':"Complete these activities.",
          h('div',{style:row},missing.map(i=>btn(String(i+1),()=>document.getElementById((en?'peak-exercise-':'amazon-activity-')+i)?.scrollIntoView({block:'start'}),false,false,i)))),
-       needsBrief&&h('label',{style:sub},h('input',{type:'checkbox',checked:spoken,onChange:e=>setSpoken(e.target.checked)}),' Ya di mi respuesta en voz alta.')),
-     !test&&btn(phase==='exam'?(en?'Start weekly exam':'Empezar examen semanal'):
-       course==='amazon'?'Calcular nota y repasar':en?'Start final check':'Empezar evaluación',start,
+       needsBrief&&h('label',{style:sub},h('input',{type:'checkbox',checked:spoken,onChange:e=>setSpoken(e.target.checked)})," I answered aloud.")),
+     !test&&btn(phase==='exam'?(en?'Start weekly exam':"Start weekly exam"):
+       course==='amazon'?"Score and review":en?'Start final check':"Start assessment",start,
        phase==='day'&&(missing.length>0||needsBrief&&!spoken),true),
-     error&&h('p',{role:'alert',style:{...sub,color:'#ffb699'}},error==='reading'?'Escribe tu respuesta en Lectura profunda antes de empezar.':
-       en?'Unable to save. Check device storage and retry.':'No se pudo guardar. Revisa el espacio disponible e inténtalo de nuevo.'),
+     error&&h('p',{role:'alert',style:{...sub,color:'#ffb699'}},error==='reading'?"Write your reading response before you begin.":
+       en?'Unable to save. Check device storage and retry.':"Unable to save. Check device storage and try again."),
      test&&!result&&item&&h('div',null,
-       h('p',{style:sub},(en?'Question ':'Pregunta ')+(Object.keys(test.answers).length+1)+' / '+test.ids.length+' · '+topic(item.tag)+' · '+
-         (en?'Day ':'Día ')+item.day+(test.round?' · '+(en?'Retry':'Recuperación'):'')),
-       phase==='day'&&reviewCount>0&&h('small',{style:sub},(en?'Reviews included · ':'Repasos incluidos · ')+reviewCount),
+       h('p',{style:sub},(en?'Question ':"Question ")+(Object.keys(test.answers).length+1)+' / '+test.ids.length+' · '+topic(item.tag)+' · '+
+         (en?'Day ':"Day ")+item.day+(test.round?' · '+(en?'Retry':"Retry"):'')),
+       phase==='day'&&reviewCount>0&&h('small',{style:sub},(en?'Reviews included · ':"Reviews included · ")+reviewCount),
        h(Task,{key:phase+id+':'+test.round,item,seed:day*3901+Number(id.split('.')[1])*113+test.round*97+(phase==='exam'?170:0),
         submit:value=>update(next=>G.respond(course,day,next,phase,id,value))})),
      result&&summary(test),
      result?.missed.length>0&&h('details',{style:sub},
-       h('summary',{style:{...caption,cursor:'pointer'}},en?'Review mistakes':'Ver errores'),
+       h('summary',{style:{...caption,cursor:'pointer'}},en?'Review mistakes':"Review mistakes"),
        ...result.missed.map(k=>{const q=G.question(course,k);return h('div',{key:k,style:{borderTop:'1px solid '+line,padding:'10px 0'}},
           h('b',null,topic(q.tag)),h('p',null,q.prompt),h('p',{style:{color:green}},q.answer),
           q.detail&&q.detail!==q.answer&&h('p',null,q.detail),audio(q.source||q.answer));})),
-     result&&!test.pass&&btn(en?'Retry missed questions':'Repetir solo los errores',()=>update(next=>G.retry(next.days[day][phase])),false,true),
-     ready&&btn(en?'Complete day':'✓ Guardar día '+day+' como hecho',()=>{if(G.passed(course,day))complete();},false,true)
+     result&&!test.pass&&btn(en?'Retry missed questions':"Retry missed questions",()=>update(next=>G.retry(next.days[day][phase])),false,true),
+     ready&&btn(en?'Complete day':"✓ Mark day "+day+" complete",()=>{if(G.passed(course,day))complete();},false,true)
    );
  }
  G.Gate=Gate;G.Status=Status;

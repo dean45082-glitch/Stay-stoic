@@ -34,7 +34,7 @@ test('module shell contains the three requested modules and busts', () => {
   assert.match(modules, /seneca\.webp/);
   assert.match(modules, /onSelect\('amazon'\)/);
   assert.match(modules, /StayStoicAmazonApp/);
-  assert.match(modules, /Volver a módulos/);
+  assert.match(modules, /Back to modules/);
 });
 
 test('C1 curriculum contains 69 complete lesson shells', () => {
@@ -105,15 +105,15 @@ test('Amazon module keeps independent progress and return navigation', () => {
   assert.match(amazonModule, /staystoic_amazon_meta_v1/);
   assert.match(amazonModule, /staystoic_amazon_progress_v1/);
   assert.match(amazonModule, /Accept|Aceptar/);
-  assert.match(amazonModule, /Corregir/);
-  assert.match(amazonModule, /Excluir/);
-  assert.match(amazonModule, /Pendiente/);
+  assert.match(amazonModule, /Revise/);
+  assert.match(amazonModule, /Exclude/);
+  assert.match(amazonModule, /Pending/);
   assert.match(amazonModule, /Situations/);
   assert.match(amazonModule, /TEXT CONSULTATION/);
   assert.match(amazonModule, /StoicAudio\?\.speak\(text,r,status,lookup\)/);
   assert.match(amazonModule, /amazon-audio:/);
   assert.doesNotMatch(amazonModule, /AndroidTTS|speechSynthesis/);
-  assert.match(modules, /Volver a módulos/);
+  assert.match(modules, /Back to modules/);
 });
 
 test('the fixed module header sits outside the scroll area and navigation resets it', () => {
