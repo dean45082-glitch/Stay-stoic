@@ -32,6 +32,18 @@
     },
     "yZxrIqbxme0B4DGnN9gk": {
       "label": "Maquiavelo"
+    },
+    "iP95p4xoKVk53GoZ742B": {
+      "label": "Chris"
+    },
+    "CwhRBWXzGAHq8TQ4Fs17": {
+      "label": "Roger"
+    },
+    "cjVigY5qzO86Huf0OWal": {
+      "label": "Eric"
+    },
+    "TX3LPaxmHKxFdv7VOQHJ": {
+      "label": "Liam"
     }
   },
   "entries": {
@@ -34558,6 +34570,34 @@
       "voiceLabel": "New york last",
       "bytes": 53123,
       "sha256": "8f4b040694f4aad0a72f6c741edac0ce06fad800ba872140b24df52fabf15859"
+    },
+    "TUB is one percentage point above the trigger. TPH is one unit below its threshold.": {
+      "file": "audio/61bddda1256ff22f1c47441ff05473b3279bc5f1fa4ad2d58535f2287a33ef78.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 87814,
+      "sha256": "bb019c03d0e017c969c1f5853568739b649c4a5e73e28b0dac92f5afe29527e3"
+    },
+    "The corrected TUB figure is exactly fifteen percent.": {
+      "file": "audio/2939dbb4c648429adb43aa3ce04967fff7d691af97aaf172ffd7d64fdef527f9.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 52287,
+      "sha256": "867c3fca4d3d5be7f2bbddfbf7ccce7922a042a926fc2e4d5a64a847198524f9"
+    },
+    "Why can’t a short handoff just say both metrics missed by one percent?": {
+      "file": "audio/bccd3dd766534e0b054ea3738c6b278e0e78e9be08a12c62dddd2f6ca9b4ce95.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 57721,
+      "sha256": "764d2d488604216c9e3b3a0b8eeb7288daeb7ba12a491e28d3d82cd3faa38607"
+    },
+    "Use percentage points for TUB and units per hour for TPH.": {
+      "file": "audio/89ad96e593c418606399df33bf896cc57bb11786b70b8ea350a551a0e6677cdd.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 63572,
+      "sha256": "70e987ed3a71b20447e69f05f61c85d91cfdc2131a68c4ef2b882c94f7d5bf7a"
     }
   }
 }
