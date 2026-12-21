@@ -33102,6 +33102,181 @@
       "voiceLabel": "Maquiavelo",
       "bytes": 107876,
       "sha256": "043bb69f83283b613560f796ba788b08e34f0735451636db4f7804744d5057a7"
+    },
+    "Give someone ten undivided minutes today, in person or by phone.": {
+      "file": "audio/c1204365e4d49e8f942128afd32b56f7ade9025e322d4dcb930d34f2fc73a7d6.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 55213,
+      "sha256": "8f1cc8235297cbc12c2ae190bf923fe3ef5116badd45cac549c5bbc5d884775a"
+    },
+    "Which small detail would you have missed if you had hurried?": {
+      "file": "audio/16a798d61fe7941a9031ee9750beffcf1ee82df3e704cab9956c38a26da944e4.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 50198,
+      "sha256": "7a8bfb50457a45bebb72929108654d0a36fafc3133e9d468ddcb5149b1c30f69"
+    },
+    "You and your brother used to spend every birthday together. After a painful argument you barely speak. Tonight you’ll ask him to join you for dinner. You already know what to say if he agrees. What would your first sentence be if the answer were no?": {
+      "file": "audio/a3a01e7761fcbad38da52169f95c249c3125189afeb57c367f76a5d0bdd32f43.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 217381,
+      "sha256": "c5cea4fa735ba2fdd469bf2a1b8b968eb6dd060c8d3c1862e0c4f0910ceb2d37"
+    },
+    "I will now go to bathe and keep my own will in harmony with nature.": {
+      "file": "audio/037314a955ca387e3414d98d6412212c7b9f928a6148543c877e1b24ad30227e.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 58139,
+      "sha256": "bd152db8846ae4dacbc55db3278933897ed0a6913abf42f211ecfd959b2a0103"
+    },
+    "You spot a beautiful move on the chessboard. In your head, your opponent takes the bait and three moves later you win. Your hand is already on the piece. Then you stop and look from the other side of the board. There is a reply you missed. It ruins your favorite line, but it leaves you a way to keep playing. A minute spent looking at that reply is useful. An hour spent imagining every possible defeat will cost you the game on the clock.": {
+      "file": "audio/0ce9279133125a7e0eb34a5abd5cceced4748a6dbefb72890ae896eaae81fdbc.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 395432,
+      "sha256": "0d2dcb14888dbab50f8bd55c617df982f12e9d5681233bac36de5f374902daa3"
+    },
+    "Where does preparation turn into worry? “What if he says no? What if he’s already made plans with everyone else? What if we never celebrate together again?” “If he declines, I’ll let him finish and tell him I’m glad he picked up.” Stop when you have a first move. You can decide the second one when you have more information.": {
+      "file": "audio/b59c5e083b178ef1d8218a1ca67c9712eb9683ba159260e09ef034719f302d50.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 293032,
+      "sha256": "ef808e1a36e82d450889e2bf23365f68d418ab9bf839d6bf9fbda630fcf3d7d0"
+    },
+    "Your brother says, “I’m glad you called. I’m still hurt about what happened at Mom’s. I’m not ready to sit through a whole dinner.” Which reply gives him room to be honest while keeping the possibility of contact open?": {
+      "file": "audio/60eb83a95f3d25334177d4deea899c9281e7fe07bc08af64adb79ebc9d9488a4.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 164718,
+      "sha256": "a114b2c20c785b16e3a2067aa2ccbc14c33d334468c05adf4e3a32ea5d19378b"
+    },
+    "Before the conversation, say your first sentence once in English. If the difficult moment comes, pause for one breath and let the other person finish. Use your sentence or adapt it to what you actually heard.": {
+      "file": "audio/8b428135156ff34b9efbb45c450bcba3608f2a639382f2e8d6748e3579bd882a.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 173496,
+      "sha256": "0b161d22d8cafd501d2e2c806b76f5b621fa77074e601d9ce8001d85a6f734e7"
+    },
+    "Did I let the answer I received decide the kind of person I would be?": {
+      "file": "audio/94bc1f9e84c6aac232eaccf649dbcb223705e80bd416de016ea2a95a00f7970e.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 63572,
+      "sha256": "185fd9049f46d858e2c945570acb48d67a93da1b4c61c9a38c2396447f498af7"
+    },
+    "A prince studies the terrain in peacetime. Before a difficult call, practice your first reply to the answer you dread.": {
+      "file": "audio/75cf72a15306888106d5f69b4a703e44076029475ee509366ccc689b0d5338b9.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 107876,
+      "sha256": "24de7127275f3bc21712dfa1e64c4c0311955fd4a3a721ff6d65ceec61119078"
+    },
+    "What part of your first year in a new place do you leave out when telling the story?": {
+      "file": "audio/ed4db9c19dd79b66d02c72d5d340815989fbcc97fa090f9d5909062333b35cae.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 64826,
+      "sha256": "7c8f769730dfb20a277534e1a46744f4f8ef7da259a825f9f1b97abb64bfa5d5"
+    },
+    "Demand not that events should happen as you wish; but wish them to happen as they do happen, and you will go on well.": {
+      "file": "audio/2e2b8cda365fec08f1fc3a490bd4321b0eac7793ac2cc310e767e2ed9f70690e.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 108712,
+      "sha256": "fba9f0ef1ae2a6b1d193d6d3058d132dd5fb67b41825f63eb6394d402148e367"
+    },
+    "A carpenter studies a knot before cutting a board. It changes the direction of the grain and the shape the wood can take. A skilled hand works with the grain that is there.": {
+      "file": "audio/8f76771abdf641de8bcce757736c77df388b9cef41e707f75929febdbbeef55e.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 162211,
+      "sha256": "824d04580ba4572786582e1a2d860d6ac2d6554081397ee0db5807d66a582627"
+    },
+    "Loving your life does not oblige you to approve of an injustice or stay in a harmful situation. Changing your circumstances can be part of caring for that life.": {
+      "file": "audio/24f84596d6a1166b12afef5f3a7a51f5ed2f240380a47ba410ba220ba5d0f860.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 133372,
+      "sha256": "84a16cb085540e27ae295c219ccc7f43486b94f51a63bf1596720d09bf4b780e"
+    },
+    "A new neighbor says starting over feels humiliating. I remember feeling the same way. What might help?": {
+      "file": "audio/7f785194fb087b5cb827a104ede535669509dd7d122aea06329872c37d14c163.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 91576,
+      "sha256": "28c6aee4b4b18857d2064bd186335954c900d15a2d2108ea1b046efeff89b5cb"
+    },
+    "Write one sentence about a cost you paid and another about a capacity you discovered.": {
+      "file": "audio/a13e93bee5e5b60c5fa984eec24b6b184e73b1106515ca3908fffc5d3a5d2171.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 70260,
+      "sha256": "0a6634208e97349f9c5a693301f179bff56169b8be127851a0b6631a1d8e463f"
+    },
+    "What became possible today because you remembered that experience honestly?": {
+      "file": "audio/118e3efd80463b822ad372bde1924632080b1d9e44e87c6bb056092fa78e8aed.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 67752,
+      "sha256": "792bb9e20ba23276dbe5794e1ba6257034c62c4804ec5433bd6fe56055ebc1ab"
+    },
+    "Machiavelli asks what actually happens. A cheerful speech can leave someone feeling even lonelier. What would help today?": {
+      "file": "audio/7e488069293f4d020d1094f0370e1f04010060fdac19f89760758ecbb919a391.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 118325,
+      "sha256": "0f0152cae3fe24b608a2213fe3f1626b74c5bdf8502408f9c64ddee659c0d125"
+    },
+    "If someone needs time to forgive you, what work is still yours to do?": {
+      "file": "audio/3874da41498f7f2a8bba46779eaf6c04d2ca494f85ec2897c222a45b7c9c37cc.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 64408,
+      "sha256": "3fc23aff74af7749c13764ea35aec146f6e9b58894cb13fb3d94e07a43d0b55a"
+    },
+    "You can knock on a door, explain why you came and step back. The handle on the other side belongs to someone else. Knocking louder seldom makes the invitation warmer.": {
+      "file": "audio/56a8a38edde6d40951e2e9859eeafd8369be0bff8ef9e297690cf75258a3d83f.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 164718,
+      "sha256": "a769790783b07ae83aec37a0726019990414f7709d7eed3dc322574bba3a9c04"
+    },
+    "Influence is real. A thoughtful apology can help restore trust. The other person retains a choice, which is precisely what makes forgiveness meaningful.": {
+      "file": "audio/837228afe5316e8764fe2b847987071c32c3869db7f5001807b2b50c5b166938.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 140895,
+      "sha256": "99174a83f4066b2f436123b443da5b0ba89dafcc0ed4f5789362b4d2267d1a34"
+    },
+    "I missed a dinner I had promised to attend. My friend asks for a little space after my apology. What can I do now?": {
+      "file": "audio/1eb96abd406871ad1733b004fcaf7c99db52b7439bf8cb1f5da2f31def8bf3f6.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 107876,
+      "sha256": "5587e5894466f11b27afcc86ae5059a7b9c13135f56528850d9995960f9fe20d"
+    },
+    "List two actions within your reach and one response you must leave to someone else.": {
+      "file": "audio/95e1d77b9f080a564c6a8c5441c0fca9f6f80d10e2c0a110da2ef8298c7d0982.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 68588,
+      "sha256": "0065b7780f1c9eee1c8ee472ed173562cd97de5c6ab8c10ba9ec4f6ccf3a4ca3"
+    },
+    "What changed in your behavior when you stopped checking for a reaction?": {
+      "file": "audio/07ef3370aa8a3cdb821b15e06a6d0c582380ba2e62f9ecb0762dc052749e45ff.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 58139,
+      "sha256": "97f482e65ecc1eb708d92be8868ab21e941494d1c65c057dbe5f732efce2bb61"
+    },
+    "How big does a disagreement over one parking space feel from the top of the building?": {
+      "file": "audio/a943ffe0983d5a5eb2df6abf159c2f1c3a3a9f6ffa0b846684ec275b1bb0b152.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 76111,
+      "sha256": "f92d9901b9d8876c7cc4c5d7196e9efe52a1b67b8bef7cc6465527dedffe6741"
     }
   }
 }
