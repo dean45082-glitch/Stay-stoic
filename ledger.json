@@ -56535,6 +56535,19 @@
           205
         ]
       ]
+    },
+    "peak-311-marco-six": {
+      "model": "eleven_flash_v2_5",
+      "batch": "peak-311-marco-six",
+      "cap": 195,
+      "items": 6,
+      "estimated": 195,
+      "hash": "83a02f544fc06da2628c08d8842bcfb2a3b33dc691aa2a4f5a4670d1e35358d8",
+      "status": "running",
+      "completed": 0,
+      "reserved": 0,
+      "measured": 0,
+      "reported": 0
     }
   },
   "voices": {
