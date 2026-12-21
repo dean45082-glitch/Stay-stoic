@@ -50030,12 +50030,22 @@
       "items": 2,
       "estimated": 110,
       "hash": "ebb7384ca0f45c125121476cae9931f15104e384759633d73dc9d0d9ef5bfa1a",
-      "status": "running",
+      "status": "complete",
       "completed": 2,
       "reserved": 43,
       "measured": 2,
       "reported": 43,
-      "lastDay": 1
+      "lastDay": 1,
+      "voices": [
+        [
+          "Marco aurelio variante",
+          1
+        ],
+        [
+          "Maquiavelo",
+          1
+        ]
+      ]
     }
   },
   "voices": {
