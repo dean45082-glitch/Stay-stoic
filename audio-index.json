@@ -34502,6 +34502,48 @@
       "voiceLabel": "Maquiavelo",
       "bytes": 108712,
       "sha256": "91c10d9d1126c14ddf792d683d1e6307b8db1b3ceca931c4117f9398723741ec"
+    },
+    "Your family is about to win a neighborhood challenge. What would you do if the score might be wrong?": {
+      "file": "audio/844138d5ed494deb2640e8e31f6e84406dfa4fe87a2a482688a438300848f6dd.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 79037,
+      "sha256": "2f6ec4523f70374d5c46ede625aa07b0bab4bcd14ecd70daa49507efd5c69ba8"
+    },
+    "Four strings on a violin carry different tensions. A skilled player can draw one chord from them. Listen for the virtue that goes quiet when the desire to win gets loud.": {
+      "file": "audio/aadde61352448caac4f3f8606bcdef4be7e3f99e83af4f64ad7e8a24f4dc6dee.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 171406,
+      "sha256": "e89781e47e1680aece81521644e1cf54cf51346e55c8cd9c8f924f9e474d16f1"
+    },
+    "Integrity can include discretion. A visible sacrifice may feel decisive while exposing innocent people to suspicion or settling a question the evidence has left open.": {
+      "file": "audio/23a703a528c560889edb5aa3913555700686643644421f96eb9ea9db6d7971eb.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 147582,
+      "sha256": "f5abd676f40ab6d857d58b4457bc840444985b0c301f36a74b8f0d11cdcb2876"
+    },
+    "The organizer can pause the award, but a public announcement would follow. I can reach the organizer privately right now. Which action best serves everyone involved?": {
+      "file": "audio/0ebbeb1e6fbd24bd3fce80b845343fc9d096a4c1440dda943ca853e299af724e.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 129610,
+      "sha256": "6c1530aa505b98435819a6c919f9bd06b8c9b618f34b535b655e9fce1f5435ee"
+    },
+    "Choose one pending decision. Identify the facts, the people affected, the cost you fear and the impulse you need to restrain. Then take one step.": {
+      "file": "audio/f9d3874bd8ea38050a49e2c5d65eef81f1090a55e7710ee2bd2af3e132f9b7a6.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 151762,
+      "sha256": "449d956b1dfe75bec9fb4ec40966820870a3b0f6ddfe46e4cd53f4ba9444df35"
+    },
+    "Which virtue was hardest to practice today, and what specific choice will you carry into tomorrow?": {
+      "file": "audio/1e51a9ef45f68cecd6a2b523f8999ab0215d92794d0e84e57312390c273c08c8.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 87814,
+      "sha256": "e85ae15be039b1b896750881f8bd89667cc5f29be510ea63cc57a94e53c38e33"
     }
   }
 }

@@ -55662,6 +55662,96 @@
       "modelId": "eleven_flash_v2_5",
       "type": "prince",
       "spokenSha256": "c66815d73d14d69a71969a6ea0a1277a73d8d724c6225cdf22a172c9ec587fcf"
+    },
+    "844138d5ed494deb2640e8e31f6e84406dfa4fe87a2a482688a438300848f6dd": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 79037,
+      "sha256": "2f6ec4523f70374d5c46ede625aa07b0bab4bcd14ecd70daa49507efd5c69ba8",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 50,
+      "reported": 20,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "open",
+      "spokenSha256": "844138d5ed494deb2640e8e31f6e84406dfa4fe87a2a482688a438300848f6dd"
+    },
+    "aadde61352448caac4f3f8606bcdef4be7e3f99e83af4f64ad7e8a24f4dc6dee": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 171406,
+      "sha256": "e89781e47e1680aece81521644e1cf54cf51346e55c8cd9c8f924f9e474d16f1",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 85,
+      "reported": 34,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "metaphor",
+      "spokenSha256": "aadde61352448caac4f3f8606bcdef4be7e3f99e83af4f64ad7e8a24f4dc6dee"
+    },
+    "23a703a528c560889edb5aa3913555700686643644421f96eb9ea9db6d7971eb": {
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 147582,
+      "sha256": "f5abd676f40ab6d857d58b4457bc840444985b0c301f36a74b8f0d11cdcb2876",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 83,
+      "reported": 33,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "mistake",
+      "spokenSha256": "23a703a528c560889edb5aa3913555700686643644421f96eb9ea9db6d7971eb"
+    },
+    "0ebbeb1e6fbd24bd3fce80b845343fc9d096a4c1440dda943ca853e299af724e": {
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 129610,
+      "sha256": "6c1530aa505b98435819a6c919f9bd06b8c9b618f34b535b655e9fce1f5435ee",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 83,
+      "reported": 33,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "dilemma",
+      "spokenSha256": "0ebbeb1e6fbd24bd3fce80b845343fc9d096a4c1440dda943ca853e299af724e"
+    },
+    "f9d3874bd8ea38050a49e2c5d65eef81f1090a55e7710ee2bd2af3e132f9b7a6": {
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 151762,
+      "sha256": "449d956b1dfe75bec9fb4ec40966820870a3b0f6ddfe46e4cd53f4ba9444df35",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 73,
+      "reported": 29,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "practice",
+      "spokenSha256": "f9d3874bd8ea38050a49e2c5d65eef81f1090a55e7710ee2bd2af3e132f9b7a6"
+    },
+    "1e51a9ef45f68cecd6a2b523f8999ab0215d92794d0e84e57312390c273c08c8": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 87814,
+      "sha256": "e85ae15be039b1b896750881f8bd89667cc5f29be510ea63cc57a94e53c38e33",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 49,
+      "reported": 20,
+      "day": 60,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "reflection",
+      "spokenSha256": "1e51a9ef45f68cecd6a2b523f8999ab0215d92794d0e84e57312390c273c08c8"
     }
   },
   "batches": {
@@ -56429,12 +56519,22 @@
       "items": 431,
       "estimated": 25081,
       "hash": "fc4e7ffb6f00532d2980b2b8d4cdc5856e95b1af81b70cc16432e1172b6377b1",
-      "status": "running",
-      "completed": 425,
-      "reserved": 9819,
-      "measured": 425,
-      "reported": 9819,
-      "lastDay": 59
+      "status": "complete",
+      "completed": 431,
+      "reserved": 9988,
+      "measured": 431,
+      "reported": 9988,
+      "lastDay": 60,
+      "voices": [
+        [
+          "Marco aurelio variante",
+          226
+        ],
+        [
+          "Maquiavelo",
+          205
+        ]
+      ]
     }
   },
   "voices": {
