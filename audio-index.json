@@ -26,6 +26,9 @@
     },
     "r7GZ5En4CdSStWRjBtqn": {
       "label": "New york last"
+    },
+    "mUuxanxWlTsegWlvG7tz": {
+      "label": "Marco aurelio variante"
     }
   },
   "entries": {
@@ -31507,6 +31510,13 @@
       "voiceLabel": "New york last",
       "bytes": 31390,
       "sha256": "33f81200917da8a65c8d8889fac32edbc877770728eb13d9940ea3cac601873b"
+    },
+    "If your plans fell apart by noon, could you still call today a good day?": {
+      "file": "audio/bb94a028d2744eb9a760559fe7aefd8962e302cfc0feaf179aaea24202b96aa4.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 69424,
+      "sha256": "174c7c232cee11e68a6bcd156480ee06c5529e00ae972c18b84c116773da7a49"
     }
   }
 }
