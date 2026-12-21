@@ -31527,6 +31527,13 @@
       "voiceLabel": "Maquiavelo",
       "bytes": 113310,
       "sha256": "6e9b83fe15e704fa550a396cc47d1e69fdfb41a248adfa8f8ab566b661b60cd6"
+    },
+    "Discourse no more of what a good man should be; but be one.": {
+      "file": "audio/b195aaf219e21fb4d1613f4a34488c70ec2f09ecf0fa43516f00dd29fc41ddc3.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 56885,
+      "sha256": "e7b9e4d3c9ffecef7f874929e609804de9615547f422645f8ca063644aff2c08"
     }
   }
 }
