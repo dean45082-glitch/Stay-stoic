@@ -34544,6 +34544,13 @@
       "voiceLabel": "Marco aurelio variante",
       "bytes": 87814,
       "sha256": "e85ae15be039b1b896750881f8bd89667cc5f29be510ea63cc57a94e53c38e33"
+    },
+    "How many TUB alerts appeared alongside low TPH this week?": {
+      "file": "audio/b821666cec9c246945bb6dfd67cfb788b4cc421f3aff355edd35ec97c4185adf.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51452,
+      "sha256": "acef08793c34e46df582b8205085fcdf95fe2ae0eb94b8ceac35c945c67d2547"
     }
   }
 }
