@@ -55767,6 +55767,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "options-5",
       "spokenSha256": "b821666cec9c246945bb6dfd67cfb788b4cc421f3aff355edd35ec97c4185adf"
+    },
+    "7274201af1001a14b6efb0e0bfa8fa86e353371c786cde431f8279b291ec30b8": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 53123,
+      "sha256": "8f4b040694f4aad0a72f6c741edac0ce06fad800ba872140b24df52fabf15859",
+      "status": "complete",
+      "batch": "peak-311-marco-six",
+      "estimatedCredits": 34,
+      "reported": 14,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "options-9",
+      "spokenSha256": "7274201af1001a14b6efb0e0bfa8fa86e353371c786cde431f8279b291ec30b8"
     }
   },
   "batches": {
@@ -56559,10 +56574,10 @@
       "estimated": 195,
       "hash": "83a02f544fc06da2628c08d8842bcfb2a3b33dc691aa2a4f5a4670d1e35358d8",
       "status": "running",
-      "completed": 1,
-      "reserved": 11,
-      "measured": 1,
-      "reported": 11,
+      "completed": 2,
+      "reserved": 25,
+      "measured": 2,
+      "reported": 25,
       "lastDay": 50
     }
   },

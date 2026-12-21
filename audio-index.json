@@ -34551,6 +34551,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 51452,
       "sha256": "acef08793c34e46df582b8205085fcdf95fe2ae0eb94b8ceac35c945c67d2547"
+    },
+    "Keep the TPH bridge and note that TUB no longer exceeds the trigger.": {
+      "file": "audio/7274201af1001a14b6efb0e0bfa8fa86e353371c786cde431f8279b291ec30b8.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 53123,
+      "sha256": "8f4b040694f4aad0a72f6c741edac0ce06fad800ba872140b24df52fabf15859"
     }
   }
 }
