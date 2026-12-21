@@ -1,4 +1,4 @@
-name: Stoic and Prince Flash pilot
+name: Stoic and Prince Flash lessons
 on:
   push:
     branches: [stoic-prince-marco-flash-310]
@@ -38,7 +38,7 @@ jobs:
         if: always()
         run: |
           node - <<'NODE'
-          const fs=require('fs'),dir='audio-store/',batch='stoic-prince-310-pilot';
+          const fs=require('fs'),dir='audio-store/',batch='stoic-prince-310-lessons';
           const ledger=JSON.parse(fs.readFileSync(dir+'ledger.json'));
           if(!ledger.batches[batch])process.exit(0);
           fs.mkdirSync('delta/audio',{recursive:true});
@@ -49,6 +49,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Prince-pilot
+          name: Prince-lessons
           path: delta
           if-no-files-found: warn

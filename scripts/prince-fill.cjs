@@ -1,5 +1,5 @@
 'use strict';
-const voices=[{"id":"mUuxanxWlTsegWlvG7tz","label":"Marco aurelio variante"},{"id":"yZxrIqbxme0B4DGnN9gk","label":"Maquiavelo"}],model='eleven_flash_v2_5',cap=110,batch='stoic-prince-310-pilot';
+const voices=[{"id":"mUuxanxWlTsegWlvG7tz","label":"Marco aurelio variante"},{"id":"yZxrIqbxme0B4DGnN9gk","label":"Maquiavelo"}],model='eleven_flash_v2_5',cap=25221,batch='stoic-prince-310-lessons';
 const sha=s=>require('crypto').createHash('sha256').update(s).digest('hex');
 const data=JSON.parse(require('fs').readFileSync(require('path').join(__dirname,'prince-queue.json'),'utf8'));
 const pending=data.map(([day,kind,v,text])=>{
@@ -14,7 +14,7 @@ const live=process.argv[3]==='--live';
 const read=f=>JSON.parse(fs.readFileSync(path.join(store,f),'utf8'));
 const put=(f,data)=>fs.writeFileSync(path.join(store,f),data);
 const git=(...args)=>execFileSync('git',args,{cwd:store,stdio:'pipe',timeout:90000}).toString().trim();
-const oldHead='a6a703645da95da9ad542290781c80857cf9e10e';
+const oldHead='18ec59b0dcabc9876826a33c9c7ff632771b2ffb';
 const key=process.env.XI_PRIMARY;
 async function api(route,body,attempt=0){
  const res=await fetch('https://api.elevenlabs.io'+route,{
@@ -37,8 +37,8 @@ async function api(route,body,attempt=0){
 async function run(){
  const ledger=read('ledger.json'),index=read('audio-index.json');
  const {entries}=index,before=JSON.parse(JSON.stringify(entries));
- assert.equal(q.pending.length,2);assert.equal(new Set(q.pending.map(x=>x.t)).size,q.pending.length);assert(q.info.estimated<=cap&&cap<=25331);assert.equal(Object.keys(entries).length,4497);
- assert.equal(new Set(Object.values(entries).map(r=>r.file)).size,4010);assert(q.pending.every(x=>x.day>=1&&x.day<=60&&x.voice&&x.t.length>1));console.log(JSON.stringify(q.info));
+ assert.equal(q.pending.length,431);assert.equal(new Set(q.pending.map(x=>x.t)).size,q.pending.length);assert(q.info.estimated<=cap&&cap<=25331);assert.equal(Object.keys(entries).length,4499);
+ assert.equal(new Set(Object.values(entries).map(r=>r.file)).size,4012);assert(q.pending.every(x=>x.day>=1&&x.day<=60&&x.voice&&x.t.length>1));console.log(JSON.stringify(q.info));
  assert(!ledger.batches[batch]);
  for(const [f,e] of new Map(Object.values(entries).map(e=>[e.file,e]))){
   assert(/^audio\/[a-f0-9]{64}\.mp3$/.test(f));const r=ledger.entries[f.slice(6,-4)];
@@ -73,7 +73,7 @@ async function run(){
   git('add','ledger.json','audio-index.json','audio-index.js','audio');git('commit','-m',title);git('push','origin','HEAD:audio-assets');
  }
  execFileSync('ffmpeg',['-version'],{stdio:'ignore'});
- save('Reserve The Stoic & The Prince pilot on primary account only');
+ save('Reserve The Stoic & The Prince lessons on primary account only');
  try{
   const candidates=q.pending;
   let actualUsed=0;
@@ -100,11 +100,11 @@ async function run(){
    if(state.completed<=2||state.completed%25===0)save('Preserve Stoic & Prince Flash audio through clip '+state.completed);
   }
   for(const x of q.pending)assert(entries[x.t]);
-  assert(state.completed===q.pending.length&&actualUsed<=cap);assert.equal(Object.keys(entries).length,4497+state.completed);
+  assert(state.completed===q.pending.length&&actualUsed<=cap);assert.equal(Object.keys(entries).length,4499+state.completed);
   state.voices=voices.map(v=>[v.label,q.pool.filter(x=>entries[x.t]?.voiceId===v.id).length]);
   state.status='complete';
  }catch(err){state.status='stopped';save('Preserve Stoic & Prince audio and prevent automatic retries');throw err;}
- save('Complete The Stoic & The Prince pilot with Flash v2.5');console.log(JSON.stringify(state));
+ save('Complete The Stoic & The Prince lessons with Flash v2.5');console.log(JSON.stringify(state));
 }
 run().catch(e=>{console.error(e.message.slice(0,180));process.exitCode=1});
 
