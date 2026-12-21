@@ -50046,6 +50046,19 @@
           1
         ]
       ]
+    },
+    "stoic-prince-310-lessons": {
+      "model": "eleven_flash_v2_5",
+      "batch": "stoic-prince-310-lessons",
+      "cap": 25221,
+      "items": 431,
+      "estimated": 25081,
+      "hash": "fc4e7ffb6f00532d2980b2b8d4cdc5856e95b1af81b70cc16432e1172b6377b1",
+      "status": "running",
+      "completed": 0,
+      "reserved": 0,
+      "measured": 0,
+      "reported": 0
     }
   },
   "voices": {
