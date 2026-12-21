@@ -49992,6 +49992,19 @@
           49
         ]
       ]
+    },
+    "stoic-prince-310-pilot": {
+      "model": "eleven_flash_v2_5",
+      "batch": "stoic-prince-310-pilot",
+      "cap": 110,
+      "items": 2,
+      "estimated": 110,
+      "hash": "ebb7384ca0f45c125121476cae9931f15104e384759633d73dc9d0d9ef5bfa1a",
+      "status": "running",
+      "completed": 0,
+      "reserved": 0,
+      "measured": 0,
+      "reported": 0
     }
   },
   "voices": {
