@@ -29,6 +29,9 @@
     },
     "mUuxanxWlTsegWlvG7tz": {
       "label": "Marco aurelio variante"
+    },
+    "yZxrIqbxme0B4DGnN9gk": {
+      "label": "Maquiavelo"
     }
   },
   "entries": {
@@ -31517,6 +31520,13 @@
       "voiceLabel": "Marco aurelio variante",
       "bytes": 69424,
       "sha256": "174c7c232cee11e68a6bcd156480ee06c5529e00ae972c18b84c116773da7a49"
+    },
+    "I promised to help a friend rehearse a wedding toast tonight. I just got invited to a dinner I’d love to attend at the same time. What should I do?": {
+      "file": "audio/e72b34d033d63fa885937bc2c991de2160f59f4386a916c296bc5d80e1205b79.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 113310,
+      "sha256": "6e9b83fe15e704fa550a396cc47d1e69fdfb41a248adfa8f8ab566b661b60cd6"
     }
   }
 }
