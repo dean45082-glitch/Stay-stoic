@@ -77,6 +77,7 @@
      finally{lock.current=false;setBusy(false);}
    }
    function listen(value,label){
+    if(module===5)return null;
      return h('button',{type:'button',style:buttonStyle,onClick:()=>{
        if(!w.StoicAudio?.speak){setAudio('Audio is unavailable on this device.');return;}
        setAudio('');
@@ -108,10 +109,10 @@
         h('p',{style:{margin:'5px 0',whiteSpace:'pre-wrap'}},report.upgrade),
         listen(report.upgrade,'Listen to alternative'),
         audio && h('small',{style:note},audio),
-        h('div',{style:{color:gold,fontWeight:650,marginTop:12}},'Feedback'),
+        h('div',{style:{color:gold,fontWeight:650,marginTop:12}},module===5?'Language & reasoning':'Feedback'),
         h('ul',{style:{paddingLeft:20,margin:'5px 0 12px'}},...report.feedback.map((s,i)=>h('li',{key:i},s))),
         h('div',{style:{borderTop:'1px solid #60523f',paddingTop:8}},
-         ...Object.entries({grammar:'Grammar',vocabulary:'Vocabulary',naturalness:'Naturalness',task:'Task completion'}).map(([k,v])=>
+         ...Object.entries({grammar:'Grammar',vocabulary:'Vocabulary',naturalness:'Naturalness',task:(module===5?'Use of English':'Task completion')}).filter(([k])=>module!==5||k!=='task').map(([k,v])=>
           h('div',{key:k,style:{display:'flex',justifyContent:'space-between',gap:8,fontSize:14,padding:'2px 0'}},v,h('strong',null,report[k]+'/10')))),
         h('small',{style:note},'Estimated level for this draft · '+report.level),
         h('small',{style:note},'AI feedback can be mistaken. Your original draft and progress are unchanged.')

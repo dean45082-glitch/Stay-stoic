@@ -198,8 +198,13 @@
     const timing = pressure && start!==null && remaining>0 && (isPeak || responded===null);
     useEffect(()=>{
       if(!timing) return;
-      const timer=setInterval(()=>setNow(Date.now()),200);
-      return ()=>clearInterval(timer);
+      let paused=null;
+      const freeze=()=>{paused=Date.now();};
+      const resume=()=>{if(paused===null)return;const stamp=Date.now(),delta=stamp-paused;paused=null;
+        setStart(s=>s===null?null:s+delta);setNow(stamp);};
+      w.addEventListener('stoic-pause',freeze);w.addEventListener('stoic-resume',resume);
+      const timer=setInterval(()=>{if(paused===null)setNow(Date.now())},200);
+      return ()=>{clearInterval(timer);w.removeEventListener('stoic-pause',freeze);w.removeEventListener('stoic-resume',resume);};
     },[timing]);
     function startClock() {
       const stamp=Date.now();
@@ -389,6 +394,7 @@
     return h(w.React.Fragment,null,
       h('p',{style:{color:C.bronzeLight}},'Day '+lesson.day+' · '+lesson.stage),
       h('h1',{style:{fontFamily:serif,fontWeight:400,lineHeight:1.12,marginTop:0}},lesson.title),
+      w.StoicPrinciple && h(w.StoicPrinciple,{key:lesson.day,day:lesson.day,moduleId:'peak'}),
       h('section',{style:card},h('strong',null,'Your role'),
         paragraph('You are the shift lead. Work through one case, from the first radio request to the final handoff. '+lesson.goal),
         paragraph('Pass mark: 65%. Use Check and compare in all nine exercises. Your first checked decisions count.'+(lesson.day%7===0?' Weekly exam today.':'')),

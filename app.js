@@ -979,7 +979,7 @@ function StayStoicApp() {
   }, /*#__PURE__*/React.createElement("button", {
     onClick: () => bookmarkDay(activeDay),
     style: ghostBtn
-  }, "📍 Set as my current day")), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
+  }, "📍 Set as my current day")), view === "day" && (examDay || stage !== "intro") && window.StoicPrinciple && React.createElement(window.StoicPrinciple,{key:activeDay,day:activeDay,moduleId:"english"}), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
     day: activeDay,
     week: week,
     reviewMode: reviewMode,
@@ -1047,8 +1047,8 @@ function Header({
       minWidth: 0
     }
   }, /*#__PURE__*/React.createElement("img", {
-    src: "marcus-aurelius.webp",
-    alt: "Marcus Aurelius",
+    src: "machiavelli.webp",
+    alt: "Niccolò Machiavelli",
     style: {
       width: 46,
       height: 46,

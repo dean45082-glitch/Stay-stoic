@@ -1386,7 +1386,20 @@
     );
   }
 
-  w.StayStoicMoment = function StayStoicMoment({day,moduleId}) {
+  w.PathReading = key => {
+    const person = {E:'epictetus',M:'marcus',S:'seneca'}[key[0]];
+    const item = readings[key] || bank[person]?.[Number(key.slice(1))];
+    if (!item || item.adapt) throw Error('Missing book passage '+key);
+    const x={...item,author:person};
+    return {en:item.en,es:item.es,author:person,portrait:portraits[person],names:{en:names.en[person],es:names.es[person]},refs:{en:source(x,'en'),es:source(x,'es')}};
+  };
+  w.StayStoicMoment = function StayStoicMoment(props) {
+    const face=Passage(props);
+    if(!w.StoicPrinciple)return face;
+    const h=w.React.createElement;
+    return h(w.React.Fragment,null,face,h(w.StoicPrinciple,{...props,key:props.moduleId+':'+props.day}));
+  };
+  function Passage({day,moduleId}) {
     const defaultPortrait = modules[moduleId];
     if(moduleId==='peak'){
       const peakIndex=(Math.max(1,Number(day)||1)-1)%bank.caesar.length;

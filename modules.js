@@ -165,6 +165,8 @@
     const value = total ? pct(done, total) : 0;
     return h('div', {
       onClick: preparing ? undefined : onClick,
+      role:'button', tabIndex:preparing?-1:0,
+      onKeyDown:e=>{if(!preparing && (e.key==='Enter'||e.key===' ')){e.preventDefault();onClick();}},
       lang: english ? "en" : undefined,
       style: {
         ...card,
@@ -298,7 +300,7 @@
               letterSpacing: 2,
               marginBottom: 8
             }
-          }, 'STAY STOIC'),
+          }, 'STAY STOIC+'),
           h('div', {
             style: {
               fontFamily: serif,
@@ -313,13 +315,18 @@
               fontSize: 13,
               lineHeight: 1.55
             }
-          }, "Four independent courses. Each keeps its own progress.")
+          }, "Five independent courses. Each keeps its own progress.")
         ),
+        h(ModuleCard, {
+          title: 'The Stoic Path', author: 'MARCUS AURELIUS', image: 'marcus-aurelius.webp',
+          subtitle: 'Read the classics, weigh a dilemma and practice a virtue in everyday life.',
+          done: w.StoicPathCount?.() || 0, total: 60, onClick: () => onSelect('path')
+        }),
         h(ModuleCard, {
           title: 'English My Way',
           subtitle: "Build a foundation in grammar, listening and everyday expressions.",
-          author: "MARCUS AURELIUS",
-          image: 'marcus-aurelius.webp',
+          author: "NICCOLÒ MACHIAVELLI",
+          image: 'machiavelli.webp',
           done: legacyDone,
           total: 150,
           onClick: () => onSelect('english')
@@ -1085,11 +1092,11 @@
     useEffect(w.resetStayStoicScroll, [moduleId]);
 
     const titles = {
-      english: 'English My Way',
+      path:'The Stoic Path', english: 'English My Way',
       c1: 'My Way to C1',
       amazon: 'My Way Up at Amazon', peak:'My Way Up at Amazon: Peak Season'
     };
-    const apps = { english: w.StayStoicApp, c1: C1App, amazon: w.StayStoicAmazonApp, peak:w.StayStoicPeakApp };
+    const apps = { path:w.StoicPath, english: w.StayStoicApp, c1: C1App, amazon: w.StayStoicAmazonApp, peak:w.StayStoicPeakApp };
     const Module = apps[moduleId];
     return h('div', { className:'app-frame' },
       h('div', { className:'system-status-area', 'aria-hidden':true }),
@@ -1106,7 +1113,8 @@
           Module ? h(Module) : h('div', {
             style:{ color:COLORS.marble, padding:24, fontFamily:sans }
           }, "Loading " + titles[moduleId] + '…')
-      )
+      ),
+      w.StoicBridge && h(w.StoicBridge,{key:moduleId})
     );
   }
 
