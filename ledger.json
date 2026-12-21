@@ -49302,6 +49302,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "book",
       "spokenSha256": "b195aaf219e21fb4d1613f4a34488c70ec2f09ecf0fa43516f00dd29fc41ddc3"
+    },
+    "8e55751cd619924c395f9ea98d25f04b59a1343680dff00128b93ffff2250b2f": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 164718,
+      "sha256": "01196d7c719cc25426818a26743e406887a10ee86e58e8ed90574e9ddcadffa3",
+      "status": "complete",
+      "batch": "stoic-prince-310-lessons",
+      "estimatedCredits": 86,
+      "reported": 34,
+      "day": 1,
+      "module": 5,
+      "modelId": "eleven_flash_v2_5",
+      "type": "metaphor",
+      "spokenSha256": "8e55751cd619924c395f9ea98d25f04b59a1343680dff00128b93ffff2250b2f"
     }
   },
   "batches": {
@@ -50070,10 +50085,10 @@
       "estimated": 25081,
       "hash": "fc4e7ffb6f00532d2980b2b8d4cdc5856e95b1af81b70cc16432e1172b6377b1",
       "status": "running",
-      "completed": 1,
-      "reserved": 12,
-      "measured": 1,
-      "reported": 12,
+      "completed": 2,
+      "reserved": 46,
+      "measured": 2,
+      "reported": 46,
       "lastDay": 1
     }
   },
