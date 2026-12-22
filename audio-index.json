@@ -38875,6 +38875,167 @@
       "voiceLabel": "Liam",
       "bytes": 77783,
       "sha256": "2f4c59e7d2fdb267a5e0c56a5c338fd70858551b8857e2506830f1b002498133"
+    },
+    "State the observed problem Describe the response taken Distinguish what is confirmed Report the outcome or next check": {
+      "file": "audio/e0005b99e39e8d7b2fa8897cd0427ade789b18c56d21c821c12b5df934d01ecb.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 142985,
+      "sha256": "3ad2bf3773e2df8db47db93f38bc3477cb75bb364b47f4dcf1c50c58a50090d1"
+    },
+    "Check status or condition": {
+      "file": "audio/0840e31737390ed0e20cc2d85a04476550653702e0dc5e5e4f0edce45b952bdc.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 23448,
+      "sha256": "6db1e2815244fcea058a784c769a4da12440adffb524761cb5073b3a69a54402"
+    },
+    "Accumulate/congest in flow context": {
+      "file": "audio/051c00dc486f6fc09114ccf7dd2ec76435ebece1bb7379b0b9796e0495656c2a.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 32225,
+      "sha256": "fea94c50c6b13d32e124c0ea49fd43dfc7f075120132b983c40817a0d313952d"
+    },
+    "Become unavailable; quantities can also decrease": {
+      "file": "audio/6b7b1bd1a2c28a773174b418b1fc61941072836b31bf671ca73a754f89848b4d.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 50198,
+      "sha256": "9f1917f2beeb93a913dfa5fd4bdb1d8f3e4c50cc465f823d90f4c4170e3ba09b"
+    },
+    "Change activity, station or mode": {
+      "file": "audio/fa099e7c4f95773a3e56ca15a18040996d0d4418e9f7c2aefe095870a84147e1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 33897,
+      "sha256": "324b9f54c67564ba9a07365a09c59ab21b6c913eed6df5ae3b508d01d1f1dd8a"
+    },
+    "Stop suddenly/intermittently; audio can cut out": {
+      "file": "audio/73ca44f8f51b49f1beb3c6e07b638124622774826d9e0eebfe3b7080178a5006.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 38077,
+      "sha256": "a645e9f070f3f7c80929a95b275301e3b5ec121148a6b053a13d2d2e887e86ea"
+    },
+    "Investigate": {
+      "file": "audio/e2641093476bbd11c799f3294ee8715631f539643136ee8e9183f870504f7dbb.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 15089,
+      "sha256": "97fc6286cd812cb5c5ab71ffe129c0932272200b80e378b046c989cd57a525c4"
+    },
+    "Ask for the associate’s account Clarify the uncertain detail Review the relevant process Document the supported facts": {
+      "file": "audio/e79f40c380be5935b0f12b575b8509ee4ae8deeabb829abb2dc864c4639d4a4d.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 136297,
+      "sha256": "4845dc13d8325b197b4d4ec864e7ce2658d4457aa8e2e5f81f3de5aeea8e5eaf"
+    },
+    "Move to another location/station": {
+      "file": "audio/be958773cb12b04170b4556f480ba5e9a077898b0a9bd9011824b03d46667bc1.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 33061,
+      "sha256": "3d0778892de7d342ae66325ee12a8db4c8f66d4a8ce29a69df1a2b965fff9f7c"
+    },
+    "Maintain pace with incoming work": {
+      "file": "audio/a1a7d08cfe57ef54221e6b3c521b53d5b5fbb9b4e71eba0fa51903a2dc492adb.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 27210,
+      "sha256": "d5dfbb9a33a55ef7c110f59086ccee0dfdc2629da626028758c6e1cb051c7a7c"
+    },
+    "Review the earlier status Identify the newly reported condition Update what is confirmed Follow up on the remaining question": {
+      "file": "audio/eb571379e149edc9d5b7899330584e67c82e808ac003160322ca083c029de60d.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 137969,
+      "sha256": "3c6ba9dc6fd25c798a43203a840903d653e47bdfa0dff1f5f78fbcc8e32bf35a"
+    },
+    "Fill a position left vacant": {
+      "file": "audio/d6ec98f0d104a36b5b51b4c6f8976ac263170e6898f6ba3e746e34b16c27b7e0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 21776,
+      "sha256": "a172873c238931fb7b72f52423bda6cae2b9020a0e1a1467abfa9b6832a9643a"
+    },
+    "Extra/replacement; make time/resources available": {
+      "file": "audio/9fb1d93a3688edcbe57b3d670be4b79559b7d9222ca787f87ade658ee20a73c8.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 42674,
+      "sha256": "1b9de2346fe453d8f15ecdc6e228e635b1264fcc60b0d54bbbb626674af438ed"
+    },
+    "Recover progress against a backlog": {
+      "file": "audio/353f49609c3e00252a88f16f27397ad07197ed8a56d5c8014c6880a6eb33e5bd.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 32225,
+      "sha256": "433dbc596d4f3c433ce67af4d0cef6c09f1c1701af6aaa6ea7fbc138f6c78085"
+    },
+    "Have little remaining, not necessarily none": {
+      "file": "audio/8bc9b90dc8fe5388039ece7effabc1f9eca631a96bcdd6ba66b1e8f09da1c644.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 38913,
+      "sha256": "d438f3e5ab7dfad5cbcef8c78a11bae3ce5002026fbe90247dd9f9ffc62d3814"
+    },
+    "Close securely, e.g. a box": {
+      "file": "audio/0e0a60bc1a54c28b0433982df78266299895c64a218d6fd5a41c8352cdec68e0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 26374,
+      "sha256": "3c8c955c34b63eaa9f2c1028ef3d23fffa271b922bdd88961a59aa2a35512e78"
+    },
+    "Claw back = recover something lost; complete phrase unresolved, possibly “a bit”": {
+      "file": "audio/3ec7a58be6aa15670f62153a5318a5c13c528e51ec5495a60e18db7e52a202fe.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 67334,
+      "sha256": "1da5652ce3d149571e68960ab9d79cee86ba31f85cf86781d595916f55edc627"
+    },
+    "Connector assigned to a specific device or function": {
+      "file": "audio/bf240f76b1dbe1d73336ab0f1bb4d4224c203100d6f8b9100837ded6920d71f1.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 47272,
+      "sha256": "9c0857d88da832983b2e4fee4f5b2910d1534c7fa2b7ab286cd9825c6edb3825"
+    },
+    "Equipment isolation procedure referenced in the repair record": {
+      "file": "audio/39c34e21548adaeb9b2b03face1f9caeacf4e102455a4a796c0b564b713b4a7b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 49362,
+      "sha256": "4e5b04f82e4540f5a03fd94bf60e45c757174737b53afb44557d2caac56eb78d"
+    },
+    "Failure category for the affected cord, cable or connector": {
+      "file": "audio/1d820004621a7b0c88d9c05f15774e52469a564920e35331127f469a557180b6.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 53123,
+      "sha256": "3a3711be3d8bdbc67cd3d91e0fb705cdda0105c9b17a61eee3dbca2420f44e50"
+    },
+    "Space between equipment components": {
+      "file": "audio/324bbcd0875f0df879cdf8a0113b0c7846cef02c8eac1b8b8e1d186e43d3b645.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 33061,
+      "sha256": "11bc22b29a3abc2b5266460dda0e6d3fac83824734a8589ac688f0f2878c3929"
+    },
+    "Guard near the tray path": {
+      "file": "audio/52e22a2430733a9a1f4a5cc5a2e7514c40c91aae3dceaa813eb23ea9538dd002.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 20941,
+      "sha256": "ac64e6d19afd10b636865f4caaa3701898abc3d6b3de92dea6ac9e7ef1dc6f1c"
+    },
+    "Rail used as a reference in the clearance measurement": {
+      "file": "audio/e2f65908fd0399f09041cb731947932112b0e6b10a0ee55abcd1053e21bc61b6.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 44764,
+      "sha256": "767aba3efc052a92b95a88ec9985e7bb98f80ab02b12e212008eac9e1ed5d7c5"
     }
   }
 }
