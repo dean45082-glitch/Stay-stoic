@@ -418,6 +418,30 @@
     );
   }
 
+  function PeakOffline(){
+    const [status,setStatus]=useState(''),[busy,setBusy]=useState(false);
+    if(w.AndroidTTS||w.location?.protocol==='file:')return null;
+    async function save(){
+      setBusy(true);setStatus('Preparing audio…');
+      let channel,timer;
+      function finish(message){clearTimeout(timer);channel?.port1.close();setBusy(false);setStatus(message)}
+      const failure=()=>finish('Download incomplete. Check your connection and storage, then try again. Saved files will be reused.');
+      function watch(){clearTimeout(timer);timer=setTimeout(failure,65000)}
+      try{
+        const reg=await navigator.serviceWorker?.getRegistration();if(!reg?.active)throw Error();
+        channel=new MessageChannel();
+        channel.port1.onmessage=({data:m})=>{
+          if(m.type==='progress'){watch();setStatus('Saving audio · '+m.done+' / '+m.total)}
+          else if(m.type==='done')finish('Saved offline · '+m.total+' recordings');
+          else failure();
+        };
+        watch();reg.active.postMessage({type:'CACHE_PEAK'},[channel.port2]);
+      }catch{failure()}
+    }
+    return h('div',{style:{marginTop:12}},
+      button('Save Peak Season audio offline',save,{disabled:busy}),
+      status&&h('p',{role:'status',style:note},status));
+  }
   function PeakApp() {
     const [meta,setMeta] = useState(()=>read(metaKey,{day:1,completedDays:[]}));
     const [day,setDay] = useState(meta.day);
@@ -459,7 +483,7 @@
           h(w.StoicGrades.Status,{course:'peak',day:meta.day,completed:meta.completedDays}),
           button((meta.completedDays.includes(current.day)?'Review day ':'Continue to day ')+current.day,
             ()=>openDay(current.day),{main:true}),
-          h('div',{style:row},button('Calendar',()=>setScreen('calendar')))),
+          h('div',{style:row},button('Calendar',()=>setScreen('calendar'))),h(PeakOffline)),
         screen==='calendar' && h(Calendar,{meta,onPick:openDay}),
         screen==='lesson' && h(Lesson,{key:selected.day,lesson:selected,complete,
           completed:meta.completedDays.includes(selected.day),pressure,setPressure:value=>{

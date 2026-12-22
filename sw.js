@@ -1,6 +1,6 @@
 // Refresh calendar controls on install; retain existing offline audio cache.
-const CACHE='stay-stoic-prince-310';
-const CORE=['./','index.html','app.js?v=prince310','writing-coach.js?v=prince310','data1.js?v=prince310','data2.js?v=prince310','audio-player.js?v=prince310','audio-index.js?v=prince310','c1-data.js?v=prince310','amazon-data-part1.js','amazon-data-part2.js','amazon-data-part3.js','amazon-data-part4.js','amazon-data-part5.js','amazon-data-part6.js','amazon-data-part7.js','amazon-data-part8.js','amazon-data-part9.js','amazon-data-part10.js','amazon-data-part11.js','amazon-data-part12.js','amazon-data-part13.js','amazon-data-part14.js','amazon-data-part15.js','amazon-data-part16.js','amazon-data-part17.js','amazon-data-part18.js','amazon-data.js','amazon-module.js?v=prince310','peak-data.js?v=prince310','peak-module.js?v=prince310','assessment.js?v=prince310','grade-panel.js?v=prince310','modules.js?v=prince310','manifest.json','app-icon.webp','stoic-moments.js?v=prince310','stoic-path-data.js?v=prince310','stoic-path.js?v=prince310','marcus-aurelius.webp','julius-caesar.webp','machiavelli.webp','seneca.webp','epictetus.webp','vendor/react.production.min.js','vendor/react-dom.production.min.js'];
+const CACHE='stay-stoic-peak-311';
+const CORE=['./','index.html','app.js?v=peak311','writing-coach.js?v=peak311','data1.js?v=peak311','data2.js?v=peak311','audio-player.js?v=peak311','audio-index.js?v=peak311','c1-data.js?v=peak311','amazon-data-part1.js','amazon-data-part2.js','amazon-data-part3.js','amazon-data-part4.js','amazon-data-part5.js','amazon-data-part6.js','amazon-data-part7.js','amazon-data-part8.js','amazon-data-part9.js','amazon-data-part10.js','amazon-data-part11.js','amazon-data-part12.js','amazon-data-part13.js','amazon-data-part14.js','amazon-data-part15.js','amazon-data-part16.js','amazon-data-part17.js','amazon-data-part18.js','amazon-data.js','amazon-module.js?v=peak311','peak-data.js?v=peak311','peak-module.js?v=peak311','assessment.js?v=peak311','grade-panel.js?v=peak311','modules.js?v=peak311','manifest.json','app-icon.webp','stoic-moments.js?v=peak311','stoic-path-data.js?v=peak311','stoic-path.js?v=peak311','marcus-aurelius.webp','julius-caesar.webp','machiavelli.webp','seneca.webp','epictetus.webp','vendor/react.production.min.js','vendor/react-dom.production.min.js'];
 let downloading=null;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(asset=>new Request(new URL(asset,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
@@ -16,16 +16,36 @@ self.addEventListener('fetch',event=>{const url=new URL(event.request.url);if(ur
  event.respondWith((async()=>{const c=await caches.open(CACHE),saved=await c.match(event.request.url)||(url.pathname.endsWith('.mp3')?await caches.match(event.request.url):undefined);if(saved)return url.pathname.endsWith('.mp3')?rangeResponse(event.request,saved):saved;
    const response=await fetch(event.request);if(response.ok&&response.status===200&&!url.pathname.endsWith('.mp3'))await c.put(event.request,response.clone());return response;})());
 });
-async function cacheAudio(port,onlyPrince){
+async function cacheAudio(port,onlyPrince=false,onlyPeak=false){
  const response=await fetch('audio-index.json',{cache:'no-store'});if(!response.ok)throw Error('Index unavailable');const index=await response.json();
- const entries=[...new Map(Object.values(index.entries).filter(e=>!onlyPrince||["mUuxanxWlTsegWlvG7tz","yZxrIqbxme0B4DGnN9gk"].includes(e.voiceId)).map(e=>[e.file,e])).values()];if(onlyPrince&&entries.length!==433)throw Error('Wrong pack');const cache=await caches.open(CACHE);let done=0;
- for(const entry of entries){if(!/^audio\/[a-f0-9]{64}\.mp3$/.test(entry.file))throw Error('Invalid asset');
-  const url=new URL(entry.file,self.registration.scope).href;let r=await cache.match(url)||await caches.match(url);if(!r)r=await fetch(url);if(!r.ok)throw Error('Download failed');
+ const pool=new Map(Object.values(index.entries).map(e=>[e.file,e]));
+ const entries=onlyPeak?[...new Set(index.peakFiles||[])].map(file=>pool.get(file)):
+ [...pool.values()].filter(e=>!onlyPrince||['mUuxanxWlTsegWlvG7tz','yZxrIqbxme0B4DGnN9gk'].includes(e.voiceId));
+ if(!entries.length||entries.some(e=>!e)||(onlyPrince&&entries.length!==433))throw Error('Invalid audio pack');
+ const cache=await caches.open(CACHE);let done=0,next=0,stop=false;
+ async function save(entry){
+  if(!/^audio\/[a-f0-9]{64}\.mp3$/.test(entry.file))throw Error('Invalid asset');
+  const url=new URL(entry.file,self.registration.scope).href;
+  const previous=await cache.match(url);
+  let r=previous||await caches.match(url);
+  if(!r){
+   const request=()=>fetch(url,{cache:'no-store'});
+   r=await request();if(!r.ok&&r.status>=500)r=await request();
+  }
+  if(!r.ok||r.status!==200)throw Error('Download failed');
   const bytes=await r.clone().arrayBuffer();const digest=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
-  if(digest!==entry.sha256)throw Error('Corrupt asset');await cache.put(url,r);port?.postMessage({type:'progress',done:++done,total:entries.length});
+  if(digest!==entry.sha256)throw Error('Corrupt asset');
+  if(!previous)await cache.put(url,r);
+  port?.postMessage({type:'progress',done:++done,total:entries.length});
  }
- if(!entries.length)throw Error('No audio pack available');port?.postMessage({type:'done',total:entries.length});
+ async function job(){
+   while(!stop&&next<entries.length){const entry=entries[next++];try{await save(entry)}catch(e){stop=true;throw e}}
+ }
+ const results=await Promise.allSettled(Array.from({length:Math.min(onlyPeak?5:2,entries.length)},()=>job()));
+ const failed=results.find(x=>x.status==='rejected');if(failed)throw failed.reason;
+ port?.postMessage({type:'done',total:entries.length});
 }
-self.addEventListener('message',event=>{if(!['CACHE_AUDIO','CACHE_PRINCE'].includes(event.data?.type))return;const port=event.ports[0];if(downloading){port?.postMessage({type:'error'});return;}
- downloading=cacheAudio(port,event.data.type==='CACHE_PRINCE').catch(()=>port?.postMessage({type:'error'})).finally(()=>{downloading=null;});event.waitUntil(downloading);
+self.addEventListener('message',event=>{const type=event.data?.type;if(!['CACHE_AUDIO','CACHE_PRINCE','CACHE_PEAK'].includes(type))return;
+ const port=event.ports[0];if(downloading){port?.postMessage({type:'error'});return;}
+ downloading=cacheAudio(port,type==='CACHE_PRINCE',type==='CACHE_PEAK').catch(()=>port?.postMessage({type:'error'})).finally(()=>{downloading=null;});event.waitUntil(downloading);
 });
