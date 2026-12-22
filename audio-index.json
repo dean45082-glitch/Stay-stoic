@@ -35298,6 +35298,181 @@
       "voiceLabel": "Liam",
       "bytes": 84470,
       "sha256": "149fe275c7291c865665e88791eab4f456970528e7ed46ec30a395339d50b7a2"
+    },
+    "back up": {
+      "file": "audio/1cd0a91b4f077ba4450600b4e0e179da864c49c84f62a0e0114db0d5c246bebc.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 12163,
+      "sha256": "06c03d8f4ea1cb5b503781f90a583ab1941aae809beae43c36e1c857bb5b02fc"
+    },
+    "If output stalls while work keeps arriving, the queue could back up all the way to the singulator.": {
+      "file": "audio/91dcdad515aea63b56f81d084f0df37cd616a3055816e465dbea128c87465fe7.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 76111,
+      "sha256": "0509129f01ffeaef40c33fd0a4194b5242967d63ede1625c61e5c86140a5b82d"
+    },
+    "Verifying downstream flow before ramp-up.": {
+      "file": "audio/35a5276f3540fe718132ff870643e4e11e4a1cf2e270e4e8aca1aff75d97b4d4.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 42674,
+      "sha256": "1220b68adefd842ece809209c81f493d8efb94943c1923e69a8fa8fa74bdf124"
+    },
+    "Two sorter jams and a collector alert have been reported. I’ll verify movement across the entire path with Flow before authorizing any increase in the Induct rate.": {
+      "file": "audio/7995c6ea9391b7efbd1039f5863f41cc9677779e8321fbe1fa6610910e4620c6.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 151344,
+      "sha256": "30b780a04c167b8c9e80145ae7523bfeb76a64c0ebacc247308204d3f3b8e697"
+    },
+    "The singulator is moving again while the collector alert remains active.": {
+      "file": "audio/23227bbd87c3d256deefe1c13678b63f65fec343f99e0fc201075b62141a1f92.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 61901,
+      "sha256": "cc3767f4ad07d6f9a655cfeaefa342189e552c238a4f5f740c4d410995f5e79f"
+    },
+    "Which downstream points have confirmed movement since the collector alarm appeared?": {
+      "file": "audio/0f3ab24d73a786d9eed5fe4f5dbb52340ccfa20d0d805034e010d84cf1e42646.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 64826,
+      "sha256": "50079bb073c3e5239b84df6477c809ee3e7af6c11a6c1a7c6b8c101b5af97735"
+    },
+    "At what time did the two earlier sorter jams clear?": {
+      "file": "audio/b3857f8b2c4b7bb080f1c3e9fffa697283a6dd240741e57258b38b5ccca99857.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 39749,
+      "sha256": "7748511ed1a604403f53af53d96007079c1e86684a63802a68c954819a127bfb"
+    },
+    "The singulator is moving again while the collector alert remains active. Which downstream points have confirmed movement since the collector alarm appeared?": {
+      "file": "audio/804f5493904b8aedcd694881fba5f9dac1f25b695f41e940fecba8b7d7eddf6e.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 135461,
+      "sha256": "b51da469e5a539b1b41ceaed38f545e3219f63ef031e0e826dd833dcbe814c7f"
+    },
+    "Two jams cleared and one collector alert is still open. What would you verify before committing to a rate increase?": {
+      "file": "audio/05f0f19cdbce89315a9cb5fdc6be49dbc81182b4d6c423c694ebffa5b7489b68.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 87396,
+      "sha256": "c6d5cbd9149406edb73ba171e09f4b65fd49d1a68c1f51ad6fcfa68e484028bd"
+    },
+    "Two sorter jams cleared. One downstream alert is still open.": {
+      "file": "audio/2ba9ed51c9e1b2079c9dd8caabcf1862ef636614c73a56ce29b12dc80c6d1060.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 55213,
+      "sha256": "69f3feb881a90d980caab1533d0e8c69e220519b0540e4bfbc8bf9a05295c9d4"
+    },
+    "Does “we’re rolling” cover the whole path?": {
+      "file": "audio/3de3997c147067d607533a2960d673b07094db38f0a0ca51a9fa50f76c965be3.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 30136,
+      "sha256": "594ab354f711d12af95f49f45170fc5c70c8ef861e2d550100422ebff2f1a25e"
+    },
+    "It confirms movement at the reported point only. I’ll check downstream.": {
+      "file": "audio/7e0c9ec44f3bd83a5a5658ea8654a879f5b5671146ee969ae01253fe5853407a.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 66498,
+      "sha256": "cfc2c4ffad896fa230eb99065feaa9520106726514541ab6072eaa66f1d9427d"
+    },
+    "I’d take “rolling” as a path-wide release unless someone reports a second stop.": {
+      "file": "audio/135689cb68cd2a8425cb9a46c3a8efd8da90b9101cdcfe374e53bace00f81571.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 70260,
+      "sha256": "99848b12a6ad00b080c9d1d8b4471e51372005a8137ecef41b30ce0019e3dabe"
+    },
+    "Two jams cleared and the singulator is moving. What specific risk would justify holding off on a rate increase?": {
+      "file": "audio/53709caf9570b64aca7aa0b49f61bbaa1bd1fb377e6fad3f87cac0473796d9c1.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 103696,
+      "sha256": "a7fcd482903806976f506f0ff149bab30a7164087f89368d33ffad9197f84367"
+    },
+    "Clearing two jams restores movement at the sorter. An open collector alert could mean more input simply builds a downstream queue. I’d ask Flow to verify end-to-end clearance before raising the rate.": {
+      "file": "audio/a0b7012313352ea8838fb0908954002b172700b9cedd6274c817ebb8c4c4853f.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 199409,
+      "sha256": "5aa974953cd5ce10bef5a819cef74ee73bb9026049a0457c09c2610d23229da2"
+    },
+    "We’ve had back-to-back jams on the ship sorter, a collector belt alert and a request to raise Induct. Can you reconcile those updates?": {
+      "file": "audio/acf83097eb6f8ea7f0280c110655bcc7116ca3f0f2c08577ccaeba25f3c4c34b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 99099,
+      "sha256": "ec17691f03767efd1e6f49b17b822d2aa33ff180b7380b6cdf008830881db4c3"
+    },
+    "Ship Dock reports a growing queue.": {
+      "file": "audio/1f8a11957ba29ca8af667caa9a20af636f72f8d921d5a23f855c06dbe1116004.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 29300,
+      "sha256": "4ae154772d6a509ddcf8991db697fc5503529bfe62be77fb491f8f9dc7576fb0"
+    },
+    "Flag the downstream constraint and reassess the rate request with Flow.": {
+      "file": "audio/d5eb94e4381f8d7655102e80961cf86c26aafc2551c84834227039ee30914c70.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 58975,
+      "sha256": "c49666771422806877cf7c012b6e1de7e1448fb3c7105d6d6660dae17bf05dd9"
+    },
+    "Raise Induct for a short trial because the sorter is moving and reassess the Ship Dock queue afterward.": {
+      "file": "audio/fea709cb8f0c8aee29f5b9b6fa19b5f5b9235ec361f955efaa819801490fd7c9.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 84470,
+      "sha256": "f02928abf2ad7eb571c8e09e20a45d52c888553fdb09d87b2961c27608e1a8a1"
+    },
+    "Break starts in thirty minutes. We need named coverage, a plan for late returns and someone watching both jackpots. I’m not asking you to double up on everything. I just want to be sure the name that looks so reassuring in both boxes can actually see what’s going on in both places.": {
+      "file": "audio/ec00aabdece5d00993b9dff782bdc1be8b6271997cfb22e178b66ad026571b98.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 258341,
+      "sha256": "f5f9ff2bd02db1091d64bc57feb1ad0402db68d14284c38890c92994d0bccdd8"
+    },
+    "The apparent overlap needs a practical check of simultaneous coverage.": {
+      "file": "audio/ee2775f11f6fbbec7fae9ebc962b1f05c816e5637d19273d2c8ab0e2eb44d38d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 53123,
+      "sha256": "276b9d989ab3e91c6761db072259bfe3790c467c5b2497caae27f5501b0ef1ea"
+    },
+    "Each checkpoint must have two people regardless of visibility.": {
+      "file": "audio/0863e6b80c00f8802ee7f355001164b41a570e48a79bcce8b062ed731142d4e4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 45600,
+      "sha256": "3a3b9fa61bcbf0e09b0ffe652172a8b2969f76e75b84f03b391086cfbc7b1515"
+    },
+    "The same name satisfies both assignments provided the person is reachable by radio.": {
+      "file": "audio/048237a26f039e56161afeb99f725d52d29af38ad235d9ff80f1d889399b6fa2.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 66498,
+      "sha256": "13d21666de8cd4b60db39f789b2a3b41d0dacb8faffa30706c3d751c099c6e13"
+    },
+    "“Looks so reassuring” expresses skepticism about paper coverage. The test is what one person can observe in practice.": {
+      "file": "audio/84caf7e1e79a17ac8486b00aea61e590b6dd242a05f2d6337203498642081466.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 105786,
+      "sha256": "e1407dcce3e4585ba100798047d8962f092f6ee66dc01c7c08b367646d984ec5"
+    },
+    "I’ll confirm the roster, assign the checks and flag any gaps before break.": {
+      "file": "audio/40efdd2be9a225cbf5dfc908b70a3af29428ed7705cb24ba486cf61462125c52.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 64408,
+      "sha256": "af7f060ed51cbb63e39adee43287d91a16d8f4419a24ba9f14e2cd838e0654bb"
     }
   }
 }
