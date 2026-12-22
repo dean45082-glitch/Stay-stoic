@@ -39330,6 +39330,13 @@
       "voiceLabel": "Marco aurelio variante",
       "bytes": 262521,
       "sha256": "2549da0e5984d5608b9a10f4b3dfc830ce6d655c2ca9a105248dcf491fb53b11"
+    },
+    "The happy man, therefore, is he who can make a right judgment in all things: he is happy who in his present circumstances, whatever they may be, is satisfied and on friendly terms with the conditions of his life.": {
+      "file": "audio/fab565c604fe6b147f1dd85e264e130a6967585bcf61df7654f45054cd65e4cd.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 195647,
+      "sha256": "d7763b319f84a6a17e8ffb106592ef7e790b905ceab6d02aa0fc8ab5772f3b26"
     }
   }
 }

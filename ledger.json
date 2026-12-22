@@ -65982,6 +65982,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "quotation",
       "spokenSha256": "d5a97e1bc2a98a75c83f5ee525103530891cddff8c403aadf9cd061773337a3d"
+    },
+    "fab565c604fe6b147f1dd85e264e130a6967585bcf61df7654f45054cd65e4cd": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 195647,
+      "sha256": "d7763b319f84a6a17e8ffb106592ef7e790b905ceab6d02aa0fc8ab5772f3b26",
+      "status": "complete",
+      "batch": "quotes-313-marco",
+      "estimatedCredits": 42,
+      "reported": 42,
+      "day": 0,
+      "module": "stoic-moments",
+      "modelId": "eleven_flash_v2_5",
+      "type": "quotation",
+      "spokenSha256": "fab565c604fe6b147f1dd85e264e130a6967585bcf61df7654f45054cd65e4cd"
     }
   },
   "batches": {
@@ -66894,10 +66909,10 @@
       "estimated": 1082,
       "hash": "d097f1675b6665e10a4b735826decea600d002234cbaaf69f879d071f180b192",
       "status": "running",
-      "completed": 1,
-      "reserved": 55,
-      "measured": 1,
-      "reported": 55,
+      "completed": 2,
+      "reserved": 97,
+      "measured": 2,
+      "reported": 97,
       "lastDay": 0
     }
   },
