@@ -36621,6 +36621,83 @@
       "voiceLabel": "Roger",
       "bytes": 100771,
       "sha256": "45488e190cbb887ed30eec1350809fa36fb28ea77eed1750033f2a3316c92b6a"
+    },
+    "Can you spare seven for Ship Dock? Four now would help. Two names appear twice on the roster. One is already downstairs.": {
+      "file": "audio/150c846811bf4541581e8dca1f3ff571b5a4d855a0d6cff92b4ef27591012f61.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 129610,
+      "sha256": "6b8485792c6e413c17d589177d0a8955f289cfdfce1c2c8318fad01739b3cdf9"
+    },
+    "If four are all you can shake loose, I can live with that for the first pull. I’d rather you came back to me about the balance than left your own side thin.": {
+      "file": "audio/4e37f329be58341a4ae23686be02750a9a59c306882a93822f4e33479db625cd.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 127520,
+      "sha256": "0e197575ce4bcc4911f315c72f0f7f60cebe2808e7edc10632b1f0a51e38a2a3"
+    },
+    "Please unassign the associate on twelve. They’re training in Pack. Pack shows training, but Sort still shows an active assignment. Support just replied, “Done.”": {
+      "file": "audio/dc66d7569c07d174a1d3028d98d19146dbd59ea8b07c43a856de136cfdeb425c.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 144656,
+      "sha256": "327778dbadbdd3b3ec2a99f4a6480a0b868089ede936fa0a954c9de3470df170"
+    },
+    "I need the slot to stop showing as occupied. If it takes Support a while to get round to it, the trainer can carry on in the meantime.": {
+      "file": "audio/75d9039175a29d9f51d574c18cf28475a0c87c5b7b9d5621b5b8e43a846a3aa5.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 105786,
+      "sha256": "aba8115fad18a9bfd919c898fe48099672755c1566a1a1750713c2daedfbdaec"
+    },
+    "We’re running squads today, two inductors per line. Have the quads help Rebin when their line is clear. The line looks empty, but the feed display is delayed. A fresh batch just reached Induct.": {
+      "file": "audio/d633e7d425c240e749af0375845fa6e84e5488a7291fe0a7e827bd7260e4133f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 145074,
+      "sha256": "a715d0dfd685495c5395d003f4fd3a5282133370f92fd9c8fb273fdf54dd6c2a"
+    },
+    "I know Rebin’s been asking since start-up. Just bear in mind that what looks like a gap between batches can disappear by the time someone walks across.": {
+      "file": "audio/34328c85f6e58f06c4a9eba3d2757041271dcb2fd331d34ac59fb630771b5f43.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 142149,
+      "sha256": "f3e3ed492dcea12c5c096bf6e1fb3ad5737d84dfcc08742d1b82d4994612f0cb"
+    },
+    "Swap the associates at Rebin fifty-one and Induct fifty-one after break. One training record hasn’t synced. Learning confirms both are qualified.": {
+      "file": "audio/cd50f7772ab672683e6b5a0433a7d52116bc1126dc089f40b91a1efbcd8f6da1.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 150508,
+      "sha256": "237a45329fae39b20ff11246f0319d8582625dce8665ad863b534328d656a5ca"
+    },
+    "They’ve both worked over there before, as far as I recall. I’d stop short of putting either name on the board on the strength of my memory, though.": {
+      "file": "audio/280e931c282179ea1726c8b0ee40cccccdef1b4ff127853964c6b1e7f202d132.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 95337,
+      "sha256": "7a14f64424d4023c0b62a027812e3e2e77e3b138329cd2d5e2186b43a059c80e"
+    },
+    "Two indirects leave at six. Can you line up coverage for both? The schedule lists a replacement who leaves at the same time. The second replacement is delayed.": {
+      "file": "audio/9e030ea292dfae8c35603c32fa34f028e6ee36e5f282731ea88a4dfaa0eb53a9.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 145910,
+      "sha256": "cb3d43fb12972af9a6b1a3666ce35693ec74a92a44d0bee091c61a182aedfaf2"
+    },
+    "Someone penciled a name in beside collection. That would take care of one of the two, assuming they’re still on the clock when we need them.": {
+      "file": "audio/e870ec48201a850d2cf6b8c77a5808844c27d87d12ec805b2c28a5d777f4279f.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 107458,
+      "sha256": "117a676a7a9f15f25528e51355152244d9a14232f0703c13a1b74baf69066dd9"
+    },
+    "Eleven sorters are taking early break. Hold the ten packers for now. The break list shows both groups leaving together. Pack wants to leave before Sort returns.": {
+      "file": "audio/859badb98d967b87356c3ab47ed4f936a9cfa7522520b0880bf3c7c81151726c.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 148836,
+      "sha256": "735d3d02f914b32d638521acd5e800bb5184d2b485771beb01a8600a81488def"
     }
   }
 }
