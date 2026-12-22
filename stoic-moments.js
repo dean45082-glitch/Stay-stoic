@@ -1359,6 +1359,43 @@
     }
     return name+' '+item.ref+' · '+edition;
   }
+  function QuoteListen({text,en,reflected}) {
+    const {createElement:h,useState,useRef,useEffect}=w.React;
+    const [state,setState]=useState('idle'), live=useRef(null);
+    const active=state==='playing';
+    function cancel() {
+      if(!live.current)return;
+      live.current=null;
+      w.StoicAudio?.stop?.();
+    }
+    useEffect(()=>{
+      function hide(){if(document.hidden&&live.current){cancel();setState('idle')}}
+      document.addEventListener('visibilitychange',hide);
+      return ()=>{document.removeEventListener('visibilitychange',hide);cancel()};
+    },[text]);
+    function toggle() {
+      if(live.current){cancel();setState('idle');return}
+      if(!w.StoicAudio?.speak){setState('failed');return}
+      const request={};live.current=request;setState('playing');
+      function finish(next){
+        if(live.current!==request)return;
+        live.current=null;setState(next);
+      }
+      let rate=1;
+      try{rate=Number(w.localStorage?.getItem('stayStoicSpeechRate'))||1}catch{}
+      w.StoicAudio.speak(text,Math.min(1.4,Math.max(0.6,rate)),message=>{
+        if(message==='Playback complete.')finish('idle');
+        else if(/failed|unavailable|unable to play/i.test(message))finish('failed');
+      },undefined,()=>finish('idle'));
+    }
+    const object=en?(reflected?'companion passage':'quotation'):(reflected?'pasaje relacionado':'cita');
+    const action=active?(en?'Stop':'Detener'):(en?'Listen':'Oír en inglés');
+    const label=en?(active?'Stop ':'Listen to ')+object+' in English':(active?'Detener audio de ':'Oír ')+object+' en inglés';
+    return h('div',{className:'quote-player'},
+      h('button',{type:'button',className:'stoic-flip-button quote-audio','aria-label':label,onClick:toggle},
+        h('span',{'aria-hidden':true},active?'■':'▶'),action),
+      state==='failed'&&h('span',{role:'status',className:'stoic-moment-reference'},en?'Audio unavailable. Try again.':'Audio no disponible. Inténtalo de nuevo.'));
+  }
   function QuoteFace({item}){
     const h=w.React.createElement;
     const [language,setLanguage]=w.React.useState('en');
@@ -1366,14 +1403,15 @@
     const [touched,setTouched]=w.React.useState(false);
     const en=language==='en', body=reflected?readings[item.related]:item;
     const author=names[language][body.author];
+    const audio=h(QuoteListen,{text:body.en,en,reflected,key:language+':'+reflected});
     const title=reflected?(en?'Reflection':'Reflexión'):stoics.includes(item.author)?(en?'Stoic moment':'Momento estoico'):(en?'Classical reading':'Lectura clásica');
     return h('article',{className:'stoic-moment',lang:language,'data-quote-author':item.author,'data-portrait-author':body.author},
       h('div',{className:'stoic-moment-copy'},
         h('div',{'aria-live':'polite','aria-atomic':true},
           h('div',{key:language+reflected,className:touched?'stoic-flip-face':undefined},
-            h('div',{className:'stoic-moment-heading'},title),
+            h('div',{className:'quote-line'},h('div',{className:'stoic-moment-heading'},title),!reflected&&audio),
             reflected&&h('div',{className:'reading-exercise'},item.practice[language]),
-            reflected&&h('div',{className:'reading-label'},en?'Companion passage':'Lectura relacionada'),
+            reflected&&h('div',{className:'reading-label quote-line'},h('span',null,en?'Companion passage':'Lectura relacionada'),audio),
             h(body.adapt?'p':'blockquote',{className:'reading-text',lang:language},body.adapt?body[language]:'“'+body[language]+'”'),
             h('div',{className:'stoic-moment-author'},author),
             h('div',{className:'stoic-moment-reference'},source(body,language))

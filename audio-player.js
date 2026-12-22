@@ -29,14 +29,15 @@
       return true;
     }catch{status?.("Couldn’t play the saved recording.");return false;}
   }
-  function speak(text,rate=0.9,status,lookup){
+  function speak(text,rate=0.9,status,lookup,onInterrupt){
     stop();const token=serial;if(!text||!String(text).trim())return;
+    interrupted=onInterrupt;
     const entry=(lookup&&getSavedEntry(lookup))||getSavedEntry(text);let usedFallback=false;
     function fallback(){if(token!==serial||usedFallback)return;usedFallback=true;if(timer)clearTimeout(timer);timer=null;if(current){current.onerror=null;current.onplaying=null;current.pause();current=null;}try{native(text,rate,status);}catch{status?.("Unable to play audio.");}}
     if(!entry||!/^audio\/[a-f0-9]{64}\.mp3$/.test(entry.file)){fallback();return;}
     try{const audio=new w.Audio(entry.file);current=audio;audio.playbackRate=rate;audio.preservesPitch=true;
       audio.onplaying=()=>{if(token!==serial)return;if(timer)clearTimeout(timer);timer=null;status?.((entry.voiceLabel||"Saved audio")+" · saved audio.");};
-      audio.onended=()=>{if(token===serial){current=null;status?.("Playback complete.");}};
+      audio.onended=()=>{if(token===serial){current=null;interrupted=null;status?.("Playback complete.");}};
       audio.onerror=fallback;timer=setTimeout(fallback,10000);const playing=audio.play();if(playing?.catch)playing.catch(fallback);
     }catch{fallback();}
   }
