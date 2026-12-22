@@ -37048,6 +37048,181 @@
       "voiceLabel": "Liam",
       "bytes": 140895,
       "sha256": "0c5b5ab3fa6208c1f1d936ff9da23d2d05919772bff83e8ea2fa034cf94b1133"
+    },
+    "I’ve already heard three versions of what happened. If you could give them a chance to talk me through theirs before this gets described as someone walking away, I’d appreciate it.": {
+      "file": "audio/bce7eff364374e1bb120141040a80be82eb2e84a7b4d0c5663884d0b3ee7037f.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 141313,
+      "sha256": "34e0a1ada6f8060c449eca56ca3a0ba4a42077b6c485b6d3ea1abcfa1cb8a2a4"
+    },
+    "Fifty-one needs relief. Can you arrange coverage without sharing personal details? The relief roster lists an unavailable associate. A manager requests details in the group chat.": {
+      "file": "audio/0c2edab1391a1ec79c86523fa8fe558970b8d934418feca73e897e413e05a254.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 156359,
+      "sha256": "60df9053790bde02336eecf4a3311fdb945a16940b4382987c17aff42cd95d7d"
+    },
+    "The group’s getting curious about the gap. They’ll need to know when fifty-one is covered. I can take anything beyond that offline.": {
+      "file": "audio/7c865f5acf409e08854fee4c1fcb86ab8e0765fd3d90f4dd4a9452979702ae59.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 91576,
+      "sha256": "e2ec90ec41a7832277b54df7b2e1d8413f24fa48a41ec86e2261a1b582e66491"
+    },
+    "Three Induct, one Rebin and three Pack coachings are open. Which expire first? The queue is sorted by creation date instead of deadline. One associate changes departments.": {
+      "file": "audio/2a5b7420b2bf7919e0e283174779a036c8e48144cfa75fefa9f854f2bf8cdc6d.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 178511,
+      "sha256": "0d4cbde6ee3d0f0801b2b28d152ba5ad1dd1cd28c6d9e4ff783319477f77be08"
+    },
+    "I’d start with the oldest myself if that list meant what it appears to mean. Just check which clock it’s actually sorted on before anyone starts calling people over.": {
+      "file": "audio/830e9e276758ffaeafb16f2db4d4696d49a67364df3afb08100903b25d6dc875.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 138387,
+      "sha256": "1d49d585f84dc992afade9205dabca3e5cc2d51d11253e4461c54cc6c6822171"
+    },
+    "Can you grab the Pick coaching on sixty-six oh three? Actually, check fifty-six oh two now. The coaching link opens a blank assignment page. The original owner goes on break.": {
+      "file": "audio/2b9034eedf12e3be8733d8244ce3b3c92e5542725e1914c4ded7bd6bb43f02fb.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 194394,
+      "sha256": "991f2711204498f86b0d1efd3267b2151229183c576d41bb2f8dfddeb5db1bb1"
+    },
+    "I know I said sixty-six oh three a minute ago. Before you take that one off anyone’s hands, see what the link actually opens. We’ve had two people claim the same job already.": {
+      "file": "audio/220ecdd4cbb5dc8133875c75f81c9d0f30e722c014831ad3003adb494a0298e4.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 161375,
+      "sha256": "2da75dd1b91c4008231870bd45eed3e0c371b522919877b52a81687ef2995112"
+    },
+    "If I send you the SPOOM, can you speak with the associate before the next period? The attachment is missing the event timestamp. The earlier event belongs to another station.": {
+      "file": "audio/2d57a083188c029855856541eee31f6b1437c7035efcbab7424fe5c0052ce250.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 152598,
+      "sha256": "0ba6bcb1f9861bf3c3f10aa60aab3abb8706c405f12df9dfbf28aaa802c133f6"
+    },
+    "People are calling it a repeat, which would change how I approach it. If you can put the two records side by side first, it might save us a rather different conversation.": {
+      "file": "audio/b8224c41d9923bf533b0a4fba2b1c99bfb836d3f1e3b732003c02dea9756e229.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 144656,
+      "sha256": "10f0473f019f353d9722a8489bb63948d025a6c13da31a40f153f7d50bcfcbb1"
+    },
+    "A tote was marked empty, but an item was found inside. What would you ask first? The tote history and the physical contents disagree. Another item turns up in a neighboring tote.": {
+      "file": "audio/04f302e9abe5aea2bc9ab3026546ae08a48adc9215171c871913c2ff6a341933.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 134207,
+      "sha256": "fc876533b60d15f524a50a1f0405b54874b164898147b1f562c469200e06942a"
+    },
+    "I’m less interested in who happened to be standing there when it turned up than in what “empty” meant at the point somebody tapped it.": {
+      "file": "audio/12d99c7a071fbb7e785c1ebac9010cd3ecce4bd4fb326ffb3ff78ad42e0cbdcf.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 105786,
+      "sha256": "864c66003b966d5c3bb17ef1d03d80110f64a3aa322639a5720c809b01b154d7"
+    },
+    "The chute looks full, but Pack says one unit is missing. Can you walk me through the handoff? The display reference differs from the chute reported by Pack. The order was reassigned during the interval.": {
+      "file": "audio/8dc61121ae15299f2c10da2690b6b959947c0ca877242c4d6ac747af63a2a5d4.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 189796,
+      "sha256": "8a73d4a4a6adfb423c879aff1228af64257f33b3fe803313cb73460d1a157231"
+    },
+    "I’m not disputing what Pack saw. I just can’t make their chute number fit the one on my screen unless something changed hands in between.": {
+      "file": "audio/15e89ed797cdeffddd02a7ad2b8089823d720da30b57897d7e3f294066747b13.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 116235,
+      "sha256": "a93b390e08fef62dce9d5e8ffa0f326dd638a90a395694f0cd910c97e466c650"
+    },
+    "Three defects showed up in fifteen minutes. Is that one wall or one packer? The chart combines two shifts under the same wall label. A low-volume station has the highest rate.": {
+      "file": "audio/14fff823eea745fc20b18eae851cfaa13a0bab4c5d87b56546be74668736f2a7.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 145910,
+      "sha256": "589114f9a7631c21899bf665d381ba5540999a080b0de28cd529c0a416bc98c8"
+    },
+    "I’d be slow to single anyone out from that chart. Three in fifteen minutes catches the eye, but it matters how much work went through each side in the first place.": {
+      "file": "audio/df2864917354bdca806985f672099ea800fe225e6137450b7490977e8b66303d.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 138387,
+      "sha256": "afee553d1fdcf2640858a1b643c390f6b0a43cf8310f34317c2e423f5522255e"
+    },
+    "Two associates took VTO, but the time entries won’t save. Can you check what’s missing? The form rejects overlapping time intervals. One entry appears after a refresh.": {
+      "file": "audio/a7f3e82b29bb4ff517553ab0fca6628f8cad269bcf1636a081a3fd7a230e3387.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 156359,
+      "sha256": "b82460457ae0865692733f0148157350ba83ea6683e0621076ff560ff4b29146"
+    },
+    "They’ve both had their VTO approved. It’s the coding I’m chasing. If the first save went through after the error popped up, we could be giving ourselves a second problem.": {
+      "file": "audio/1fdbab731fcb2a83a424c691e9276d334e1b2431f8f52d7dd42e786f076cdace.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 136297,
+      "sha256": "b15844aef48d486d5f5b7507341946be27fb95f1517f8e630689eeb4afe5fcf8"
+    },
+    "Was that associate part of labor share, or did they sign into a station on their own? The station log records a sign-in and sign-out minutes apart. A second lead confirms giving different directions.": {
+      "file": "audio/3b0d8b2a16d83eee7783437601b38f4789e9bccac55f89f796a0c786968c79b4.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 186034,
+      "sha256": "b10eeb1ef50a2b249bda66c9cc6b33c6fc3a110a0e2d883743556f03b3d2e702"
+    },
+    "It’s easy enough to tell when they signed in. What I can’t tell from that screen is whose idea it was to send them there, if anyone’s.": {
+      "file": "audio/e032e2d5ee7bf25f6066ad9a31123846f0581b24bcf098c8c0d4ca873b84e1ae.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 116235,
+      "sha256": "50c8384fc048498c42dd32c9960e61c880726c999def428edb2acfc6cf7ac3fd"
+    },
+    "Send the hourly tray count and explain anything below one fifty per wall for this shift. The hourly report pulls the previous interval. The snapshot is already at one fifty-two.": {
+      "file": "audio/fd8f3521fcee813e7f04906fcdea501e4c4df7e4a05bde2bc3118e40356b2110.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 117907,
+      "sha256": "bca78947ba5e8dc2107431e172336272525258cf19c26cbd1c0497aa83f2ad5e"
+    },
+    "I know the number’s come up since we reopened. If we quietly swap that in for the hour, though, I’ll have a job explaining why the trigger went off in the first place.": {
+      "file": "audio/75c5e5360169e66345e883367f6469e0ea54913a37c6f29591db50e012e0b79f.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 115399,
+      "sha256": "11239248c1a365ab9dcc90fa9da95dc55825beb92343347603c19be5ceb672ad"
+    },
+    "Which walls exceeded fifty missed diverts? Leave out anything right at fifty. The chart highlights values greater than or equal to fifty. A late event raises fifty to fifty-one.": {
+      "file": "audio/1aca723babb32a52937e498193ea666f507272cdf6ed18d63291db1b22beb173.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 193558,
+      "sha256": "b37a25cb8509b7f932048487052925d0d4a4cf02f06ddf8b71e4d7dca0d5bb09"
+    },
+    "I’m aware the chart has already colored a couple of them red. The wording we agreed for the call was fairly deliberate, especially that little word “over.”": {
+      "file": "audio/c2e3823c7da252a82d369e6f598fd9acb6a1415292b5d391bdfdb0dce1b54bd2.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 122087,
+      "sha256": "1db8fe09c0e61982c0135376e01c4de5ed93e36152c4a04cce146d15740d855d"
+    },
+    "Pack fell just short of thirteen thousand. Was low PPW related to excess staffing? The volume report includes a duplicate staffing interval. The corrected roster removes the apparent excess.": {
+      "file": "audio/a960c10f34042b8d79827aa2b32f3b0dd3761bb44be97f9b05da25a5604b3521.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 181437,
+      "sha256": "92226908c0ec35d5b5024fc048d42831d70729168acd912f98a6ac548fd148f9"
+    },
+    "I can see how that story would hang together. What I’d like to know before I repeat it upstairs is whether we had the extra people when the work actually ran thin.": {
+      "file": "audio/7c452d2884a4cb1efcceac40fc073f472bb4b7a3a899ef4aadd18bb4bb23f1bc.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 140059,
+      "sha256": "e07e6de9a2953d9d66f6953ed9d36cec3f343f2885ce899928afe7f50d519197"
     }
   }
 }
