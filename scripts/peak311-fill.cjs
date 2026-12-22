@@ -1,5 +1,5 @@
 'use strict';
-const voices=[{"label":"NY sofisticado","id":"WbNN0ZquKxio6sawH5yC"},{"label":"New york last","id":"r7GZ5En4CdSStWRjBtqn"},{"label":"Chris","id":"iP95p4xoKVk53GoZ742B"},{"label":"Roger","id":"CwhRBWXzGAHq8TQ4Fs17"},{"label":"Eric","id":"cjVigY5qzO86Huf0OWal"},{"label":"Liam","id":"TX3LPaxmHKxFdv7VOQHJ"}],model='eleven_flash_v2_5',cap=195,batch='peak-311-marco-six';
+const voices=[{"label":"NY sofisticado","id":"WbNN0ZquKxio6sawH5yC"},{"label":"New york last","id":"r7GZ5En4CdSStWRjBtqn"},{"label":"Chris","id":"iP95p4xoKVk53GoZ742B"},{"label":"Roger","id":"CwhRBWXzGAHq8TQ4Fs17"},{"label":"Eric","id":"cjVigY5qzO86Huf0OWal"},{"label":"Liam","id":"TX3LPaxmHKxFdv7VOQHJ"}],model='eleven_flash_v2_5',cap=18509,batch='peak-311-marco-remainder';
 const sha=s=>require('crypto').createHash('sha256').update(s).digest('hex');
 const data=JSON.parse(require('fs').readFileSync(require('path').join(__dirname,'peak311-queue.json'),'utf8'));
 const pending=data.map(([day,kind,v,text])=>{
@@ -14,7 +14,7 @@ const live=process.argv[3]==='--live';
 const read=f=>JSON.parse(fs.readFileSync(path.join(store,f),'utf8'));
 const put=(f,data)=>fs.writeFileSync(path.join(store,f),data);
 const git=(...args)=>execFileSync('git',args,{cwd:store,stdio:'pipe',timeout:90000}).toString().trim();
-const oldHead='dbae86e61e26c90b601d3dea8495473e80bd7045';
+const oldHead='f2fcd54fad1cac6f0d9663ceb3059372d96c9966';
 const key=process.env.XI_PRIMARY;
 async function api(route,body,attempt=0){
  const res=await fetch('https://api.elevenlabs.io'+route,{
@@ -37,8 +37,8 @@ async function api(route,body,attempt=0){
 async function run(){
  const ledger=read('ledger.json'),index=read('audio-index.json');
  const {entries}=index,before=JSON.parse(JSON.stringify(entries));
- assert.equal(q.info.hash,'83a02f544fc06da2628c08d8842bcfb2a3b33dc691aa2a4f5a4670d1e35358d8');assert.equal(q.pending.length,6);assert.equal(new Set(q.pending.map(x=>x.t)).size,q.pending.length);assert(cap>0&&cap<=18586);assert.equal(Object.keys(entries).length,4930);
- assert.equal(new Set(Object.values(entries).map(r=>r.file)).size,4443);assert(q.pending.every(x=>(x.day>=50||x.kind.startsWith('review-'))&&x.day>=1&&x.day<=60&&x.voice&&x.t.length>1));console.log(JSON.stringify(q.info));
+ assert.equal(q.info.hash,'d860da3123c4a8fdb5512a586df654950d1f33eda9d1e1d3eb1f3722b9c6f956');assert.equal(q.pending.length,409);assert.equal(new Set(q.pending.map(x=>x.t)).size,q.pending.length);assert(cap>0&&cap<=18586);assert.equal(Object.keys(entries).length,4936);
+ assert.equal(new Set(Object.values(entries).map(r=>r.file)).size,4449);assert(q.pending.every(x=>(x.day>=50||x.kind.startsWith('review-'))&&x.day>=1&&x.day<=60&&x.voice&&x.t.length>1));console.log(JSON.stringify(q.info));
  assert(!ledger.batches[batch]);
  for(const [f,e] of new Map(Object.values(entries).map(e=>[e.file,e]))){
   assert(/^audio\/[a-f0-9]{64}\.mp3$/.test(f));const r=ledger.entries[f.slice(6,-4)];
@@ -73,7 +73,7 @@ async function run(){
   git('add','ledger.json','audio-index.json','audio-index.js','audio');git('commit','-m',title);git('push','origin','HEAD:audio-assets');
  }
  execFileSync('ffmpeg',['-version'],{stdio:'ignore'});
- save('Reserve Peak Season six on primary account only');
+ save('Reserve Peak Season remainder on primary account only');
  try{
   const candidates=q.pending;assert(q.pending.filter(x=>!x.kind.startsWith('review-')).reduce((a,x)=>a+x.cost,0)<=cap);
   let actualUsed=0;
@@ -100,11 +100,11 @@ async function run(){
    if(state.completed<=2||state.completed%25===0||state.completed===6||state.completed===289)save('Preserve Peak Flash audio through clip '+state.completed);
   }
   for(const x of q.pending.filter(y=>!y.kind.startsWith('review-')))assert(entries[x.t]);
-  assert(state.completed<=q.pending.length&&actualUsed<=cap);assert.equal(Object.keys(entries).length,4930+state.completed);
+  assert(state.completed<=q.pending.length&&actualUsed<=cap);assert.equal(Object.keys(entries).length,4936+state.completed);
   state.voices=voices.map(v=>[v.label,q.pool.filter(x=>entries[x.t]?.voiceId===v.id).length]);
   state.status=state.completed===q.pending.length?'complete':'budget-limit';
  }catch(err){state.status='stopped';save('Preserve Peak audio and prevent automatic retries');throw err;}
- save('Complete Peak Season six with Flash v2.5');console.log(JSON.stringify(state));
+ save('Complete Peak Season remainder with Flash v2.5');console.log(JSON.stringify(state));
 }
 run().catch(e=>{console.error(e.message.slice(0,180));process.exitCode=1});
 

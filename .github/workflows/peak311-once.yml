@@ -1,4 +1,4 @@
-name: Peak Season Flash six
+name: Peak Season Flash remainder
 on:
   push:
     branches: [peak-season-311-six-marco]
@@ -38,7 +38,7 @@ jobs:
         if: always()
         run: |
           node - <<'NODE'
-          const fs=require('fs'),dir='audio-store/',batch='peak-311-marco-six';
+          const fs=require('fs'),dir='audio-store/',batch='peak-311-marco-remainder';
           const ledger=JSON.parse(fs.readFileSync(dir+'ledger.json'));
           if(!ledger.batches[batch])process.exit(0);
           fs.mkdirSync('delta/audio',{recursive:true});
@@ -49,6 +49,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: Peak311-six
+          name: Peak311-remainder
           path: delta
           if-no-files-found: warn
