@@ -35823,6 +35823,181 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 45600,
       "sha256": "5cecebb41555db64bc67f9011ae14d4e00d476b06c112bbbcac649d07ca48c92"
+    },
+    "The live count is six again. Notify the assigned lead with the new timestamp.": {
+      "file": "audio/4672a59916d705f00aa42db6b06f3839fc2b3953c7fd177377ab7dea4f1dfc4e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 58139,
+      "sha256": "0aa7a223128c54dfca8f8ac0d46be90107a4d3c66b40384f263fac465a772545"
+    },
+    "Keep the earlier correction of five until the next fixed interval even though another event just arrived.": {
+      "file": "audio/9952916b666ece279c901209ddfbbcac3d25ade2e20fa7722fec14e51a98bbab.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 77783,
+      "sha256": "8322750a14b52b40f868433a361e3d928e0ef625d3903811b14484a8ee6a40f2"
+    },
+    "We’re tracking twenty-three ninety-two trays without full Sort staffing. Senior leaders want to know whether we can sustain it through break. I’m being asked for something firmer than “so far, so good.” I can defend that as a description of the last period. I’m less sure I can sell it as a promise about the next one.": {
+      "file": "audio/364df3a8608c7dc7e240ed7bff0364f70c028dc7d5a8fb7d62d2ed17cd283976.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 234518,
+      "sha256": "8c014373c9afd3c16582b84b21bafb840a4f1bfdc5451784581f7e25d7fd0343"
+    },
+    "The present rate is credible, but extending it through break requires staffing assumptions.": {
+      "file": "audio/6dee35b85fdf811db7219f810cc9e7d9d13b264edbde3f821fe1e20297d5bea2.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 81127,
+      "sha256": "2daf6c9828f18634fc8aba8265bb39b5ae2636dc421231626235ea5ba165e51b"
+    },
+    "The current rate is in doubt because the lead has been asked for a firmer figure.": {
+      "file": "audio/645b420fe5ad0b0808a42c2bf0ec0a83e31e7f76d8e5cb7cd04d4d213c826445.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 67752,
+      "sha256": "2261bdad1415a3096bfb21282d939e9865e5e6255b1f7a14ef0e4eb8a7b8164b"
+    },
+    "The lead intends to commit to current output using the most recent period alone.": {
+      "file": "audio/1f579868081cda03ac7a000b27d53c51863d0a7e7c80ffe52cdee70168ec6d2a.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 73185,
+      "sha256": "85096162b4a6634a591321aa54285dad0110cc048b2526f830ac04b287aae395"
+    },
+    "The contrast between “description” and “promise” separates a measured result from a forecast.": {
+      "file": "audio/c82d5ed93b7972eef414172c17cec7b4f29a85d6a7ba29f65ea43eb3ce30cfb8.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 84470,
+      "sha256": "2643a069f02b81fdfe011c90a7741294e7bd50b69e7aee1e9fac6fcf33b61539"
+    },
+    "I’ll check coverage by wall, recent recirc and the break plan before forecasting capacity.": {
+      "file": "audio/9a5e0367efc38d06bd01f79d502abcea17e4bbb0d0fc79adee872a141f6ed7ee.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 72350,
+      "sha256": "af4a878ffd9e35ea7064f129b47cca958b8f6b7868d4948e433699613518ba39"
+    },
+    "A sustainable output estimate requires confirmed staffing and current recirc by wall.": {
+      "file": "audio/441ade8ba54027496e85cda703ce0e7118ce6690d8f5def1935212df757ad0fb.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 71514,
+      "sha256": "4f91acb45a6f490c37e1c39302e1fd4de747d5bc97f284e9a97bf526602c548b"
+    },
+    "Can we blank the current pace without any drop throughout break if two relief positions are still open?": {
+      "file": "audio/57ba4ec075b39a0674024b80341915a2f0533e812ef398bd11c3934534e19443.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 75275,
+      "sha256": "0efa33b37ca1f2f05c90826adc1fb92a0d054d8b2a3f706ce78bfd481f7cfdb0"
+    },
+    "sustain": {
+      "file": "audio/07f5b83f6cec99c2cf519f4dbcf1afd1955852f7a7404b0f57be189e42058924.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 12999,
+      "sha256": "f30d348b205738df2aa3d5739e7912d9c9b40f9338383bbe4087d63e368e0322"
+    },
+    "regain": {
+      "file": "audio/73f1fc20404444d675ae95f96d706bac4666a2a8893854828b8ab212c8035b0e.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 12163,
+      "sha256": "425c86262739da7a9ec685ac2ac2ec002c423f002649db4e4b696be711b8d8c1"
+    },
+    "reach": {
+      "file": "audio/ed4561f685f133532832f705209e693c573c85ed7f93865ffe6dfea3653bd8a6.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 9238,
+      "sha256": "38e2ce24817155bd7e1669d9a32afdbb8d219691fa005b5d4d38153344465f54"
+    },
+    "Can we sustain the current pace without any drop throughout break if two relief positions are still open?": {
+      "file": "audio/a5104cebc6f3d3c814f1a4b1a2c170d61296316fa3ceae865d88470533356b49.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 81127,
+      "sha256": "9688f1ac18ba1061de69af0bc7ad12623288cc6d8491cba4add487bbb085ba25"
+    },
+    "Forecast pending break coverage.": {
+      "file": "audio/5917c2778b29ee572891273dcaaeed9c696e4e4b451d45625fff29661a4243d2.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 23448,
+      "sha256": "bdf66dd6e5d3ccb10f4c0d53dcdfd5a64a2312d6c0ed77eab055c06ddc658216"
+    },
+    "The current tray count is 2,392 with partial Sort staffing. I’ll review break coverage and recent recirc by wall before estimating whether the current pace is sustainable.": {
+      "file": "audio/1c4628ff8670a2dcd1a8dbedef60f9584e3a2f0bc95066fd2b5069e9abf7bf50.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 164718,
+      "sha256": "b67e1670e824e567f46f597f1e849b3b230659e67db20ef1130cf36be13711c9"
+    },
+    "The wall list includes a station that is unavailable for break coverage.": {
+      "file": "audio/339adad699220d6d91803d7895bd3a11cc9589b418c7801371ebe11f3acea984.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 60647,
+      "sha256": "1446eb4f9c1c7d29144b612b9ee3d9f54d126e5d496d937c56bd0ad61c96e892"
+    },
+    "Which active walls have confirmed break replacements after excluding the unavailable station?": {
+      "file": "audio/c42bdaa7c2fd73e3906ba8483aeab1a1240d8a7854689f49d35cbd23ec640c51.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 73185,
+      "sha256": "a830aef068270f3cce440a414f6fb9c8883e0fb40ce2072b24303a99cb6c0584"
+    },
+    "How close was the building-wide rate to plan before the break schedule changed?": {
+      "file": "audio/235d3721d34a830623455c355ea142881c84a0ec3f71d8f90b5f3975c8bd753c.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 69424,
+      "sha256": "d3bc8dce2977fef56db47abdbec666072d3dba763fdb40b8819f36e0196b4b4c"
+    },
+    "The wall list includes a station that is unavailable for break coverage. Which active walls have confirmed break replacements after excluding the unavailable station?": {
+      "file": "audio/b08317e15e66f62d7c0ca7401235ab2aa80f09d0cbd16265141d5d9f21d1aebe.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 145910,
+      "sha256": "f83580e7f0a96b0e12ac82532cf9913f7894f8ebba072c6690d437942031e9f0"
+    },
+    "Two of eighteen walls lack full coverage although the overall rate is stable. What additional evidence could support a forecast?": {
+      "file": "audio/890ea28904faf7eafd0cb824d95f7965bea62c3feb15a0b7c87421a364f81484.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 125012,
+      "sha256": "5094359d1c5e18a2d9ca4f68cd901e9e8eb03af72b18cae14bc3695d60b098d9"
+    },
+    "Two of eighteen walls have coverage gaps despite a stable overall rate.": {
+      "file": "audio/9038389595976e940b9666fc6a5c5c3a95107d21f700d7cd998e50b1cba5a60f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 54377,
+      "sha256": "5e26861bb0d60343bdcb3aa9a148024e46127eae2955d53f086549a2784e32bb"
+    },
+    "Can we promise the same output next period?": {
+      "file": "audio/ecccf079109eb47accf794bf22889640ac4cee70adca0be47f6d275e95c7ba91.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 38913,
+      "sha256": "e93b3786578b164de4bd3a5d32f872278a199f86c73d7d6e0371a392b9c9fa01"
+    },
+    "I’d give a conditional forecast tied to confirmed replacements.": {
+      "file": "audio/7d81616cdb877731b85ee64c9821a27ecfb6ed19eddc3da284a289707132f9dc.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 47690,
+      "sha256": "f4e0ba032eb85468d4d9300a63e3a56520c17b9846468d9927d55121afc4e77e"
+    },
+    "Use the current stable rate as the commitment and only update it if a replacement falls through.": {
+      "file": "audio/74f5d231f4648f9fe1ac5408ccbb088da9440c9aa3d50abe06acbb6d5232206e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 67752,
+      "sha256": "ebaab72c898196d8ae256d6fbdb83d12004511c78cd3048236d60afe283f37eb"
     }
   }
 }
