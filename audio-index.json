@@ -37986,6 +37986,181 @@
       "voiceLabel": "Liam",
       "bytes": 64826,
       "sha256": "143a9cff06037e445cac40443eab8e628f7c01de95a635f6ed0d545f134b7767"
+    },
+    "It appears to have been repaired before burial.": {
+      "file": "audio/3cec06c7cdd92f62193854e8df153fa268bdb6a6835a498c791288564dc03471.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 35151,
+      "sha256": "86df9716f01f97e7ef02708428c9e3f648c4d38a76dc8572d92697e6d9d1a5db"
+    },
+    "A historian postulated that it had passed through several owners, but said the repair alone was not enough to prove that.": {
+      "file": "audio/710225327b1b4713befec214a41f6a19894a2c387ccaa0f67b34534c60bc3765.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 104532,
+      "sha256": "4cb56008dc41a4588a32d6a8c1ed214a377f717034b3eca50e3cbca0815ff984"
+    },
+    "The cheaper room might have been booked already; the host hasn't replied.": {
+      "file": "audio/e55faa1c774858848539ceeb9fd5dccdf1d3c8db4a2a62b14d4baf2163fd8fbc.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 58139,
+      "sha256": "40b8083b95e1320f9d8d9c5a4d8a112c7487d19c2823b62610260184b144db18"
+    },
+    "What we need is somewhere we can confirm before the train leaves.": {
+      "file": "audio/cbafc88855f1ced265fa374ccb908ba397670f485a7f816a42497bcdf432ff54.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 44346,
+      "sha256": "3ffb719eb90aa5fed3bb81905074b372093d70195f697ee250253bb49f1848ba"
+    },
+    "“Can you hold the other room until six?” I asked, then wrote, “Would it be possible to reserve it provisionally?”": {
+      "file": "audio/2a9e05464326635ef4a79c5a2dd7c84a8e644e97618a92c8ac0964c557abe8cd.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 109548,
+      "sha256": "460c9e7a8a43ae4f8170c6cfd79ae5de363cb5773c62553a9cc28b60042410c4"
+    },
+    "We'd planned to meet at the park, but the concert was called off when it started raining.": {
+      "file": "audio/03d2f37d81d813e66236faaec5ea071acb076a2b91fcd3798d36410745dfce53.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 66498,
+      "sha256": "3bdfab6178ab3244ef791ea3c136b641b136801016f5feb28fa20f6149f2bbd1"
+    },
+    "Our outdoor plan fell through.": {
+      "file": "audio/4b642dec9353aaaeaedcd6be5a0f18c54c16ef9456372913282973e07c28dc7f.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 30136,
+      "sha256": "0da3434b0676fcca3cda0155b3c06eb868c45f15669e25a7c0cf24e31f03ae4d"
+    },
+    "Maya came up with a backup plan.": {
+      "file": "audio/f39d011353f73f1f25a059e9b00777e330293e23abcc0c99b75ef7e2084b9652.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 28464,
+      "sha256": "09bef11aecbbc0d7fd8fe22d468dfe7913e532789ce20f6fec8e13d57e1a1d70"
+    },
+    "We ended up at her place watching an old comedy.": {
+      "file": "audio/e140136bd3f842a280c73913ae4ebbaf70c7ae30d3b6c01abede2a8c716e15ec.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 35987,
+      "sha256": "15d39f5a75f82d07cafbb9f03004be485cca17d8a32c3fdaa6989a17c2cc1f2d"
+    },
+    "We weighed up two venues and picked the smaller one.": {
+      "file": "audio/d9b4c3aebc26cb0ec784cabc6257eeeee72a0391ba85b3ea3eb364a88bcbad2b.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 48526,
+      "sha256": "073a7c82fcfdc92f8a5522b9db320c9fa0bf55724cd4584fa1d9c5491ffe048e"
+    },
+    "The owner agreed to iron out the timing with us if we sorted out the deposit that week.": {
+      "file": "audio/dc730a54ddf68be4e7e18cde6038a883a005a584695c5e83d1cf42bf712c1c00.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 62736,
+      "sha256": "806eafdb98bd3540b1c844ccda648af48bab847c18803b34391ab573ea3b6c15"
+    },
+    "When the deposit arrived on Friday, she knew we'd followed through.": {
+      "file": "audio/ad645cfefb157c8a134d1c33946bdaa26f32c16cd478508f2a45839b5c029210.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 50198,
+      "sha256": "13382048995de1796fc9285cfd7640b1b496c0b68306cf4110bf373669e4f72b"
+    },
+    "The clerk had encountered the same error that morning, so she ruled out a mistake in our booking and dealt with the faulty scanner instead.": {
+      "file": "audio/19b6afbf685fc936cf5a931723b258b26338186f5d4fd15d8b94e3eaca09a442.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 99099,
+      "sha256": "3e2640223d83a4f1988e84974e814604b67f9b810d637696c6d4dae180101fc0"
+    },
+    "When her father lost his job, Ana had to face up to the fact that he needed help.": {
+      "file": "audio/77c2d93b1543461ab6c84b157aae7d2d04103bce26609ef6e8b08cb90cfceb9b.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 71096,
+      "sha256": "87c305366dc3b72066a0106aa4c1d249522e706fd267d22a25420c493c698857"
+    },
+    "He acknowledged that he was struggling to cope with the uncertainty.": {
+      "file": "audio/efbdf6ea2290ae52dbd15775a72a79bd77a8358c1dbea9a7e857e5e89e268632.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 49362,
+      "sha256": "073312e0456a5b61f7410a8067767005d6f94d8d9c369e3694c4d69816af59c4"
+    },
+    "They made a budget together, a first step toward overcoming the immediate shortfall.": {
+      "file": "audio/5d943b26fe95dab3bc6bebfbd01d2e0802b9123b41d84b385fffa090adbbd8b4.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 70260,
+      "sha256": "a2381e7820de925244b5e19273b2533a525762ccbe98b107df9380e0389186cc"
+    },
+    "I brought up the noise after midnight.": {
+      "file": "audio/6c554415e28ad9e63dd5c11bc535d813580057b36b313b8cd3f68a865001e579.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 31390,
+      "sha256": "07043626870d90d8737aeeedfd32ebde78d491496579e631068842ff9090dcb5"
+    },
+    "Ben told me off for mentioning it in front of our guests, but I refused to back down: I couldn't put up with another sleepless night.": {
+      "file": "audio/68326015e641b26de85b6ed210de661816b5212058f6a00b4cee071c7be4de14.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 113310,
+      "sha256": "2b7b15b4b2aebf4e708754d811a37c1fa4b22a5029144e9ac481cfefc1412580"
+    },
+    "We agreed to finish the conversation in private.": {
+      "file": "audio/72cc1e25509118e8f6e27c08478d525ea13e9af6abe498ab895ad75dce8bc3be.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 38077,
+      "sha256": "80d2ea67c4a72a2d0a2ae3463b347d1be899ea3aab98a460e3ec6221d461c055"
+    },
+    "At first, my announcement came across as abrupt.": {
+      "file": "audio/b8db2263fb5b15c10bc4617faa6ac487022a1d91a80ceaf82340ba8dd53f1687.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 38077,
+      "sha256": "8f0424c546f6d0e429985c743fb0ae3330c7a4291e42edb20f521f79d0b88569"
+    },
+    "I wanted to get across that the club needed volunteers, so I added one concrete story to make the message stand out.": {
+      "file": "audio/b42bc5ad7833c33722509dd347c7f2c189e85cef596347c16b4c28d102ae13fb.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 98263,
+      "sha256": "723b5ee6e8bd562dc0f45fa86fd0306932623ed6774bc32da93e42577ed26819"
+    },
+    "Once people heard how the scheme worked, the idea caught on.": {
+      "file": "audio/2aba720ed958920edabe0a8c30b21e30e284b9e133d423589eae9beb4d374552.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 56049,
+      "sha256": "8fa7318ffee46f3756e8854562b294bf21c84c5caeef75c783b2010a3fe6e499"
+    },
+    "To make up for losing our venue, I offered to take over the booking.": {
+      "file": "audio/16c79035d6530368c1bcfaa62cddf89723133e410fa71e3d23af905f1a35142f.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 51034,
+      "sha256": "1050c52cf552eab32a32aa4b0e81ed431b7d9d845462e3787872800900eaee84"
+    },
+    "We could do without a stage, but we decided to do away with printed tickets only after the new venue confirmed it could scan phones.": {
+      "file": "audio/45aecfa02c12487c9eb019953c285638c5c3d3b8dcf8e835f532502fe995667b.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 98263,
+      "sha256": "6393df301c9e159c5acb9e6d16e715b9cac5bcf8375cfe5daf177269b77ad2bc"
+    },
+    "Nina wanted to knuckle down and finish the club newsletter, but she'd been working every night and was starting to burn out.": {
+      "file": "audio/9c935f01d1965fd1dc592793f780323f9f7b86d320ac82046ff30ca2211952b4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 75275,
+      "sha256": "86e55de4adc69981f5dd733ae07ab7239957b5d1cf5270807fc7825d71969e2b"
     }
   }
 }
