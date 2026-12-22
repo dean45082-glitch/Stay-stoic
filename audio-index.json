@@ -34640,6 +34640,139 @@
       "voiceLabel": "Liam",
       "bytes": 222397,
       "sha256": "2d2674f3c089cad51e56c596cfad7ec60a18f3c1ecf9dcc2ebbeb267f3eac7ba"
+    },
+    "We’re at sixteen percent TUB and sixty-four TPH. Which measures need a bridge under this plan?": {
+      "file": "audio/f6725fd59ee7d17e488d9a0c81ce536297666fcaa922464b31a0af403be028ae.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 90322,
+      "sha256": "3f400e74e99f9a47f12554187aec0fada131bedddd68c52d80517924e1d98e2d"
+    },
+    "Keep both alerts because the corrected TUB is now at the threshold and TPH is still low.": {
+      "file": "audio/be5e79e6118a8a52d9e237cf339d3192c9dbf74c329e53fd27f16ba5c29bcf4f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 67334,
+      "sha256": "e4de844b35e76ce9f56817d821f6fe824a0f07e90e45d986b9b1900d2ff30d78"
+    },
+    "We started nearly five hundred fifty trays short, two sorters haven’t arrived, and retraining is underway. What’s our first update? I’m quite happy to lead with the trays if that’s genuinely where we’ve made ground. Just bear in mind the two people on the training wall might not give us the capacity the roster implies.": {
+      "file": "audio/1d1c06c9e210f2d035ebbfe7cbb72369fd89b27d9b1c5b2b7bc5611ffe140387.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 315184,
+      "sha256": "d354b54284898f5817f34ab02252369b9a0ba860b661a4bd86c3994c797d2564"
+    },
+    "The visible staffing figure may overstate productive capacity even if tray supply recovers.": {
+      "file": "audio/efe141115b3d5d1171674b559fa0b133226be779e1144e836a003ebb14f763f6.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 74021,
+      "sha256": "5b51e30baa7fa37e1547d2beeb4bea561f8013915ad506efd41f9da71eafef39"
+    },
+    "A restored tray count provides a sufficient basis for returning to planned rate.": {
+      "file": "audio/40554b2bd03f9cb7bee1442ee77ee3c43aab3289b8771c80e1d030132d88a300.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 72350,
+      "sha256": "d488a9f6d8385614c3f3d61f9fe521cdb4ec254dcf30b1cca87f8352d5559bb1"
+    },
+    "Two people on the wall establish that a standard squads arrangement is in place.": {
+      "file": "audio/890e48dd0c7678c53bcef307a1c13ec77da149c01b03902295e6e0f04b7131c5.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 71514,
+      "sha256": "f149f38824047d51b9266eb1d2bf8a3ea6272c70e96218aca481203ff7cd50da"
+    },
+    "“Might not give us” signals a reservation about effective capacity. A training pair may be serving a different purpose.": {
+      "file": "audio/2484d9ce6457a2f6204f0bc3c5b10bbe2efc9b5da35a25f68d04b0c40354aade.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 91158,
+      "sha256": "178103f4760124d64121c36af2f5d907e62a576dffca474dffe4ec8a42c56e9a"
+    },
+    "We’ve added nearly five hundred fifty trays. I’m checking staffing and the training wall separately.": {
+      "file": "audio/52c24721d00bb56bbd0565acdc209e68bfd0eb973214a49faa1b03b5632947bd.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 88650,
+      "sha256": "7962749029465bb6b7a75eb5d605d361d611c2bc1f7e85469074802959d5f6ec"
+    },
+    "Tray recovery is underway while we assess attendance and retraining separately.": {
+      "file": "audio/fd105f95f523c4f0c0542e63e69fe12e07e130a3969f808ebb044c9778cc3e88.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 75275,
+      "sha256": "9ccd17a02263efd0c0110cde203799264a07d0a30bed48fda486d5a5b975f890"
+    },
+    "With headcount fixed, we need to blank labor across the walls by moving people between pools.": {
+      "file": "audio/d1c802e4949008c26741f1f0b67fd9d9d0f3b9d0fbcc16a35b6daccd000a1fda.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 90322,
+      "sha256": "ede4eddb7b8dd18785cf147bea38a737068833bca31006618d116fe119d4ff92"
+    },
+    "rebalance": {
+      "file": "audio/87faf34a671f7b94d03d16da3f756c9612224a2b099efd84f2b8356a0b44eefd.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 15925,
+      "sha256": "d484ee42abde22a22eb2aa32fb2fe4f052b32212319d22bce028e15d68a8ed0d"
+    },
+    "increase": {
+      "file": "audio/e20a548f23fa36bc8d5ba48237ec3ee4d4f00087841d3614f81749e3c6c1b47e.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 14253,
+      "sha256": "67cd466b987ec27073ceb443c637d41cdfc7bee16c0f3b4b945b3ee9625deccf"
+    },
+    "forecast": {
+      "file": "audio/59f0db478528b4c446cfaf3d5b8a358dc500a6d97b29a215ee8c216a2f7174e2.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 12163,
+      "sha256": "d25452a933b3b2964e40c0e375d6805b96894804a6f059eed89b10a543fa0bf7"
+    },
+    "With headcount fixed, we need to rebalance labor across the walls by moving people between pools.": {
+      "file": "audio/88fcb8ed37bcb302884b62a025c85824dfe49ed23079b07a5737651037329438.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 86560,
+      "sha256": "5df7b57885d158407c04eb3d82ef00f68c9be2a0a863de97e8ec600a7f15f0f8"
+    },
+    "Trays added. Staffing still under review.": {
+      "file": "audio/99a96e7cf53c11e3b685fa9036060663817e7c89fc17a291051d0b68b1ba8b70.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 35151,
+      "sha256": "2be1d612afb65bf66cab31f0aca850173fa045a72dd84208da1ce5b83ade2502"
+    },
+    "Nearly 550 trays have been added since startup. Two sorting positions remain open and retraining is underway. I’ll confirm available skills before revising the capacity estimate.": {
+      "file": "audio/88ab5b053b8d9afbca4100179fbc99e8c1a2685a7ef343a597c4035e12b4a1ac.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 129610,
+      "sha256": "5dffc7c4c825fd384157428bdff183517f03f4ce36d1665144ae72fecf0e0219"
+    },
+    "The training wall displays two inductors but only one active login.": {
+      "file": "audio/17f2560092f74e983e01e48f8ca5321a117ef9a8268b29d66375db2b7c4569e2.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 51034,
+      "sha256": "465968ed5b0866799168fd93b1ebd36c65ffacfd716b0ca25dd696f90ce18883"
+    },
+    "What is the second person assigned to do, and which roles can each arrival actually cover?": {
+      "file": "audio/068b338fb33809081c90f20667a5975434a0efc11311d479671c7f947cba9f0e.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 74021,
+      "sha256": "b5de93caa30db6e1d5eadf788e0a23fe2d5eb918b0a05192b3ff487284045782"
+    },
+    "How many names appear on the training wall when both people are visible?": {
+      "file": "audio/bbb0695f1c9746d94a4e23055361142dcac37927a2a4f337f8438e79d958ae01.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 51452,
+      "sha256": "e1839f49bf924336ab40ed051d43a7e96802ac0685b229bd2fb79b000982e09e"
     }
   }
 }
