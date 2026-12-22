@@ -37468,6 +37468,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 47272,
       "sha256": "f1cf5f4795862ff03a7bc835c3b4f54edc0174f38207b9c234c3b5e7462b83f0"
+    },
+    "Leo was free on Saturday, but Nina could only go on Sunday.": {
+      "file": "audio/0a5b17455777ca483c59a2548216529b0e57451ac3c0907e81b0dcec15ee6fba.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 49362,
+      "sha256": "4d0a5d21f032562a674286e20363a6bab845a3d46ef31c56a39623fd343b2585"
     }
   }
 }
