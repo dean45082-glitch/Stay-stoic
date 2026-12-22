@@ -39463,6 +39463,76 @@
       "voiceLabel": "Marco aurelio variante",
       "bytes": 102861,
       "sha256": "7a8348f565163dce4a838dce66d253330ee3edf3ba18522a15c4520fb2508b89"
+    },
+    "Suppress the thought; and the cry \"I am hurt!\" is gone. Suppress \"I am hurt!\" and you suppress the injury.": {
+      "file": "audio/00e106c83a50842fc994180636dc27cbef90938eca13808653fd4b6d9cbd7017.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 111220,
+      "sha256": "6bf1f8b376acf118dabeff7b9e4f18549c85b0cf5fa4e2903be170827f37f49d"
+    },
+    "Let no action be done at random, nor otherwise than in complete accordance with the principles involved.": {
+      "file": "audio/42b8d52c02cc60dc7dabf873d182465f99baf7615d27e318d9042ae2dc9679b6.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 97009,
+      "sha256": "29ab09bdca3ca6b798b1a74fc8f452f6c440c3e6992f6f13d9a6491557fc7869"
+    },
+    "It appears to me more appropriate to follow up the real truth of the matter than the imagination of it.": {
+      "file": "audio/5f09fdf3de666a77811a42a3fccff31f0345eccb51217da546cee3c4bf8f7d49.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 77783,
+      "sha256": "74ca8ab4819d4a5bd2c92f04f7cb82df97862e9f802bfbc7e8a00146ed6f050c"
+    },
+    "A prepared mind can tell the difference between the event, its interpretation, and the action to take.": {
+      "file": "audio/5e4632c7330147bc6336996249a694459cf2b72089d26f58ab353e9c6fae81a9.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 101189,
+      "sha256": "9f08a47a98f421c54dc98d1b692c214dff5ae150b9b61095a7d21a5b3e962c6f"
+    },
+    "The cautious man, when it is time to turn adventurous, does not know how to do it, hence he is ruined.": {
+      "file": "audio/20c8051937ec04372df18f6dd96cd9a2e82aa2a8304e73a4d0775638ff94d7a7.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 88650,
+      "sha256": "3ea059ac2b8991994e2e558507a8bc172e72b466ab242352d3dc692cfad88dc5"
+    },
+    "Upon every accident, remember to turn toward yourself and inquire what faculty you have for its use.": {
+      "file": "audio/6ffedb7d17921d90b1dc2ae8f1f51b9f734ba22cdf7e3e645e82adba18c10750.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 94501,
+      "sha256": "11301b5eecc7770f9ae62cdfb08009dc6c9c805ebe77c8c223f21594f2fce55e"
+    },
+    "What makes not a man worse than he was, makes not his life worse, nor hurts him without or within.": {
+      "file": "audio/070d055088f5708c705559622e8966ccc7ab796d3d0a00c61e4020529c4328ff.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 104950,
+      "sha256": "1155856d18dfc91fa269d7666887b7109ee51fce60fb7e268d23499b0d66f797"
+    },
+    "Therefore, it is necessary to be a fox to discover the snares and a lion to terrify the wolves.": {
+      "file": "audio/a1f36df875ab0717d8c1068b77cefdb8f0009e7d166630637c40c50583fa7c6a.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 85724,
+      "sha256": "02d056411e37e965c0a80814322af12da3f1e95a9e3efb6f890dbfb68acbb48a"
+    },
+    "It is much safer to be feared than loved, when, of the two, either must be dispensed with.": {
+      "file": "audio/bdffb3f783a442209604de640dfcd6756af18754b68d9eb617e34c44b4523c44.mp3",
+      "voiceId": "yZxrIqbxme0B4DGnN9gk",
+      "voiceLabel": "Maquiavelo",
+      "bytes": 70260,
+      "sha256": "c4412129787e0b55a71485cc3c9adc929a37d08c8c0a1a6ebeabe419e34422d8"
+    },
+    "Thus, at an entertainment, do not discourse how people ought to eat, but eat as you ought.": {
+      "file": "audio/d91e164bb6fbdadae756efe9bc4e57381cdf745110da9dd161cbbb8215f2ae1d.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 82798,
+      "sha256": "13e8bc09d7ffd463c099fbc4d097eb9e08562da34dd040aa897ed295659814ad"
     }
   }
 }
