@@ -36873,6 +36873,181 @@
       "voiceLabel": "Chris",
       "bytes": 116235,
       "sha256": "21ce4e7702f1bb0e60a71b9f7f3eaf5d21db9adbedc312d47ebd3e06239ced3f"
+    },
+    "Twenty-one’s maxed out at the three-to-one zipper merge. Can Induct keep up? Three feeds converge and the downstream lane stays full. The other two feeds slow down.": {
+      "file": "audio/5ed0b46b4310808524c260a0947fb27359bb5f2d418abd13464e91bec1dd4d80.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 172660,
+      "sha256": "4151e5ed1e0899a612733ce8666c9df0930f8b674daa39c1ab30d888b127f650"
+    },
+    "People keep telling me the inductors are waiting around. If the only space they’re waiting for is downstream, asking them to go faster would be a bit rich.": {
+      "file": "audio/402041af506d90b9e1e0bbee8225fbd93110da8baddd9bf444b702f422bb1e0a.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 119997,
+      "sha256": "b1811909d766bef974e18891ddb35ba8c7fae7c3addd76a96711d89cb119de0a"
+    },
+    "With eighteen walls and four tray DJs, who’s calling out spikes from the catwalk? The catwalk display has stopped refreshing on the odd side. A floater is free and wall seven is climbing.": {
+      "file": "audio/b38d3684a326a968c6b66f37094421afa0c3c844f956006d384ce67e3a9d389b.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 180183,
+      "sha256": "4d4b4a91912b8eec60b8a880bddd80832f43b81f89e3acaa5f3ff611c34ad1d9"
+    },
+    "I’m happy for the four of them to sort out who goes where. What I’d rather not find out halfway through is that each of them thought somebody else was watching the odd side.": {
+      "file": "audio/34146c3878485a1bf2ab80914ec1ec2a824bd81a7ef3487afb2071c94f32cf30.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 138387,
+      "sha256": "3295fb97ee3647be4890c5278360fe2d09cea66f12d1c5a4ce770e5ff38ae08d"
+    },
+    "Can you tell the tech which rail came loose and where it’s mounted? The rail with the yellow safety end cap is detached from its mounting bracket on the roller conveyor. The tech asks for the exact station.": {
+      "file": "audio/511845e10b7026b76fbc06a71cbc207f140a5a8b03da054c85139c1659685771.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 184781,
+      "sha256": "f79609d927eed26a69037f122c9045fef9d307b35d040b88de5442f3f8e3d834"
+    },
+    "The last note makes it sound as though we’re short a yellow cap. I only mentioned the color because there are two guides within arm’s reach of that display.": {
+      "file": "audio/33b8e7e655fb44d5f73f1d636353dbb4f838bbaef1b5cad3b6ad54e336d9366c.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 123758,
+      "sha256": "d221fd14e4314613cdbcc233c8c4bdc0c1dd414d0b5371533bece2db5c9e7d31"
+    },
+    "Rebin fifty-three says broken bottom. Did they mean the button at six G zero three three? The button registers no input at the reported position. Fifty-five reports a different symptom.": {
+      "file": "audio/6d288e94ab61bc7e572e70cc98189d8146b36f7b91b31d016ab1a3f08687bd8b.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 196483,
+      "sha256": "30ffff2c35c0dae718903fd37fb95dee2d141376a2baac038fe00cc897117350"
+    },
+    "I’m fairly sure I heard “button,” but with the line breaking up I wouldn’t want a tech turning up to inspect the underside of a perfectly good station.": {
+      "file": "audio/a6f1d2e5ab2c7073799fcbc7243a7434cfd75144db5e9f3396cb787e23a57d0c.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 131700,
+      "sha256": "a1c48d3887a4d8c024852998004d4698d749e5430c21b2b43c59260e34b14098"
+    },
+    "How long has the belt at sixty-three been jamming just before the photo-eye? The belt stops upstream of the photo-eye without a confirmed sensor fault. A video shows the jam farther upstream.": {
+      "file": "audio/bcd240a69310f2ab695e57e7ec9f3375b95e8fb66eec089f9933bb217abad7c2.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 151762,
+      "sha256": "1d94e78441cb44ffa53b83b4cdf8ef5518d1a673caf2b7cf2f0880e085307444"
+    },
+    "I’m using the eye as a reference point, by the way. When I said “before,” I meant where the belt stops, not what failed first.": {
+      "file": "audio/047f83a0f7089533e4ab7766ccc4cdf0411e3a941093760f114b0f276b8d9677.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 122923,
+      "sha256": "97c3529bf3b5e0f5ba100aea627d44ff43aea97173209486272838b4e09768ac"
+    },
+    "Were we able to close both walls after the divert issue on fifty-seven and fifty-eight? The roller repair and the divert alarm have separate timestamps. Fifty-eight closes successfully.": {
+      "file": "audio/91485bc94c9ac899ef1734c197a58220fab4c65daee746954c6998b738e24793.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 164718,
+      "sha256": "62934c227ee4e70bb407d4effe34b416f2a34ad64362aedb1c49dc3e50af8085"
+    },
+    "Fifty-seven’s got a note about a roller, which is encouraging. I’d hate to tell Flow we’re in the clear on both only to find that was a separate callout.": {
+      "file": "audio/ae1ce1922d7b31d78fe2fcd39494ad337a1bc5525e861beb56a25ffad29f3a3d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 107458,
+      "sha256": "7daa25f0a1292198dbcf3d6ec85479ae03859b7187d90a50c3af0c1588ace4dd"
+    },
+    "Trays are getting stuck before the scan zone. Is that the metal tab mentioned in the ticket? The tray catches near the guide before reaching the scanner. RME calls it a tray guard.": {
+      "file": "audio/002d8ccfc1ed0dc093e1acca3ddd69d356b3c0fefe5d2dd841c836e9b8b0467c.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 162211,
+      "sha256": "eaf9cee31de10e90fc07c54dd494c4d92893be7e63d1bf16e74311aac7a99123"
+    },
+    "Somebody on the floor called it a tab. I’d be inclined to keep that in quotation marks until the tech tells us what they actually call the thing.": {
+      "file": "audio/ed861144db9ef709c73fc5743a75c81840212dd0461d89c7e508a2e4c474cd93.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 125848,
+      "sha256": "3d54f7b78e33d7107befb6f891f82a1d9b5eafb8af42bf21b444f539f5367824"
+    },
+    "The package takeaway tripped again. Did the motor fault come back after lunch? The takeaway reports a recurring motor fault after a brief restart. The alarm returns during handoff.": {
+      "file": "audio/449409267168676ab9164eb2a75b7eacd814b761d2842a3177bccc913fe5cf64.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 154687,
+      "sha256": "a4b012d0cfa07235915f90266702f0003a69b9fbc8458aa2d26050660688e384"
+    },
+    "The restart bought us a little time. I’m trying to work out whether the second call came in after lunch or whether we’re looking at a late entry for the first one.": {
+      "file": "audio/75227b5ee252e2f69efa0d6f77f98dc4cc214e91ab72134884fe476fc90c1d26.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 117907,
+      "sha256": "6218fe813009385d70bdd130a65a5c988d4c6f0d1a85c36e8ccc13cc2ff60174"
+    },
+    "RME changed three rollers at divert ten. Are any replacements still outstanding? Worn bearings were reported at the discharge end of the gravity section. The parts arrive without a work date.": {
+      "file": "audio/b21fa7c290416f4080a1205979c47462828a66f5294f18790616e904a386275f.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 126684,
+      "sha256": "beb0d4e4279c456e1d04cb97a7db631592fb64b5c83395f3439a4c3978b1b36e"
+    },
+    "I heard “running” on the radio, which is welcome news. What I didn’t catch was whether that covered the work they’d put off for lack of spares.": {
+      "file": "audio/87e255867d55a950db00040f2d019bb7bfef132a3b88304775ea7848a9d7a021.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 120833,
+      "sha256": "58aa5446ef40e407a89bf7ab0c9ea3bbcb4d5bbca28c059ec51e8212f2c60ab7"
+    },
+    "The long-range sorter went down. What did the technician find on slat three forty-nine? A displaced bearing was found near the damaged shoe assembly. Flow asks for a restart timestamp.": {
+      "file": "audio/bb7876d4862850d2bf262eb167939ffea1d0f3d1ca2a3a44eb2ae3a80c815e53.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 181019,
+      "sha256": "48a515fad42b73ea0cd9b29eecbeee37a3db38ba085f58feb72465878be032b6"
+    },
+    "I’ve got the test note in front of me. It names seventeen, and I’m being pressed to turn that into something about the sorter as a whole. How far does the note actually take us?": {
+      "file": "audio/2bd9354d42d9d2d21137f88d12f4c673f8d2db94f852884f73c78b14145272bc.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 152598,
+      "sha256": "299682fb854fc2bd8c22f2b10d42260383aa08e5e691aef90d8b194a3dd55a50"
+    },
+    "We’ve got a low-voltage report at Rebin twenty. Is the entire wall affected? The end cap appears damaged and the display response is intermittent. The second report names another bay.": {
+      "file": "audio/4bc937f185aeb138a77e14470d9628e1f992d5affbc3e9214ed8a74cc89c1899.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 154687,
+      "sha256": "16d3bc7f7f6726aba4927930c0f0befcc9416289e58d9052d58d3f2ba66de43a"
+    },
+    "The two tickets read almost word for word alike. That would have me leaning toward a duplicate if I could get the bay numbers to agree.": {
+      "file": "audio/53d7ec1b4d1ec9676fd731a14422c60b825d4cb988780bdf6cce82feb1870b22.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 102025,
+      "sha256": "2f707d7281caffc221f192b098f0f1403dafc224f2d29752464bfef677ac2746"
+    },
+    "Trays are struggling on the incline after leaving the fingers. Do we have a root cause yet? Trays repeatedly stall while climbing the incline. The next shift reports normal flow.": {
+      "file": "audio/751c836809f0b292ed42907376fbfc96d97076372aa5a2b1f4768368c6292a51.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 132536,
+      "sha256": "6caa0dbefc68e781749e351983f6964f0076f702e34aa73306d2c201976a8a8e"
+    },
+    "The last line of the ticket trails off after “adjusted.” If the trays are moving now, that’s useful. I’d still be careful about finishing that sentence for the tech.": {
+      "file": "audio/8d934e95ed61a5a7ded2fd5cbf611dbfc89ca750efa1f038bdd289692a20bd85.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 141313,
+      "sha256": "1d6fdc560a9cf0cce2bf95c3a5d97ea4ea12570f35b70be0593db6865ca61eb8"
+    },
+    "Can you follow up privately about the coverage gap on twenty-two? The coverage request never reached the desk queue. The associate says the radio was busy.": {
+      "file": "audio/f8f6dab6701d94b235c1a0a323452df7b6706bc078696863369966c348afce85.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 140895,
+      "sha256": "0c5b5ab3fa6208c1f1d936ff9da23d2d05919772bff83e8ea2fa034cf94b1133"
     }
   }
 }
