@@ -37223,6 +37223,181 @@
       "voiceLabel": "Liam",
       "bytes": 140059,
       "sha256": "e07e6de9a2953d9d66f6953ed9d36cec3f343f2885ce899928afe7f50d519197"
+    },
+    "Someone mentioned millions of units sitting in the yard. Can you verify that before the call? The yard dashboard shows trailers rather than units. The trailer mix differs from yesterday’s.": {
+      "file": "audio/b2f5b81d02a52901ef8ce7670ba7f52042af78eb1a70b69280671c0e7d7ef966.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 164718,
+      "sha256": "67d8c7eb1146c12478bb78f5f83838b5e8bc1ad523a79b680acc862f33a1316a"
+    },
+    "I could put a number against each trailer using yesterday’s mix. The minute that estimate lands on a slide, though, somebody’s going to quote it back to me as a count.": {
+      "file": "audio/e09c1244a640f3597eb385d21b337e558d5508d94f2c4b8ebe06795ab40564eb.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 131282,
+      "sha256": "12d52b07d9a0d1401411d0b41887ace6fde69b85f160f605a9fc24b10d6ce4dc"
+    },
+    "Pick is staffed to plan overall. Why are two zones still missing rate? The zone view aggregates two separate work pools. The next audit shows the same imbalance.": {
+      "file": "audio/b32fe114de3461effaca33197e36452ce586b1baca6e5aee55ab4c7f10b2d3e3.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 118325,
+      "sha256": "a053895340048badd892cc8fb8033111cb136f5bfae3b3be894153035715057c"
+    },
+    "I’m happy to sign off on the building total. Ask me whether the right people were in the right pools at the right time and I’d have to come back to you.": {
+      "file": "audio/d6b5623be5c57372a419d272042c8e1df9788c216604087c8c40710062af8973.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 111220,
+      "sha256": "c29681be65844fb519c84c4890bb691668bd6056d2589e44277229ec110ec8c2"
+    },
+    "We’re at eighteen thousand nine hundred units an hour. How far are we from the exercise target of nineteen thousand five hundred? The throughput chart mixes hourly totals with a projected rate. The projection rises but actual output stays flat.": {
+      "file": "audio/76fa5c67073566a06b9f4b9e9833dd7a59486f7883161235d877d716e02a9b72.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 232846,
+      "sha256": "07b261f29b8df76f547e4d7271563e020639a72cc0fc68c52bac53a4709636c9"
+    },
+    "If the last ten minutes are anything to go by, we could pull some of that back. I’d hold off putting a recovery time on it until we know how long we can keep that up.": {
+      "file": "audio/fffb9300e410d2889854e5685f02cc50988e198c6375d1bdef1d13f07af104b5.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 143821,
+      "sha256": "554df7087e9aa6ad36bfbe0422cbef370f8409534883427ba42e4b95268d9024"
+    },
+    "AFE one averaged four percent last hour. Can you look into the last ten minutes separately? The time filter resets to sixty minutes after refresh. The newest five minutes drop to six percent.": {
+      "file": "audio/455b6de22dce5a97cab85496fa4ef653613876a8006d82e90043ada42f557e55.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 194394,
+      "sha256": "3b60c538580498de285fc123f16b9499530fbf47519b01471f0ca1e93e39a17a"
+    },
+    "I’m getting two very different versions of the same hour. If the last few minutes are doing all the damage, that’s a rather different call from saying it’s been bad throughout.": {
+      "file": "audio/d4f55897246d49d935dd9e5b0ec5c21c28aa986240831af59b2522316ca1c169.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 131700,
+      "sha256": "d1ac82bf0f1ad3026e78e4d8875492d0a5db5e09abee175b259f21fcae12a815"
+    },
+    "Leadership wants fewer people in Problem Solve, but collection is already behind. What can we offer? The queue includes items already collected but awaiting a scan. Five more collections are confirmed.": {
+      "file": "audio/1080d8090d8f5e926c3a9b8d074cd98ecd81d930ccec95d7da511e0d0e8a79d8.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 200245,
+      "sha256": "22ed121de5a51a2ecb9b3533d88201219c99e2a09b1e2233e7e8a22a41c0fdb4"
+    },
+    "I’m not looking for a reason to hang on to every head. I’d just like to know how many of those items are physically waiting before we start taking people off collection.": {
+      "file": "audio/4e214ce04a6ae091fa2ab68a343633fc5fe41bb973d9584e9b32178314d75364.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 109548,
+      "sha256": "a74f01c023e254a7d7fde3ddac3a6be7b5a3666e3e1fc4688f98c336cb7712b6"
+    },
+    "Can everyone confirm they understand the daily and weekly limits in today’s message? The timecard is missing yesterday’s final punch. The lead offers a shorter assignment.": {
+      "file": "audio/77ad837fe2dfb3fcf93086cd923f6fae7bb2d4a3b91845320b1c329c8f9b9ac7.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 166808,
+      "sha256": "365634c12d88c846b87e3aee1925bd85a9dc7cb09d057dd1713cd75628e9aceb"
+    },
+    "The offer’s there if the hours work out. I wouldn’t read too much into the green tick next to the week until yesterday’s punch is straightened out.": {
+      "file": "audio/6ebb551550784790e57b25d909965afdef838576257bd08d65d9fd4772dc9abd.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 117907,
+      "sha256": "843557f50236b53191fccd80df98a12d3ae9ee5c9a112db6121bb1393deb5e4a"
+    },
+    "We’re at sixteen percent TUB and sixty-four TPH. Which measures need a bridge under this plan? The TUB widget rounds a decimal before applying the alert. The corrected TUB figure is exactly fifteen percent.": {
+      "file": "audio/8f534753f9ab053ab656c506dc0cb66cffccc02f39695764a67442593ea7cffc.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 194394,
+      "sha256": "cbf140502bcb439f1403ce6a0c82145e35c22193f5650f8be04fd711154aff41"
+    },
+    "Someone’s put “one off on both” in the draft. It reads neatly, but I suspect I’ll be asked one of what, and in which direction.": {
+      "file": "audio/48051aa77c9ec277de28bf2f299660ceae5e3d2a0f4ceb3f222c990b3d77ea07.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 101189,
+      "sha256": "b7bf660669a39e4128ed4b62e472b24ff8a7e00142617d0d7ae39082d846d5d2"
+    },
+    "We started nearly five hundred fifty trays short, two sorters haven’t arrived, and retraining is underway. What’s our first update? The training wall displays two inductors but only one active login. One late arrival is qualified only for Pack.": {
+      "file": "audio/84bb81b8257a696712f56d819e6074d8235e5506099e47b1a2d1632628f07a97.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 234518,
+      "sha256": "96171c4c66be7e068aab035bc290c745bdd12ecc6ce9689217a53be66850afe5"
+    },
+    "I’m quite happy to lead with the trays if that’s genuinely where we’ve made ground. Just bear in mind the two people on the training wall might not give us the capacity the roster implies.": {
+      "file": "audio/28560a56190ade0c8a503a17339c105eb7b8ddcec0b8ff3c8ac562e4b7430451.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 144656,
+      "sha256": "f1623d0eb0ad05bbf1596a40273b745cc86ea05636786a73cb60e625a8b02551"
+    },
+    "Defects spiked around eleven forty-five, then we had gridlock and a divert jam. Which event triggered the others? Trays on the long range enter recirc instead of reaching the expected divert. One system clock is five minutes ahead.": {
+      "file": "audio/7c7071955da8dc3ec780063b4d73da9e82bc73aa1a9a6843488ed8e624ee77e9.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 232010,
+      "sha256": "37946793565f6acc1f6d8304ea775ce2c7b67be7e2dff7d8d27fe2c25b960285"
+    },
+    "I’ve got one timeline that fits the story everyone’s telling and another that puts the equipment call a few minutes later. Before we settle on either, whose clock are we going by?": {
+      "file": "audio/ab7bb2ca8b4f5199d4bfc8bb951c44dfe844979ac822a29b3dcf0e1785d91244.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 148000,
+      "sha256": "7391198b35c0e6fd2f8939e2c1cc2adf33c022a1680516a7b3cc28060ed70213"
+    },
+    "Fifteen minutes left for the earlier cutoffs. Keep the later lines draining while Pack and SLAM work through the first batch. The SLAM completion feed trails Pack by four minutes. Thirty units clear in the first five minutes.": {
+      "file": "audio/ec4c75e5ced69e341587623f163d1ced50c96387913aba39b60d350db517143d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 184781,
+      "sha256": "ec0f415f7a66f11c41f3ef40e83b9f804b19623c3450d8077c7d577ec1b2ea87"
+    },
+    "I can live with a slightly untidy queue behind it. What I can’t have is everyone chasing the earlier cut and nobody in a position to tell me what we’ve just done to the next one.": {
+      "file": "audio/f14083bd27c80afa161c4b5c45bc7f4146298043986500e6bfddaade4525972d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 124594,
+      "sha256": "7ae024162cf4d03895fa9face59ded155e1078b7fa5b6348412208a827c05c22"
+    },
+    "We’ve had back-to-back jams on the ship sorter, a collector belt alert and a request to raise Induct. Can you reconcile those updates? The singulator is moving again while the collector alert remains active. Ship Dock reports a growing queue.": {
+      "file": "audio/454c0a06a9ef22041e78408a44e9cc72cd6eaf5e0a694343164e74e8401da82a.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 215710,
+      "sha256": "69f39f399b77c554c388df4f90c59c7830acd0b8aa141369df2432910a9ab27e"
+    },
+    "When they said “we’re rolling,” I took that to mean the sorter. If somebody’s heard the same from the far end, that rather changes what I’m prepared to sign off on.": {
+      "file": "audio/c9bd7ef927a5cf37b3d2c4087c7dd17a99eb3266c4dae1a12c689fc097a006cf.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 148000,
+      "sha256": "590ec15196e0dc0899db366dfe575e148e5066b13d94f49ed920edb47220ac0f"
+    },
+    "Break starts in thirty minutes. We need named coverage, a plan for late returns and someone watching both jackpots. The break roster assigns one person to two distant checkpoints. One relief associate returns fifteen minutes late.": {
+      "file": "audio/9d60dcdb020caad6ef93670d0626f36106ef34f3ace3fdfd5ccd625eb7b01026.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 219471,
+      "sha256": "35d2f6fd940904cd9583995bc8a8d5f32206cd51666d7eba7e4dab06e185ac01"
+    },
+    "I’m not asking you to double up on everything. I just want to be sure the name that looks so reassuring in both boxes can actually see what’s going on in both places.": {
+      "file": "audio/f221a135784c644dc2ea65afeda0dca212ce9c57a31a47a601cca0965b39520d.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 142149,
+      "sha256": "312a7ff81a304bf8836e76862349892c23468eb027b97538bf1aa047ee9d8957"
+    },
+    "One divert logged six containers in five minutes, another logged five, and the lower jackpot is building up. Which one crossed the exercise threshold? A stale counter retains events outside the rolling window. A fresh container arrives before any others age out.": {
+      "file": "audio/76339ab1ad35d10be9a947b2093a67e58be381275d82e801072ba9a40a7e8d9d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 205261,
+      "sha256": "22d765a96292257dce26172ceb5bca2f3a896c96c730faf7538339d2de36584d"
     }
   }
 }
