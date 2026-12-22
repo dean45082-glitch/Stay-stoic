@@ -64977,6 +64977,36 @@
       "modelId": "eleven_flash_v2_5",
       "type": "c1-review",
       "spokenSha256": "570b7c61b0856d4c10dc73e307f9dfd25b8bb8a3814cee4a6e1c6430ec583806"
+    },
+    "9388682d5e3337fc3b781db4055d2b707208946aabf9ea6404159e428efb019f": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 53959,
+      "sha256": "5b339cb0c0778b7ae64dfa555e7ce1d6939c1459c1c28e222746d22d0fdb11f7",
+      "status": "complete",
+      "batch": "reviews-312-marco",
+      "estimatedCredits": 13,
+      "reported": 13,
+      "day": 69,
+      "module": 2,
+      "modelId": "eleven_flash_v2_5",
+      "type": "c1-review",
+      "spokenSha256": "9388682d5e3337fc3b781db4055d2b707208946aabf9ea6404159e428efb019f"
+    },
+    "2cfc156111cad7ddf627aced4d11376503e36a78fb8ea72f36f322eb583177fa": {
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 77783,
+      "sha256": "2f4c59e7d2fdb267a5e0c56a5c338fd70858551b8857e2506830f1b002498133",
+      "status": "complete",
+      "batch": "reviews-312-marco",
+      "estimatedCredits": 17,
+      "reported": 17,
+      "day": 69,
+      "module": 2,
+      "modelId": "eleven_flash_v2_5",
+      "type": "c1-review",
+      "spokenSha256": "2cfc156111cad7ddf627aced4d11376503e36a78fb8ea72f36f322eb583177fa"
     }
   },
   "batches": {
@@ -65849,10 +65879,10 @@
       "estimated": 3742,
       "hash": "b49985bb6dd741f6583f64e0bc46cff7c359c8767b38c775a2f9e97f525fbb47",
       "status": "running",
-      "completed": 200,
-      "reserved": 3151,
-      "measured": 200,
-      "reported": 3151,
+      "completed": 202,
+      "reserved": 3181,
+      "measured": 202,
+      "reported": 3181,
       "lastDay": 69
     }
   },

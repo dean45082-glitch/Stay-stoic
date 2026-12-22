@@ -38861,6 +38861,20 @@
       "voiceLabel": "Roger",
       "bytes": 66498,
       "sha256": "2e767577593299e9440caf881527fd404be69b60a48e1bec927db8c89f5182e1"
+    },
+    "Having read it, we realized the date referred to the original mold.": {
+      "file": "audio/9388682d5e3337fc3b781db4055d2b707208946aabf9ea6404159e428efb019f.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 53959,
+      "sha256": "5b339cb0c0778b7ae64dfa555e7ce1d6939c1459c1c28e222746d22d0fdb11f7"
+    },
+    "Another clue I walked straight past,” Jo said; that was the last straw for her theory.": {
+      "file": "audio/2cfc156111cad7ddf627aced4d11376503e36a78fb8ea72f36f322eb583177fa.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 77783,
+      "sha256": "2f4c59e7d2fdb267a5e0c56a5c338fd70858551b8857e2506830f1b002498133"
     }
   }
 }
