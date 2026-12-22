@@ -61842,6 +61842,141 @@
       "modelId": "eleven_flash_v2_5",
       "type": "review-10",
       "spokenSha256": "76339ab1ad35d10be9a947b2093a67e58be381275d82e801072ba9a40a7e8d9d"
+    },
+    "6af4555676a429c5b4f871f626b7b2ae01eeba506edbb719407396647d4d6f3e": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 126684,
+      "sha256": "1fb183ef27c44ad8213d5025445ef928d0e88b8cb705aebc9e11940394bab1cf",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 79,
+      "reported": 31,
+      "day": 56,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "6af4555676a429c5b4f871f626b7b2ae01eeba506edbb719407396647d4d6f3e"
+    },
+    "bce36a7164ad6fb9be63ec6a4635a159c7c81997e9663278c7ddd994ffa5e4f2": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 232846,
+      "sha256": "3ab55bbbc8477c34d7ca38471928adeb3680d253321ee6d528f92fccf6f9811e",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 131,
+      "reported": 52,
+      "day": 57,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "bce36a7164ad6fb9be63ec6a4635a159c7c81997e9663278c7ddd994ffa5e4f2"
+    },
+    "67d2b4df9cf4a1ddfd1a6fff0081cd345acb6d4fdd958aa15c784c026d25602a": {
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 151762,
+      "sha256": "8cc3a83305dc3de29d616cd111b79055b296e9c67f48efc07e20884e15d0cb13",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 88,
+      "reported": 35,
+      "day": 57,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "67d2b4df9cf4a1ddfd1a6fff0081cd345acb6d4fdd958aa15c784c026d25602a"
+    },
+    "479785c3a2f2bf7446b6155bdceb2014589961ed038492f187d1d31248823970": {
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 270880,
+      "sha256": "7344c29cb17e00fbed765a8d64b152a2a6044ec56c791f9d85a7cbb433a3baad",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 128,
+      "reported": 51,
+      "day": 58,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "479785c3a2f2bf7446b6155bdceb2014589961ed038492f187d1d31248823970"
+    },
+    "ac0141a5997b3c7f665dcfd7e259192a072827d8c2975edf1905b0bf22afdb98": {
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 150508,
+      "sha256": "f349d9f362c82a8653cdce12daf6bb4eb531834bbb4ef2bb8b2650c5de059848",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 86,
+      "reported": 34,
+      "day": 58,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "ac0141a5997b3c7f665dcfd7e259192a072827d8c2975edf1905b0bf22afdb98"
+    },
+    "cfba932e88310f212a66afb1971fd789eed8ea723c59eb03968f3a70854dea55": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 198573,
+      "sha256": "c933dc1eb9a09a676244e01b0cf38cac19028608de25a28029c937da07960371",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 147,
+      "reported": 59,
+      "day": 59,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "cfba932e88310f212a66afb1971fd789eed8ea723c59eb03968f3a70854dea55"
+    },
+    "f6e6ac95cd6f0a2f7e0547538556f3a29d95af45cf9bca08a5b6db25ba57e95e": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 120833,
+      "sha256": "8c9fc1649339222086a99d030e7a05a86c0170e98588129826154abb8fd4ce97",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 75,
+      "reported": 30,
+      "day": 59,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "f6e6ac95cd6f0a2f7e0547538556f3a29d95af45cf9bca08a5b6db25ba57e95e"
+    },
+    "b5b4967a6791c0850d64dbc5df62673896ad290067dbfb46de7f38345728befc": {
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 318527,
+      "sha256": "6264be3615e226606943988475f356db1c7ab14b72f010f96ffbce3bfe74dc3b",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 160,
+      "reported": 64,
+      "day": 60,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "b5b4967a6791c0850d64dbc5df62673896ad290067dbfb46de7f38345728befc"
+    },
+    "2e9005b3725b7dba56fab61a74271527bb6a0cf4d0c3ea103604aeb1db7d0f3b": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 174750,
+      "sha256": "0c8ddc55fe92461b49ca2f0dace5184fb04992cc378c1a66515797339d091333",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 106,
+      "reported": 42,
+      "day": 60,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "review-10",
+      "spokenSha256": "2e9005b3725b7dba56fab61a74271527bb6a0cf4d0c3ea103604aeb1db7d0f3b"
     }
   },
   "batches": {
@@ -62673,12 +62808,38 @@
       "items": 409,
       "estimated": 24441,
       "hash": "d860da3123c4a8fdb5512a586df654950d1f33eda9d1e1d3eb1f3722b9c6f956",
-      "status": "running",
-      "completed": 400,
-      "reserved": 9331,
-      "measured": 400,
-      "reported": 9331,
-      "lastDay": 56
+      "status": "complete",
+      "completed": 409,
+      "reserved": 9729,
+      "measured": 409,
+      "reported": 9729,
+      "lastDay": 60,
+      "voices": [
+        [
+          "NY sofisticado",
+          69
+        ],
+        [
+          "New york last",
+          68
+        ],
+        [
+          "Chris",
+          68
+        ],
+        [
+          "Roger",
+          68
+        ],
+        [
+          "Eric",
+          68
+        ],
+        [
+          "Liam",
+          68
+        ]
+      ]
     }
   },
   "voices": {

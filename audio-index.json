@@ -37398,6 +37398,69 @@
       "voiceLabel": "New york last",
       "bytes": 205261,
       "sha256": "22d765a96292257dce26172ceb5bca2f3a896c96c730faf7538339d2de36584d"
+    },
+    "I’m not questioning what you saw when you rang it in. I’m asking whether you’d still get six if you ran the five-minute window from where we’re standing now.": {
+      "file": "audio/6af4555676a429c5b4f871f626b7b2ae01eeba506edbb719407396647d4d6f3e.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 126684,
+      "sha256": "1fb183ef27c44ad8213d5025445ef928d0e88b8cb705aebc9e11940394bab1cf"
+    },
+    "We’re tracking twenty-three ninety-two trays without full Sort staffing. Senior leaders want to know whether we can sustain it through break. The wall list includes a station that is unavailable for break coverage. A floater is reassigned to another department.": {
+      "file": "audio/bce36a7164ad6fb9be63ec6a4635a159c7c81997e9663278c7ddd994ffa5e4f2.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 232846,
+      "sha256": "3ab55bbbc8477c34d7ca38471928adeb3680d253321ee6d528f92fccf6f9811e"
+    },
+    "I’m being asked for something firmer than “so far, so good.” I can defend that as a description of the last period. I’m less sure I can sell it as a promise about the next one.": {
+      "file": "audio/67d2b4df9cf4a1ddfd1a6fff0081cd345acb6d4fdd958aa15c784c026d25602a.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 151762,
+      "sha256": "8cc3a83305dc3de29d616cd111b79055b296e9c67f48efc07e20884e15d0cb13"
+    },
+    "SCC shows five in Problem Solve, only three are coded there and one person is headed to Ship Dock. How many are actually working in PS? A transfer appears in staffing before the coding update posts. The person headed to Ship Dock was never on the PS list.": {
+      "file": "audio/479785c3a2f2bf7446b6155bdceb2014589961ed038492f187d1d31248823970.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 270880,
+      "sha256": "7344c29cb17e00fbed765a8d64b152a2a6044ec56c791f9d85a7cbb433a3baad"
+    },
+    "It would be tempting to knock one off for the transfer and call the other one a coding delay. I’d feel a lot happier about that if I knew who was in the five to begin with.": {
+      "file": "audio/ac0141a5997b3c7f665dcfd7e259192a072827d8c2975edf1905b0bf22afdb98.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 150508,
+      "sha256": "f349d9f362c82a8653cdce12daf6bb4eb531834bbb4ef2bb8b2650c5de059848"
+    },
+    "The quads are free on one line, wall twenty-one is waiting on merge clearance and seven needs help filling chutes. Where would support make a difference? The merge queue blocks tray clearance even with a fully staffed wall. The quads’ home line receives new work and seven still needs support.": {
+      "file": "audio/cfba932e88310f212a66afb1971fd789eed8ea723c59eb03968f3a70854dea55.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 198573,
+      "sha256": "c933dc1eb9a09a676244e01b0cf38cac19028608de25a28029c937da07960371"
+    },
+    "I’d rather not borrow a pair of hands just to have them standing in a different queue. If you do move the quads, what would bring them straight back?": {
+      "file": "audio/f6e6ac95cd6f0a2f7e0547538556f3a29d95af45cf9bca08a5b6db25ba57e95e.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 120833,
+      "sha256": "8c9fc1649339222086a99d030e7a05a86c0170e98588129826154abb8fd4ce97"
+    },
+    "Before handoff, reconcile the volume miss, the open repair, the coaching deadline and the change in staffing. What can the next lead rely on? The repair ticket says complete, but the station hasn’t passed a live production check. A trained replacement arrives, coaching is confirmed and the station fails its live check.": {
+      "file": "audio/b5b4967a6791c0850d64dbc5df62673896ad290067dbfb46de7f38345728befc.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 318527,
+      "sha256": "6264be3615e226606943988475f356db1c7ab14b72f010f96ffbce3bfe74dc3b"
+    },
+    "The outgoing lead is keen to call this a clean handoff. I’m happy to put my name to that if it means every loose end has an owner. If it means every issue has gone away, we’re having two different conversations.": {
+      "file": "audio/2e9005b3725b7dba56fab61a74271527bb6a0cf4d0c3ea103604aeb1db7d0f3b.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 174750,
+      "sha256": "0c8ddc55fe92461b49ca2f0dace5184fb04992cc378c1a66515797339d091333"
     }
   }
 }
