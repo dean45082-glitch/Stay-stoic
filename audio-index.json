@@ -37461,6 +37461,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 174750,
       "sha256": "0c8ddc55fe92461b49ca2f0dace5184fb04992cc378c1a66515797339d091333"
+    },
+    "Maya suggested a day trip so everyone could catch up.": {
+      "file": "audio/997bda1c6c84e5c4d0998cb95a5e5c20d3be212f87b37f1ab6bdd3e9da979bf9.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 47272,
+      "sha256": "f1cf5f4795862ff03a7bc835c3b4f54edc0174f38207b9c234c3b5e7462b83f0"
     }
   }
 }

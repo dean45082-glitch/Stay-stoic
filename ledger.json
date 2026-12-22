@@ -61977,6 +61977,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "review-10",
       "spokenSha256": "2e9005b3725b7dba56fab61a74271527bb6a0cf4d0c3ea103604aeb1db7d0f3b"
+    },
+    "997bda1c6c84e5c4d0998cb95a5e5c20d3be212f87b37f1ab6bdd3e9da979bf9": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 47272,
+      "sha256": "f1cf5f4795862ff03a7bc835c3b4f54edc0174f38207b9c234c3b5e7462b83f0",
+      "status": "complete",
+      "batch": "reviews-312-marco",
+      "estimatedCredits": 11,
+      "reported": 11,
+      "day": 1,
+      "module": 2,
+      "modelId": "eleven_flash_v2_5",
+      "type": "c1-review",
+      "spokenSha256": "997bda1c6c84e5c4d0998cb95a5e5c20d3be212f87b37f1ab6bdd3e9da979bf9"
     }
   },
   "batches": {
@@ -62849,10 +62864,11 @@
       "estimated": 3742,
       "hash": "b49985bb6dd741f6583f64e0bc46cff7c359c8767b38c775a2f9e97f525fbb47",
       "status": "running",
-      "completed": 0,
-      "reserved": 0,
-      "measured": 0,
-      "reported": 0
+      "completed": 1,
+      "reserved": 11,
+      "measured": 1,
+      "reported": 11,
+      "lastDay": 1
     }
   },
   "voices": {
