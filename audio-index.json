@@ -34605,6 +34605,13 @@
       "voiceLabel": "Chris",
       "bytes": 173496,
       "sha256": "a36af991afd1440a97ba0d776f2be830c823498ebd6fa80249920dcae4339a62"
+    },
+    "What unrounded value is being compared with the trigger, and when is it rounded?": {
+      "file": "audio/b6ed5ce8236226958b0d54b37ed6f5a65f0564630ce59d583d6ae0f6fbe50c30.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 67334,
+      "sha256": "eaec37add754a535a6b5684af130ab2546a82e5008539bed49746a83fd09bc74"
     }
   }
 }

@@ -55857,6 +55857,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "reply-4",
       "spokenSha256": "96f9336c0104a443245972e593f762bbbe4cd321b06934547a2d7692bc82883f"
+    },
+    "b6ed5ce8236226958b0d54b37ed6f5a65f0564630ce59d583d6ae0f6fbe50c30": {
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 67334,
+      "sha256": "eaec37add754a535a6b5684af130ab2546a82e5008539bed49746a83fd09bc74",
+      "status": "complete",
+      "batch": "peak-311-marco-remainder",
+      "estimatedCredits": 40,
+      "reported": 16,
+      "day": 50,
+      "module": 4,
+      "modelId": "eleven_flash_v2_5",
+      "type": "options-5",
+      "spokenSha256": "b6ed5ce8236226958b0d54b37ed6f5a65f0564630ce59d583d6ae0f6fbe50c30"
     }
   },
   "batches": {
@@ -56689,10 +56704,10 @@
       "estimated": 24441,
       "hash": "d860da3123c4a8fdb5512a586df654950d1f33eda9d1e1d3eb1f3722b9c6f956",
       "status": "running",
-      "completed": 1,
-      "reserved": 37,
-      "measured": 1,
-      "reported": 37,
+      "completed": 2,
+      "reserved": 53,
+      "measured": 2,
+      "reported": 53,
       "lastDay": 50
     }
   },
