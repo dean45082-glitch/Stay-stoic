@@ -34773,6 +34773,181 @@
       "voiceLabel": "Chris",
       "bytes": 51452,
       "sha256": "e1839f49bf924336ab40ed051d43a7e96802ac0685b229bd2fb79b000982e09e"
+    },
+    "The training wall displays two inductors but only one active login. What is the second person assigned to do, and which roles can each arrival actually cover?": {
+      "file": "audio/d4745cbc303503246d5a4bd58ce7fc83d65e3be178c2ce1cf888bacc22b71151.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 140059,
+      "sha256": "f531e7b75388a7ce82b814fe596640d3e88ee8e0a107a6ec48a2379770365a99"
+    },
+    "Nearly 550 trays added, two Sort gaps and retraining ongoing. Which part recovered and what can still affect output?": {
+      "file": "audio/94a75dca6e5cfa90567f3c748af4bcf1628d54e7f5b1eab0809dd0aaaf6715e4.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 127938,
+      "sha256": "28684909ff02a372345c6a3baf1160947e0c58eada795ebb39557ca47247abed"
+    },
+    "The tray gap has narrowed. Two staffing gaps and retraining still affect rate.": {
+      "file": "audio/6b0401249f7e1af11a46fd7c50f5a61a58ea016a04f93e05d163e59152742901.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 76947,
+      "sha256": "af4ecdfb54f1734a8c24910d14a3d61ae7b9e1c27c1a54172a007f7c4db996de"
+    },
+    "Is this the regular squads setup?": {
+      "file": "audio/4d473e9501ee76020ed1d2029dcc0c32fd1b6ce73c72fae4efeef2cb3bc368e0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 26374,
+      "sha256": "a659bb0d9082bc361a940d0ea34f5da86512dbb71528bbd719de754f61a33f1b"
+    },
+    "This wall is running a retrain. Verify the staffing purpose before comparing its rate with squads.": {
+      "file": "audio/4bf8375c218c1a67a622258f6ad70e0d2c140efeca8d3d045ac2e6288d991a68.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 91576,
+      "sha256": "3010b9e21efcdb8aefe423856b095d3db579e9d54015d29b8e6e08657feceb64"
+    },
+    "Two people on one line meets the headcount definition, so use the standard squads rate.": {
+      "file": "audio/a9e36860e86d706ad2cca9a554ce153d7191521f45e3ea433f02c910a75b56ca.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 77783,
+      "sha256": "ca6d3fdcca9348a976e8cf27191ff8630adc4bc648c252350085aa1854297832"
+    },
+    "If almost 550 trays have been added, what stops us from declaring the startup loss recovered?": {
+      "file": "audio/29afe061b103b8a222ebd299eec6b7120303bb84e58cb3aff47b042df7b85767.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 94501,
+      "sha256": "1b062041413890f72805b1ced3fcc738095865c1a678e6e1e7b038ea823b9626"
+    },
+    "The tray addition addresses one part of the startup deficit. Two missing sorters and a training assignment still affect capacity. I’d verify available skills and the purpose of the second position before revising the rate forecast.": {
+      "file": "audio/7343a131115fc1004dff83a8225d877525b973f1f0bb6f04e31bbb0a0986fcb5.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 220307,
+      "sha256": "81ba3d12a28af5f1ec06e7f9b02cedd73bad8dec987458058aa92677fc73af8a"
+    },
+    "We started nearly five hundred fifty trays short, two sorters haven’t arrived, and retraining is underway. What’s our first update?": {
+      "file": "audio/93d346e3449e4f8975eb45f2345abad88ca034dc6aff73005a21e8bade458711.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 115399,
+      "sha256": "18d1dacb8462c4c852e41274ee1ef0ad47307eae55fdc9868ecf03defc010387"
+    },
+    "One late arrival is qualified only for Pack.": {
+      "file": "audio/7ab5f768ea0c46c9c6d3961ab642600d02da5496ebff4b45bffb225a242835c1.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 37659,
+      "sha256": "c82f7114e35329a96d1941424b4683937fb47367eca10cfeb9a0b08453c631f1"
+    },
+    "Update available skills and request a trained sorter for the remaining gap.": {
+      "file": "audio/80f4d1e74f17db4abf486e868e359be34c3cdcccf2536096effe7c5a57fb0da2.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 67334,
+      "sha256": "97a7320d5b544dd8a67beff0c2e2f78a9f283794eb83e15850b9d60e4e4f306a"
+    },
+    "Reduce the Sort shortage by one using the new arrival and keep the original forecast.": {
+      "file": "audio/c1cd78706b88f44641d0d871ec94b2c804e096829e9da44a8e7c71ab2abd6b49.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 74021,
+      "sha256": "4af2a92d2268f48a56045808bfe19d75bb5150aa03f37f4c2f80632ef15b339a"
+    },
+    "Defects spiked around eleven forty-five, then we had gridlock and a divert jam. Which event triggered the others? I’ve got one timeline that fits the story everyone’s telling and another that puts the equipment call a few minutes later. Before we settle on either, whose clock are we going by?": {
+      "file": "audio/c638bb3fc5b4c678c6c53645149e94477c3ca6554c2ef8db330b54b8068668f8.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 243295,
+      "sha256": "83455515f97944664aa5b17f939ebdc38bdce354e93a9bb17d9e4d4772cc77e6"
+    },
+    "The timelines need a common time base before the order can support an explanation.": {
+      "file": "audio/a58e5ee631ac3b34e08df2b9cb01755752d416f05de10d61352d96c3e35c58a7.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 62736,
+      "sha256": "7f387daf8958b8f904046f6c38c7494d047bec0c85e7202200168072c34cf64d"
+    },
+    "The account received first is the most reliable sequence of physical events.": {
+      "file": "audio/e6a847b87f0a8e32cce311695aeaeffda382d9866a03246a24ac93ba09606a27.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 56885,
+      "sha256": "e5f46c18626c68ecc34e52c11fe6578a85a348c1c938dfa5b216c07e6fa650c0"
+    },
+    "A later maintenance call rules out an earlier equipment issue as a contributor.": {
+      "file": "audio/e2822c92322e9004767a987dfc9eaf274d38b081bb13ff9f5ec41070281441b9.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 60647,
+      "sha256": "71840355c9e337e77b6334d6a38deb37399bb4710932ac4a583261280ad45905"
+    },
+    "“Whose clock” challenges whether the records are comparable. Even aligned times establish order more readily than cause.": {
+      "file": "audio/592788d6736fcfe74ed5640613b0cf14567d99e5a02afea312defd32fa01ab0a.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 120833,
+      "sha256": "1d424f531b30a02a96285123e20915443275923349915053bdfeed26ead2dedc"
+    },
+    "We know the order of the reports. We haven’t established what triggered what.": {
+      "file": "audio/17415899ad86b24f03a99cd87e4180dd38544b59224d9db86bfc29994d1857c1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 64408,
+      "sha256": "84a55be757d465877641afa9c4490a02f097585cdea3aa0605c8bcb1d61fdc0b"
+    },
+    "The timeline is provisional until the equipment records are aligned.": {
+      "file": "audio/f765b9b072cd76f194c238b150771d12f36f97c0faedcac4ec8d02edfa2602f4.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 52287,
+      "sha256": "b60e2cc771b2d0010b0f2e8ac2cd3afc3b44ce0c2ec2366c198423015f1c1d43"
+    },
+    "Could the jam have been the initial cause? What evidence would show it did blank the spike?": {
+      "file": "audio/a3da86891159ead6f7abcab608a60f49dda110c66489cf302ea032f4a2c586ed.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 79037,
+      "sha256": "cdcd9f02a1cdd44a993091e311360093cc976da16f146c6d42c9053b91cbd65f"
+    },
+    "trigger": {
+      "file": "audio/683259feabbf5eb39895d7a5d3f4872d6989d5fa7a3eca713251d996d99a1630.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 10074,
+      "sha256": "102e5f53ceec311f314dbf26c05c9d74807e48389827f2cf9025bba8b52528a4"
+    },
+    "follow": {
+      "file": "audio/a3ce0b6106cdb3982d7b2bd5c7be5e1e74d973c4a3018b03beb01fc5dc3ec6f5.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 10074,
+      "sha256": "85e86baf62df63019a490a4853d9b57b95764c23c0ab4d8c3f833a6bbdbd4a34"
+    },
+    "outlast": {
+      "file": "audio/edb442f20fe195965844afd2b6e36be54020ec80b135e7fcbe66c86c50a0dc69.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 12999,
+      "sha256": "9c26f7dab01ee73533654cd5b6f7a80dc0c7e46bee2a9dd1b9060757564a537c"
+    },
+    "Could the jam have been the initial cause? What evidence would show it did trigger the spike?": {
+      "file": "audio/d4f1d777d59451e7d33d7bff37d127a68e09d30e66a653cd9dbe5f8e041b5fd7.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 79037,
+      "sha256": "6d3b028490de203363f33e4daf3dbb0cf58b39c9e0a3d4902cf5d4f4fb1fe923"
+    },
+    "Sequence known. Cause open.": {
+      "file": "audio/26dde9edfa2c00edb3094248dce6f7b635c9c899a6ab6b86b3a367f7d3a03e6b.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 25538,
+      "sha256": "ccf86de43d0a6027e51980a311c313ddd987155e8444f718b3bdfdc44fcab101"
     }
   }
 }
