@@ -37475,6 +37475,34 @@
       "voiceLabel": "Chris",
       "bytes": 49362,
       "sha256": "4d0a5d21f032562a674286e20363a6bab845a3d46ef31c56a39623fd343b2585"
+    },
+    "What they needed was a plan that worked for everyone.": {
+      "file": "audio/b0d665005ae29aafd130485a479718dd619dc79becadb846d3f0935b968b0fcf.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 37659,
+      "sha256": "8e6e17fba8f84d7823de4b24bc00447f22c7bda0e0d47d635e7f661082b9ccf8"
+    },
+    "Maya offered to call them that evening to iron out the details.": {
+      "file": "audio/4167e1d9ef289fc2fde5a2afe2c46d2b23e4c81a9a4941b77d102f60c4845e54.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 52287,
+      "sha256": "e583cd9606a6ad833f58968c3bcf2b3a2e3f5afffb75cc3db420e030fb8a7315"
+    },
+    "Alex said he'd meet us at the new café, but twenty minutes later he sent a photo of the old one.": {
+      "file": "audio/886e95cac2d8c77e1345089fc3fab2e3e78132559a7b9820dcc4ab737123709c.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 71096,
+      "sha256": "a4c20d28cd4efb190cdae2610813e359d9256b5e799682ac85f63bbd2afc960a"
+    },
+    "He might have overlooked the new address.": {
+      "file": "audio/5aebd347d28d24def7911ff58c138ae36920fb8acf7b1680acc111b92aaba422.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 33061,
+      "sha256": "2e4c25a6d3af104e5050db46c706391a226cc914b8fa0e47f4279181c3045e07"
     }
   }
 }
