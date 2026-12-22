@@ -37636,6 +37636,181 @@
       "voiceLabel": "Roger",
       "bytes": 51034,
       "sha256": "dcfaeed416b55acbe59ab7ce5a0aec7bca791f590450c59591a25b927e5a8b43"
+    },
+    "The venue blamed an overload, but the discovery of a damaged cable prompted a second inspection.": {
+      "file": "audio/a5e4fd5bff482938f42ee75185dacf52a064250d83c2219a6c9f67b68d77c0bd.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 76947,
+      "sha256": "3ce7e9b63661c3fd2f3c1cc3d4f33ac9fd0a9e1a25a0e60888996dbe0343e2bc"
+    },
+    "The interruption disrupted the set; its cause was still disputed.": {
+      "file": "audio/c381c5ee7fde02e4a9eac4a52af09fd2ca6a823b4a82fd38a83d487e84d5f6e9.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 53123,
+      "sha256": "ab816da307c5a7a5eb135a89faed46bc3e8f13fd08cccc05f99588c092563165"
+    },
+    "We can keep the picnic outdoors as long as the rain holds off.": {
+      "file": "audio/fa76266b79893e75234157e28f6107e2939a0edbb1411dd79133a5fad22da77c.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 48526,
+      "sha256": "2192e6cb83f8121c14dd778eb0022ed759e51408b360a065b49b2894bf790035"
+    },
+    "Supposing it starts early, we can switch over to the covered terrace, provided that the caretaker opens it.": {
+      "file": "audio/da6ac2dcb6a5e5e7cb61be67f1ec21fb964d8731dc7216b700538461c1484fd7.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 73185,
+      "sha256": "41b80d2ca66125b190a45b2faae62adfafa29181383f9b2b7805ba9cade83dcf"
+    },
+    "We're running low on water, so I'll bring another bottle either way.": {
+      "file": "audio/256f1c2cbda9f0bb649426ca001b8b0b9fe26528fa48f9b5507cbf2981493c59.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 46436,
+      "sha256": "36543898c53964e7a90d7199aa34e5daf3a4f3b2469e9e007dadc8b1a0c66ac5"
+    },
+    "Mia denied having tried to embarrass Dan at dinner.": {
+      "file": "audio/6dac1d0f61b1f8558d00e33888753f4937c941c91777169b2a4146048392e843.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 40585,
+      "sha256": "04cde840c20d5c5bbcd8924e4ad6e27e507977aa714ca752a229d9a05a33b937"
+    },
+    "She said she had only wanted to play devil's advocate, but conceded that her timing had been poor.": {
+      "file": "audio/639a9b6fe78c434ed655fc214bdba3d011af9b8bf25090164196076adb4880c5.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 80709,
+      "sha256": "8f1f4035d9b87b0ffb2b23cb03294a6bc5302d7f96e15f424890a5ab6a29746e"
+    },
+    "Dan urged her to raise disagreements in private next time.": {
+      "file": "audio/6c0d9c5e60623ee9382f611a8a7d922003456193765d7ba35c74b9b9ac3d8da5.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 47272,
+      "sha256": "3c5726b94d46363631934773b481fe5105f212d6a13a0a5b55855106a6167ce1"
+    },
+    "Hidden away behind the cabinet was a narrow drawer.": {
+      "file": "audio/04ba2664f2a7f17d1c966054877c984180f9abf0c60a0a790d0d1ee2bdaf6aec.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 48526,
+      "sha256": "5e1db3c0fc3d68ed2450a72f407a68f2163ebabb5c31ffca1dff7e95251e0e18"
+    },
+    "Inside lay a list of repairs dated 1742.": {
+      "file": "audio/f83f3808d5465ed7849ebf006dc192fa5a9da723b429257b57dd9a66ae72c54f.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 50198,
+      "sha256": "70e904d4bb66c5ebc057bf2e66722a5156d1b72e6ef950070e11daed2468dc8e"
+    },
+    "It helped the curator uncover when the west staircase had been rebuilt, although it did not say why.": {
+      "file": "audio/8073ec522a1fee9f37c774e175f728a61f94b070e0ab4a576bb7a11c5042689d.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 74021,
+      "sha256": "f80553fe4d9ee3749a763b9034287a19dd1ab169d7399d6ba54ce4af5f057be1"
+    },
+    "“Spare me a clean jar, will you?” asked Lena.": {
+      "file": "audio/78bd27f3180959814879e5c4ec779f1937b7c3f7e0b7b17431c4056ae89d0f54.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 37659,
+      "sha256": "8fba07825416c9dab842afed243abaf43d95958fc9d46a244a7c58bc091b6e49"
+    },
+    "“We'll seal the last batch and call it a day, shall we?” There was fruit left on the counter, but nobody offered to start another batch.": {
+      "file": "audio/bcaf2152d93685d660de65ab5513816105442e0351624688a94403b915b950ae.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 122923,
+      "sha256": "bd5606169bf3817ea21956a232fa2ecfb00941eb38907872002b80e4d44205a4"
+    },
+    "The detective's discovery of a second key changed the direction of the case.": {
+      "file": "audio/5e0d9b7baf17138b65d9e28489a9b635d9a86f02cc51bc19ce1df37a632dccd4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 53123,
+      "sha256": "fe930651695d046a11ad28c159b5f2ecae37766660058710e0ad35681e134d8a"
+    },
+    "The reviewer conceded that she hadn't spotted the clue on her first viewing.": {
+      "file": "audio/9772a8a12c186a6acafe1dd807d002b2589cb27fa4ddb646a6933fb1395e9ddc.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 56049,
+      "sha256": "edf0a297242e36f46baa9cb9f5767842896ddf8a4a302f30b42e924c4755f1ee"
+    },
+    "She said the film let viewers uncover the truth just before the detective did.": {
+      "file": "audio/61277c3a86d88153bca91715a6ffb607eaee2ebfa57b646be31a7535360561fc.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 67334,
+      "sha256": "37555a478c324a2131c25cf4f27cd03c771a3ad93de9483fc091ab3d5b885338"
+    },
+    "I had the front brake replaced last week, but the bike still pulls left when I stop.": {
+      "file": "audio/572c472b4a8700d526a9e46b58be03872827e1c578fea26840af35fefa09dcd7.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 69424,
+      "sha256": "219cfc84e3e6a2bd91cb6646aedcfbb0c3e17ae9fdc8877efbf82f8bddb1ec39"
+    },
+    "The mechanic promised to look into the alignment.": {
+      "file": "audio/2466c04fdfc03c88249cb9043807559d55561dff715b16a0185c89b0db159e4d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 37659,
+      "sha256": "69d00d95e3933f0019e09184d60cc42f08899456348ad527a51cf13834b68096"
+    },
+    "I'll get the wheel checked before the next ride so we can sort out what's causing it.": {
+      "file": "audio/733e569836e5dc577b4025a1f954d9d2cc1a7a4e7d4751a0c4ce61f61db362b7.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 58139,
+      "sha256": "b430fa88210c172ec1a6e939d8aa90854e8911458403f9325806a7636854b274"
+    },
+    "I'm bitterly disappointed that I turned down the editing course.": {
+      "file": "audio/0fda744eadc4e60c8230285297a0fc0f77da352452334d93e35c857aa850b52e.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 44764,
+      "sha256": "8cefef68d08f382ce1991b837d1cb6585e2b64701a58426d767ff99dae807447"
+    },
+    "If I were better at asking for help, I would have enrolled instead of worrying that I couldn't keep up with the others.": {
+      "file": "audio/e72300d0d641201444f0d2db3b4baceb7ddac2a56663b3740a12a6f511a81419.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 91158,
+      "sha256": "01145d6cd6726a72f61c6a3c46dcb1977530e3b20c1b86c001bd55e58ad7e65a"
+    },
+    "Having reviewed the explorer's diary, the editor decided to flesh out the account of the river crossing.": {
+      "file": "audio/7122f7eea9e300df415b0620a5271c54744844ea309200ff69faeddd9375fe3a.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 89486,
+      "sha256": "5bd1d270a90e40ca671f80414a7ceba441f298a2d2f36e3ba84cb3b5727f044f"
+    },
+    "She incorporated notes found in a separate notebook, but marked them as uncertain because they had no date.": {
+      "file": "audio/3cc95f4ac9e6fd431f8b92a6dd8e04e5e6709ecc68de0cadf01be41af6f4fb0a.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 102025,
+      "sha256": "20fc4df6becb03f97c0db3f24cd52ee5b7a67e605abb1c3e896cfd3a27bdf5f5"
+    },
+    "So heavy was the rain that traffic backed up on the only road out.": {
+      "file": "audio/0425643fc62354df1c95f6462b184d1c650b8f51ff212c68a7aff96d42cfb112.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 47272,
+      "sha256": "d973cd02462ebdf429b44fb9fe999da34d3792665fe05790e9c397e0c71d9d3b"
+    },
+    "Another flooded trail,” Maya said as she folded the useless map.": {
+      "file": "audio/c22412dd565e62d5c07472d871957d71a1aee3ccebf32cbfc66a998eb63da347.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 53959,
+      "sha256": "b92e56a82eba68c7c2ac874205fc3082dda9b509c22d8788bbe59e5bda7f096b"
     }
   }
 }
