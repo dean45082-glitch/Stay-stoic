@@ -34948,6 +34948,181 @@
       "voiceLabel": "Eric",
       "bytes": 25538,
       "sha256": "ccf86de43d0a6027e51980a311c313ddd987155e8444f718b3bdfdc44fcab101"
+    },
+    "The defect spike was reported around 11:45, followed by reports of gridlock and a divert jam. I’ll reconcile equipment and reporting times before proposing a causal sequence.": {
+      "file": "audio/926896113691bf322a4adbfc96cb4313d837210a42d5752cb1f72a0725d96d89.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 169734,
+      "sha256": "7a94088a40440e4d728269b4a6fd772d4fbe4619193420e8ea18374c3dd4a424"
+    },
+    "Trays on the long range enter recirc instead of reaching the expected divert.": {
+      "file": "audio/bbb38e7d1f476a447cad7ea1578bd0e0c068a9bb796cd7b82214c192c55cea19.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 54377,
+      "sha256": "1dbd941296c3d68c1654df7e32890b3a0ae67b39141ce1090e66f59a3644a929"
+    },
+    "Can we align device times and compare the first misroute with the first defect and alarm?": {
+      "file": "audio/3efa4d6e93f98bb90d215dfc26c1185607a8f378c342c1ca8bfecc397bf65cb4.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 81127,
+      "sha256": "97297457206fd55fab2956cf8e3dcaaa340b8cde1d7d7334ac7e29d161aa5cfa"
+    },
+    "Which department submitted the first written summary of the incident?": {
+      "file": "audio/53ec0e48de20c9bd860ea5461f98eb1cb6ac9877850436d7b013f09ac7510ab3.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 56049,
+      "sha256": "26cacdda59f4de8a8e47b032bf6ea4b2561ece58abc3fe62a171e108f3343f78"
+    },
+    "Trays on the long range enter recirc instead of reaching the expected divert. Can we align device times and compare the first misroute with the first defect and alarm?": {
+      "file": "audio/54b77808c9a39e49d1b164a849774698cbb1b25dce9bcf58bed85ca470ca6b98.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 145910,
+      "sha256": "e6d053d49fe27d170cec86549ec01a2a624186bcba2436de61037acc0743b930"
+    },
+    "Defects spiked around 11:45 and a jam was reported later. What evidence would distinguish event time from report time?": {
+      "file": "audio/84530f3f7ab08ea9433c9b51530f0e0b37ec01d12286e878b02b5ebb9ade9b27.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 123758,
+      "sha256": "fd8b10a39ab5ac059792bf162bcd5223a0dda198c597730375683cd703e1fa8f"
+    },
+    "Defects rose before the jam was reported. The equipment timeline is still under review.": {
+      "file": "audio/02e2c68d01eab427e01de080e7d23395b5b40253a7301e6a59578e8b07462edf.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 76111,
+      "sha256": "aa1f53fcd2de820352eb19e0e5339f5c6e5e5224478565c74c4cdcf2f3d3a295"
+    },
+    "Should I say the jam caused the spike?": {
+      "file": "audio/729fa18c734d571544d1c1d2f13278273d3876e8fa5947ba77c3bd01508196d0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 32225,
+      "sha256": "018550909f383f1ebed1b12445c3adfbf66144ca051a5e5524afb15befd079d1"
+    },
+    "Say the events coincided and request timestamped evidence from RME.": {
+      "file": "audio/f857ed745edc87eb8d32b9fbe9a9f1722a43871077561b2311fef5f2a6d2af22.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 60647,
+      "sha256": "ce1402b3e9abb10e4d4ff462fc2e62cf85904060916ae0cc4c7a669eb0de9c0b"
+    },
+    "Say the jam probably triggered the spike and cite the order the alerts reached us.": {
+      "file": "audio/206051d2188c4f3bbea907216775add3c251b7c227912635e676d64ae531acc3.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 67334,
+      "sha256": "9900ac05ce1f059bd83632c5878a9d7d281f9b567793fae1981f908c5b1d9d95"
+    },
+    "If the defect spike appears first in the log, why not call it the trigger for the jam?": {
+      "file": "audio/575db7dd00709c97e565f7fa6fa32b25abfeff4d2982b50dd9bbf1d8a7b20df4.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 64826,
+      "sha256": "0c9a85875c8c7be22d2c0ccad97a1a9cf1b6cc4ec3c7b3a86e043504f7d20b6a"
+    },
+    "The first recorded spike may reflect a different clock or reporting delay. I’d align occurrence times with the equipment log before proposing a sequence, then ask RME what evidence supports a causal link.": {
+      "file": "audio/32dc9050ac68b1d5521dc3ddc14042781532fa868b8c5c4e13035bb0501562c2.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 188124,
+      "sha256": "64a0012a74ceb8dd94dc337f84e1801857c3b52cc581a2e3232c27933cb5999a"
+    },
+    "Defects spiked around eleven forty-five, then we had gridlock and a divert jam. Which event triggered the others?": {
+      "file": "audio/29ca037c16a1daae34403e09be2a3784fec8b86f894e7899b6b01cfbe363ff3d.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 98263,
+      "sha256": "098746c8ce1ae6374ddcd77de678be66c1514cfda837cc0d1fe4f9e0246d5055"
+    },
+    "One system clock is five minutes ahead.": {
+      "file": "audio/cc268082c743be1df4cb92d7d9ee42c895e0bf7827f3a2d648acfc79ab1fd7cf.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 33061,
+      "sha256": "ca43dfb51941646f97c806010974c9c1a7819fadb9a866259504b9a086889842"
+    },
+    "Align the clocks and revise the sequence before discussing cause.": {
+      "file": "audio/e0413724d234033cdfa08852ad808c4466b4235a036cd363456a37a605dad6da.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 52287,
+      "sha256": "960c67c9975574993ad3f06d7a3ed2548e1a4b317e74e2b6596cd76c86615ecc"
+    },
+    "Move the jam time back by five minutes before checking which system is ahead.": {
+      "file": "audio/028833859bca1dede6c147e5a4355f4271abd1ba7f1327f38834e43cd0ca3114.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 63572,
+      "sha256": "e788953279f46de1b687955fec316f56715b2db0a105d595f5a006d135c48f9b"
+    },
+    "Fifteen minutes left for the earlier cutoffs. Keep the later lines draining while Pack and SLAM work through the first batch. I can live with a slightly untidy queue behind it. What I can’t have is everyone chasing the earlier cut and nobody in a position to tell me what we’ve just done to the next one.": {
+      "file": "audio/da76d366d5226695bde7a936afaf71a8f0b7ac57d457a2d855055f596867aa79.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 270880,
+      "sha256": "0719dc8bad1e9bfbdcf629c1b1f77b8a23c81b3b1f0ac2fb5375f778c8169931"
+    },
+    "The earlier batch takes priority while the later queue still needs active oversight.": {
+      "file": "audio/815d312059fa494c87fb8a8cd9bc4e01066462b1a16e0c14c325a3e808db5333.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 75275,
+      "sha256": "08d157cdf17ac00e379db39bb3a86808e5c7d5ecd1e445128e14c239583d62f3"
+    },
+    "The next cutoff should get equal resources because its risk is less visible.": {
+      "file": "audio/73d08b294a3ad526d6e1fe6a6c0534a0d878400af47d449477213cf57bd06d91.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 72350,
+      "sha256": "a07daff5556b02d58599c815ecb12771f61a8625f740b104151a24f09dc03952"
+    },
+    "The later batch can be left unattended as long as its delay is described afterward.": {
+      "file": "audio/2949c21a0693966ae34657ba82ec4ba0f67772f8ffd554dfe2627e3b37c45d27.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 75275,
+      "sha256": "951abc707b643101c8ff0a6975c0ab2a7b34e0c9f1e519f9c8ddf19d15e0c27e"
+    },
+    "“Can live with” tolerates a limited cost. It does not remove the obligation to monitor downstream impact.": {
+      "file": "audio/24afb3bceb66e2f4e1f116a5199577ae721a77ddff626aa36aaa8021379bce2e.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 98263,
+      "sha256": "c85613be4239c65c86df3577e0e76a655084af931a2e746f2e9f7d4b41385395"
+    },
+    "I’ll confirm ownership of the earlier batch and keep visibility on the later lines.": {
+      "file": "audio/3f6e454bd52876a502bffb6883d960f734921f0e0ca8a10f9f47b96c6799b670.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 70260,
+      "sha256": "b4b8574f8f9544a5a896dbd94d82456cf0f4119dac0f57150b841ff794ae359f"
+    },
+    "We’ll prioritize the nearest cutoff while protecting the next departure window.": {
+      "file": "audio/72f0416e7ce4694bbe06b70a2a4bbdaa25d682acc9c139b9ed4827130029233f.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 64826,
+      "sha256": "00cdee312dd38f6f4f3b0f8a11fb01f9debac6ba8fe395c832dfc9b7cdfb82a7"
+    },
+    "work down": {
+      "file": "audio/6ba2ee1d78829320d1e14c588f9bb3b4f68c01cd2bbd2dc0a7b645e3c1e871a0.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 12999,
+      "sha256": "f2ab4b7c684741fcca281d684d31183a30c640a00dc8690a82ed61dddafc26a6"
+    },
+    "Can we work down the earlier backlog steadily while keeping the later lines moving?": {
+      "file": "audio/52a3cf75388991fb95ab9ad90db9f7c36767b868b55a08f42a1af19b9662edd4.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 64408,
+      "sha256": "5b7f58b7c63b83b950832a72bd755f7fd00b4b0f0e22537ce535c8f32da02257"
     }
   }
 }
