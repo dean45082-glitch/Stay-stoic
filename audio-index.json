@@ -34612,6 +34612,34 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 67334,
       "sha256": "eaec37add754a535a6b5684af130ab2546a82e5008539bed49746a83fd09bc74"
+    },
+    "The TUB widget rounds a decimal before applying the alert. What unrounded value is being compared with the trigger, and when is it rounded?": {
+      "file": "audio/47d2c52afc742302925a39a703f24350aeaf8efde386035df844f6999e7206ad.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 117907,
+      "sha256": "de74a58639561acddddc32703f9565d01e1b9a7fc0b24a17c935bb96a0e70094"
+    },
+    "TUB 16% against a 15% trigger, TPH 64 against 65. State both gaps with their correct units.": {
+      "file": "audio/b7c962110ca9f1b74b53cf13b8766436bdeb4f98445efeeda8e215d90f0993c4.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 110384,
+      "sha256": "e42acb6015e35985f1b00c732a249131c855677a2b45476447899724619b2db7"
+    },
+    "Use one percent for TUB and one unit for TPH since both differences are one.": {
+      "file": "audio/daa9fa938d5dfc3caab134ed7a3617b65bc63992cf445dc491fa01c9776dbe2d.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 77783,
+      "sha256": "bbda7f518febcb98aa339a7071d03de9df28b3a447cbe1e3d4e9a7bfe722f07d"
+    },
+    "TUB was one percentage point over its trigger, while TPH was one unit per hour below its threshold. Calling both one percent would change the meaning. I’d also check how the raw TUB value was rounded.": {
+      "file": "audio/64bc7fc5ff03d9348c7736e968b7eb9bfa6b18cc7d2636da05bb25c5bb7a4fab.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 222397,
+      "sha256": "2d2674f3c089cad51e56c596cfad7ec60a18f3c1ecf9dcc2ebbeb267f3eac7ba"
     }
   }
 }
