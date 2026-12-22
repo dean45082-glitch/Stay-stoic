@@ -65967,6 +65967,21 @@
       "modelId": "eleven_flash_v2_5",
       "type": "amazon-glossary",
       "spokenSha256": "99f95104d927e8f851463ad8ab9da5b47c472185475c7b234c0af2f7a589808e"
+    },
+    "d5a97e1bc2a98a75c83f5ee525103530891cddff8c403aadf9cd061773337a3d": {
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 262521,
+      "sha256": "2549da0e5984d5608b9a10f4b3dfc830ce6d655c2ca9a105248dcf491fb53b11",
+      "status": "complete",
+      "batch": "quotes-313-marco",
+      "estimatedCredits": 55,
+      "reported": 55,
+      "day": 0,
+      "module": "stoic-moments",
+      "modelId": "eleven_flash_v2_5",
+      "type": "quotation",
+      "spokenSha256": "d5a97e1bc2a98a75c83f5ee525103530891cddff8c403aadf9cd061773337a3d"
     }
   },
   "batches": {
@@ -66879,10 +66894,11 @@
       "estimated": 1082,
       "hash": "d097f1675b6665e10a4b735826decea600d002234cbaaf69f879d071f180b192",
       "status": "running",
-      "completed": 0,
-      "reserved": 0,
-      "measured": 0,
-      "reported": 0
+      "completed": 1,
+      "reserved": 55,
+      "measured": 1,
+      "reported": 55,
+      "lastDay": 0
     }
   },
   "voices": {

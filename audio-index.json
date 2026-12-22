@@ -39323,6 +39323,13 @@
       "voiceLabel": "Eric",
       "bytes": 45600,
       "sha256": "6faee07a84384eec19f167f625b2415f7eece2c701993461b63372e0f15be1f7"
+    },
+    "But as long as we wander at random, not following any guide except the shouts and discordant clamours of those who invite us to proceed in different directions, our short life will be wasted in useless roamings, even if we labour both day and night to get a good understanding.": {
+      "file": "audio/d5a97e1bc2a98a75c83f5ee525103530891cddff8c403aadf9cd061773337a3d.mp3",
+      "voiceId": "mUuxanxWlTsegWlvG7tz",
+      "voiceLabel": "Marco aurelio variante",
+      "bytes": 262521,
+      "sha256": "2549da0e5984d5608b9a10f4b3dfc830ce6d655c2ca9a105248dcf491fb53b11"
     }
   }
 }
