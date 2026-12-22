@@ -39211,6 +39211,118 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 30136,
       "sha256": "d6b897cd9c3ce8040498da693800c0214ce43c4614605b35d61e2a390da64c98"
+    },
+    "New rollers spaced among retained rollers": {
+      "file": "audio/06be0f1572c2a8fd070ffe45604d5b92c5aab76021ebe3ed8b3b5ab1a8438bff.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 37659,
+      "sha256": "a78852684f1ba330f9565d5e27e6e4e28226ba4f65cdc52ceba46b722443bb77"
+    },
+    "Spare parts available for repair": {
+      "file": "audio/c3f085f5a96d6eb2f6ff00e5ce468c7d97e9cbbb85c13d986f95d46ca739ac33.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 30136,
+      "sha256": "9c613a4269bb4182257bdc18d8fae951c06f24a90857b962523e9291e7dbf53e"
+    },
+    "Device that applies tape to a package": {
+      "file": "audio/b13b2b6e32558d037a126a895925e74fb40728a796175a51ddf22b819f0d977e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 31390,
+      "sha256": "d5fa5f029e7ef9b7bbedc03e1100a26cedc4bc47872271fab5ce4556f4ebd7d6"
+    },
+    "Station list of recognized devices": {
+      "file": "audio/b9b8520b48249b5c0565e078f8740bf5f6e37e2e5d232f984b504bc1452cedd8.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 33897,
+      "sha256": "0b4091c7f10d2515817752fa06cc50e2023fbb5aea494912c4279f23e91d0fcb"
+    },
+    "Status confirmed for the taper": {
+      "file": "audio/e1f5f20e730ff68eaf3b84fe73d82838e4975d664df4ca2a434a7b38c6f5b7ad.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 27210,
+      "sha256": "3812e96184b99392223eb7b4550fc4b8361e71be15ade390ad49803ec863735a"
+    },
+    "Cable found defective by the technician": {
+      "file": "audio/759f75ccde9a4c1f33dc75d31bbf3555145c9a9221cd6a940bddc8cd217cd79b.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 32225,
+      "sha256": "71a214da15c09948724fb73a2298bc1fa9c689cd6a2635fd648e8407e9ae727e"
+    },
+    "Pin in the sorter shoe assembly": {
+      "file": "audio/4c38cbca5f8505b8ac39f142879782a3bef517eeb056bdac277139931e6b88f2.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 25538,
+      "sha256": "0215b319f3aebef5b768647d4d9b6a0ae58ab0f98b0ffe65a88cabde78068f44"
+    },
+    "Section of the sorter carrying surface": {
+      "file": "audio/86bb3283d7ce29c14780d73e6093ff5b7edeac00bf73d80fbccc1106fe35b714.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 37659,
+      "sha256": "0800379d7adbfb6de9d1bc7b157ea8cec4e4a90488ad4ea266be460b46c7bbbe"
+    },
+    "Cap in the sorter shoe assembly": {
+      "file": "audio/6a026f2a7d1a6ea9f74979779a97b0d8149534a98e61a70dd0732047f317ab8a.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 23448,
+      "sha256": "55456f7362af5b37b3b3745590f46a05e8c306bf218883d93982f9deb9085dbf"
+    },
+    "Bearing that moved out of its intended position": {
+      "file": "audio/55b2b3758f5f77dc9245593ec9fea3cd503a28b5fb4a04a3f27df1f74a1e3c85.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 35987,
+      "sha256": "f698d4b9a5d27cab8f002b147af25fab838066072e5d5b35ea6626b3090edf0d"
+    },
+    "Move the sorter in a controlled way during maintenance": {
+      "file": "audio/55561624862bf4591dd6a682b248d396f33b56affd89af1e62ebd9e332429be1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 41003,
+      "sha256": "385f8b70dafed23875793012208a3cf6995d9009df68afec96c263c377542394"
+    },
+    "One complete circuit of the moving assembly": {
+      "file": "audio/ca3dcc33243e0255c790ee72bf3ff53bd0e9a8713b26bee5e229c6ad7644b768.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 35987,
+      "sha256": "85172073a279018f8dd0206d9b41d015ef838c3777445a7fccb5687f64627211"
+    },
+    "Upward-sloping conveyor section": {
+      "file": "audio/0004c5d638ef00947cc95166014bf190a21cb6aaa4009aa8cb16c7b051989520.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 25538,
+      "sha256": "74c712f30b2b6447f6b98a5487dfdff10559abb7e21e40ad8eb6173b165fe762"
+    },
+    "Return of the same fault": {
+      "file": "audio/52f28142298df39ee00611004c2d873220521178c92bc1b3865f15504f8ab39a.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 22612,
+      "sha256": "0dd8130f0a6d96f4c0e356c90c8478e9ca628561dff443d0bb3f6b84555377cc"
+    },
+    "Brief return to operation with the cause still unresolved": {
+      "file": "audio/9b380f2f97ee4df48429e0c942734b8d21377e0c02f6d6d7800484ee54b5e8de.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 55213,
+      "sha256": "ef25189122047ac3599f987fbe0823677faafd34bb2d4ad6af953ee6bf5fcf2a"
+    },
+    "Action used to resume equipment operation after a stop": {
+      "file": "audio/99f95104d927e8f851463ad8ab9da5b47c472185475c7b234c0af2f7a589808e.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 45600,
+      "sha256": "6faee07a84384eec19f167f625b2415f7eece2c701993461b63372e0f15be1f7"
     }
   }
 }
