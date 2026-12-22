@@ -66870,6 +66870,19 @@
           44
         ]
       ]
+    },
+    "quotes-313-marco": {
+      "model": "eleven_flash_v2_5",
+      "batch": "quotes-313-marco",
+      "cap": 1082,
+      "items": 51,
+      "estimated": 1082,
+      "hash": "d097f1675b6665e10a4b735826decea600d002234cbaaf69f879d071f180b192",
+      "status": "running",
+      "completed": 0,
+      "reserved": 0,
+      "measured": 0,
+      "reported": 0
     }
   },
   "voices": {
