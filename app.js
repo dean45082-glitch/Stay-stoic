@@ -778,6 +778,7 @@ function StayStoicApp() {
     setProgress(p);
     await saveJSON("staystoic_progress_v4", p);
   }
+  useEffect(()=>window.resetStayStoicScroll?.(),[view,activeDay,stage]);
   const week = weekForDay(activeDay);
   const examDay = isExamDay(activeDay);
   function openDay(day, isReview) {
@@ -787,7 +788,9 @@ function StayStoicApp() {
       correct: 0,
       wrong: 0
     });
-    setFreeInputs(["", ""]);
+    let draft;
+    try{draft=JSON.parse(localStorage.getItem('staystoic_free_draft_'+day))}catch{}
+    setFreeInputs(Array.isArray(draft?.values)&&draft.values.length===2?draft.values:["",""]);
     const w = weekForDay(day);
     if (isExamDay(day)) {
       const {
@@ -819,7 +822,7 @@ function StayStoicApp() {
         review
       });
       const seedPool = [w.ancla, ...extraSlots.read.map(e => e.phrase)];
-      setFreeSeed(seedPool[Math.floor(Math.random() * seedPool.length)]);
+      setFreeSeed(draft?.seed||seedPool[Math.floor(Math.random() * seedPool.length)]);
       setStage("intro");
     }
     setView("day");
@@ -905,10 +908,10 @@ function StayStoicApp() {
       }
       if (!reviewMode) {
         const newStreak = meta.lastCompletedDay === activeDay - 1 || activeDay === 1 ? meta.streak + 1 : 1;
-        const newCompleted = [...meta.completedDays, activeDay];
+        const newCompleted = [...new Set([...meta.completedDays, activeDay])];
         newMeta = {
           ...newMeta,
-          day: activeDay + 1,
+          day: Math.min(TOTAL_DAYS,activeDay + 1),
           streak: newStreak,
           lastCompletedDay: activeDay,
           completedDays: newCompleted
@@ -945,41 +948,15 @@ function StayStoicApp() {
       }
     }, "Loading…"));
   }
-  return /*#__PURE__*/React.createElement("div", {
-    style: pageStyle
-  }, /*#__PURE__*/React.createElement(Header, {
-    meta: meta,
-    onHome: () => setView("home"),
-    onProgress: () => setView("progress")
-  }), /*#__PURE__*/React.createElement("div", {
-    style: {
-      padding: "20px 18px 40px",
-      maxWidth: 480,
-      margin: "0 auto"
-    }
-  }, view === "home" && /*#__PURE__*/React.createElement(HomeView, {
-    meta: meta,
-    onOpenDay: () => openDay(meta.day, false),
-    onCalendar: () => setView("calendar"),
-    onReset: async () => {
-      const m = defaultMeta();
-      await persistMeta(m);
-      await persistProgress({});
-    }
-  }), view === "calendar" && /*#__PURE__*/React.createElement(CalendarView, {
-    meta: meta,
-    onPick: d => openDay(d, d !== meta.day),
-    onBack: () => setView("home")
-  }), view === "day" && /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "flex-end",
-      marginBottom: 8
-    }
-  }, /*#__PURE__*/React.createElement("button", {
+  return React.createElement(window.StudyNav.Frame, {
+    id:"english",meta,progress,active:activeDay,view,back:()=>setView("home"),go:setView,
+    open:d=>openDay(d,d!==meta.day||meta.completedDays.includes(d)),
+    reset:async()=>{await persistMeta(defaultMeta());await persistProgress({});}
+  }, React.createElement("div",{className:"ss-wrap",key:activeDay},
+  view === "day" && React.createElement("button", {
     onClick: () => bookmarkDay(activeDay),
     style: ghostBtn
-  }, "📍 Set as my current day")), view === "day" && (examDay || stage !== "intro") && window.StoicPrinciple && React.createElement(window.StoicPrinciple,{key:activeDay,day:activeDay,moduleId:"english"}), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
+  }, "📍 Set as my current day"), view === "day" && (examDay || stage !== "intro") && window.StoicPrinciple && React.createElement(window.StoicPrinciple,{key:activeDay,day:activeDay,moduleId:"english"}), view === "day" && !examDay && dayData && /*#__PURE__*/React.createElement(DayFlow, {
     day: activeDay,
     week: week,
     reviewMode: reviewMode,
@@ -989,7 +966,8 @@ function StayStoicApp() {
     onMarkResult: markResult,
     onNextStage: nextStage,
     freeInputs: freeInputs,
-    setFreeInputs: setFreeInputs,
+    setFreeInputs: next=>{const values=typeof next==="function"?next(freeInputs):next;
+      setFreeInputs(values);saveJSON('staystoic_free_draft_'+activeDay,{values,seed:freeSeed});},
     freeSeed: freeSeed
   }), view === "day" && examDay && /*#__PURE__*/React.createElement(ExamBlock, {
     examState: examState,
@@ -1023,341 +1001,6 @@ const pageStyle = {
   background: C.bg,
   fontFamily: sans
 };
-function Header({
-  meta,
-  onHome,
-  onProgress
-}) {
-  return /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      padding: "26px 18px 18px",
-      borderBottom: `1px solid ${C.line}`,
-      background: C.bg
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    onClick: onHome,
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      cursor: "pointer",
-      minWidth: 0
-    }
-  }, /*#__PURE__*/React.createElement("img", {
-    src: "machiavelli.webp",
-    alt: "Niccolò Machiavelli",
-    style: {
-      width: 46,
-      height: 46,
-      borderRadius: "50%",
-      objectFit: "cover",
-      border: `1px solid ${C.bronze}`,
-      flexShrink: 0
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    style: { minWidth: 0 }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      fontFamily: serif,
-      color: C.marble,
-      fontSize: 22,
-      lineHeight: 1.05,
-      letterSpacing: 0.8,
-      whiteSpace: "nowrap"
-    }
-  }, "Stay Stoic"), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marbleDim,
-      fontSize: 12,
-      marginTop: 4
-    }
-  }, "Day ", meta.day, " of ", TOTAL_DAYS))), /*#__PURE__*/React.createElement("button", {
-    onClick: onProgress,
-    style: {
-      ...ghostBtn,
-      padding: "9px 12px",
-      minWidth: 58,
-      justifyContent: "center",
-      color: C.marble
-    }
-  }, /*#__PURE__*/React.createElement(Flame, {
-    size: 17,
-    color: C.bronzeLight
-  }), /*#__PURE__*/React.createElement("span", {
-    style: {
-      color: C.marble,
-      fontSize: 13
-    }
-  }, meta.streak)));
-}
-function HomeView({
-  meta,
-  onOpenDay,
-  onCalendar,
-  onReset
-}) {
-  const w = weekForDay(meta.day);
-  const exam = isExamDay(meta.day);
-  const completedPct = Math.round((meta.completedDays.length / TOTAL_DAYS) * 100);
-
-  const moduleRow = (num, title, subtitle) => /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      padding: "14px 0",
-      borderBottom: num < 4 ? `1px solid ${C.line}` : "none"
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      width: 34,
-      height: 34,
-      borderRadius: "50%",
-      border: `1px solid ${C.bronze}`,
-      color: C.bronzeLight,
-      fontWeight: 800,
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      flexShrink: 0
-    }
-  }, num), /*#__PURE__*/React.createElement("div", {
-    style: { flex: 1, minWidth: 0 }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marble,
-      fontFamily: serif,
-      fontSize: 17,
-      lineHeight: 1.15
-    }
-  }, title), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marbleDim,
-      fontSize: 11.5,
-      lineHeight: 1.45,
-      marginTop: 3
-    }
-  }, subtitle)), /*#__PURE__*/React.createElement(ChevronRight, {
-    size: 16,
-    color: C.bronzeLight
-  }));
-
-  return /*#__PURE__*/React.createElement("div", null,
-  /*#__PURE__*/React.createElement("div", {
-    style: {
-      padding: "8px 2px 14px"
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      justifyContent: "space-between",
-      gap: 12
-    }
-  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marble,
-      fontSize: 14,
-      fontWeight: 700
-    }
-  }, "Day ", meta.day, " of ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marbleDim,
-      fontSize: 11.5,
-      marginTop: 3
-    }
-  }, exam ? "Weekly exam" : "Focus mode")), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.bronzeLight,
-      fontSize: 11.5,
-      fontWeight: 700
-    }
-  }, completedPct, "% complete")), /*#__PURE__*/React.createElement("div", {
-    style: {
-      height: 5,
-      background: C.bgSoft,
-      borderRadius: 999,
-      overflow: "hidden",
-      marginTop: 10
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      height: "100%",
-      width: Math.max(2, completedPct) + "%",
-      background: C.bronze,
-      borderRadius: 999
-    }
-  }))),
-
-  /*#__PURE__*/React.createElement(StoicMomentCard, {
-    day: meta.day
-  }),
-
-  /*#__PURE__*/React.createElement("div", {
-    style: {
-      ...cardStyle,
-      padding: "20px 18px",
-      background: `linear-gradient(135deg, ${C.bgSoft} 0%, ${C.bg} 100%)`
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.bronzeLight,
-      fontSize: 10.5,
-      fontWeight: 800,
-      letterSpacing: 1.1,
-      marginBottom: 7
-    }
-  }, exam ? "EXAM" : "TODAY’S LESSON"), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marble,
-      fontFamily: serif,
-      fontSize: 26,
-      lineHeight: 1.12
-    }
-  }, w.title), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marbleDim,
-      fontSize: 12,
-      lineHeight: 1.55,
-      marginTop: 7
-    }
-  }, exam ? "Test what you practiced this week." : "Learn the pattern, use it, then repeat until it feels natural.")),
-
-  !exam && /*#__PURE__*/React.createElement("div", {
-    style: {
-      ...cardStyle,
-      padding: "0 16px"
-    }
-  }, moduleRow(1, "Model sentences", "Notice how the grammar works in context."), moduleRow(2, "Shadowing", "Listen and repeat in three rounds."), moduleRow(3, "Deep reading", "Read for meaning, then examine the structure."), moduleRow(4, "Audio speed", "Set the pace for all recordings.")),
-
-  /*#__PURE__*/React.createElement("button", {
-    onClick: onOpenDay,
-    style: {
-      ...primaryBtn(exam ? C.terracotta : C.bronze),
-      minHeight: 58,
-      fontFamily: serif,
-      fontSize: 17,
-      fontWeight: 700
-    }
-  }, exam ? "Start weekly exam" : "Continue", " ", /*#__PURE__*/React.createElement(ChevronRight, {
-    size: 18
-  })),
-
-  /*#__PURE__*/React.createElement("button", {
-    onClick: onCalendar,
-    style: {
-      ...ghostBtn,
-      width: "100%",
-      justifyContent: "center",
-      marginTop: 10,
-      padding: "12px"
-    }
-  }, /*#__PURE__*/React.createElement(Calendar, {
-    size: 14
-  }), " Calendar"),
-
-  /*#__PURE__*/React.createElement("div", {
-    style: {
-      textAlign: "center",
-      color: C.marbleDim,
-      fontSize: 10,
-      letterSpacing: 1.4,
-      marginTop: 22,
-      paddingBottom: 6
-    }
-  }, "DISCIPLINE TODAY · MORE FREEDOM TOMORROW"),
-
-  /*#__PURE__*/React.createElement("button", {
-    onClick: onReset,
-    style: {
-      ...ghostBtn,
-      marginTop: 10
-    }
-  }, /*#__PURE__*/React.createElement(RotateCcw, {
-    size: 13
-  }), " Reset progress"));
-}
-function CalendarView({
-  meta,
-  onPick,
-  onBack
-}) {
-  return /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("button", {
-    onClick: onBack,
-    style: ghostBtn
-  }, /*#__PURE__*/React.createElement(ChevronLeft, {
-    size: 14
-  }), " Back"), /*#__PURE__*/React.createElement("div", {
-    style: {
-      fontFamily: serif,
-      color: C.marble,
-      fontSize: 20,
-      margin: "14px 0 4px"
-    }
-  }, "Day 1 · ", TOTAL_DAYS), /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.marbleDim,
-      fontSize: 12,
-      marginBottom: 16
-    }
-  }, "Green marks completed days. Bronze marks today. Tap any day to practice."), WEEKS.map(w => /*#__PURE__*/React.createElement("div", {
-    key: w.id,
-    style: {
-      marginBottom: 16
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      color: C.bronzeLight,
-      fontSize: 11.5,
-      marginBottom: 6,
-      letterSpacing: 0.5
-    }
-  }, "WEEK ", w.id, " · ", w.title.toUpperCase()), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: "flex",
-      flexWrap: "wrap",
-      gap: 6
-    }
-  }, Array.from({
-    length: w.range[1] - w.range[0] + 1
-  }, (_, i) => w.range[0] + i).map(d => {
-    const done = meta.completedDays.includes(d);
-    const isCurrent = d === meta.day;
-    let bg = C.bgSoft,
-      border = C.line,
-      color = C.marbleDim;
-    if (done) {
-      bg = C.verdigris;
-      border = C.verdigris;
-      color = C.marble;
-    }
-    if (isCurrent) {
-      bg = C.bronze;
-      border = C.bronzeLight;
-      color = C.marble;
-    }
-    return /*#__PURE__*/React.createElement("div", {
-      key: d,
-      onClick: () => onPick(d),
-      style: {
-        width: 34,
-        height: 34,
-        borderRadius: 4,
-        background: bg,
-        border: `1px solid ${border}`,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        cursor: "pointer",
-        fontSize: 11,
-        color
-      }
-    }, d);
-  })))));
-}
 function Row({
   label,
   value

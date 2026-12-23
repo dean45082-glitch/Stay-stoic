@@ -1396,32 +1396,35 @@
         h('span',{'aria-hidden':true},active?'■':'▶'),action),
       state==='failed'&&h('span',{role:'status',className:'stoic-moment-reference'},en?'Audio unavailable. Try again.':'Audio no disponible. Inténtalo de nuevo.'));
   }
-  function QuoteFace({item}){
-    const h=w.React.createElement;
-    const [language,setLanguage]=w.React.useState('en');
-    const [reflected,setReflected]=w.React.useState(false);
-    const [touched,setTouched]=w.React.useState(false);
-    const en=language==='en', body=reflected?readings[item.related]:item;
-    const author=names[language][body.author];
-    const audio=h(QuoteListen,{text:body.en,en,reflected,key:language+':'+reflected});
-    const title=reflected?(en?'Reflection':'Reflexión'):stoics.includes(item.author)?(en?'Stoic moment':'Momento estoico'):(en?'Classical reading':'Lectura clásica');
-    return h('article',{className:'stoic-moment',lang:language,'data-quote-author':item.author,'data-portrait-author':body.author},
+  w.QuotePlayer=QuoteListen;
+  w.QuoteOnly=Passage;
+  function QuoteFace({item,moduleId,day}){
+    const {createElement:h,useState}=w.React;
+    const [language,setLanguage]=useState('en'),[expanded,expand]=useState(false),[turned,turn]=useState(false);
+    const en=language==='en',related=readings[item.related];
+    const title=stoics.includes(item.author)?(en?'Stoic moment':'Momento estoico'):(en?'Classical reading':'Lectura clásica');
+    function content(body,companion){
+      return h(w.React.Fragment,null,
+        h('div',{className:companion?'reading-label quote-line':'quote-line'},
+          h('div',{className:'stoic-moment-heading'},companion?(en?'Companion passage':'Lectura relacionada'):title),
+          !companion&&w.StudyNav&&h(w.StudyNav.Star,{id:moduleId,day,quote:item.en,es:!en}),
+          h(QuoteListen,{text:body.en,en,reflected:companion,key:language+':'+companion})),
+        h(body.adapt?'p':'blockquote',{className:'reading-text',lang:language},body.adapt?body[language]:'“'+body[language]+'”'),
+        h('div',{className:'stoic-moment-author'},names[language][body.author]),
+        h('div',{className:'stoic-moment-reference'},source(body,language)));
+    }
+    const portrait=expanded?related:item;
+    return h('article',{className:'stoic-moment',lang:language,'data-quote-author':item.author,'data-portrait-author':portrait.author},
       h('div',{className:'stoic-moment-copy'},
-        h('div',{'aria-live':'polite','aria-atomic':true},
-          h('div',{key:language+reflected,className:touched?'stoic-flip-face':undefined},
-            h('div',{className:'quote-line'},h('div',{className:'stoic-moment-heading'},title),!reflected&&audio),
-            reflected&&h('div',{className:'reading-exercise'},item.practice[language]),
-            reflected&&h('div',{className:'reading-label quote-line'},h('span',null,en?'Companion passage':'Lectura relacionada'),audio),
-            h(body.adapt?'p':'blockquote',{className:'reading-text',lang:language},body.adapt?body[language]:'“'+body[language]+'”'),
-            h('div',{className:'stoic-moment-author'},author),
-            h('div',{className:'stoic-moment-reference'},source(body,language))
-          )),
-        h('div',{className:'reading-actions'},
-          h('button',{type:'button',className:'stoic-flip-button','aria-pressed':reflected,onClick:()=>{setTouched(true);setReflected(v=>!v)}},reflected?(en?'↻ Passage':'↻ Cita'):(en?'↻ Reflection':'↻ Reflexión')),
-          h('button',{type:'button',className:'stoic-flip-button',lang:en?'es':'en',onClick:()=>{setTouched(true);setLanguage(en?'es':'en')}},en?'Español':'English')
-        )),
-      h('img',{src:portraits[body.author],alt:(en?'Bust of ':'Busto de ')+author,className:'stoic-moment-bust'})
-    );
+       h('div',{'aria-live':'polite','aria-atomic':true},
+        h('div',{key:language,className:turned?'stoic-flip-face':undefined},
+           content(item,false),
+           expanded&&h('div',{className:'ss-passage'},h('div',{className:'reading-exercise'},item.practice[language]),content(related,true)))),
+       h('div',{className:'reading-actions'},
+         h('button',{type:'button',className:'stoic-flip-button','aria-expanded':expanded,onClick:()=>expand(v=>!v)},
+           expanded?(en?'↻ Passage':'↻ Cita'):(en?'↻ Reflection':'↻ Reflexión')),
+         h('button',{type:'button',className:'stoic-flip-button',lang:en?'es':'en',onClick:()=>{turn(true);setLanguage(en?'es':'en')}},en?'Español':'English'))),
+      h('img',{src:portraits[portrait.author],alt:(en?'Bust of ':'Busto de ')+names[language][portrait.author],className:'stoic-moment-bust'}));
   }
 
   w.PathReading = key => {
@@ -1441,9 +1444,9 @@
     const defaultPortrait = modules[moduleId];
     if(moduleId==='peak'){
       const peakIndex=(Math.max(1,Number(day)||1)-1)%bank.caesar.length;
-      return w.React.createElement(QuoteFace,{key:'peak:'+day,item:asEntry('caesar',bank.caesar[peakIndex]),defaultPortrait,peakIndex});
+      return w.React.createElement(QuoteFace,{day,moduleId,key:'peak:'+day,item:asEntry('caesar',bank.caesar[peakIndex]),defaultPortrait,peakIndex});
     }
     const index = ((Math.max(1,Number(day)||1)-1)+defaultPortrait.start)%queue.length;
-    return w.React.createElement(QuoteFace,{key:moduleId+':'+day,item:queue[index],defaultPortrait});
+    return w.React.createElement(QuoteFace,{day,moduleId,key:moduleId+':'+day,item:queue[index],defaultPortrait});
   };
 })(window);

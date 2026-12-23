@@ -186,6 +186,93 @@
     .stoic-moment .stoic-moment-bust { width: min(28%, 95px); right: -3px; bottom: 0; }
     .reading-actions .stoic-flip-button { padding-inline: 8px; }
   }
+
+.ss-campus,.ss-stack{display:flex;flex:1;min-height:0;min-width:0;color:#f3e9d7;font:16px/1.48 system-ui,sans-serif}
+.ss-stack{flex-direction:column}
+.ss-campus [hidden]{display:none!important}
+.ss-scroll{padding:0;scroll-padding:10px 0 24px;scrollbar-color:#68563e #1c1b18}
+.ss-wrap,.ss-today{max-width:620px;margin:auto}
+.ss-wrap{padding:18px 16px 38px}
+.ss-hero{background:linear-gradient(125deg,#30291f,#100f0c 80%);position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid #53462f;padding:24px 37% 24px 20px;min-height:167px;display:flex;flex-direction:column;justify-content:center}
+.ss-hero img{position:absolute;right:0;top:0;width:43%;height:100%;object-fit:cover;object-position:50% 22%;mask-image:linear-gradient(90deg,transparent,#000 36%);z-index:-1}
+.ss-hero .ss-pair{width:24%;right:-4%;object-position:48% 22%}
+.ss-hero:has(.ss-pair) img:first-child{right:9%;width:36%}
+.ss-hero h1,.ss-title,.ss-block h3,.ss-calendar-pick strong{margin:8px 0 12px;font:400 clamp(26px,5vw,33px)/1.1 Georgia,serif;letter-spacing:-.016em;text-wrap:balance}
+.ss-block h3,.ss-calendar-pick strong{font-size:24px}
+.ss-title{margin:10px 0 16px}
+.ss-kicker,.ss-meta{font-weight:650;color:#e3c18a;font-size:14px;line-height:1.45}
+.ss-kicker{text-transform:uppercase;letter-spacing:.105em;font-size:12px}
+.ss-meta{color:#e4d9c4;font-weight:500}
+.ss-hero progress{height:5px;width:100%;max-width:255px;border:0;margin-top:9px;border-radius:5px;overflow:hidden;background:#4d4437;accent-color:#e3bb78}
+.ss-hero progress::-webkit-progress-bar{background:#4d4437}
+.ss-hero progress::-webkit-progress-value{background:#dcba7e}
+.ss-note{white-space:pre-line;line-height:1.55;color:#d3c9b6;margin:9px 0 14px}
+.ss-block,.ss-calendar-pick{padding:16px;background:#26241f;border:1px solid #443e33;border-radius:15px;margin:0 0 14px;overflow-wrap:anywhere}
+.ss-block summary{color:#e8c889;cursor:pointer;min-height:30px;padding-block:4px}
+.ss-focus{background:linear-gradient(125deg,#302b22,#23221f);border-color:#564934}
+.ss-focus .ss-row{margin:-9px -6px -4px 0}
+.ss-row,.ss-context{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ss-context{padding:10px 16px 0}
+.ss-link,.ss-star,.ss-primary,.ss-button,.ss-tab,.ss-day,.ss-course,.ss-search{appearance:none;min-height:44px;font:600 15px/1.35 system-ui,sans-serif;color:#e7c892;background:none;border:none}
+.ss-link{padding:6px 8px 6px 0;text-align:left}
+.ss-link:before{content:'‹';font-size:20px;margin-right:8px}
+.ss-primary,.ss-button,.ss-search{width:100%;padding:13px 15px;border:1px solid #544938;border-radius:11px;margin:8px 0;background:#29261f;display:block;text-align:left}
+.ss-primary{background:#d8b579;color:#211b12;text-align:center;font-weight:720;margin:14px 0 0;min-height:50px}
+.ss-button:hover,.ss-day:hover,.ss-course:hover,.ss-star:hover{background:#3b3429}
+.ss-primary:hover{background:#e8c98d}
+.ss-search{color:#f7eddd;font-size:16px}
+.ss-fav{margin-bottom:28px}
+.ss-fav svg{vertical-align:middle;margin-right:7px}
+.ss-star{min-width:44px;display:inline-grid;place-items:center;border-radius:50%;padding:3px}
+.ss-star[aria-pressed=true]{color:#f0c168;background:#48391f}
+.ss-tabs{flex:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#201e19;border-top:1px solid #524430;padding:0 max(0px,calc((100% - 620px)/2)) var(--system-bottom);box-shadow:0 -6px 18px #0002}
+.ss-tab{position:relative;display:grid;gap:3px;justify-items:center;align-content:center;padding:7px 0 9px;color:#beb5a5;min-height:64px;font-size:14px}
+.ss-tab[aria-current]{color:#f5d197;background:linear-gradient(#dcb96f12,transparent)}
+.ss-tab[aria-current]:before{content:'';position:absolute;inset:0 26% auto;height:2px;background:#e3bc78}
+.ss-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.ss-day{position:relative;min-width:0;padding:5px 0;border-radius:9px;color:#e7decd;border:1px solid #4a453d;background:#26241f}
+.ss-day.checked{color:#e4dbc8}.ss-day.latest{background:#345247;color:#e2f4eb;border-color:#628976}.ss-day.latest[aria-pressed=true]{box-shadow:inset 0 0 0 3px #588470}
+.ss-day small,.ss-day i{position:absolute;top:0;right:2px;font-size:10px;font-style:normal}
+.ss-day i{right:auto;left:2px;color:#f2c374}
+.ss-day.current{border-color:#d7b571}
+.ss-day[aria-pressed=true]{background:#dbb777;color:#201d17}
+.ss-day[aria-pressed=true] i{color:#513719}
+.ss-calendar-pick{position:sticky;top:0;z-index:2;box-shadow:0 6px 16px #1118;padding:12px 14px}
+.ss-calendar-pick strong{font-size:19px;display:block;margin:6px 0}
+.ss-calendar-pick .ss-primary{margin-top:8px;min-height:44px;padding:10px}
+.ss-rail{display:none}
+.ss-campus :focus-visible{outline:2px solid #eed198;outline-offset:-2px}
+.ss-campus .stoic-moment-copy{width:100%;padding:17px}
+.ss-campus .stoic-moment-heading{font-size:12px}
+.ss-campus .stoic-moment .reading-text{font:italic 19px/1.48 Georgia,serif}
+.ss-campus .stoic-moment-reference,.ss-campus .stoic-moment-author{font-size:13px;max-width:72%}
+.ss-campus .stoic-moment-bust{width:min(26%,114px);right:0;bottom:0;opacity:.88}
+.ss-campus .reading-actions{max-width:75%;align-items:center}
+.ss-campus .stoic-flip-button{font-size:14px;margin-top:0}
+.ss-campus .reading-actions{margin-top:12px}
+.ss-campus .reading-exercise{border-top:1px solid #594b35;padding-top:13px;font-size:16px}
+.ss-campus .stoic-moment .quote-line{gap:4px}
+.ss-campus .ss-passage{clear:both;padding-top:12px}
+.app-frame .module-return{font-size:14px}
+.ss-campus .path-scope .mini{margin-bottom:12px}.ss-today .path-scope>.flex{margin-bottom:12px}.ss-campus .ss-context+.ss-wrap{padding-top:8px}.ss-today .path-scope .hero{margin-top:12px}
+@media(prefers-reduced-motion:no-preference){
+.stoic-flip-face,.path-scope .flipped{animation:ss-turn .37s cubic-bezier(.22,.78,.29,1)}
+@keyframes ss-turn{from{transform:perspective(1050px) rotateY(-89deg);opacity:.1}to{transform:perspective(1050px) rotateY(0);opacity:1}}
+}
+@media(min-width:900px){
+ .ss-rail{display:block;flex:0 0 clamp(258px,25vw,325px);padding:28px 14px;overflow:auto;background:#191814;border-right:1px solid #443b2d}
+ .ss-rail .ss-kicker{margin:0 0 16px 10px}
+ .ss-course{display:flex;gap:13px;align-items:center;text-align:left;width:100%;padding:13px 9px;color:#e8ddcb;border:1px solid transparent;border-radius:12px;font:18px/1.25 Georgia,serif;margin-bottom:6px}
+ .ss-course img{border-radius:50%;width:48px;height:48px;object-fit:cover;object-position:50% 20%;border:1px solid #4e4434}
+ .ss-course small{display:block;font:13px/1.3 system-ui,sans-serif;color:#c3b7a3;margin-top:4px}
+ .ss-course[aria-current]{background:#322c22;border-color:#74603f;color:#f2d097}
+ .module-banner>div{max-width:1080px!important}
+ .ss-today{padding-top:18px}
+ .ss-hero{border-radius:16px}
+ .ss-hero img{width:33%}
+}
+@media(max-height:500px){.ss-calendar-pick{position:static}.ss-tab{min-height:48px;padding:4px 0}}
+
 </style>
 </head>
 <body>
@@ -193,15 +280,15 @@
 
 <script src="vendor/react.production.min.js"></script>
 <script src="vendor/react-dom.production.min.js"></script>
-<script src="data1.js?v=situations314"></script>
-<script src="data2.js?v=situations314"></script>
-<script src="audio-index.js?v=situations314"></script>
-<script src="audio-player.js?v=situations314"></script>
-<script src="writing-coach.js?v=situations314"></script>
-<script src="stoic-moments.js?v=situations314"></script>
-<script src="stoic-path-data.js?v=situations314"></script>
-<script src="stoic-path.js?v=situations314"></script>
-<script src="c1-data.js?v=situations314"></script>
+<script src="data1.js?v=nav315"></script>
+<script src="data2.js?v=nav315"></script>
+<script src="audio-index.js?v=nav315"></script>
+<script src="audio-player.js?v=nav315"></script>
+<script src="writing-coach.js?v=nav315"></script>
+<script src="stoic-moments.js?v=nav315"></script>
+<script src="stoic-path-data.js?v=nav315"></script>
+<script src="stoic-path.js?v=nav315"></script>
+<script src="c1-data.js?v=nav315"></script>
 <script src="amazon-data-part1.js"></script>
 <script src="amazon-data-part2.js"></script>
 <script src="amazon-data-part3.js"></script>
@@ -221,13 +308,14 @@
 <script src="amazon-data-part17.js"></script>
 <script src="amazon-data-part18.js"></script>
 <script src="amazon-data.js"></script>
-<script src="amazon-module.js?v=situations314"></script>
-<script src="peak-data.js?v=situations314"></script>
-<script src="peak-module.js?v=situations314"></script>
-<script src="assessment.js?v=situations314"></script>
-<script src="grade-panel.js?v=situations314"></script>
-<script src="modules.js?v=situations314"></script>
-<script src="app.js?v=situations314"></script>
+<script src="amazon-module.js?v=nav315"></script>
+<script src="peak-data.js?v=nav315"></script>
+<script src="peak-module.js?v=nav315"></script>
+<script src="assessment.js?v=nav315"></script>
+<script src="grade-panel.js?v=nav315"></script>
+<script src="navigation.js?v=nav315"></script>
+<script src="modules.js?v=nav315"></script>
+<script src="app.js?v=nav315"></script>
 
 <script>
 if (location.protocol !== "file:" && "serviceWorker" in navigator) {

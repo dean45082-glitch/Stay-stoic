@@ -391,6 +391,13 @@
   function Lesson({lesson,complete,completed,pressure,setPressure}) {
     const [rate,setRate]=useState(1);
     const exercises=buildExercises(lesson);
+    const [,refresh]=useState(0);
+    useEffect(()=>{
+      const update=id=>{if(id==='peak')refresh(v=>v+1)};
+      w.StoicGrades.listeners.add(update);return ()=>w.StoicGrades.listeners.delete(update);
+    },[]);
+    const checks=w.StoicGrades.read('peak').days[lesson.day]?.completed||{};
+    const next=titles.findIndex((_,i)=>!checks[i]);
     return h(w.React.Fragment,null,
       h('p',{style:{color:C.bronzeLight}},'Day '+lesson.day+' · '+lesson.stage),
       h('h1',{style:{fontFamily:serif,fontWeight:400,lineHeight:1.12,marginTop:0}},lesson.title),
@@ -408,10 +415,13 @@
             h('option',{value:1},'1× natural'),h('option',{value:1.15},'1.15×'),
             lesson.day>=51 && h('option',{value:1.3},'1.30×')))),
       h('nav',{'aria-label':'Lesson exercises',style:{...card,...row}},
+        !completed&&next>=0&&h('button',{type:'button',className:'ss-primary',onClick:()=>{
+          w.StoicAudio?.stop();document.getElementById('peak-exercise-'+next)?.scrollIntoView({block:'start'});
+        }},'Next unchecked · '+titles[next]),
         titles.map((title,index)=>h('button',{key:title,type:'button',style:ghost,onClick:()=>{
           w.StoicAudio?.stop();
           document.getElementById('peak-exercise-'+index)?.scrollIntoView({block:'start'});
-        }},(index+1)+'. '+title))),
+        }},(checks[index]||completed?'✓ ':'')+(index+1)+'. '+title))),
       exercises.map((exercise,index)=>h(Exercise,{key:index+':'+pressure,
         focusId:'peak-exercise-'+index,lesson,index,exercise,pressure,rate,completed})),
       h(w.StoicGrades.Gate,{key:lesson.day,course:'peak',day:lesson.day,done:completed,complete})
@@ -466,6 +476,8 @@
       update({...meta,day:next.day,completedDays});
       setScreen('home');
     }
+    if(w.StudyNav)return h(w.StudyNav.Frame,{id:'peak',meta,view:screen,active:day,open:openDay,back:()=>setScreen('home'),extra:h(PeakOffline)},
+      screen==='lesson'&&h('div',{className:'ss-wrap'},h(Lesson,{key:selected.day,lesson:selected,complete,completed:meta.completedDays.includes(selected.day),pressure,setPressure:value=>{setPressure(value);write(pressureKey,value)}})));
     return h('div',{lang:'en',style:{minHeight:'100vh',background:C.bg,color:C.marble,fontFamily:sans}},
       h('div',{style:{maxWidth:520,margin:'0 auto',padding:'22px 18px 42px'}},
         screen!=='home' && h('div',{style:{marginBottom:16}},button('Peak Season home',()=>setScreen('home'))),

@@ -453,168 +453,6 @@
     }, '🔊');
   }
 
-  function C1Home({ meta, onOpenDay, onCalendar }) {
-    const total = w.C1_COURSE?.totalDays || 69;
-    const lesson = w.C1_COURSE?.days?.[Math.max(0, Math.min(total - 1, meta.day - 1))];
-    const done = meta.completedDays?.length || 0;
-    const value = pct(done, total);
-    return h('div', null,
-      h('div', {
-        style: {
-          display: 'flex',
-          alignItems: 'center',
-          gap: 13,
-          marginBottom: 16
-        }
-      },
-        h('img', {
-          src: 'epictetus.webp',
-          alt: "Epictetus",
-          style: {
-            width: 54,
-            height: 54,
-            borderRadius: '50%',
-            objectFit: 'cover',
-            border: '1px solid ' + COLORS.bronze
-          }
-        }),
-        h('div', null,
-          h('div', {
-            style: {
-              fontFamily: serif,
-              color: COLORS.marble,
-              fontSize: 25
-            }
-          }, 'My Way to C1'),
-          h('div', {
-            style: {
-              color: COLORS.marbleDim,
-              fontSize: 11,
-              marginTop: 3
-            }
-          }, "Day " + meta.day + " of " + total + ' · ' + value + "% complete")
-        )
-      ),
-      h(ProgressLine, { value }),
-      h('div', { style: { height: 14 } }),
-      h(C1Moment, { day: meta.day }),
-      h('div', { style: card },
-        h('div', {
-          style: {
-            color: COLORS.bronzeLight,
-            fontSize: 10,
-            fontWeight: 800,
-            letterSpacing: 1.1,
-            marginBottom: 7
-          }
-        }, "TODAY’S LESSON"),
-        h('div', {
-          style: {
-            color: COLORS.marble,
-            fontFamily: serif,
-            fontSize: 25,
-            lineHeight: 1.15
-          }
-        }, lesson?.title || 'My Way to C1'),
-        h('div', {
-          style: {
-            color: COLORS.marbleDim,
-            fontSize: 12,
-            lineHeight: 1.55,
-            marginTop: 8
-          }
-        }, lesson?.focus || "Advanced English")
-      ),
-      h('div', { style: { ...card, padding: '0 16px' } },
-        ["Today’s focus", "Model sentences", "Shadowing · 3 rounds", "Deep reading", "Speaking challenge", "Audio speed"].map((x, i) =>
-          h('div', {
-            key: x,
-            style: {
-              padding: '13px 0',
-              borderBottom: i < 5 ? '1px solid ' + COLORS.line : 'none',
-              color: COLORS.marble,
-              fontSize: 13
-            }
-          }, (i + 1) + '. ' + x)
-        )
-      ),
-      h(w.StoicGrades.Status,{course:'c1',day:meta.day,completed:meta.completedDays}),
-      h('button', { onClick: onOpenDay, style: primary(COLORS.bronze) }, meta.completedDays?.includes(meta.day) ? "Review day " + meta.day : "Continue"),
-      h('button', {
-        onClick: onCalendar,
-        style: { ...ghost, width: '100%', marginTop: 10 }
-      }, "▦ Calendar")
-    );
-  }
-
-  function C1Calendar({ meta, onPick }) {
-    const total = w.C1_COURSE?.totalDays || 69;
-    const latest = meta.lastMarkedDay ?? meta.lastCompletedDay ?? 0;
-    const weeks = [];
-    for (let start = 1; start <= total; start += 7) {
-      const end = Math.min(total, start + 6);
-      weeks.push([start, end]);
-    }
-    return h('div', null,
-      h('div', {
-        style: {
-          color: COLORS.marble,
-          fontFamily: serif,
-          fontSize: 25,
-          marginBottom: 6
-        }
-      }, "Calendar · My Way to C1"),
-      h('div', {
-        style: {
-          color: COLORS.marbleDim,
-          fontSize: 12,
-          lineHeight: 1.5,
-          marginBottom: 18
-        }
-      }, "✓ Green marks your last saved day. Bronze marks the current day. Review any day at any time."),
-      weeks.map((range, wi) => h('div', {
-        key: wi,
-        style: { marginBottom: 18 }
-      },
-        h('div', {
-          style: {
-            color: COLORS.bronzeLight,
-            fontSize: 11,
-            letterSpacing: .6,
-            marginBottom: 7
-          }
-        }, "BLOCK " + (wi + 1) + " · DAYS " + range[0] + '–' + range[1]),
-        h('div', {
-          style: {
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: 7
-          }
-        },
-          Array.from({ length: range[1] - range[0] + 1 }, (_, i) => range[0] + i).map(d => {
-            const last = d === latest;
-            const current = meta.day === d;
-            return h('button', {
-              key: d,
-              onClick: () => onPick(d),
-              'aria-label': last ? `Day ${d}, last saved` : `Day ${d}`,
-              style: {
-                width: 38,
-                height: 38,
-                borderRadius: 7,
-                border: '1px solid ' + (last ? COLORS.verdigris : current ? COLORS.bronzeLight : COLORS.line),
-                background: last ? COLORS.verdigris : current ? COLORS.bronze : COLORS.bgSoft,
-                color: last || current ? COLORS.marble : COLORS.marbleDim,
-                fontSize: 12,
-                cursor: 'pointer'
-              }
-            }, last ? `${d} ✓` : d);
-          })
-        )
-      ))
-    );
-  }
-
   function WorkingCard({ lesson }) {
     const wkg = lesson.working || {};
     const block = (label, text) => h('div', {
@@ -1038,48 +876,8 @@
       setView('home');
     };
 
-    return h('div', {
-      style: {
-        minHeight: '100vh',
-        background: COLORS.bg,
-        color: COLORS.marble,
-        fontFamily: sans
-      }
-    },
-      h('div', {
-        style: {
-          maxWidth: 520,
-          margin: '0 auto',
-          padding: '22px 18px 42px'
-        }
-      },
-        view === 'home' && h(C1Home, {
-          meta,
-          onOpenDay: () => openDay(meta.day),
-          onCalendar: () => setView('calendar')
-        }),
-        view === 'calendar' && h(React.Fragment, null,
-          h('button', {
-            onClick: () => setView('home'),
-            style: { ...ghost, marginBottom: 16 }
-          }, "‹ Back"),
-          h(C1Calendar, { meta, onPick: openDay })
-        ),
-        view === 'day' && h(React.Fragment, null,
-          h('button', {
-            onClick: () => setView('home'),
-            style: { ...ghost, marginBottom: 16 }
-          }, "‹ C1 home"),
-          h(C1Lesson, {
-            lesson,
-            meta,
-            progress,
-            onSaveDraft: saveDraft,
-            onComplete: complete
-          })
-        )
-      )
-    );
+    return h(w.StudyNav.Frame,{id:'c1',meta,view,active:activeDay,open:openDay,back:()=>setView('home')},
+      view==='day'&&h('div',{className:'ss-wrap'},h(C1Lesson,{key:activeDay,lesson,meta,progress,onSaveDraft:saveDraft,onComplete:complete})));
   }
 
   w.resetStayStoicScroll = () => {
@@ -1108,12 +906,10 @@
           setModuleId(null);
         }
       }),
-      h('main', { id:'module-scroll', className:'module-content' },
-        !moduleId ? h(ModuleHub, { onSelect:setModuleId }) :
-          Module ? h(Module) : h('div', {
-            style:{ color:COLORS.marble, padding:24, fontFamily:sans }
-          }, "Loading " + titles[moduleId] + '…')
-      ),
+      !moduleId ? h('main',{id:'module-scroll',className:'module-content'},h(ModuleHub,{onSelect:setModuleId})) :
+        !w.StudyNav ? h('main',{id:'module-scroll',className:'module-content'},h(Module)) : h('div',{className:'ss-campus'},
+          h(w.StudyNav.Rail,{id:moduleId,pick:setModuleId}),
+          h(Module,{key:moduleId})),
       w.StoicBridge && h(w.StoicBridge,{key:moduleId})
     );
   }

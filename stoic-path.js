@@ -136,10 +136,14 @@ function Passage({day,lang,sound}){
  const l=override||lang,t=t32[l],v=w.PathReading(qkeys[day-1]),c=concept(day)[l],es=l==='es';
  const gloss=day===32?t.gloss:(c[2]+' '+days[day-1][l][17]);
  return h('section',{className:'sheet hero',lang:l},h('div',{className:'flipped',key:l+back,'aria-live':'polite'},bust(v.portrait,v.names[l]),label(back?t.reflect:'02 · '+t.index[1]),
- back?p(gloss,'lead'):h('blockquote',{className:'book'},(es?'«':'“')+v[l]+(es?'»':'”')),
- !back&&h('div',{className:'eyebrow'},v.names[l]),!back&&p(day===32?t.book+' · '+t.credit:v.refs[l],'quiet')),
- flex(!back&&sound,btn('↻ '+(back?t.hide:t.reflect),()=>setBack(!back),'slim'),toggle(l,()=>change(other(l)))));
+ h('blockquote',{className:'book'},(es?'«':'“')+v[l]+(es?'»':'”')),
+ h('div',{className:'eyebrow'},v.names[l]),p(day===32?t.book+' · '+t.credit:v.refs[l],'quiet'),back&&p(gloss,'lead')),
+ flex(sound,w.StudyNav&&h(w.StudyNav.Star,{id:'path',day,quote:v.en,es}),btn('↻ '+(back?t.hide:t.reflect),()=>setBack(!back),'slim'),toggle(l,()=>change(other(l)))));
 }
+w.PathFavorite=function PathFavorite({day}){
+ const reader=useAudio(day,'en');
+ return h('div',{className:'path-scope'},h(Passage,{day,lang:'en',sound:reader.single(1)}));
+};
 function Bridge(){
  const [trip,set]=state(null);const top=ref(null);
  effect(()=>{function visit(e){
@@ -156,9 +160,9 @@ function Bridge(){
    const {main,y,button}=trip,header=main.previousElementSibling;
    function pop(){set(null)}
    w.addEventListener('popstate',pop);w.dispatchEvent(new Event('stoic-pause'));
-   [main,header].forEach(el=>el?.setAttribute('inert',''));
+   [main,header,document.querySelector?.('.ss-tabs'),document.querySelector?.('.ss-rail'),document.querySelector?.('.app-frame>.module-banner')].forEach(el=>el?.setAttribute('inert',''));
    top.current?.focus({preventScroll:true});
-   return()=>{w.removeEventListener('popstate',pop);[main,header].forEach(el=>el?.removeAttribute('inert'));
+   return()=>{w.removeEventListener('popstate',pop);[main,header,document.querySelector?.('.ss-tabs'),document.querySelector?.('.ss-rail'),document.querySelector?.('.app-frame>.module-banner')].forEach(el=>el?.removeAttribute('inert'));
       w.dispatchEvent(new Event('stoic-resume'));main.scrollTop=y;if(button.isConnected)button.focus({preventScroll:true})};
  },[trip]);
  if(!trip)return null;
@@ -236,7 +240,7 @@ function Path({visit,close,caption}){
  }
  const bookMark=btn(meta.stars.includes(d)?text('★ Saved','★ Guardado'):text('☆ Save','☆ Guardar'),()=>star(d),'slim alt',{'aria-pressed':meta.stars.includes(d)});
  function heading(){
-  return ends(visit?label('The Stoic & The Prince'):btn(text('‹ Path home','‹ Inicio'),()=>go('home'),'slim alt'),flex(screen==='lesson'&&bookMark,toggle(l,()=>setLang(other(l)))));
+  return ends(visit?label('The Stoic & The Prince'):w.StudyNav?label(day(d)):btn(text('‹ Path home','‹ Inicio'),()=>go('home'),'slim alt'),flex(screen==='lesson'&&bookMark,toggle(l,()=>setLang(other(l)))));
  }
  function home(){
   const n=meta.day,now=days[n-1][l];
@@ -300,10 +304,16 @@ function Path({visit,close,caption}){
    ends(part>0?btn('‹ '+t.prev,()=>move(part-1),'alt'):small(t.step+' 1 / 5'),part<4&&btn(t.next[part]+' ›',()=>move(part+1),'primary')),
    visit&&btn('‹ '+caption,close,'alt block'));
  }
- return h('div',{className:'path-scope path-main',lang:l},
+ const body=h('div',{className:'path-scope path-main',lang:l},
    warn&&h('div',{className:'notice warning',role:'alert'},text('Device storage is unavailable. Keep a copy of your answers before leaving.','El almacenamiento no está disponible. Guarda tus respuestas antes de salir.')),
    screen!=='home'&&h('div',{className:'pinned'},heading()),
    screen==='home'?home():screen==='lesson'?lesson():screen==='prince'?royals():screen==='library'?library():screen==='calendar'?h(F,null,title(text('All 60 days','Los 60 días')), ...blocks.map(([a,b,s,r])=>h('section',{className:'sheet',key:a},label(a+'–'+b+' · '+(en?s:r)),...days.slice(a-1,b).map(x=>link(x.day))))):screen==='journal'?journal():box(title(text('Favorites','Favoritos')),meta.stars.length?meta.stars.map(n=>link(n)):p(text('Use ☆ Save in any lesson to keep it here.','Usa ☆ Guardar en una lección para conservarla aquí.'))));
+ if(visit||!w.StudyNav)return body;
+ return h(w.StudyNav.Frame,{id:'path',lang:l,finished:justDone,view:screen,active:d,meta,open:n=>open(n,n===meta.day?meta.part||0:0),go,back:()=>go('home'),
+   extra:h('div',{className:'path-scope'},flex(toggle(l,()=>setLang(other(l))),btn(sourceTitle(l)+' · 26',()=>go('prince'),'alt'),btn(text('My journal','Mi diario'),()=>go('journal'),'alt')),
+     h(Passage,{day:meta.day,lang:l,key:meta.day+l,sound:h(w.QuotePlayer,{text:w.PathReading(qkeys[meta.day-1]).en,en})}),
+     h(Offline,{l}),box(label(text('Your practice','Tu práctica')),p(text('Read in English or Spanish. Explore a choice, practice it during the day, then return tonight. Weekly reviews and the final review require 75%.','Lee en inglés o español. Explora una decisión, practícala durante el día y vuelve por la noche. La revisión semanal y la final exigen un 75 %.')),
+     small(text('Progress and notes are saved on this device. Writing is optional. Use the AI button only for a draft you want to share.','El progreso y las notas se guardan en este dispositivo. Escribir es opcional. Usa el botón de IA solo para un texto que quieras compartir.'))))},body);
 }
 w.StoicPath=Path;
 w.StoicBridge=Bridge;
