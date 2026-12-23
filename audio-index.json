@@ -39820,6 +39820,76 @@
       "voiceLabel": "Roger",
       "bytes": 405881,
       "sha256": "408a2d8593bc07f5a86c2e76a6e9e09787aa87b36dbcc093566b5f7bb85cbef3"
+    },
+    "The recovered account describes requesting or coordinating an additional wall when PPW was high and workload exceeded available wall staffing. The user coordinated the opening in response to the workload and staffing situation. The account does not establish a universal PPW threshold for opening a wall. Communication should confirm staffing and readiness before describing the additional capacity as available.": {
+      "file": "audio/b1e8c484392a2ee34f3228fddeb352f165062794bad5f08d5f63443ff2b4b3c4.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 372026,
+      "sha256": "55a9667310f6194637add42401e0c7ebde333f99711dd231f0041dc9ade6d742"
+    },
+    "The P-slip printer was not working. The recovered account describes checking connections and obstructions, restarting the unit and exchanging it at the printer hub when unresolved. Replacing a printer does not establish that every required station configuration has been verified. The associate could be moved while the faulty unit was exchanged; gift-wrap configuration was relevant where applicable.": {
+      "file": "audio/535fc22d2604a4dca6b70c71fa7dbbf02e5030b0589834ffae75ccbaa991b27a.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 363667,
+      "sha256": "cb8d02a30fc93ad48df37a95e42aee808b6999ef5ff310aa79f7031ec9a27650"
+    },
+    "The hand scanner at a Pack station was not working. The recovered account describes cable and USB checks, followed by disabling the affected station in SCC and submitting an IT ticket if unresolved. Relocating the packer preserved access to work but did not establish that the original scanner was fixed. The packer was moved to another available station while the faulty station awaited support.": {
+      "file": "audio/5170c417350d98af05182565e26b982ba95fa18f0e489479cbbd337512bc59a8.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 305153,
+      "sha256": "1f8d00cd29a5b89aac93c4efb73f63450c46549226cb8c3f21687f8e0a741d3a"
+    },
+    "The pick-to-light display module was not working at the rebin wall. The account describes connection and maintenance-function checks, followed by escalation to RME. A display that does not respond does not, by itself, establish which internal component has failed. Incoming trays were downstacked during the interruption, then upstacked as the team supported recovery at the middle finger.": {
+      "file": "audio/e316a1a1b81ce6907477f5588e2b58ff162b9d52f62d451ce210b3fd7593ba35.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 354054,
+      "sha256": "d8a6a0bb05434d93320ded33018f039cfc587be706ec8a76058ada853dfc19e4"
+    },
+    "The recovered account describes low PPW and an absence of Pick totes. The user took associates off stations for a safety-training working huddle while PPW stabilized. The huddle account does not specify an exact training script or numerical return-to-work trigger. An update should explain the reason for the huddle and identify what must be checked before communicating a return.": {
+      "file": "audio/bfb8e25328b6ed1c83f664271d16e074d5cf32ebbd8ad10504b836eabef9e067.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 356980,
+      "sha256": "2484e92fbb3135be0c02c6dee5908b58b400869249ff94c9ce73ccbfb99862c9"
+    },
+    "When a pack station froze and stopped responding, I rebooted it. In most cases, this restored the station and allowed the associate to resume work. If the reboot did not resolve the issue, I closed the station, submitted an IT ticket describing the problem, and moved the associate to another station. The affected station remained unavailable until IT resolved the fault.": {
+      "file": "audio/b77544d6ce7246a38647009ddfb114e02ebd7f468d69efd097f2a43eb7355aa3.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 366593,
+      "sha256": "b0eb5df9173cbb87044e4ffc3f7258a385193b4402faaa2b0f939366a3278ef8"
+    },
+    "A button on the rebin wall was not working. The recovered account describes connection and maintenance-function checks and escalation to RME. A successful connection check alone would not establish that the button had resumed its function. Incoming trays were downstacked during the stop, then upstacked and returned to recirc while the team recovered the backlog.": {
+      "file": "audio/71d38b5b378e36601ab56e1f27358d8b67d54a7b978f2c6f74fab59100d88e73.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 333992,
+      "sha256": "4bc80d1cd84469cfca6ade10e216b01debb38dc0a21ef6605cc195d1f8413c59"
+    },
+    "A gift-wrap station required two printers to be configured. The recovered account describes using the mouse and the left and right setup codes to configure the two printers. Physical connection and correct output assignment are separate aspects of the setup. The setup was checked after configuration; exact codes are not supplied and must not be invented.": {
+      "file": "audio/7aaabf873aa2f5c4c4181f8af6006086b9f81b8bb5465f58c2b030746514ff51.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 329394,
+      "sha256": "1e1f4a69b274a6f2f9032ab676742d01bb011de4f964588baf4fa598ace430d9"
+    },
+    "The tote scanner at induct stopped working. The recovered account describes power, cable and USB checks, escalation to RME, and temporary use of the hand scanner. The availability of a working hand scanner did not mean the primary scanner had been repaired. When repair required a stop, incoming trays were downstacked to limit recirc and accumulation.": {
+      "file": "audio/efe0602cd9f6c8e078c28217ebedd9f864ea6c56b69b41e036c06ad7e02130f4.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 275060,
+      "sha256": "a3b1cdcbf69553678e044a9f7cb23eb6724efa317f740c2834a7baa1b4bf1a56"
+    },
+    "A long range motor fault took the sorter offline. RME traced the fault to a broken shoe pin on slat 349, with a fractured shoe cap and displaced bearing. The team recovered the parts, found no damage at Divert 17, replaced the shoe cap and reinstalled the panels. The sorter was jogged through one full revolution before returning to operation.": {
+      "file": "audio/f8e31ac8e1d92be6a5f911c00635a5cf84c67c6fd379f92b048f4ae8af67f61c.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 304317,
+      "sha256": "80f2a851e818644013edf43539398b14007b731205de84f04426a5ee48cee11e"
     }
   }
 }
