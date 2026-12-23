@@ -39680,6 +39680,13 @@
       "voiceLabel": "Marco aurelio variante",
       "bytes": 21776,
       "sha256": "aa5d38e22415a6bbb1e5d2f30129834337e8b45d84dbd9acfb9c5a2a906e5430"
+    },
+    "When the automatic tray-release system malfunctioned, trays could leave the station while the item was still on them. This also created a quality risk. If the associate pressed the destination chute button as though the item had been placed there, the placement was confirmed even though the item had actually left on the tray. That could result in a missing item. Manual operation prevented the premature release because the tray would only leave when the associate pressed the release button. This allowed the associate to remove and place the item before releasing the tray. I submitted a ticket to RME because the electrical connections were inside an enclosure that I was not authorized to work on. When RME needed the station stopped, I downstacked incoming trays. Once the repair was complete, I upstacked the trays, returned them to the recirc line, and supported the other two associates from the middle finger.": {
+      "file": "audio/44e7597ac690b470c67ecd2eaebb4ed1ab77f8389ec85be9839df4c3c30575d1.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 794583,
+      "sha256": "0b820c5e3bf90dc947d9f4d5c68a394b7775671504191d15b8264dd8cf05f854"
     }
   }
 }
