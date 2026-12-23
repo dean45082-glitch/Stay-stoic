@@ -1,0 +1,54 @@
+name: Amazon original situation Flash remainder
+on:
+  push:
+    branches: [stay-314-situations-marco]
+    paths: ['scripts/original314-fill.cjs', '.github/workflows/original314-once.yml']
+permissions:
+  contents: write
+concurrency:
+  group: stay-stoic-audio-generation
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.repository == 'dean45082-glitch/Stay-stoic' && github.ref == 'refs/heads/stay-314-situations-marco' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: audio-assets
+          path: audio-store
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify coverage, previous files and spending ceiling
+        run: |
+          git -C audio-store config user.name 'github-actions[bot]'
+          git -C audio-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          node scripts/original314-fill.cjs audio-store
+      - name: Fill Amazon original situations using primary account only
+        env:
+          XI_PRIMARY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: node scripts/original314-fill.cjs audio-store --live
+      - name: Collect Amazon original situation recordings
+        if: always()
+        run: |
+          node - <<'NODE'
+          const fs=require('fs'),dir='audio-store/',batch='situations-314-marco';
+          const ledger=JSON.parse(fs.readFileSync(dir+'ledger.json'));
+          if(!ledger.batches[batch])process.exit(0);
+          fs.mkdirSync('delta/audio',{recursive:true});
+          for(const [id,r] of Object.entries(ledger.entries)) if(r.batch===batch&&r.status==='complete')fs.copyFileSync(dir+'audio/'+id+'.mp3','delta/audio/'+id+'.mp3');
+          for(const file of ['audio-index.js','audio-index.json'])fs.copyFileSync(dir+file,'delta/'+file);
+          fs.writeFileSync('delta/report.json',JSON.stringify(ledger.batches[batch]));
+          NODE
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Situations-314
+          path: delta
+          if-no-files-found: warn
