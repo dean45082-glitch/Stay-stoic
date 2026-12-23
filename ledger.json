@@ -67332,6 +67332,96 @@
       "modelId": "eleven_flash_v2_5",
       "type": "amazon-original",
       "spokenSha256": "c81d5e429eb236dd6672937e3ea0358b17b035897beb426409c19bd3ab7a556b"
+    },
+    "68beabf0ec091b2336e23bb144ac60a6603c4fa6b48d4ea606567c2e98f6b3e1": {
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 194812,
+      "sha256": "cd295ddd47955440f41b2d0a8f0050c95e0b48ec82e46e7493fa209ca98e9a42",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 41,
+      "reported": 41,
+      "day": 41,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "68beabf0ec091b2336e23bb144ac60a6603c4fa6b48d4ea606567c2e98f6b3e1"
+    },
+    "3a9a124dfe5987663f956743ee468f46b8e3de071a65fc513dce4550f004413b": {
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 167644,
+      "sha256": "5603adfbb137fc2c976de42e5f909f631e3b6de218a32b037939a862ce04290f",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 39,
+      "reported": 39,
+      "day": 61,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "3a9a124dfe5987663f956743ee468f46b8e3de071a65fc513dce4550f004413b"
+    },
+    "aa0b60903dba67d757dca1955b78108f33f85b671c25717226aae0a75cf1c393": {
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 165972,
+      "sha256": "710d07f01fad1b97f2ef978f5f53cd5418b43a004106a9b0dd4c1cac5fb44351",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 38,
+      "reported": 38,
+      "day": 34,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "aa0b60903dba67d757dca1955b78108f33f85b671c25717226aae0a75cf1c393"
+    },
+    "1f9e5f62b8e7848e5a417fe05c813cca2d823a13129a7e9e6e027bae234a874a": {
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 152598,
+      "sha256": "4b987f7d7494968e1c839d3a78d6e6b75bdaa984057c2cf9f065fef5fbe74146",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 38,
+      "reported": 38,
+      "day": 34,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "1f9e5f62b8e7848e5a417fe05c813cca2d823a13129a7e9e6e027bae234a874a"
+    },
+    "d30e9126fc49e085d71d76da0dfe453c052eba900735ef36ad21f2acf130dc2f": {
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 158031,
+      "sha256": "fabfb252ba0ef250e47a741e4c2ac354380c4643886caab19769b31a754dc0e8",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 37,
+      "reported": 37,
+      "day": 16,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "d30e9126fc49e085d71d76da0dfe453c052eba900735ef36ad21f2acf130dc2f"
+    },
+    "9d977bb47ba0440ac62edb6ce2239cec33d61e66ed4d3d99ea85f1811eb34d2e": {
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 111638,
+      "sha256": "00ae3f4f4f2ff92164f21777b077b112e2e539124f4f0fef524c79fc789e2bee",
+      "status": "complete",
+      "batch": "situations-314-marco",
+      "estimatedCredits": 29,
+      "reported": 29,
+      "day": 21,
+      "module": 3,
+      "modelId": "eleven_flash_v2_5",
+      "type": "amazon-original",
+      "spokenSha256": "9d977bb47ba0440ac62edb6ce2239cec33d61e66ed4d3d99ea85f1811eb34d2e"
     }
   },
   "batches": {
@@ -68267,12 +68357,38 @@
       "items": 46,
       "estimated": 3812,
       "hash": "d495deef2e97624878d4689f9e95250b9da3d8162f2c52f72a04858b70a65773",
-      "status": "running",
-      "completed": 40,
-      "reserved": 3590,
-      "measured": 40,
-      "reported": 3590,
-      "lastDay": 47
+      "status": "complete",
+      "completed": 46,
+      "reserved": 3812,
+      "measured": 46,
+      "reported": 3812,
+      "lastDay": 21,
+      "voices": [
+        [
+          "NY sofisticado",
+          7
+        ],
+        [
+          "New york last",
+          8
+        ],
+        [
+          "Chris",
+          8
+        ],
+        [
+          "Roger",
+          8
+        ],
+        [
+          "Eric",
+          8
+        ],
+        [
+          "Liam",
+          7
+        ]
+      ]
     }
   },
   "voices": {

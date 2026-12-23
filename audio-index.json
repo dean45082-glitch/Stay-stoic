@@ -39960,6 +39960,48 @@
       "voiceLabel": "Chris",
       "bytes": 182273,
       "sha256": "2122b3e8c0734c722b251bc9da1566f9c681513e151df8d27c1b0a7eaf9dfcab"
+    },
+    "I spoke with the AA to explain the proper process for amnesty items, specifically when to scan in floor mode and when to scan in station mode. We reviewed the processes together, and everything is clear now.": {
+      "file": "audio/68beabf0ec091b2336e23bb144ac60a6603c4fa6b48d4ea606567c2e98f6b3e1.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 194812,
+      "sha256": "cd295ddd47955440f41b2d0a8f0050c95e0b48ec82e46e7493fa209ca98e9a42"
+    },
+    "The taper had lost its connection. The ticket was filed under printer connectivity. IT found a damaged cable, replaced it and confirmed that the taper showed as active in the station's device list.": {
+      "file": "audio/3a9a124dfe5987663f956743ee468f46b8e3de071a65fc513dce4550f004413b.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 167644,
+      "sha256": "5603adfbb137fc2c976de42e5f909f631e3b6de218a32b037939a862ce04290f"
+    },
+    "The tray number and login information were visible, but the chute display was missing. The work order records a missing bay display component. RME replaced it and completed the work order.": {
+      "file": "audio/aa0b60903dba67d757dca1955b78108f33f85b671c25717226aae0a75cf1c393.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 165972,
+      "sha256": "710d07f01fad1b97f2ef978f5f53cd5418b43a004106a9b0dd4c1cac5fb44351"
+    },
+    "I spoke with the AA and asked if he remembered anything about that incident. He explained the situation to me, and after explaining the process to him, I reminded him of the standard work.": {
+      "file": "audio/1f9e5f62b8e7848e5a417fe05c813cca2d823a13129a7e9e6e027bae234a874a.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 152598,
+      "sha256": "4b987f7d7494968e1c839d3a78d6e6b75bdaa984057c2cf9f065fef5fbe74146"
+    },
+    "The rebin buttons were failing to light up. The work order was completed. The available closing codes refer to missing hardware or components. The exact part and repair are unspecified.": {
+      "file": "audio/d30e9126fc49e085d71d76da0dfe453c052eba900735ef36ad21f2acf130dc2f.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 158031,
+      "sha256": "fabfb252ba0ef250e47a741e4c2ac354380c4643886caab19769b31a754dc0e8"
+    },
+    "The P-slip printer was failing to produce a printout. IT rebooted the station and ran a successful test print in RSES. The ticket was resolved.": {
+      "file": "audio/9d977bb47ba0440ac62edb6ce2239cec33d61e66ed4d3d99ea85f1811eb34d2e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 111638,
+      "sha256": "00ae3f4f4f2ff92164f21777b077b112e2e539124f4f0fef524c79fc789e2bee"
     }
   }
 }
