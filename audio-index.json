@@ -39694,6 +39694,62 @@
       "voiceLabel": "New york last",
       "bytes": 635758,
       "sha256": "b58e173e0dc0e07cb4dd9ef2c5c1a78424dc3cbb8f02d06ee53e7c0834259a56"
+    },
+    "When the hand scanner at induct stopped working, I first checked its cable and USB connection. If reconnecting it did not resolve the problem, I submitted a ticket to RME for inspection or replacement. The hand scanner was normally used for smaller barcodes that the main scanner, or Cognex scanner, could not read. While the hand scanner was unavailable, the inductor continued using the main scanner for items it could read. For an item that could not be scanned, the inductor used the “Unscannable” option on the keyboard and sent the item through the unscannable process. This provided a temporary way to handle those exceptions while waiting for the hand scanner to be restored. If the station had to stop during the repair, I downstacked incoming trays to manage recirc.": {
+      "file": "audio/fbda001e057f1fc54367f6736732dac9a64b7294f7becd64ed73a148b62b3f74.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 750697,
+      "sha256": "ea896266c11758e3b3cdd5428bebaabd3783f319935cf141ccc8ff2d90e56d35"
+    },
+    "I spoke with the AA about reported missing items during induct. I asked if they remembered anything about those incidents. They explained that: they do not remember having any issues with the station or items // their station had equipment issues // they received several totes with missing items // they received several totes with missing items and might have dropped some After that, I reviewed the standard work with them, ensuring they maintain the one-piece flow by hand to avoid switcharoos, processing one item at a time without forcing the trays, and activating an Andon if they fail. Do not advance to the next tote until you see the green screen 'Tote is empty', making sure to check its four corners beforehand.": {
+      "file": "audio/7c644bedafc86bf3478a905d81cba1fa455769bd9ae7aa329a9fad5a057c69cf.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 728545,
+      "sha256": "f39df52a0507c5cef3b4f44fe1fdf898fdadb7b4cb4ebbe584f20494582828ff"
+    },
+    "I spoke with the AA about multiple missing items they reported. I asked if they remembered anything about those incidents. They explained that: they followed the proper process step-by-step, but the items were still not found // they checked with the rebin operator and searched the wall, but did not check problem solve // they did not follow the standard process After that, I reviewed the correct standard work process with them: the packer must first search the chute up, down, left, and right; then check the overage and problem solve totes; next, ask the rebin operator; and finally, go to problem solve. I reminded them that bypassing these steps means skipping the standard work.": {
+      "file": "audio/9106aa56df1da39eb909984e44a3666790d6f173f1aa17d3499a25d34475ab59.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 642446,
+      "sha256": "195dde3a5b214bb4a1a2fd9aad876e5ba15bf097291c5ac5ca2302a12bca3355"
+    },
+    "The photo eye on Line 3 of the tray sorter was misaligned with its prismatic reflector, bringing that line to a complete stop. I contacted RME because correcting the alignment was outside my authorization. While waiting for them to arrive, I downstacked incoming trays to prevent additional recirc and keep the disruption from developing into gridlock. Once RME resolved the issue, I upstacked the trays and helped at the middle finger alongside the other two rebin associates. Together, we worked through the accumulated trays and restored regular flow. Although I could not repair the fault myself, I managed its operational impact and supported the recovery.": {
+      "file": "audio/7d9f1f6011723df0a54e04bc091dc37089f7dae7e5f9353ddddc6e040ca1bdcd.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 634087,
+      "sha256": "18e10b98d76505890a6b57c60e140e525730e3e413f952ebed7173bbe25e68fb"
+    },
+    "Trays coming from the rebin station’s recirc line kept jamming at the merge, disrupting flow and causing trays to accumulate. I could not determine the exact mechanical cause, and working on that equipment was outside my role. I therefore escalated the issue to RME rather than attempting a mechanical repair myself. While the affected flow was stopped, I managed incoming trays through downstacking to limit further recirc. After the issue was resolved, I upstacked the trays, returned them to the recirc line, and helped at the middle finger to recover the backlog. ⏳ PENDING TECHNICAL DETAILS: The mechanical cause and the specific repair remain unconfirmed.": {
+      "file": "audio/251c55586f97d123e9a7f6658dcae5fea22f55c11de12a566c1d973c48f86c35.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 666270,
+      "sha256": "c2d7cceac69bad32373356331d92853fc8d5528a97bfcabeed262c57d8bbb91a"
+    },
+    "A dead roller on a rebin line could bring the affected line to a complete stop. I contacted RME immediately because repairing the roller was outside my role. In the incidents I described, a jam pole could help move a stalled tray temporarily, but this was cumbersome and did not resolve the underlying equipment fault. While the line was stopped, I downstacked incoming trays to limit recirc and prevent further accumulation. Once RME restored the line, I upstacked the trays, returned them to the recirc line, and helped the rebin associates work through the backlog.": {
+      "file": "audio/21df621a0acb1cd6d50482b7ff21e6989bd634d6dcfc89fdc7c3ac63e4b399dc.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 559272,
+      "sha256": "5277c01547f3c4804ca044ea132d47ad2724780d2951529ac361b8d79558aae8"
+    },
+    "When trays started getting stuck at the guide rail before reaching the inductor, I contacted RME and coordinated a suitable time for maintenance. During the most recent occurrence, RME scheduled the repair for the break. By the time we returned, the issue had been resolved and the line was operating again. If the problem prevents the line from operating, I close the affected line, arrange a sort-out, and open another line so work can continue. ⏳ PENDING TECHNICAL DETAILS: The specific adjustment or repair performed by RME has not yet been confirmed.": {
+      "file": "audio/5703a0197b8288f182f6726badd669af14bd19a0b0fcb914098609ee7ad08036.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 549241,
+      "sha256": "7271810859903dd76c09543763cbe331c20cb5bd9e9242eff04e6caecada024b"
+    },
+    "A low-voltage issue affected the rebin stations and prevented associates from signing in or signing out normally. I closed the affected wall, completed whatever sign-out actions were still possible, and opened another station so work could continue elsewhere. The electrical fault was outside my role and required technical support. At the time of my update, the issue had remained unresolved for two days. My responsibility was to manage the operational impact while the technical team worked toward a resolution.": {
+      "file": "audio/cf49287718bbbb0823f9701d4080f40dec944cebb968f578f25924f72b6a3b55.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 499504,
+      "sha256": "093a7d254a5e89974d28809d3f07dd88a4c27cef27fa8f547739c90d2dfa84e6"
     }
   }
 }
