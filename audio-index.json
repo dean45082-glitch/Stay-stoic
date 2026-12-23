@@ -39750,6 +39750,76 @@
       "voiceLabel": "Chris",
       "bytes": 499504,
       "sha256": "093a7d254a5e89974d28809d3f07dd88a4c27cef27fa8f547739c90d2dfa84e6"
+    },
+    "Flow may contact me to request associates for another department or process path, such as Stow, Ship Dock, ICQA, Pick, AFE2, or Singles. I coordinate the labor move, identify associates who can support the destination process, and communicate where they need to report. I also consider how the move will affect the area they are leaving so that we can support the receiving department while maintaining an appropriate staffing level in our own operation. “Ship Dock” is the confirmed department name.": {
+      "file": "audio/17365ed785cfe1555d3e18d0c2f4b7c8650f5f6e402d1feb36e004d6f9687c61.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 384565,
+      "sha256": "9ad61e533a5d652541b9d353cd35fff5ced9c9d1ab28551edc6eb4fb272b0b88"
+    },
+    "The automatic tray-release function was not working, leaving release dependent on manual operation. The recovered account describes an RME ticket and manual button-controlled release while technical support addressed the fault. This case concerns failure to release automatically, unlike the separate case in which a tray leaves prematurely. When RME needed the station stopped, incoming trays were downstacked; after repair, trays returned to recirc and recovery was supported.": {
+      "file": "audio/a862b32c96bc8503bcc3bd8b9db9ccdea291288e433e0a829845dc2bfb0d6b3d.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 433466,
+      "sha256": "cd7d2a1b7fa946878b8ab6c99726c5fc9a5224af40eb43bdbc9c4a816f994b52"
+    },
+    "A connection issue involving the end caps or wiring harness interrupted the rebin wall. The account describes testing the connection, disconnecting and reconnecting the end caps, and escalating unresolved issues to RME. The reported connection problem identifies the affected area without establishing an unverified internal electrical cause. Incoming trays were managed during the repair, then returned to recirc while the team worked through the accumulation.": {
+      "file": "audio/ff632fd0384d376fdda0549174c91aab15bcaa61057aa65f07887070f7cab778.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 446005,
+      "sha256": "5ba23a4992c7ec631b7b2b28d27fb7283ee99d478de0e130f6e921f5d0cf873c"
+    },
+    "The Pack label printer was not working. The recovered account describes checking connections and obstructions, restarting the printer, and arranging a replacement through the printer hub or Problem Solve resources if needed. A label-printing failure and a station-wide failure are different claims; only the observed failure should be reported. Where necessary, the associate was moved while a replacement was arranged and the original fault was addressed.": {
+      "file": "audio/8181815ac651964852208427fb8b9025066b5d0ce38c08cd89ea8086e0085a64.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 416330,
+      "sha256": "0c7afd4efbdc4b34712c384585718675c8cea43162f389252b6b420ff48e4549"
+    },
+    "The recovered account describes an affected line reaching an AGL or gridlock condition. The user described moving trays away from the affected line to nearby lines or a temporary holding area during recovery. Relocating accumulated trays addresses the disruption without establishing the technical cause of the gridlock. The exact operating thresholds and technical cause were not supplied; practice must focus on communicating the known recovery actions.": {
+      "file": "audio/f14ce253a5b4980b2c15969e2ff2b23620fd309e8d820f8d36a00544b3443f07.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 436392,
+      "sha256": "83830eceb42eadaf78e27ac38820a1d987a1f5aa3445978a5f970a0e2486907d"
+    },
+    "When a dead roller stopped totes from moving along the tote takeaway, the affected line came to a halt. I contacted RME to inspect and repair the equipment. In the incidents I described, a jam pole could help move a stalled tote temporarily, but this was cumbersome and was not a lasting solution. My role was to communicate the disruption and support the operation while RME addressed the fault. The mechanical repair remained their responsibility.": {
+      "file": "audio/d786446474d91f52e072472538724dfc88b4a42a62d00369428be5e3704fbd7e.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 448513,
+      "sha256": "8a5700c232a12882dbfe12afe804897eba2897cd3202663d5d4642bccf3b8cd2"
+    },
+    "A pin pad, MAASK login or badge-reader issue prevented normal access to the station. The account describes checking cable and USB connections; unresolved cases led to disabling the station in SCC and submitting an IT ticket. Moving the associate restored their access to work without resolving the original station fault. The associate was moved to another station while the affected station remained unavailable until IT resolved the issue.": {
+      "file": "audio/0851739e2012b2619f215d84f45f45f1dccbf666f8a83a94c7efec98c915281e.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 365757,
+      "sha256": "555a44bcaf1de0eaf9c21fcf804263d859c91e57d0358dbcd90e98b7e40351ce"
+    },
+    "The recovered account describes investigating the source of recirc and the station involved. The user traced where the recirc was coming from and took action corresponding to the finding. The available summary does not establish the exact causal finding or the specific corrective action for every occurrence. A useful update separates the observed recirc, the identified location and any cause that still needs confirmation.": {
+      "file": "audio/124f5a9fa582450bce3d0630c73c67441aee2f64fbff38b1f7118444a3b85441.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 377878,
+      "sha256": "496ad239e14c315e466d74172b3415eddefc035569a7951757759e31b8ce2b87"
+    },
+    "The recovered account describes requesting or coordinating a wall closure when PPW was low. The user concentrated work and coordinated reassignment as part of the closure. Closing a wall changes capacity and staffing allocation; it does not by itself establish that demand has disappeared. The exact PPW threshold and completion criteria were not supplied, so the update should distinguish proposed and completed moves.": {
+      "file": "audio/9bb876e8249fa071408cb43b0621c50081c9ef784587ec189db78e3072b4626f.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 405463,
+      "sha256": "6ab477a05183ce232e07e7a618065cae41aede4a308d931bd998be14adc04089"
+    },
+    "A rebin finger stopped working, interrupting the affected flow. The account describes connection checks and a maintenance test, followed by escalation to RME when further support was needed. The initial checks did not replace the technical work required to restore the finger. During the interruption, incoming trays were downstacked; after recovery, they were upstacked and support was provided at the middle finger.": {
+      "file": "audio/a5aee9aa47c16bc9cea6aee95dbad0b37ca3716c845978e08b987b826bd56f21.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 405881,
+      "sha256": "408a2d8593bc07f5a86c2e76a6e9e09787aa87b36dbcc093566b5f7bb85cbef3"
     }
   }
 }
