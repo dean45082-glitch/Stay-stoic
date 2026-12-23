@@ -39687,6 +39687,13 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 794583,
       "sha256": "0b820c5e3bf90dc947d9f4d5c68a394b7775671504191d15b8264dd8cf05f854"
+    },
+    "I spoke with the AA about reported missing items during rebin. I asked if they remembered anything about those incidents and if the packers had approached them to ask about the articles and whether they subsequently sent them to problem solve. They explained that: the packers did approach them and they sent the items to problem solve // no AAs approached them regarding the items // only one packer asked them about an article // they had issues with their station After that, I reviewed the correct standard work process with them: to comply with standard work, you must monitor the SYNC every 15 minutes and not exceed three blinking lights. In case of tray jams, pushing is strictly prohibited, and you must pull a representative Andon, finishing the current item before pressing a flashing light, and finally organizing everything in library style.": {
+      "file": "audio/ee1a571629a895a52620f378553c5939ecd620e15d4de1c364c9dc22abbb2fe0.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 635758,
+      "sha256": "b58e173e0dc0e07cb4dd9ef2c5c1a78424dc3cbb8f02d06ee53e7c0834259a56"
     }
   }
 }
