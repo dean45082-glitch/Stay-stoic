@@ -39890,6 +39890,76 @@
       "voiceLabel": "NY sofisticado",
       "bytes": 304317,
       "sha256": "80f2a851e818644013edf43539398b14007b731205de84f04426a5ee48cee11e"
+    },
+    "The station keyboard was not working. The recovered account describes disabling the station, submitting an IT ticket and moving the associate to another station. The associate’s relocation did not establish that the keyboard had been repaired. The affected station remained unavailable until the keyboard issue was resolved.": {
+      "file": "audio/9eaeff048bf64ca09ce804a2a1f940d395475002aec1aff0a99245bbcd4dd831.mp3",
+      "voiceId": "cjVigY5qzO86Huf0OWal",
+      "voiceLabel": "Eric",
+      "bytes": 261267,
+      "sha256": "3e32593ec3fdf754b7832023fcac1e4bfeb704256584da2b2749234dc7590f33"
+    },
+    "Trays were catching just before the scan zone. RME documented a mechanical alignment issue. Clearance between the tray guard and bed rail was approximately three-quarters of an inch. RME adjusted the rail to approximately two inches of clearance and completed the work order. The figures describe this intervention.": {
+      "file": "audio/6787fdcb4408e0197f0b4262e3bbd953432e546cb6ddbf4ce53977046d2b12dd.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 260431,
+      "sha256": "0cb43d96891537d95fb06cc20ed2c8dbbdafbdf4371090a10450795bbadd7d5c"
+    },
+    "I talked to the AA about the packages that were rejected by the system because the box size used was larger than recommended. They told me that the item was bigger than what the box allowed to fit, and I mentioned to him to follow the recommendation chart on the printer. I also reminded him of the standard work.": {
+      "file": "audio/ec737a3e6058d87b03da37cfc960596802afaf405391a3a346799883595c5d57.mp3",
+      "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+      "voiceLabel": "Roger",
+      "bytes": 272134,
+      "sha256": "b65079fd71babd05dea3ac84e44edcb8665a6d51a387fb408ebadfb65a4c912e"
+    },
+    "Trays repeatedly jammed at the discharge end of the DTW gravity roller section on the way into the wall. RME found dirty and worn bearings. The technician replaced three rollers, staggered the new rollers with the old ones and tested the section. Limited stock left further replacements pending.": {
+      "file": "audio/21aa964fe787932eff49434578f7de07dc6ccfaa108460a56e0e5ac1e97101e6.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 276732,
+      "sha256": "065706db4340abd5ede144e5358f525f7fff97f970be5ab33363f9ebd106a830"
+    },
+    "The rubber belt had trouble moving trays up to the middle finger, causing intermittent jams. The available ticket synopsis is out of date and references a newer comment. Belt wear, slippage and tension are possibilities mentioned in the synopsis. The cause and repair remain pending.": {
+      "file": "audio/6aa2dd19dd18d4b825935c9d67b8950f0f567c80e79886cb65c4f47ac0cd28db.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 211530,
+      "sha256": "3d586a73ba137f82d8123f0c927c6bb2d5b829bcc45248a25a267b0d26f9d15d"
+    },
+    "The rebin buttons were unusable and the station had connection problems. The work order records an electrical fault involving a dedicated cord, cable or connector. RME followed lockout/tagout procedures, replaced damaged parts and returned the equipment to normal operation.": {
+      "file": "audio/c17038d73f5d4b539056dc611e750116e4127f684e5275bee3257f25c7f33542.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 263357,
+      "sha256": "584506562350ef34ddfdd80ecaf84626d6030c7e472100e148b47f12da68887e"
+    },
+    "Trays struggled to climb the inclines after leaving the rebin fingers. Resets temporarily restored movement, but the jams kept returning. The available synopsis is out of date. The root cause, repair and final status remain pending in the supplied record.": {
+      "file": "audio/976e479dbff99f872d8bea656998bfdc40ad3208a1e6c9ed33d6e4bf9bb2e413.mp3",
+      "voiceId": "TX3LPaxmHKxFdv7VOQHJ",
+      "voiceLabel": "Liam",
+      "bytes": 244131,
+      "sha256": "dcd1ae117e6f67a44b8258b2d3c88e29abdba2f474a62224ab91bb6375622e6e"
+    },
+    "The station was unable to sign in normally and had a low-voltage issue. RME attributed the low voltage to a damaged end cap. After replacement, voltage stabilized at a level sufficient for the scanners and bay displays. The work order was completed.": {
+      "file": "audio/de259b6a8ea15434e1d7464edbdb61c9ffc98413d4fef6ddabe0b573a23bdde8.mp3",
+      "voiceId": "r7GZ5En4CdSStWRjBtqn",
+      "voiceLabel": "New york last",
+      "bytes": 182273,
+      "sha256": "cce540b105185bdf203568cad368f498ef6a963bc83896e1cc42ed6174ff899c"
+    },
+    "The package takeaway repeatedly registered a motor fault. RME found plastic shreds in the guards and loose hardware underneath the belt. The technician cleared the debris and addressed the loose hardware before returning the takeaway to operation.": {
+      "file": "audio/671ae78ff81e6ebc0bc472a14057c0488bf42d19c9fdbbb4d8d43f4859e2d1bd.mp3",
+      "voiceId": "WbNN0ZquKxio6sawH5yC",
+      "voiceLabel": "NY sofisticado",
+      "bytes": 204843,
+      "sha256": "f511927fd9e392c0385bd7c2bcaaf43079f628fd2fc7103ebb23c5751669a8b1"
+    },
+    "Repeated jams prevented trays from reaching the inductor. The completed work order lists a mechanical fault and closing codes for missing hardware. The available summary gives no exact part or repair description.": {
+      "file": "audio/c81d5e429eb236dd6672937e3ea0358b17b035897beb426409c19bd3ab7a556b.mp3",
+      "voiceId": "iP95p4xoKVk53GoZ742B",
+      "voiceLabel": "Chris",
+      "bytes": 182273,
+      "sha256": "2122b3e8c0734c722b251bc9da1566f9c681513e151df8d27c1b0a7eaf9dfcab"
     }
   }
 }
