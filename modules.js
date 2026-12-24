@@ -290,7 +290,7 @@
       },
         h('div', {
           style: {
-            textAlign: 'center',
+            position:'relative',textAlign: 'center',
             marginBottom: 26
           }
         },

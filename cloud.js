@@ -137,14 +137,24 @@ function Account(){
  }
  const button=(label,task,main=false)=>h('button',{type:'button',className:main?'ss-primary':'ss-button',disabled:busy||running,onClick:()=>run(task)},label);
  const field=(type,ref,label)=>h('input',{ref,type,placeholder:label,'aria-label':label,className:'ss-search',autoComplete:type==='email'?'username':'current-password'});
- return h('details',{id:'ss-account',className:'ss-block',style:{marginTop:16,textAlign:'left'},onToggle:e=>{if(e.currentTarget.open)init().then(()=>refresh(x=>x+1)).catch(()=>say('Sign-in unavailable.'))}},
- h('summary',null,on?'Account · '+(conflict?'Action needed':status):'Account & sync · Optional'),
- h('p',null,'Sync your five courses, scores, drafts, favorites and private journal. Study offline anytime. Return to Modules to sync changes.'),
+ const modal=useRef(null);
+ const issue=!!conflict||/paused|unavailable|Sync again/.test(status);
+ const label=issue?'Account & sync · Action needed':'Account & sync';
+ const show=()=>{modal.current.showModal();init().then(()=>refresh(x=>x+1)).catch(()=>say('Sign-in unavailable.'))};
+ return h('div',{id:'ss-account'},
+ h('button',{type:'button',className:'account-trigger','aria-label':label,title:label,'aria-haspopup':'dialog',onClick:show},
+   h('svg',{width:21,height:21,viewBox:'0 0 24 24',fill:'none',stroke:'currentColor',strokeWidth:1.65,strokeLinecap:'round','aria-hidden':true},
+   h('circle',{cx:12,cy:7.5,r:3.7}),h('path',{d:'M4.8 20a7.2 6.1 0 0 1 14.4 0'})),
+   (issue||on)&&h('span',{className:issue?'account-alert':'account-dot','aria-hidden':true},issue?'!':'')),
+ h('dialog',{className:'account-panel',ref:modal,'aria-label':'Account & sync',onClose:()=>{if(pass.current)pass.current.value=''},onClick:e=>{if(e.target===modal.current)modal.current.close()}},
+ h('section',null,
+ h('header',null,h('h2',null,'Account & sync'),h('button',{type:'button','aria-label':'Close account',onClick:()=>modal.current.close()},'×')),
+ h('p',null,'Optional. Sync progress, drafts, favorites and your journal when you return to Modules.'),
  h('p',{role:'status'},status),
  !user?h('div',null,field('email',email,'Email'),field('password',pass,'Password'),button('Sign in','login',true),button('Create account','create'),button('Reset password','reset')):
  h('div',null,h('strong',null,user.email),!user.emailVerified?h(w.React.Fragment,null,button('Check verification','check'),button('Resend verification','resend')):
  on?conflict?h('div',null,h('p',null,conflict.conflicts.length+' conflicting records. A backup will stay here.'),button('Keep this device’s versions','local'),button('Keep cloud versions','remote')):button('Sync now','sync',true):
- h('div',null,h('p',null,'Only enable this on your own device. Local data stays here after sign-out. This profile will be linked to your email.'),button('Enable sync','enable',true)),button('Sign out','out')));
+ h('div',null,h('p',null,'Only enable this on your own device. Local data stays here after sign-out. This profile will be linked to your email.'),button('Enable sync','enable',true)),button('Sign out','out')))));
 }
 w.SSAccount=Account;
 })(typeof window==="undefined"?{}:window);
