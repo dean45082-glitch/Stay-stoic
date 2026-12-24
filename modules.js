@@ -264,6 +264,8 @@
   }
 
   function ModuleHub({ onSelect }) {
+    const [,redraw]=useState(0);
+    useEffect(()=>{ const refresh=()=>redraw(x=>x+1);w.addEventListener('ss-sync-refresh',refresh);return ()=>w.removeEventListener('ss-sync-refresh',refresh)},[]);
     const legacy = readJSON(LEGACY_META_KEY, null);
     const c1 = readJSON(C1_META_KEY, defaultC1Meta());
     const amazon = readJSON(AMAZON_META_KEY, { day: 1, completedDays: [] });
@@ -315,7 +317,7 @@
               fontSize: 13,
               lineHeight: 1.55
             }
-          }, "Five independent courses. Each keeps its own progress.")
+          }, "Five independent courses. Each keeps its own progress."), w.SSAccount && h(w.SSAccount)
         ),
         h(ModuleCard, {
           title: 'The Stoic & The Prince', author: 'MARCUS AURELIUS & MACHIAVELLI', image: 'marcus-aurelius.webp',
