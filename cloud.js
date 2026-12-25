@@ -120,6 +120,8 @@ function Account(){
     const address=email.current?.value.trim(),password=pass.current?.value;
     if(pass.current)pass.current.value='';
     await init();
+    if(['login','create','reset'].includes(task)&&!address){say('Enter your email.');return}
+    if(['login','create'].includes(task)&&!password){say('Enter your Stay Stoic+ password.');return}
     if(task==='reset'){await auth.sendPasswordResetEmail(address);say('Check your email for reset instructions.');return}
     if(task==='out'){store.removeItem(enabled);conflict=null;await auth.signOut();say('Signed out. Local progress stays on this device.');return}
     if(task==='create'){const {user}=await auth.createUserWithEmailAndPassword(address,password);await user.sendEmailVerification();say('Open the verification email, then check again.');return}
@@ -132,7 +134,7 @@ function Account(){
     if(task==='login'||task==='check'){say('Email verified. Enable sync to include the progress on this device.');return}
     if(task==='enable'){store.setItem(owner,u.uid);store.setItem(enabled,u.uid)}
     await sync(task==='local'||task==='remote'?task:null)
-  }catch(e){say(({'auth/invalid-credential':'Check your email and password.','auth/invalid-email':'Enter a valid email.','auth/weak-password':'Choose a stronger password.','auth/email-already-in-use':'Try signing in or resetting your password.','auth/too-many-requests':'Please wait before trying again.'})[e.code]||'Could not connect. Check your email, password and connection.')}
+  }catch(e){say(({'auth/invalid-credential':'Check your password. New to Stay Stoic+? Choose Create account first.','auth/invalid-email':'Enter a valid email.','auth/weak-password':'Choose a stronger password.','auth/email-already-in-use':'Try signing in or resetting your password.','auth/too-many-requests':'Please wait before trying again.'})[e.code]|| (e.code==='auth/network-request-failed'?'Cannot reach Firebase. Check your internet connection and retry.':'Sign-in failed. '+(/^auth\/[a-z-]+$/.test(e.code)?e.code:'Reopen the app and retry.')))}
   finally{setBusy(false)}
  }
  const button=(label,task,main=false)=>h('button',{type:'button',className:main?'ss-primary':'ss-button',disabled:busy||running,onClick:()=>run(task)},label);
@@ -149,7 +151,7 @@ function Account(){
  h('dialog',{className:'account-panel',ref:modal,'aria-label':'Account & sync',onClose:()=>{if(pass.current)pass.current.value=''},onClick:e=>{if(e.target===modal.current)modal.current.close()}},
  h('section',null,
  h('header',null,h('h2',null,'Account & sync'),h('button',{type:'button','aria-label':'Close account',onClick:()=>modal.current.close()},'×')),
- h('p',null,'Optional. Sync progress, drafts, favorites and your journal when you return to Modules.'),
+ h('p',null,'First time? Create a Stay Stoic+ account and verify your email. Then enable sync on each device.'),
  h('p',{role:'status'},status),
  !user?h('div',null,field('email',email,'Email'),field('password',pass,'Password'),button('Sign in','login',true),button('Create account','create'),button('Reset password','reset')):
  h('div',null,h('strong',null,user.email),!user.emailVerified?h(w.React.Fragment,null,button('Check verification','check'),button('Resend verification','resend')):

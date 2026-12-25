@@ -34,17 +34,33 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
-        s.setAllowFileAccess(true);
-        s.setAllowContentAccess(true);
+        s.setAllowFileAccess(false);
+        s.setAllowContentAccess(false);
         s.setAllowUniversalAccessFromFileURLs(false);
-        s.setAllowFileAccessFromFileURLs(true);
+        s.setAllowFileAccessFromFileURLs(false);
 
         webView.addJavascriptInterface(new TtsBridge(), "AndroidTTS");
         coach = new WritingCoach(this, webView);
         webView.addJavascriptInterface(coach, "StoicCoachNative");
         webView.setWebViewClient(new WebViewClient() {
+            @Override public android.webkit.WebResourceResponse shouldInterceptRequest(WebView view, android.webkit.WebResourceRequest request) {
+                android.net.Uri uri = request.getUrl();
+                if (!"appassets.androidplatform.net".equals(uri.getHost())) return null;
+                String path = uri.getPath();
+                if ("https".equals(uri.getScheme()) && path != null && path.matches("/www/[a-zA-Z0-9_./-]+") && !path.contains("..")) {
+                    String mime = path.endsWith(".js") ? "application/javascript" :
+                        path.endsWith(".json") ? "application/json" :
+                        path.endsWith(".mp3") ? "audio/mpeg" :
+                        path.endsWith(".webp") ? "image/webp" :
+                        java.net.URLConnection.guessContentTypeFromName(path);
+                    try {
+                        return new android.webkit.WebResourceResponse(mime, null, getAssets().open(path.substring(1)));
+                    } catch (java.io.IOException missing) { /* Return local 404 */ }
+                }
+                return new android.webkit.WebResourceResponse("text/plain","UTF-8",404,"Not Found",null,null);
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView view, android.webkit.WebResourceRequest request) {
-                return !request.getUrl().toString().startsWith("file:///android_asset/www/");
+                return !request.getUrl().toString().startsWith("https://appassets.androidplatform.net/www/");
             }
         });
 
@@ -54,7 +70,7 @@ public class MainActivity extends Activity {
         });
 
         setContentView(webView);
-        webView.loadUrl("file:///android_asset/www/index.html");
+        webView.loadUrl("https://appassets.androidplatform.net/www/index.html");
     }
 
     private void selectPreferredUsMaleVoice() {
