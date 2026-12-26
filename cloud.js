@@ -116,6 +116,7 @@ function Account(){
  },[]);
  async function run(task){
   if(busy||running)return;setBusy(true);
+  let verificationEmailRequest=false;
   try{
     const address=email.current?.value.trim(),password=pass.current?.value;
     if(pass.current)pass.current.value='';
@@ -124,17 +125,37 @@ function Account(){
     if(['login','create'].includes(task)&&!password){say('Enter your Stay Stoic+ password.');return}
     if(task==='reset'){await auth.sendPasswordResetEmail(address);say('Check your email for reset instructions.');return}
     if(task==='out'){store.removeItem(enabled);conflict=null;await auth.signOut();say('Signed out. Local progress stays on this device.');return}
-    if(task==='create'){const {user}=await auth.createUserWithEmailAndPassword(address,password);await user.sendEmailVerification();say('Open the verification email, then check again.');return}
+    if(task==='create'||task==='resend'){
+      const user=task==='create'
+        ? (await auth.createUserWithEmailAndPassword(address,password)).user
+        : auth.currentUser;
+      if(!user){say('Sign in before requesting an email.');return}
+      verificationEmailRequest=true;
+      say('Requesting a verification email…');
+      await user.sendEmailVerification();
+      say('Email requested. Check your inbox and spam folder. Open the link, then return and tap I verified my email.');
+      return;
+    }
     if(task==='login')await auth.signInWithEmailAndPassword(address,password);
     const u=auth.currentUser;
-    if(task==='resend'){await u.sendEmailVerification();say('Check your inbox.');return}
-    await u.reload();await u.getIdToken(true);
-    if(!u.emailVerified){say('Verify your email first.');return}
+    if(!u){say('Sign in to continue.');return}
+    if(task==='check')say('Checking verification…');
+    await u.reload();
+    if(!u.emailVerified){say('Your email is still unverified. Request an email below, then open the link in that message.');return}
+    await u.getIdToken(true);
     if(store.getItem(owner)&&store.getItem(owner)!==u.uid){say('Local progress belongs to a different account. Sign in with the original email.');return}
     if(task==='login'||task==='check'){say('Email verified. Enable sync to include the progress on this device.');return}
     if(task==='enable'){store.setItem(owner,u.uid);store.setItem(enabled,u.uid)}
     await sync(task==='local'||task==='remote'?task:null)
-  }catch(e){say(({'auth/invalid-credential':'Check your password. New to Stay Stoic+? Choose Create account first.','auth/invalid-email':'Enter a valid email.','auth/weak-password':'Choose a stronger password.','auth/email-already-in-use':'Try signing in or resetting your password.','auth/too-many-requests':'Please wait before trying again.'})[e.code]|| (e.code==='auth/network-request-failed'?'Cannot reach Firebase. Check your internet connection and retry.':'Sign-in failed. '+(/^auth\/[a-z-]+$/.test(e.code)?e.code:'Reopen the app and retry.')))}
+  }catch(e){
+   if(verificationEmailRequest){
+     const code=/^auth\/[a-z-]+$/.test(e.code)?' ('+e.code+')':'';
+     say(e.code==='auth/too-many-requests'
+       ? 'Firebase limited email requests. Check your inbox and spam or try again later.'
+       : 'Could not request a verification email'+code+'. Check your connection and try again.');
+     return;
+   }
+   say(({'auth/invalid-credential':'Check your password. New to Stay Stoic+? Choose Create account first.','auth/invalid-email':'Enter a valid email.','auth/weak-password':'Choose a stronger password.','auth/email-already-in-use':'Try signing in or resetting your password.','auth/too-many-requests':'Please wait before trying again.'})[e.code]|| (e.code==='auth/network-request-failed'?'Cannot reach Firebase. Check your internet connection and retry.':'Sign-in failed. '+(/^auth\/[a-z-]+$/.test(e.code)?e.code:'Reopen the app and retry.')))}
   finally{setBusy(false)}
  }
  const button=(label,task,main=false)=>h('button',{type:'button',className:main?'ss-primary':'ss-button',disabled:busy||running,onClick:()=>run(task)},label);
@@ -154,7 +175,8 @@ function Account(){
  h('p',null,'First time? Create a Stay Stoic+ account and verify your email. Then enable sync on each device.'),
  h('p',{role:'status'},status),
  !user?h('div',null,field('email',email,'Email'),field('password',pass,'Password'),button('Sign in','login',true),button('Create account','create'),button('Reset password','reset')):
- h('div',null,h('strong',null,user.email),!user.emailVerified?h(w.React.Fragment,null,button('Check verification','check'),button('Resend verification','resend')):
+ h('div',null,h('strong',null,user.email),!user.emailVerified?h(w.React.Fragment,null,h('p',null,'Check the address above. If it is incorrect, sign out and create an account with the correct address.'),
+ button('Send verification email','resend',true),button('I verified my email','check')):
  on?conflict?h('div',null,h('p',null,conflict.conflicts.length+' conflicting records. A backup will stay here.'),button('Keep this device’s versions','local'),button('Keep cloud versions','remote')):button('Sync now','sync',true):
  h('div',null,h('p',null,'Only enable this on your own device. Local data stays here after sign-out. This profile will be linked to your email.'),button('Enable sync','enable',true)),button('Sign out','out')))));
 }
